@@ -1,0 +1,32 @@
+name: Update prices weekly
+on:
+  schedule:
+    - cron: '0 3 * * 1'   # 每週一 03:00 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - run: npm ci
+      - run: npm run prices
+      - name: Commit and redeploy if prices changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$(git status --porcelain public/data/prices)" ]; then
+            git config user.name "price-bot"
+            git config user.email "price-bot@users.noreply.github.com"
+            git add public/data/prices
+            git commit -m "chore: update prices $(date -u +%F)"
+            git push
+            # 用 GITHUB_TOKEN 推送不會觸發其他工作流程，所以手動觸發部署
+            gh workflow run deploy.yml
+          else
+            echo "價格沒有變動"
+          fi
