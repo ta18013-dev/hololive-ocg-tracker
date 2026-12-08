@@ -1,0 +1,25 @@
+{
+  "game": "hololive-ocg",
+  "set": "hY06",
+  "setName": "hY06",
+  "cards": [
+    {
+      "number": "hY06-012",
+      "name": {
+        "ja": "黄エール"
+      },
+      "variants": [
+        {
+          "id": "hY06-012:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "2976",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hY06-012_SY.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    }
+  ]
+}

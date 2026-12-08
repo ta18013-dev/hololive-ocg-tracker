@@ -1,0 +1,115 @@
+{
+  "hBP04-039": {
+    "name": "カエラ・コヴァルスキア",
+    "number": "hBP04-039",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID3期生"
+    ],
+    "products": [
+      {
+        "code": "hBP09",
+        "name": "ブースターパック「ボリュームヴォルテックス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-09-19"
+      }
+    ],
+    "text": "アーツ：◇おはエラ　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "officialId": "2835",
+    "fetchedAt": "2026-12-08T06:38:29.971Z"
+  },
+  "hBP04-043": {
+    "name": "雪花ラミィ",
+    "number": "hBP04-043",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ハーフエルフ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP09",
+        "name": "ブースターパック「ボリュームヴォルテックス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-09-19"
+      }
+    ],
+    "text": "アーツ：◇こんらみ～　20\n相手のホロメン1人に特殊ダメージ10を与える。ただし、ダウンしても相手のライフは減らない。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "officialId": "2836",
+    "fetchedAt": "2026-12-08T06:38:32.436Z"
+  },
+  "hBP04-067": {
+    "name": "大空スバル",
+    "number": "hBP04-067",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP09",
+        "name": "ブースターパック「ボリュームヴォルテックス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-09-19"
+      }
+    ],
+    "text": "アーツ：黄あじまる！ あじまる！　20\nアーツ：黄◇◇ちわーす！ ホロライブ2期生 大空スバルっス!!　60\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "officialId": "2837",
+    "fetchedAt": "2026-12-08T06:38:35.066Z"
+  },
+  "hBP04-079": {
+    "name": "夏色まつり",
+    "number": "hBP04-079",
+    "rarity": "HR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP09",
+        "name": "ブースターパック「ボリュームヴォルテックス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-09-19"
+      }
+    ],
+    "text": "キーワード：ギフトわっしょ～い！　\n相手のターンで、このホロメンがダウンした時、このホロメンのエール1枚を自分の他のホロメンに付け替えられる。\nアーツ：◇ホロライブの清楚担当　10\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "カロクチトセ",
+    "officialId": "2969",
+    "fetchedAt": "2026-12-08T06:38:37.390Z"
+  }
+}

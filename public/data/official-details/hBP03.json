@@ -1,0 +1,32 @@
+{
+  "hBP03-051": {
+    "name": "常闇トワ",
+    "number": "hBP03-051",
+    "rarity": "HR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#歌",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP09",
+        "name": "ブースターパック「ボリュームヴォルテックス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-09-19"
+      }
+    ],
+    "text": "アーツ：◇こんやっぴー　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "illustrator": "がり",
+    "officialId": "2968",
+    "fetchedAt": "2026-12-08T06:38:27.483Z"
+  }
+}

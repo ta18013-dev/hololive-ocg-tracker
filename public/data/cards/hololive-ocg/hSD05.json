@@ -1,0 +1,36 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD05",
+  "setName": "スタートデッキ 白 轟はじめ",
+  "cards": [
+    {
+      "number": "hSD05-002",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hSD05-002:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2839",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hSD05-002_C_02.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hSD05-002:HR",
+          "label": "HR",
+          "rarity": "HR",
+          "officialId": "2970",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hSD05-002_HR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    }
+  ]
+}

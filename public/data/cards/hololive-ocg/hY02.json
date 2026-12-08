@@ -1,0 +1,25 @@
+{
+  "game": "hololive-ocg",
+  "set": "hY02",
+  "setName": "hY02",
+  "cards": [
+    {
+      "number": "hY02-013",
+      "name": {
+        "ja": "緑エール"
+      },
+      "variants": [
+        {
+          "id": "hY02-013:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "2972",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hY02-013_SY.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    }
+  ]
+}

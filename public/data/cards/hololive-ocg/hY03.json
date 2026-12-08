@@ -1,0 +1,25 @@
+{
+  "game": "hololive-ocg",
+  "set": "hY03",
+  "setName": "hY03",
+  "cards": [
+    {
+      "number": "hY03-017",
+      "name": {
+        "ja": "赤エール"
+      },
+      "variants": [
+        {
+          "id": "hY03-017:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "2973",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hY03-017_SY.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    }
+  ]
+}

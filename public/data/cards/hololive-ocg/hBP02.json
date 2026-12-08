@@ -1,0 +1,140 @@
+{
+  "game": "hololive-ocg",
+  "set": "hBP02",
+  "setName": "ブースターパック「クインテットスペクトラム」",
+  "cards": [
+    {
+      "number": "hBP02-014",
+      "name": {
+        "ja": "白銀ノエル"
+      },
+      "variants": [
+        {
+          "id": "hBP02-014:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2831",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP02-014_C_02.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#お酒"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "アーツ：◇こんまっする～！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "白銀ノエル"
+    },
+    {
+      "number": "hBP02-024",
+      "name": {
+        "ja": "大神ミオ"
+      },
+      "variants": [
+        {
+          "id": "hBP02-024:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2832",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP02-024_C_02.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP02-024:HR",
+          "label": "HR",
+          "rarity": "HR",
+          "officialId": "2967",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP02-024_HR.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "洋歩"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "アーツ：◇うちうち、うちだよ～大神ミオだよ～　10\n自分のステージのエール1枚を自分の#JPを持つホロメンに付け替えられる。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "大神ミオ"
+    },
+    {
+      "number": "hBP02-065",
+      "name": {
+        "ja": "ネリッサ・レイヴンクロフト"
+      },
+      "variants": [
+        {
+          "id": "hBP02-065:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2833",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP02-065_C_02.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#歌",
+        "#トリ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "アーツ：◇Hiya darlings!　30+\nこのホロメンに赤エールが付いているなら、このアーツ+10。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "ネリッサ・レイヴンクロフト"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD10",
+  "setName": "スタートデッキ FLOW GLOW 推し 輪堂千速",
+  "cards": [
+    {
+      "number": "hSD10-007",
+      "name": {
+        "ja": "綺々羅々ヴィヴィ"
+      },
+      "variants": [
+        {
+          "id": "hSD10-007:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2840",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hSD10-007_C_02.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    }
+  ]
+}

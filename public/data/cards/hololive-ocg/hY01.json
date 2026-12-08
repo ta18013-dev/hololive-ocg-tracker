@@ -1,0 +1,25 @@
+{
+  "game": "hololive-ocg",
+  "set": "hY01",
+  "setName": "hY01",
+  "cards": [
+    {
+      "number": "hY01-015",
+      "name": {
+        "ja": "白エール"
+      },
+      "variants": [
+        {
+          "id": "hY01-015:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "2971",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hY01-015_SY.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    }
+  ]
+}

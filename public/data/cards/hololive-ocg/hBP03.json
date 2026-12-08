@@ -1,0 +1,59 @@
+{
+  "game": "hololive-ocg",
+  "set": "hBP03",
+  "setName": "ブースターパック「エリートスパーク」",
+  "cards": [
+    {
+      "number": "hBP03-051",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-051:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2834",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP03-051_C_02.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP03-051:HR",
+          "label": "HR",
+          "rarity": "HR",
+          "officialId": "2968",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP03-051_HR.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "がり"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 110,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#歌",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "アーツ：◇こんやっぴー　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "常闇トワ"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "game": "hololive-ocg",
+  "set": "hBP04",
+  "setName": "ブースターパック「キュリアスユニバース」",
+  "cards": [
+    {
+      "number": "hBP04-039",
+      "name": {
+        "ja": "カエラ・コヴァルスキア"
+      },
+      "variants": [
+        {
+          "id": "hBP04-039:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2835",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP04-039_C_02.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#ID",
+        "#ID3期生"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-3"
+      ],
+      "text": "アーツ：◇おはエラ　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "カエラ・コヴァルスキア"
+    },
+    {
+      "number": "hBP04-043",
+      "name": {
+        "ja": "雪花ラミィ"
+      },
+      "variants": [
+        {
+          "id": "hBP04-043:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2836",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP04-043_C_02.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#JP",
+        "#5期生",
+        "#ハーフエルフ",
+        "#お酒"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-5"
+      ],
+      "text": "アーツ：◇こんらみ～　20\n相手のホロメン1人に特殊ダメージ10を与える。ただし、ダウンしても相手のライフは減らない。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "雪花ラミィ"
+    },
+    {
+      "number": "hBP04-067",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hBP04-067:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2837",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP04-067_C_02.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#トリ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：黄あじまる！ あじまる！　20\nアーツ：黄◇◇ちわーす！ ホロライブ2期生 大空スバルっス!!　60\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hBP04-079",
+      "name": {
+        "ja": "夏色まつり"
+      },
+      "variants": [
+        {
+          "id": "hBP04-079:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2838",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP04-079_C_02.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP04-079:HR",
+          "label": "HR",
+          "rarity": "HR",
+          "officialId": "2969",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP04-079_HR.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "カロクチトセ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1"
+      ],
+      "text": "キーワード：ギフトわっしょ～い！　\n相手のターンで、このホロメンがダウンした時、このホロメンのエール1枚を自分の他のホロメンに付け替えられる。\nアーツ：◇ホロライブの清楚担当　10\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "夏色まつり"
+    },
+    {
+      "number": "hBP04-106",
+      "name": {
+        "ja": "雪民"
+      },
+      "variants": [
+        {
+          "id": "hBP04-106:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "970",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-106_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    }
+  ]
+}

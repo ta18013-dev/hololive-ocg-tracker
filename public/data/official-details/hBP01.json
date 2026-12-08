@@ -1,0 +1,60 @@
+{
+  "hBP01-072": {
+    "name": "ハコス・ベールズ",
+    "number": "hBP01-072",
+    "rarity": "HR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP09",
+        "name": "ブースターパック「ボリュームヴォルテックス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-09-19"
+      }
+    ],
+    "text": "アーツ：◇WAZZUP!!　20\nこのホロメンに赤エールが付いているなら、サイコロを1回振れる。奇数なら、相手のコラボホロメンに特殊ダメージ20を与える。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "Re:co",
+    "officialId": "2965",
+    "fetchedAt": "2026-12-08T06:38:14.370Z"
+  },
+  "hBP01-088": {
+    "name": "ムーナ・ホシノヴァ",
+    "number": "hBP01-088",
+    "rarity": "HR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID1期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP09",
+        "name": "ブースターパック「ボリュームヴォルテックス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-09-19"
+      }
+    ],
+    "text": "アーツ：青ムーン　ムーン　ムーナだよ！　10\nサイコロを1回振れる。偶数なら、相手のバックホロメン1人に特殊ダメージ20を与える。ただし、ダウンしても相手のライフは減らない。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "illustrator": "deru",
+    "officialId": "2966",
+    "fetchedAt": "2026-12-08T06:38:17.016Z"
+  }
+}

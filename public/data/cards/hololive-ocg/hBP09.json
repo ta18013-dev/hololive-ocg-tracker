@@ -1,0 +1,3352 @@
+{
+  "game": "hololive-ocg",
+  "set": "hBP09",
+  "setName": "ブースターパック「ボリュームヴォルテックス」",
+  "cards": [
+    {
+      "number": "hBP09-001",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-001:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2718",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-001_OSR.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "にゃまそ"
+        },
+        {
+          "id": "hBP09-001:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2851",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-001_OUR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：秩序を守る署長自分の〈大空スバル〉全員のアーツに必要な白-1。\n推しスキル：[ホロパワー:-2]大空警察出動！[ターンに1回]相手のステージのホロメン1人を選ぶ。自分のデッキから、選んだホロメンと同じBloomレベルの〈大空スバル〉1枚をステージに出す。そしてデッキをシャッフルする。",
+      "mentions": [
+        "大空スバル"
+      ],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hBP09-002",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-002:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2719",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-002_OSR.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "ぽふやみ"
+        },
+        {
+          "id": "hBP09-002:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2852",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-002_OUR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-002:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "2847",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-002_SEC.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：目指せ、宇宙一の番長！[ターンに1回]自分の〈轟はじめ〉がバトンタッチした時、自分のデッキの上から1枚をホロパワーにする。\n推しスキル：[ホロパワー:-X]ウケたらなお好し、スベるも好し[ターンに1回]自分のセンターの〈轟はじめ〉を選ぶ。このターンの間、この能力でアーカイブしたホロパワー1枚につき、選んだホロメンのアーツ+10。さらに、7枚以上なら、このターンの間、自分のステージの〈轟はじめ〉全員のアーツ+100。",
+      "mentions": [
+        "轟はじめ"
+      ],
+      "artist": "轟はじめ"
+    },
+    {
+      "number": "hBP09-003",
+      "name": {
+        "ja": "白銀ノエル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-003:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2720",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-003_OSR.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "WOODDAK"
+        },
+        {
+          "id": "hBP09-003:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2853",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-003_OUR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-003:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "2848",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-003_SEC.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：鉄の胃袋大魔神[ターンに1回]自分が〈牛丼〉を使った時、自分のエールデッキの上から1枚を自分の〈白銀ノエル〉に送る。さらに、自分のステージに2ndホロメンがいるなら、自分のデッキを1枚引く。\n推しスキル：[ホロパワー:-2]あふれる牛丼愛[ターンに1回]自分のアーカイブのエール1枚を自分の〈白銀ノエル〉に送る。自分のアーカイブに〈牛丼〉が3枚以上あるなら、かわりに、自分のアーカイブのエール1～2枚を自分の〈白銀ノエル〉に割り振って送る。",
+      "mentions": [
+        "牛丼",
+        "白銀ノエル"
+      ],
+      "artist": "白銀ノエル"
+    },
+    {
+      "number": "hBP09-004",
+      "name": {
+        "ja": "カエラ・コヴァルスキア"
+      },
+      "variants": [
+        {
+          "id": "hBP09-004:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2721",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-004_OSR.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "yuki"
+        },
+        {
+          "id": "hBP09-004:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2854",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-004_OUR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-004:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "2849",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-004_SEC.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：TO THE FORGE NOW[ターンに1回]自分の#カエラ'sアームズを持つツールを、〈カエラ・コヴァルスキア〉に付けた時、自分のデッキを2枚引く。\n推しスキル：[ホロパワー:-2]レアアイテムを発見せよ！[ターンに1回]自分のステージの#カエラ'sアームズを持つツール2枚をアーカイブする。この能力で2枚アーカイブしたなら、相手のDebut以外の[センターホロメンかコラボホロメン]に、特殊ダメージ100を与える。",
+      "mentions": [
+        "カエラ・コヴァルスキア"
+      ],
+      "artist": "カエラ・コヴァルスキア"
+    },
+    {
+      "number": "hBP09-005",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-005:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2722",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-005_OSR.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "しえりあ"
+        },
+        {
+          "id": "hBP09-005:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2855",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-005_OUR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：魔弾の射手[ターンに1回]自分のセンターの〈常闇トワ〉は、アーツを使った後、そのホロメンが持つ異なるアーツ名のアーツをもう1回使える。\n推しスキル：[ホロパワー:-2]とびっきりオーバーなショット[ターンに1回]自分のパフォーマンスステップが終了する時に使える:このターンに自分の#歌を持つホロメンがアーツを使った回数1回につき、自分のデッキを1枚引く。",
+      "mentions": [
+        "常闇トワ"
+      ],
+      "artist": "常闇トワ"
+    },
+    {
+      "number": "hBP09-006",
+      "name": {
+        "ja": "綺々羅々ヴィヴィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-006:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2723",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-006_OSR.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "釧路くき"
+        },
+        {
+          "id": "hBP09-006:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2856",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-006_OUR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-006:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "2850",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-006_SEC.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]伝説の美（ヴィ）[ターンに1回]自分のデッキを3枚引き、相手は、自身のデッキを2枚引く。\nSP推しスキル：[ホロパワー:-3]ナイヴィヴィ！イケヴィヴィ！カッコヴィヴィ！[ゲームに1回]自分のセンターが2nd〈綺々羅々ヴィヴィ〉なら、お互いの[手札すべてとアーカイブのホロメンとサポートすべて]をデッキに戻してシャッフルする。そしてそれぞれのデッキを7枚引く。",
+      "mentions": [
+        "綺々羅々ヴィヴィ"
+      ],
+      "artist": "綺々羅々ヴィヴィ"
+    },
+    {
+      "number": "hBP09-007",
+      "name": {
+        "ja": "雪花ラミィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-007:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2724",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-007_OSR.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "那桜"
+        },
+        {
+          "id": "hBP09-007:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2857",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-007_OUR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：至福のひととき自分のステージの〈雪花ラミィ〉全員のアーツ＋20。自分のアーカイブに#ラミィのお酒を持つサポートが5枚以上あるなら、かわりに、自分のステージの〈雪花ラミィ〉全員のアーツ＋50。\n推しスキル：[ホロパワー:-2]愛するものに囲まれて[ターンに1回]自分のデッキから、#ラミィのお酒を持つサポート1～2枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [
+        "雪花ラミィ"
+      ],
+      "artist": "雪花ラミィ"
+    },
+    {
+      "number": "hBP09-008",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-008:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2725",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-008_C.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "さく之輔"
+        },
+        {
+          "id": "hBP09-008:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2907",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-008_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 110,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#トリ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：ギフトカジュアルスバル　\n[ターンに1回]相手のターンで、このホロメンが1回に40以上のアーツダメージを受けた時、相手のセンターホロメンに特殊ダメージ30を与える。\nアーツ：白ロング、似合うっスか？　30",
+      "mentions": [],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hBP09-009",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-009:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2726",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-009_U.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "れい亜"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#トリ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：コラボエフェクトガーリースバル　\n自分が後攻で最初のターンなら、次の相手のターンの間、自分の〈大空スバル〉全員が1stホロメンから受けるアーツダメージ-100。\nアーツ：◇柔らかな日差し　20",
+      "mentions": [
+        "大空スバル"
+      ],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hBP09-010",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-010:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2727",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-010_C.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "松尾 省吾"
+        },
+        {
+          "id": "hBP09-010:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2908",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-010_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#トリ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：コラボエフェクト高まるテンション　\n自分のデッキを2枚引き、手札2枚を好きな順でデッキの下に戻す。\nアーツ：白◇ここから盛り上がるっスよ！　30\n相手のステージのツール1枚をアーカイブする。",
+      "mentions": [],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hBP09-011",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-011:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2728",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-011_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-011:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2909",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-011_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-012",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-012:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2729",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-012_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-012:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2870",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-012_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-013",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-013:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2910",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-013_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-013:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2730",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-013_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-014",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-014:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2731",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-014_RR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-014:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2871",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-014_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-014:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2858",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-014_UR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-015",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-015:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2732",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-015_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-015:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2911",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-015_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-016",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-016:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2733",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-016_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-017",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-017:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2734",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-017_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-017:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2912",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-017_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-018",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-018:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2735",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-018_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-018:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2913",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-018_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-019",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-019:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2736",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-019_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-019:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2872",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-019_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-020",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-020:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2914",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-020_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-020:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2737",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-020_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-021",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-021:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2738",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-021_RR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-021:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2873",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-021_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-021:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2859",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-021_UR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-022",
+      "name": {
+        "ja": "角巻わため"
+      },
+      "variants": [
+        {
+          "id": "hBP09-022:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2739",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-022_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-022:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2874",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-022_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-023",
+      "name": {
+        "ja": "ベスティア・ゼータ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-023:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2740",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-023_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-023:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2875",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-023_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-024",
+      "name": {
+        "ja": "響咲リオナ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-024:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2741",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-024_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-024:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2876",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-024_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-025",
+      "name": {
+        "ja": "白銀ノエル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-025:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2742",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-025_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-025:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2915",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-025_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-026",
+      "name": {
+        "ja": "白銀ノエル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-026:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2743",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-026_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-027",
+      "name": {
+        "ja": "白銀ノエル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-027:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2744",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-027_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-027:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2916",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-027_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-028",
+      "name": {
+        "ja": "白銀ノエル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-028:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2745",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-028_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-028:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2917",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-028_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-029",
+      "name": {
+        "ja": "白銀ノエル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-029:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2746",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-029_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-029:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2877",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-029_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-030",
+      "name": {
+        "ja": "白銀ノエル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-030:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2918",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-030_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-030:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2747",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-030_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-031",
+      "name": {
+        "ja": "白銀ノエル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-031:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2748",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-031_RR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-031:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2878",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-031_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-031:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2860",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-031_UR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-032",
+      "name": {
+        "ja": "大神ミオ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-032:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2749",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-032_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-032:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2919",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-032_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-033",
+      "name": {
+        "ja": "大神ミオ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-033:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2920",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-033_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-033:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2750",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-033_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-034",
+      "name": {
+        "ja": "大神ミオ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-034:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2751",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-034_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-034:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2879",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-034_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-035",
+      "name": {
+        "ja": "大神ミオ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-035:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2752",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-035_RR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-035:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2880",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-035_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-035:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2861",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-035_UR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-036",
+      "name": {
+        "ja": "風真いろは"
+      },
+      "variants": [
+        {
+          "id": "hBP09-036:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2753",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-036_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-036:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2881",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-036_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-037",
+      "name": {
+        "ja": "輪堂千速"
+      },
+      "variants": [
+        {
+          "id": "hBP09-037:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2754",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-037_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-037:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2882",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-037_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-038",
+      "name": {
+        "ja": "カエラ・コヴァルスキア"
+      },
+      "variants": [
+        {
+          "id": "hBP09-038:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2755",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-038_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-038:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2921",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-038_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-039",
+      "name": {
+        "ja": "カエラ・コヴァルスキア"
+      },
+      "variants": [
+        {
+          "id": "hBP09-039:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2756",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-039_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-040",
+      "name": {
+        "ja": "カエラ・コヴァルスキア"
+      },
+      "variants": [
+        {
+          "id": "hBP09-040:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2757",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-040_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-040:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2922",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-040_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-041",
+      "name": {
+        "ja": "カエラ・コヴァルスキア"
+      },
+      "variants": [
+        {
+          "id": "hBP09-041:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2758",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-041_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-041:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2923",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-041_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-042",
+      "name": {
+        "ja": "カエラ・コヴァルスキア"
+      },
+      "variants": [
+        {
+          "id": "hBP09-042:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2759",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-042_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-042:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2883",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-042_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-043",
+      "name": {
+        "ja": "カエラ・コヴァルスキア"
+      },
+      "variants": [
+        {
+          "id": "hBP09-043:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2924",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-043_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-043:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2760",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-043_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-044",
+      "name": {
+        "ja": "カエラ・コヴァルスキア"
+      },
+      "variants": [
+        {
+          "id": "hBP09-044:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2761",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-044_RR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-044:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2884",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-044_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-044:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2862",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-044_UR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-045",
+      "name": {
+        "ja": "赤井はあと"
+      },
+      "variants": [
+        {
+          "id": "hBP09-045:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2762",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-045_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-045:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2885",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-045_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-046",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-046:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2925",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-046_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-046:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2763",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-046_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-047",
+      "name": {
+        "ja": "ハコス・ベールズ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-047:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2764",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-047_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-047:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2926",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-047_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-048",
+      "name": {
+        "ja": "ハコス・ベールズ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-048:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2927",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-048_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-048:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2765",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-048_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-049",
+      "name": {
+        "ja": "ハコス・ベールズ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-049:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2766",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-049_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-049:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2886",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-049_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-050",
+      "name": {
+        "ja": "ハコス・ベールズ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-050:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2767",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-050_RR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-050:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2887",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-050_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-050:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2863",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-050_UR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-051",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-051:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2768",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-051_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-051:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2928",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-051_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-052",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-052:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2769",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-052_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-053",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-053:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2770",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-053_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-053:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2929",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-053_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-054",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-054:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2771",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-054_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-054:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2930",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-054_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-055",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-055:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2772",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-055_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-055:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2888",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-055_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-056",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-056:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2931",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-056_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-056:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2773",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-056_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-057",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-057:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2774",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-057_RR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-057:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2889",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-057_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-057:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2864",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-057_UR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-058",
+      "name": {
+        "ja": "猫又おかゆ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-058:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2775",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-058_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-058:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2890",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-058_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-059",
+      "name": {
+        "ja": "ムーナ・ホシノヴァ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-059:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2776",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-059_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-059:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2932",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-059_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-060",
+      "name": {
+        "ja": "ムーナ・ホシノヴァ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-060:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2933",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-060_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-060:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2777",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-060_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-061",
+      "name": {
+        "ja": "ムーナ・ホシノヴァ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-061:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2778",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-061_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-061:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2891",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-061_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-062",
+      "name": {
+        "ja": "ムーナ・ホシノヴァ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-062:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2779",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-062_RR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-062:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2892",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-062_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-062:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2865",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-062_UR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-063",
+      "name": {
+        "ja": "オーロ・クロニー"
+      },
+      "variants": [
+        {
+          "id": "hBP09-063:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2780",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-063_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-063:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2893",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-063_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-064",
+      "name": {
+        "ja": "綺々羅々ヴィヴィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-064:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2781",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-064_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-064:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2934",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-064_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-065",
+      "name": {
+        "ja": "綺々羅々ヴィヴィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-065:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2782",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-065_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-066",
+      "name": {
+        "ja": "綺々羅々ヴィヴィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-066:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2783",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-066_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-066:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2935",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-066_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-067",
+      "name": {
+        "ja": "綺々羅々ヴィヴィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-067:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2784",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-067_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-067:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2936",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-067_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-068",
+      "name": {
+        "ja": "綺々羅々ヴィヴィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-068:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2785",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-068_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-068:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2894",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-068_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-069",
+      "name": {
+        "ja": "綺々羅々ヴィヴィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-069:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2937",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-069_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-069:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2786",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-069_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-070",
+      "name": {
+        "ja": "綺々羅々ヴィヴィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-070:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2787",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-070_RR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-070:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2895",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-070_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-070:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2866",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-070_UR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-071",
+      "name": {
+        "ja": "AZKi"
+      },
+      "variants": [
+        {
+          "id": "hBP09-071:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2788",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-071_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-071:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2896",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-071_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-072",
+      "name": {
+        "ja": "クレイジー・オリー"
+      },
+      "variants": [
+        {
+          "id": "hBP09-072:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2789",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-072_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-072:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2897",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-072_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-073",
+      "name": {
+        "ja": "ネリッサ・レイヴンクロフト"
+      },
+      "variants": [
+        {
+          "id": "hBP09-073:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2790",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-073_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-073:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2938",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-073_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-074",
+      "name": {
+        "ja": "ネリッサ・レイヴンクロフト"
+      },
+      "variants": [
+        {
+          "id": "hBP09-074:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2939",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-074_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-074:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2791",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-074_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-075",
+      "name": {
+        "ja": "ネリッサ・レイヴンクロフト"
+      },
+      "variants": [
+        {
+          "id": "hBP09-075:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2792",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-075_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-075:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2898",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-075_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-076",
+      "name": {
+        "ja": "ネリッサ・レイヴンクロフト"
+      },
+      "variants": [
+        {
+          "id": "hBP09-076:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2793",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-076_RR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-076:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2899",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-076_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-076:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2867",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-076_UR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-077",
+      "name": {
+        "ja": "雪花ラミィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-077:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2794",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-077_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-077:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2940",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-077_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-078",
+      "name": {
+        "ja": "雪花ラミィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-078:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2795",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-078_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-079",
+      "name": {
+        "ja": "雪花ラミィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-079:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2796",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-079_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-079:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2941",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-079_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-080",
+      "name": {
+        "ja": "雪花ラミィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-080:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2797",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-080_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-080:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2942",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-080_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-081",
+      "name": {
+        "ja": "雪花ラミィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-081:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2798",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-081_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-081:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2900",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-081_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-082",
+      "name": {
+        "ja": "雪花ラミィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-082:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2943",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-082_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-082:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2799",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-082_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-083",
+      "name": {
+        "ja": "雪花ラミィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-083:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2800",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-083_RR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-083:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2901",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-083_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-083:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2868",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-083_UR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-084",
+      "name": {
+        "ja": "夏色まつり"
+      },
+      "variants": [
+        {
+          "id": "hBP09-084:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2801",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-084_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-084:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2944",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-084_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-085",
+      "name": {
+        "ja": "夏色まつり"
+      },
+      "variants": [
+        {
+          "id": "hBP09-085:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2945",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-085_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-085:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2802",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-085_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-086",
+      "name": {
+        "ja": "夏色まつり"
+      },
+      "variants": [
+        {
+          "id": "hBP09-086:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2803",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-086_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-086:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2902",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-086_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-087",
+      "name": {
+        "ja": "夏色まつり"
+      },
+      "variants": [
+        {
+          "id": "hBP09-087:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2804",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-087_RR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-087:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2903",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-087_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-087:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2869",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-087_UR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-088",
+      "name": {
+        "ja": "桃鈴ねね"
+      },
+      "variants": [
+        {
+          "id": "hBP09-088:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2805",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-088_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-088:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2904",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-088_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-089",
+      "name": {
+        "ja": "アユンダ・リス"
+      },
+      "variants": [
+        {
+          "id": "hBP09-089:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2806",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-089_R.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-089:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2905",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-089_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-090",
+      "name": {
+        "ja": "コラボパソコン"
+      },
+      "variants": [
+        {
+          "id": "hBP09-090:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2807",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-090_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-090:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2946",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-090_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-091",
+      "name": {
+        "ja": "あずいろ BESTIE DAYS"
+      },
+      "variants": [
+        {
+          "id": "hBP09-091:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2947",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-091_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-091:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2808",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-091_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-092",
+      "name": {
+        "ja": "雨の日ヴィヴィ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-092:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2809",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-092_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-092:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2948",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-092_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-093",
+      "name": {
+        "ja": "応援するホロリス"
+      },
+      "variants": [
+        {
+          "id": "hBP09-093:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2810",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-093_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-093:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2949",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-093_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-094",
+      "name": {
+        "ja": "大空警察"
+      },
+      "variants": [
+        {
+          "id": "hBP09-094:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2811",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-094_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-095",
+      "name": {
+        "ja": "君に乾杯"
+      },
+      "variants": [
+        {
+          "id": "hBP09-095:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2812",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-095_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-095:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2950",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-095_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-096",
+      "name": {
+        "ja": "コンコ コンコンコ コンコンコン"
+      },
+      "variants": [
+        {
+          "id": "hBP09-096:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2951",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-096_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-096:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2813",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-096_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-097",
+      "name": {
+        "ja": "コンビプレイ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-097:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2952",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-097_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-097:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2814",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-097_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-098",
+      "name": {
+        "ja": "スイカバブル"
+      },
+      "variants": [
+        {
+          "id": "hBP09-098:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2815",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-098_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-098:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2953",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-098_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-099",
+      "name": {
+        "ja": "スピード違反"
+      },
+      "variants": [
+        {
+          "id": "hBP09-099:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2816",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-099_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-099:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2954",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-099_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-100",
+      "name": {
+        "ja": "ノエルの特盛牛丼"
+      },
+      "variants": [
+        {
+          "id": "hBP09-100:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2955",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-100_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-100:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2817",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-100_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-101",
+      "name": {
+        "ja": "バカ！変態！うるさーい！もう知らなーい！"
+      },
+      "variants": [
+        {
+          "id": "hBP09-101:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2956",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-101_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-101:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2818",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-101_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-102",
+      "name": {
+        "ja": "ばんちょーダンス"
+      },
+      "variants": [
+        {
+          "id": "hBP09-102:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2819",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-102_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-102:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2957",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-102_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-103",
+      "name": {
+        "ja": "変な動き"
+      },
+      "variants": [
+        {
+          "id": "hBP09-103:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2820",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-103_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-103:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2958",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-103_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-104",
+      "name": {
+        "ja": "ホロライブ体力王決定戦"
+      },
+      "variants": [
+        {
+          "id": "hBP09-104:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2821",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-104_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-104:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2959",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-104_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-105",
+      "name": {
+        "ja": "BIG3"
+      },
+      "variants": [
+        {
+          "id": "hBP09-105:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2906",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-105_SR.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-105:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2822",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-105_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-106",
+      "name": {
+        "ja": "カエラが作ったホロシールド"
+      },
+      "variants": [
+        {
+          "id": "hBP09-106:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2823",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-106_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-106:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2960",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-106_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-107",
+      "name": {
+        "ja": "カエラが作ったホロソード"
+      },
+      "variants": [
+        {
+          "id": "hBP09-107:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2961",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-107_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-107:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2824",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-107_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-108",
+      "name": {
+        "ja": "常闇トワのブレイクマイク"
+      },
+      "variants": [
+        {
+          "id": "hBP09-108:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2825",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-108_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-108:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2962",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-108_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-109",
+      "name": {
+        "ja": "メイクアップ"
+      },
+      "variants": [
+        {
+          "id": "hBP09-109:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2963",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-109_S.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-109:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2826",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-109_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-110",
+      "name": {
+        "ja": "雪夜月"
+      },
+      "variants": [
+        {
+          "id": "hBP09-110:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2827",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-110_U.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "hBP09-111",
+      "name": {
+        "ja": "Pemaloe"
+      },
+      "variants": [
+        {
+          "id": "hBP09-111:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2828",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-111_C.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP09-111:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2964",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-111_S.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    }
+  ]
+}

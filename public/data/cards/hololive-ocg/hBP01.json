@@ -1,0 +1,109 @@
+{
+  "game": "hololive-ocg",
+  "set": "hBP01",
+  "setName": "ブースターパック「ブルーミングレディアンス」",
+  "cards": [
+    {
+      "number": "hBP01-072",
+      "name": {
+        "ja": "ハコス・ベールズ"
+      },
+      "variants": [
+        {
+          "id": "hBP01-072:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2829",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP01-072_C_02.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP01-072:HR",
+          "label": "HR",
+          "rarity": "HR",
+          "officialId": "2965",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP01-072_HR.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "Re:co"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#EN",
+        "#Promise",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "promise"
+      ],
+      "text": "アーツ：◇WAZZUP!!　20\nこのホロメンに赤エールが付いているなら、サイコロを1回振れる。奇数なら、相手のコラボホロメンに特殊ダメージ20を与える。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "ハコス・ベールズ"
+    },
+    {
+      "number": "hBP01-088",
+      "name": {
+        "ja": "ムーナ・ホシノヴァ"
+      },
+      "variants": [
+        {
+          "id": "hBP01-088:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2830",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP01-088_C_02.png",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "hBP01-088:HR",
+          "label": "HR",
+          "rarity": "HR",
+          "officialId": "2966",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP01-088_HR.png",
+          "products": [
+            "hBP09"
+          ],
+          "illustrator": "deru"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#ID",
+        "#ID1期生",
+        "#歌"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-1"
+      ],
+      "text": "アーツ：青ムーン　ムーン　ムーナだよ！　10\nサイコロを1回振れる。偶数なら、相手のバックホロメン1人に特殊ダメージ20を与える。ただし、ダウンしても相手のライフは減らない。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "ムーナ・ホシノヴァ"
+    }
+  ]
+}

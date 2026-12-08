@@ -1,0 +1,25 @@
+{
+  "game": "hololive-ocg",
+  "set": "hY04",
+  "setName": "hY04",
+  "cards": [
+    {
+      "number": "hY04-014",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-014:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "2974",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hY04-014_SY.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    }
+  ]
+}

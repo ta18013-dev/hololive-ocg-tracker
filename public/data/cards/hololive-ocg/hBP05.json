@@ -1,0 +1,25 @@
+{
+  "game": "hololive-ocg",
+  "set": "hBP05",
+  "setName": "ブースターパック「エンチャントレガリア」",
+  "cards": [
+    {
+      "number": "hBP05-075",
+      "name": {
+        "ja": "牛丼"
+      },
+      "variants": [
+        {
+          "id": "hBP05-075:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1265",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-075_C.png",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    }
+  ]
+}

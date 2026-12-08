@@ -1,14 +1,79 @@
 {
-  "dataVersion": "2026-12-08-sample",
+  "dataVersion": "2026-12-08",
   "games": [
     {
       "id": "hololive-ocg",
       "name": "hololive OFFICIAL CARD GAME",
       "sets": [
         {
-          "id": "sample01",
-          "name": "示範資料（請以官方卡表取代）",
-          "file": "cards/hololive-ocg/sample01.json"
+          "id": "hBP01",
+          "name": "ブースターパック「ブルーミングレディアンス」",
+          "file": "cards/hololive-ocg/hBP01.json"
+        },
+        {
+          "id": "hBP02",
+          "name": "ブースターパック「クインテットスペクトラム」",
+          "file": "cards/hololive-ocg/hBP02.json"
+        },
+        {
+          "id": "hBP03",
+          "name": "ブースターパック「エリートスパーク」",
+          "file": "cards/hololive-ocg/hBP03.json"
+        },
+        {
+          "id": "hBP04",
+          "name": "ブースターパック「キュリアスユニバース」",
+          "file": "cards/hololive-ocg/hBP04.json"
+        },
+        {
+          "id": "hBP05",
+          "name": "ブースターパック「エンチャントレガリア」",
+          "file": "cards/hololive-ocg/hBP05.json"
+        },
+        {
+          "id": "hBP09",
+          "name": "ブースターパック「ボリュームヴォルテックス」",
+          "file": "cards/hololive-ocg/hBP09.json"
+        },
+        {
+          "id": "hSD05",
+          "name": "スタートデッキ 白 轟はじめ",
+          "file": "cards/hololive-ocg/hSD05.json"
+        },
+        {
+          "id": "hSD10",
+          "name": "スタートデッキ FLOW GLOW 推し 輪堂千速",
+          "file": "cards/hololive-ocg/hSD10.json"
+        },
+        {
+          "id": "hY01",
+          "name": "hY01",
+          "file": "cards/hololive-ocg/hY01.json"
+        },
+        {
+          "id": "hY02",
+          "name": "hY02",
+          "file": "cards/hololive-ocg/hY02.json"
+        },
+        {
+          "id": "hY03",
+          "name": "hY03",
+          "file": "cards/hololive-ocg/hY03.json"
+        },
+        {
+          "id": "hY04",
+          "name": "hY04",
+          "file": "cards/hololive-ocg/hY04.json"
+        },
+        {
+          "id": "hY05",
+          "name": "hY05",
+          "file": "cards/hololive-ocg/hY05.json"
+        },
+        {
+          "id": "hY06",
+          "name": "hY06",
+          "file": "cards/hololive-ocg/hY06.json"
         }
       ]
     }
