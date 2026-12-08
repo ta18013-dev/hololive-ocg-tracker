@@ -14,6 +14,7 @@ import { normalizeBloom, normalizeColor, normalizeType } from './official/parse-
 import type { StoredDetail } from './fetch-official-details.js';
 import type { Card, Talents, Variant } from '../src/lib/types.js';
 import { allMembers, classifyTags, looksLikeUnknownGroup } from '../src/lib/shared/talents.js';
+import { normName } from '../src/lib/shared/filter.js';
 
 interface Raw { expansion: string; name: string; items: OfficialItem[] }
 
@@ -25,9 +26,30 @@ if (raws.length === 0) { console.error(`${dir} 沒有資料，請先執行 npm r
 
 const talents = JSON.parse(readFileSync('public/data/talents.json', 'utf8')) as Talents;
 const products = existsSync('public/data/products.json') ? (JSON.parse(readFileSync('public/data/products.json', 'utf8')) as Record<string, { name: string }>) : {};
-const memberNames = new Set(allMembers(talents).map((m) => m.ja));
+const memberNames = new Set(allMembers(talents).map((m) => normName(m.ja)));
+
+// ---- 卡片詳細資料 ----
+const details = new Map<string, StoredDetail>();
+const detailDir = 'public/data/official-details';
+if (existsSync(detailDir)) {
+  for (const f of readdirSync(detailDir).filter((x) => x.endsWith('.json'))) {
+    for (const [number, d] of Object.entries(JSON.parse(readFileSync(`${detailDir}/${f}`, 'utf8')) as Record<string, StoredDetail>)) details.set(number, d);
+  }
+}
 
 const prefixOf = (number: string) => number.split('-')[0];
+
+// 圖檔名沒有稀有度的平行卡（例：hBP01-024_02.png）：採用同卡號原版（無尾碼）的稀有度；
+// 沒有原版時用已抓到的單張頁稀有度；都沒有則記為 ? 並警告
+const baseRarity = new Map<string, string>();
+for (const raw of raws) for (const it of raw.items) if (it.rarity && !it.suffix && !baseRarity.has(it.number)) baseRarity.set(it.number, it.rarity);
+const unresolved = new Set<string>();
+const rarityOf = (it: OfficialItem) => {
+  if (it.rarity) return it.rarity;
+  const r = baseRarity.get(it.number) ?? details.get(it.number)?.rarity;
+  if (!r) unresolved.add(`${it.number}_${it.suffix}`);
+  return r ?? '?';
+};
 const sets = new Map<string, Map<string, Card>>();
 for (const raw of raws) {
   for (const it of raw.items) {
@@ -36,13 +58,14 @@ for (const raw of raws) {
     sets.set(set, cards);
     const card = cards.get(it.number) ?? { number: it.number, name: { ja: it.name }, variants: [] };
     cards.set(it.number, card);
-    const id = `${it.number}:${it.rarity}${it.suffix ? ':' + it.suffix : ''}`;
+    const rarity = rarityOf(it);
+    const id = `${it.number}:${rarity}${it.suffix ? ':' + it.suffix : ''}`;
     let v: Variant | undefined = card.variants.find((x) => x.id === id);
     if (!v) {
       v = {
         id,
-        label: it.suffix ? `${it.rarity} パラレル${it.suffix}` : it.rarity,
-        rarity: it.rarity,
+        label: it.suffix ? `${rarity} パラレル${it.suffix}` : rarity,
+        rarity,
         ...(it.suffix ? { suffix: it.suffix } : {}),
         officialId: it.id,
         ...(it.imageUrl ? { imageUrl: it.imageUrl } : {}),
@@ -55,17 +78,9 @@ for (const raw of raws) {
   }
 }
 
-// ---- 卡片詳細資料 ----
-const details = new Map<string, StoredDetail>();
-const detailDir = 'public/data/official-details';
-if (existsSync(detailDir)) {
-  for (const f of readdirSync(detailDir).filter((x) => x.endsWith('.json'))) {
-    for (const [number, d] of Object.entries(JSON.parse(readFileSync(`${detailDir}/${f}`, 'utf8')) as Record<string, StoredDetail>)) details.set(number, d);
-  }
-}
-
 const warn = new Map<string, Set<string>>();
 const addWarn = (k: string, v: string) => warn.set(k, (warn.get(k) ?? new Set()).add(v));
+for (const u of unresolved) addWarn('平行卡找不到原版稀有度（暫記為 ?）', u);
 let withDetail = 0, missingDetail = 0;
 for (const cards of sets.values()) {
   for (const c of cards.values()) {
@@ -97,9 +112,10 @@ for (const cards of sets.values()) {
     for (const tag of d.tags) if (looksLikeUnknownGroup(talents, tag)) addWarn('像團體但不在 talents.json 的 tag（請補登）', tag);
     c.text = d.text;
     c.mentions = d.mentions;
+    if (d.name) c.name.ja = d.name;
     if (c.type === 'holomem' || c.type === 'buzz' || c.type === 'oshi') {
       c.artist = c.name.ja;
-      if (!memberNames.has(c.artist)) addWarn('不在 talents.json 的藝人（不會出現在所屬團體選單）', c.artist);
+      if (!memberNames.has(normName(c.artist))) addWarn('不在 talents.json 的藝人（不會出現在所屬團體選單）', c.artist);
     }
     // 單張頁的收錄商品可能比已抓的商品清單完整：補進抓取時用的那個版本
     const v = c.variants.find((x) => x.officialId === d.officialId) ?? c.variants[0];
@@ -107,6 +123,8 @@ for (const cards of sets.values()) {
     for (const p of d.products) if (!v.products.includes(p.code)) v.products.push(p.code);
   }
 }
+// 尚未抓到詳細資料的卡：卡名與成員名相同時先記為該成員，讓「所屬團體」選單不漏卡
+for (const cards of sets.values()) for (const c of cards.values()) if (!c.artist && !c.type && memberNames.has(normName(c.name.ja))) c.artist = c.name.ja;
 console.log(`卡片詳細資料：${withDetail} 張已有，${missingDetail} 張尚缺（執行 npm run fetch-details 補齊）`);
 
 const allProducts = new Set([...sets.values()].flatMap((cs) => [...cs.values()].flatMap((c) => c.variants.flatMap((v) => v.products))));

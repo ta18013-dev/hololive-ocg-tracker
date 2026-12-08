@@ -7,7 +7,9 @@ import { entryToTwd, effectiveRate, fmtDate, isStale, ntd, priceModeLabel, shopL
 import { exportCsv, exportJson, importJson } from './lib/exportImport';
 import type { Card, CardSet, CollectionRow, DataIndex, PriceFile, Variant } from './lib/types';
 import { activeCount, emptyFilter, matchCard, type FilterState } from './lib/shared/filter';
-import { defaultTarget, displayVariant, missingCount } from './lib/shared/rarity';
+import { defaultTarget, displayVariant, imageVariant, missingCount } from './lib/shared/rarity';
+import { orderCards } from './lib/shared/order';
+import { latestBooster } from './lib/shared/products';
 import { CardTile } from './components/CardTile';
 import { DetailPanel } from './components/DetailPanel';
 import { FilterPanel } from './components/FilterPanel';
@@ -77,8 +79,18 @@ export function App() {
       if (filter.onlyMissing && missingCount(targetOf(variant), rows.get(variant.id)?.owned ?? 0) === 0) continue;
       out.push({ card, variant });
     }
-    return out;
+    return orderCards(out, refs.products, filter.products);
   }, [allCards, filter, refs, rows, targetOf]);
+
+  // 剛開啟時預設只顯示最新的ブースターパック（只套用一次；「清除全部」後顯示全部）
+  const defaulted = useRef(false);
+  useEffect(() => {
+    if (defaulted.current || !refs || sets.length === 0) return;
+    defaulted.current = true;
+    const used = new Set(allCards.flatMap((c) => c.variants.flatMap((v) => v.products)));
+    const latest = latestBooster(refs.products, used);
+    if (latest) setFilter((f) => (f.products.length ? f : { ...f, products: [latest] }));
+  }, [refs, sets, allCards]);
 
   useEffect(() => setLimit(PAGE), [filter]);
 
@@ -234,6 +246,7 @@ export function App() {
                 key={card.number}
                 card={card}
                 variant={variant}
+                imageV={imageVariant(card, variant, refs!.rarity)}
                 owned={rows.get(variant.id)?.owned ?? 0}
                 target={targetOf(variant)}
                 yuyu={prices[variant.id]?.find((e) => e.shop === 'yuyu-tei')}

@@ -100,3 +100,96 @@ test('顯示文字：日文 (英文)、只有英文、只有日文、兩者相�
   assert.equal(dual({ ja: '其他' }), '其他');
   assert.equal(dual({ ja: 'AZKi', en: 'AZKi' }), 'AZKi');
 });
+
+import { imageVariant } from '../src/lib/shared/rarity.js';
+import { otherTags } from '../src/lib/shared/talents.js';
+
+test('成員篩選：尚未抓到詳細資料（無 artist／type）的卡也以卡名比對', () => {
+  const noDetail: Card = { number: 'hBP09-050', name: { ja: '常闇トワ' }, variants: [{ id: 'hBP09-050:C', label: 'C', rarity: 'C', products: ['hBP09'] }] };
+  const spaced: Card = { number: 'hBP09-051', name: { ja: '常闇 トワ' }, variants: [{ id: 'hBP09-051:C', label: 'C', rarity: 'C', products: ['hBP09'] }] };
+  const f = { ...emptyFilter(), members: ['常闇トワ'] };
+  assert.equal(matchCard(noDetail, f, talents), true);
+  assert.equal(matchCard(spaced, f, talents), true, '空白差異不影響');
+});
+
+test('同時搜尋卡片敘述＋成員：提及該成員的支援卡（〈〉、敘述文字、卡名含名字）都會列出', () => {
+  const byName: Card = { number: 'hBP09-108', name: { ja: '常闇トワのブレイクマイク' }, variants: [{ id: 'hBP09-108:C', label: 'C', rarity: 'C', products: ['hBP09'] }] };
+  const f = { ...emptyFilter(), members: ['常闇トワ'], searchText: true };
+  assert.equal(matchCard(byName, f, talents), true);
+  assert.equal(matchCard(byName, { ...f, searchText: false }, talents), false, '未勾選同時搜尋卡片敘述時不列出');
+  assert.deepEqual(run({ members: ['常闇トワ'], searchText: true }), ['001', '002', '003', '011']);
+  assert.deepEqual(run({ groups: ['gen-5'], searchText: true }), ['004', '010'], '勾選團體時，提及該團體成員的支援卡也列出');
+});
+
+test('詳細面板 tag：去掉分部與團體 tag', () => {
+  assert.deepEqual(otherTags(talents, ['#JP', '#4期生', '#歌', '#シューター']), ['#歌', '#シューター']);
+  assert.deepEqual(otherTags(talents, ['#FLOW GLOW', '#ID3期生']), []);
+});
+
+test('S 共用 C／U／R 的卡圖（同尾碼優先），沒有時用自己的', () => {
+  const v = (rarity: string, suffix?: string, imageUrl?: string) => ({ id: `X:${rarity}${suffix ? ':' + suffix : ''}`, label: rarity, rarity, ...(suffix ? { suffix } : {}), ...(imageUrl ? { imageUrl } : {}), products: [] });
+  const c: Card = { number: 'X', name: { ja: 'x' }, type: 'holomem', variants: [v('U', undefined, 'u.png'), v('U', '02', 'u2.png'), v('S'), v('S', '02')] };
+  assert.equal(imageVariant(c, c.variants[2], order).imageUrl, 'u.png');
+  assert.equal(imageVariant(c, c.variants[3], order).imageUrl, 'u2.png');
+  const lone: Card = { ...c, variants: [v('S', undefined, 's.png')] };
+  assert.equal(imageVariant(lone, lone.variants[0], order).imageUrl, 's.png');
+  assert.equal(imageVariant(c, c.variants[0], order).id, 'X:U', '其他稀有度不受影響');
+});
+
+import { productHeadline, shortNameEn, shortNameJa } from '../src/lib/shared/products.js';
+import type { Products } from '../src/lib/types.js';
+
+test('收錄商品簡稱：ブースターパック取「」內、スタートデッキ去前綴、其他去【】等字樣', () => {
+  const ps = read<Products>('public/data/products.json');
+  const ja = (c: string) => shortNameJa(ps[c]);
+  const en = (c: string) => shortNameEn(ps[c]);
+  assert.equal(ja('hBP09'), 'ボリュームヴォルテックス');
+  assert.equal(ja('hBP08'), 'バウンサーバウンド', '沒有「」時去掉ブースターパック');
+  assert.equal(ja('hEB01'), 'サマー・ホログラム');
+  assert.equal(en('hBP01'), 'Blooming Radiance');
+  assert.equal(en('hBP07'), 'Diva Fever');
+  assert.equal(ja('hSD01'), 'ときのそら＆AZKi');
+  assert.equal(ja('hSD02'), '赤 百鬼あやめ');
+  assert.equal(ja('hSD14'), 'ライブ-白上フブキ');
+  assert.equal(en('hSD14'), 'Live-Shirakami Fubuki');
+  assert.equal(ja('hSD21'), 'アソビ★まわり隊！推し 熱千めら');
+  assert.equal(ja('hCS01'), '1st Anniversary Celebration Set');
+  assert.equal(ja('hPC01'), 'PCセット');
+  assert.equal(ja('hWF01'), 'ツインウエハース');
+  assert.equal(ja('hCO02'), 'エクストリーマーカップ25-26 Final A');
+  assert.equal(ja('hCO01'), '2025ライブセット');
+  assert.equal(ja('hPR'), 'PRカード');
+  for (const [c, p] of Object.entries(ps)) {
+    assert.ok(shortNameJa(p).length > 0, `${c} 簡稱不可為空`);
+    assert.ok(!/【|】|オフィシャルホロカコレクション|hololive OFFICIAL CARD GAME/.test(shortNameJa(p)), `${c}：${shortNameJa(p)}`);
+  }
+  assert.equal(productHeadline('hBP09', ps.hBP09), 'hBP09/2026-09-19');
+  assert.equal(productHeadline('hPR', ps.hPR), 'hPR');
+});
+
+import { orderCards, seriesOf } from '../src/lib/shared/order.js';
+import { latestBooster } from '../src/lib/shared/products.js';
+
+test('排序：系列新到舊、系列內依卡號；勾選多系列時每張卡只歸到最新的勾選系列', () => {
+  const ps = read<Products>('public/data/products.json');
+  const mk = (number: string, products: string[]) => {
+    const v = { id: number + ':C', label: 'C', rarity: 'C', products };
+    return { card: { number, name: { ja: number }, variants: [v] } as Card, variant: v };
+  };
+  const list = [mk('hBP01-010', ['hBP01']), mk('hBP09-002', ['hBP09']), mk('hBP01-002', ['hBP01', 'hBP09']), mk('hBP09-010', ['hBP09']), mk('hSD01-001', ['hSD01'])];
+  const ids = (xs: typeof list) => xs.map((x) => x.card.number);
+  // 沒勾選：依卡號前綴的系列，新到舊
+  assert.deepEqual(ids(orderCards(list, ps, [])), ['hBP09-002', 'hBP09-010', 'hBP01-002', 'hBP01-010', 'hSD01-001']);
+  // 勾選 hBP09、hBP01：hBP01-002 在 hBP09 再收錄 → 歸 hBP09，並依卡號排在 hBP09 群組最前
+  assert.deepEqual(ids(orderCards(list, ps, ['hBP01', 'hBP09'])), ['hBP01-002', 'hBP09-002', 'hBP09-010', 'hBP01-010', 'hSD01-001']);
+  assert.equal(seriesOf(list[2].card, list[2].variant, ps, ['hBP01']), 'hBP01');
+  // 卡號數字自然排序
+  assert.deepEqual(ids(orderCards([mk('hBP09-100', ['hBP09']), mk('hBP09-009', ['hBP09'])], ps, [])), ['hBP09-009', 'hBP09-100']);
+});
+
+test('預設系列：最新的ブースターパック', () => {
+  const ps = read<Products>('public/data/products.json');
+  assert.equal(latestBooster(ps, new Set(['hBP01', 'hBP09', 'hEB01', 'hSD21'])), 'hBP09');
+  assert.equal(latestBooster(ps, new Set(['hBP01', 'hEB01'])), 'hEB01');
+  assert.equal(latestBooster(ps, new Set(['hSD21'])), undefined);
+});

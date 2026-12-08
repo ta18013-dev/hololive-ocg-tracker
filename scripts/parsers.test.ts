@@ -33,6 +33,9 @@ test('官方：圖檔名解析', () => {
   assert.deepEqual(parseImageName('hBP03-051_C_02.png'), { number: 'hBP03-051', rarity: 'C', suffix: '02' });
   assert.deepEqual(parseImageName('hBP09-001_OSR.png'), { number: 'hBP09-001', rarity: 'OSR', suffix: '' });
   assert.equal(parseImageName('foo.png'), null);
+  // 沒有稀有度的平行卡圖檔：稀有度留空，由 build-cards 依原版補上
+  assert.deepEqual(parseImageName('hBP01-024_02.png'), { number: 'hBP01-024', rarity: '', suffix: '02' });
+  assert.equal(parseImageName('hBP01-024.png'), null);
 });
 test('官方：解析卡表頁（筆數、總數、頁數、名稱）', () => {
   const page = parseOfficialList(readFileSync('scripts/fixtures/official-list-hbp09-page1.html', 'utf8'));
