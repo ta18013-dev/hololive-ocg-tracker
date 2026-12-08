@@ -8,6 +8,8 @@ import { CountInput } from './CountInput';
 interface Props {
   card: Card;
   variant: Variant;
+  /** 顯示卡圖用的版本（S 共用 C／U／R 的圖） */
+  imageV: Variant;
   owned: number;
   target: number;
   yuyu: PriceEntry | undefined;
@@ -18,13 +20,13 @@ interface Props {
 }
 
 /** 格狀畫面的一格（規劃 10.2）：卡圖、數量列（尚缺／持有）、遊々亭價格、牌塔（預留空位） */
-export const CardTile = memo(function CardTile({ card, variant, owned, target, yuyu, settings, rate, onOwned, onOpen }: Props) {
+export const CardTile = memo(function CardTile({ card, variant, imageV, owned, target, yuyu, settings, rate, onOwned, onOpen }: Props) {
   const missing = missingCount(target, owned);
   const others = card.variants.length - 1;
   return (
     <article className={`tile${missing === 0 ? ' done' : ''}`}>
       <button type="button" className="tile-open" onClick={() => onOpen(card)} aria-label={`${card.number} ${card.name.ja} 詳細`}>
-        <CardImage card={card} variant={variant} show={settings.showImages} />
+        <CardImage card={card} variant={imageV} show={settings.showImages} />
         <span className="tile-caption">
           <span>{card.number}</span>
           <span className="rarity">{variant.rarity}</span>

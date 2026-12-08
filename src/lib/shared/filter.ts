@@ -80,18 +80,33 @@ export function matchColors(card: Card, colors: string[]): boolean {
   return colors.every((c) => have.includes(c as never));
 }
 
-/** 所屬團體選單：分部／團體 tag、成員卡名（＋敘述提及） */
+/** 名稱比對用：全形轉半形、去掉所有空白 */
+export const normName = (s: string) => s.normalize('NFKC').replace(/\s+/g, '');
+
+/**
+ * 所屬團體選單：分部／團體 tag、成員卡名（＋同時搜尋卡片敘述時的提及）。
+ * 尚未抓到詳細資料的卡沒有 artist / mentions，改以卡名比對，避免漏卡。
+ */
 export function matchTalent(card: Card, f: FilterState, talents: Talents): boolean {
   if (!f.branches.length && !f.groups.length && !f.members.length) return true;
   if (f.branches.some((b) => card.branches?.includes(b))) return true;
   if (f.groups.some((g) => card.groups?.includes(g))) return true;
-  if (card.artist && f.members.includes(card.artist)) return true;
-  if (f.searchText && card.mentions?.length) {
-    const names = new Set(f.members);
+  const cardName = normName(card.name.ja);
+  const artist = card.artist ? normName(card.artist) : '';
+  if (f.members.some((m) => normName(m) === artist || normName(m) === cardName)) return true;
+  if (f.searchText) {
+    // 勾選的成員＋勾選的團體／分部底下的所有成員
+    const names = new Set(f.members.map(normName));
     for (const g of allGroups(talents)) {
-      if (f.groups.includes(g.id) || (g.branch && f.branches.includes(g.branch))) for (const m of g.members) names.add(m.ja);
+      if (f.groups.includes(g.id) || (g.branch && f.branches.includes(g.branch))) for (const m of g.members) names.add(normName(m.ja));
     }
-    if (card.mentions.some((m) => names.has(m))) return true;
+    const mentions = (card.mentions ?? []).map(normName);
+    const text = normName(card.text ?? '');
+    for (const n of names) {
+      if (!n) continue;
+      // 敘述中〈〉提及、敘述文字含名字、卡名含名字（例：常闇トワのブレイクマイク）
+      if (mentions.includes(n) || text.includes(n) || cardName.includes(n)) return true;
+    }
   }
   return false;
 }

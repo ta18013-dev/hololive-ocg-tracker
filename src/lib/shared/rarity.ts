@@ -49,3 +49,15 @@ export function defaultTarget(defaults: TargetDefaults, rarity: string, override
 
 /** 尚缺 = 目標 − 持有，最小 0 */
 export const missingCount = (target: number, owned: number) => Math.max(0, target - owned);
+
+/**
+ * 顯示卡圖用的版本：依 rarity-order.json 的 sharedImage（例：S 共用 C／U／R 的圖），
+ * 優先找同尾碼的對應版本；找不到或該版本沒有卡圖網址時，用自己的圖。
+ */
+export function imageVariant(card: Card, v: Variant, order: RarityOrder): Variant {
+  const from = order.sharedImage?.[v.rarity];
+  if (!from?.length) return v;
+  const cands = card.variants.filter((x) => from.includes(x.rarity) && x.imageUrl);
+  const base = cands.find((x) => (x.suffix ?? '') === (v.suffix ?? '')) ?? cands[0];
+  return base ?? v;
+}

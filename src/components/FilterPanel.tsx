@@ -3,7 +3,8 @@ import type { RefData } from '../lib/data';
 import type { Card } from '../lib/types';
 import { activeCount, emptyFilter, type FilterState } from '../lib/shared/filter';
 import { dual } from '../lib/shared/labels';
-import { normTag } from '../lib/shared/talents';
+import { allGroups, normTag } from '../lib/shared/talents';
+import { productHeadline, shortNameEn, shortNameJa } from '../lib/shared/products';
 import { ChipGroup, toggleIn } from './ChipGroup';
 import { TalentTree } from './TalentTree';
 
@@ -51,35 +52,40 @@ export function FilterPanel({ refs, cards, filter: f, setFilter, resultCount, se
     ].filter((g) => g.items.length);
   }, [rarity]);
 
-  // 收錄商品：依分類（補充包：常規／特殊、預組、其他）分組，同組依發售日新到舊；只列出卡表中有出現的商品
+  // 收錄商品：依主要分類（ブースターパック／スタートデッキ／其他）分組，同組依發售日新到舊；只列出卡表中有出現的商品
   const productGroups = useMemo(() => {
     const used = new Set(cards.flatMap((c) => c.variants.flatMap((v) => v.products)));
-    const codes = Object.keys(products).filter((c) => used.has(c));
-    const key = (c: string) => (products[c].subcategory ? `${products[c].category}/${products[c].subcategory}` : products[c].category);
-    const order = ['booster/regular', 'booster/extra', 'booster', 'deck', 'other'];
+    const order = ['booster', 'deck', 'other'];
     const groups = new Map<string, string[]>();
-    for (const c of codes) groups.set(key(c), [...(groups.get(key(c)) ?? []), c]);
-    const unknown = [...used].filter((c) => !products[c]);
-    if (unknown.length) groups.set('other', [...(groups.get('other') ?? []), ...unknown]);
+    for (const c of used) {
+      const k = products[c]?.category ?? 'other';
+      groups.set(k, [...(groups.get(k) ?? []), c]);
+    }
     return [...groups]
       .sort(([a], [b]) => order.indexOf(a) - order.indexOf(b))
       .map(([k, list]) => ({
         key: k,
-        title: k.startsWith('booster/') ? `${L('productCategory', 'booster')}／${L('productCategory', k)}` : L('productCategory', k),
+        title: L('productCategory', k),
         items: list.sort((a, b) => (products[b]?.releaseDate ?? '').localeCompare(products[a]?.releaseDate ?? '') || a.localeCompare(b))
       }));
   }, [cards, products, labels]);
 
-  // tag：卡表中出現過的 tag，依出現次數排序
+  // tag：卡表中出現過的 tag，依出現次數排序。
+  // 分部（#JP／#EN／#ID）與團體 tag 已在「所屬團體」選單中，不重複列出。
   const tagOptions = useMemo(() => {
+    const talentTags = new Set([...talents.branches.map((b) => normTag(b.tag)), ...allGroups(talents).flatMap((g) => g.tags.map(normTag))]);
     const count = new Map<string, number>();
-    for (const c of cards) for (const t of c.tags ?? []) count.set(normTag(t), (count.get(normTag(t)) ?? 0) + 1);
+    for (const c of cards)
+      for (const t of c.tags ?? []) {
+        const n = normTag(t);
+        if (!talentTags.has(n)) count.set(n, (count.get(n) ?? 0) + 1);
+      }
     return [...count].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([t]) => ({ value: t, label: '#' + t }));
-  }, [cards]);
+  }, [cards, talents]);
 
   const allSub = SUBTYPES.every((s) => f.types.includes(s));
   const someSub = SUBTYPES.some((s) => f.types.includes(s));
-  const prodLabel = (c: string) => (products[c] ? dual({ ja: products[c].name, en: products[c].nameEn }) : c);
+  const prodLabel = (c: string) => (products[c] ? dual({ ja: shortNameJa(products[c]), en: shortNameEn(products[c]) }) : c);
 
   return (
     <aside className={`filter-panel${open ? ' open' : ''}`} aria-label="篩選條件">
@@ -121,6 +127,9 @@ export function FilterPanel({ refs, cards, filter: f, setFilter, resultCount, se
                 {L('cardType', t)}
               </button>
             ))}
+            <button type="button" className="chip-btn" aria-pressed={f.types.includes('cheer')} onClick={() => set({ types: toggleIn(f.types, 'cheer') })}>
+              {L('cardType', 'cheer')}
+            </button>
             <button
               type="button"
               className={`chip-btn${someSub && !allSub ? ' partial' : ''}`}
@@ -128,9 +137,6 @@ export function FilterPanel({ refs, cards, filter: f, setFilter, resultCount, se
               onClick={() => set({ types: allSub ? f.types.filter((t) => !SUBTYPES.includes(t)) : [...new Set([...f.types, ...SUBTYPES])] })}
             >
               {L('cardType', 'support')}
-            </button>
-            <button type="button" className="chip-btn" aria-pressed={f.types.includes('cheer')} onClick={() => set({ types: toggleIn(f.types, 'cheer') })}>
-              {L('cardType', 'cheer')}
             </button>
           </div>
           <div className="chips sub" role="group" aria-label="サポート子種類">
@@ -195,9 +201,9 @@ export function FilterPanel({ refs, cards, filter: f, setFilter, resultCount, se
                     <li key={c}>
                       <label className="check">
                         <input type="checkbox" checked={f.products.includes(c)} onChange={() => set({ products: toggleIn(f.products, c) })} />
-                        <span>
-                          <code>{c}</code> {prodLabel(c)}
-                          {products[c]?.releaseDate && <small className="muted"> {products[c].releaseDate}</small>}
+                        <span className="product-name">
+                          <small className="muted">{productHeadline(c, products[c])}</small>
+                          <span>{prodLabel(c)}</span>
                         </span>
                       </label>
                     </li>

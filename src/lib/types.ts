@@ -101,6 +101,8 @@ export interface RarityOrder {
   tables: Record<string, RarityStep[]>;
   untiered: string[];
   typeToTable: Record<string, string>;
+  /** 卡圖共用：key 的稀有度顯示 value 稀有度的圖（例：S → C／U／R） */
+  sharedImage?: Record<string, string[]>;
 }
 export interface TargetDefaults {
   default: number;

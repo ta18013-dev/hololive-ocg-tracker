@@ -38,3 +38,9 @@ export function looksLikeUnknownGroup(t: Talents, tag: string): boolean {
   if (allGroups(t).some((g) => g.tags.some((x) => normTag(x) === n))) return false;
   return /期生$/.test(n);
 }
+
+/** 分部與團體以外的 tag（例：#歌、#シューター）；分部／團體 tag 已在「所屬團體」選單中 */
+export function otherTags(t: Talents, tags: string[]): string[] {
+  const talentTags = new Set([...t.branches.map((b) => normTag(b.tag)), ...allGroups(t).flatMap((g) => g.tags.map(normTag))]);
+  return tags.filter((x) => !talentTags.has(normTag(x)));
+}
