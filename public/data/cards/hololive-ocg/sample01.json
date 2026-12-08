@@ -1,0 +1,580 @@
+{
+  "game": "hololive-ocg",
+  "set": "sample01",
+  "setName": "示範資料（請以官方卡表取代）",
+  "_sample": true,
+  "cards": [
+    {
+      "number": "SAMPLE-001",
+      "name": {
+        "ja": "サンプル（常闇トワ）"
+      },
+      "type": "oshi",
+      "colors": [
+        "purple"
+      ],
+      "tags": [
+        "#JP",
+        "#4期生"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "artist": "常闇トワ",
+      "text": "推しスキル：サンプルテキスト",
+      "variants": [
+        {
+          "id": "SAMPLE-001:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "1001",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "SAMPLE-001:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "1002",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "SAMPLE-001:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "1003",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-002",
+      "name": {
+        "ja": "サンプル（常闇トワ）"
+      },
+      "type": "holomem",
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 110,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "artist": "常闇トワ",
+      "text": "アーツ：◇サンプル　30",
+      "variants": [
+        {
+          "id": "SAMPLE-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1004",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "SAMPLE-002:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "1005",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-003",
+      "name": {
+        "ja": "サンプル（常闇トワ）"
+      },
+      "type": "holomem",
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#4期生"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "artist": "常闇トワ",
+      "text": "アーツ：サンプル",
+      "variants": [
+        {
+          "id": "SAMPLE-003:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "1006",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "SAMPLE-003:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "1007",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "SAMPLE-003:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "1008",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-004",
+      "name": {
+        "ja": "サンプル（雪花ラミィ）"
+      },
+      "type": "holomem",
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#JP",
+        "#5期生"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-5"
+      ],
+      "artist": "雪花ラミィ",
+      "text": "アーツ：サンプル",
+      "variants": [
+        {
+          "id": "SAMPLE-004:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1009",
+          "products": [
+            "hBP09"
+          ]
+        },
+        {
+          "id": "SAMPLE-004:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "1010",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-005",
+      "name": {
+        "ja": "サンプル（白上フブキ）"
+      },
+      "type": "buzz",
+      "colors": [
+        "white",
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 220,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#ゲーマーズ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1",
+        "gamers"
+      ],
+      "artist": "白上フブキ",
+      "text": "アーツ：サンプル（多色カード）",
+      "variants": [
+        {
+          "id": "SAMPLE-005:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "1011",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-006",
+      "name": {
+        "ja": "サンプル（森カリオペ）"
+      },
+      "type": "holomem",
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#EN",
+        "#Myth"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "artist": "森カリオペ",
+      "text": "アーツ：サンプル",
+      "variants": [
+        {
+          "id": "SAMPLE-006:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "1012",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-007",
+      "name": {
+        "ja": "サンプル（カエラ・コヴァルスキア）"
+      },
+      "type": "holomem",
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Spot",
+      "hp": 60,
+      "tags": [
+        "#ID",
+        "#ID3期生"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-3"
+      ],
+      "artist": "カエラ・コヴァルスキア",
+      "text": "アーツ：サンプル",
+      "variants": [
+        {
+          "id": "SAMPLE-007:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1013",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-008",
+      "name": {
+        "ja": "サンプル（轟はじめ）"
+      },
+      "type": "holomem",
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#ReGLOSS"
+      ],
+      "groups": [
+        "regloss"
+      ],
+      "artist": "轟はじめ",
+      "text": "アーツ：サンプル",
+      "variants": [
+        {
+          "id": "SAMPLE-008:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1014",
+          "products": [
+            "hSD05"
+          ]
+        },
+        {
+          "id": "SAMPLE-008:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1015",
+          "products": [
+            "hPR"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-009",
+      "name": {
+        "ja": "サンプル（綺々羅々ヴィヴィ）"
+      },
+      "type": "holomem",
+      "colors": [
+        "none"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#FLOW GLOW"
+      ],
+      "groups": [
+        "flow-glow"
+      ],
+      "artist": "綺々羅々ヴィヴィ",
+      "text": "アーツ：サンプル（無色）",
+      "variants": [
+        {
+          "id": "SAMPLE-009:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1016",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-010",
+      "name": {
+        "ja": "サンプルファン"
+      },
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "mentions": [
+        "雪花ラミィ"
+      ],
+      "text": "このファンは、自分の〈雪花ラミィ〉だけに付けられる。（再収錄の例：hBP04／hBP09）",
+      "variants": [
+        {
+          "id": "SAMPLE-010:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1017",
+          "products": [
+            "hBP04",
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-011",
+      "name": {
+        "ja": "サンプルツール"
+      },
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "mentions": [
+        "常闇トワ"
+      ],
+      "text": "このツールが付いている〈常闇トワ〉のアーツ+20。",
+      "variants": [
+        {
+          "id": "SAMPLE-011:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1018",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-012",
+      "name": {
+        "ja": "サンプルイベント"
+      },
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "mentions": [
+        "綺々羅々ヴィヴィ"
+      ],
+      "text": "LIMITED:ターンに1枚しか使えない。",
+      "variants": [
+        {
+          "id": "SAMPLE-012:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1019",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-013",
+      "name": {
+        "ja": "サンプルアイテム"
+      },
+      "type": "support",
+      "subtype": "item",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "text": "サンプルテキスト",
+      "variants": [
+        {
+          "id": "SAMPLE-013:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1020",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-014",
+      "name": {
+        "ja": "サンプルスタッフ"
+      },
+      "type": "support",
+      "subtype": "staff",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "text": "LIMITED:ターンに1枚しか使えない。",
+      "variants": [
+        {
+          "id": "SAMPLE-014:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1021",
+          "products": [
+            "hSD01"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-015",
+      "name": {
+        "ja": "サンプル白エール"
+      },
+      "type": "cheer",
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "text": "",
+      "variants": [
+        {
+          "id": "SAMPLE-015:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "1022",
+          "products": [
+            "hYS01"
+          ]
+        },
+        {
+          "id": "SAMPLE-015:HR",
+          "label": "HR",
+          "rarity": "HR",
+          "officialId": "1023",
+          "products": [
+            "hBP09"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SAMPLE-016",
+      "name": {
+        "ja": "サンプル（星街すいせい）"
+      },
+      "type": "oshi",
+      "colors": [
+        "blue"
+      ],
+      "tags": [
+        "#JP",
+        "#0期生"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "artist": "星街すいせい",
+      "text": "推しスキル：サンプル（OC＝OSR 同級）",
+      "variants": [
+        {
+          "id": "SAMPLE-016:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "1024",
+          "products": [
+            "hSD01"
+          ]
+        },
+        {
+          "id": "SAMPLE-016:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "1025",
+          "products": [
+            "hSD17"
+          ]
+        }
+      ]
+    }
+  ]
+}

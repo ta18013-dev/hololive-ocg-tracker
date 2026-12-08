@@ -1,0 +1,16 @@
+{
+  "dataVersion": "2026-12-08-sample",
+  "games": [
+    {
+      "id": "hololive-ocg",
+      "name": "hololive OFFICIAL CARD GAME",
+      "sets": [
+        {
+          "id": "sample01",
+          "name": "示範資料（請以官方卡表取代）",
+          "file": "cards/hololive-ocg/sample01.json"
+        }
+      ]
+    }
+  ]
+}

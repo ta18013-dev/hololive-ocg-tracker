@@ -1,0 +1,10 @@
+{
+  "_note": "收錄商品分類規則（10.6），依序比對商品代碼，第一個符合者生效；都不符合歸入 other 並在建置時提示。",
+  "rules": [
+    { "category": "booster", "subcategory": "regular", "pattern": "^hBP\\d{2}$" },
+    { "category": "booster", "subcategory": "extra", "pattern": "^hEB\\d{2}$" },
+    { "category": "deck", "pattern": "^hSD" },
+    { "category": "other", "pattern": "^(hYS|hPR|hCS|hCO|hPC|hWF)" }
+  ],
+  "order": ["booster", "deck", "other"]
+}

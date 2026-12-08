@@ -1,0 +1,283 @@
+{
+  "hSD20": {
+    "name": "スタートデッキ アソビ★まわり隊！推し 百灯キョーコ",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2026-10-30"
+  },
+  "hSD21": {
+    "name": "スタートデッキ アソビ★まわり隊！推し 熱千めら",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2026-10-30"
+  },
+  "hCO02": {
+    "name": "エクストリーマーカップ25-26 Final オフィシャルホロカコレクションA",
+    "category": "other",
+    "officialCategory": "Accessory",
+    "releaseDate": "2026-10-11"
+  },
+  "hCO03": {
+    "name": "エクストリーマーカップ25-26 Final オフィシャルホロカコレクションB",
+    "category": "other",
+    "officialCategory": "Accessory",
+    "releaseDate": "2026-10-11"
+  },
+  "hBP09": {
+    "name": "ブースターパック「ボリュームヴォルテックス」",
+    "category": "booster",
+    "subcategory": "regular",
+    "officialCategory": "BOOSTERS",
+    "releaseDate": "2026-09-19"
+  },
+  "hEB01": {
+    "name": "エクストラブースター サマー・ホログラム",
+    "nameEn": "Extra Booster – Summer hologram",
+    "category": "booster",
+    "subcategory": "extra",
+    "officialCategory": "BOOSTERS",
+    "releaseDate": "2026-08-21"
+  },
+  "hCS02": {
+    "name": "2nd Anniversary Celebration Set",
+    "category": "other",
+    "officialCategory": "Accessory",
+    "releaseDate": "2026-08-17"
+  },
+  "hBP08": {
+    "name": "ブースターパック バウンサーバウンド",
+    "category": "booster",
+    "subcategory": "regular",
+    "officialCategory": "BOOSTERS",
+    "releaseDate": "2026-06-19"
+  },
+  "hWF01": {
+    "name": "hololive OFFICIAL CARD GAME ツインウエハース",
+    "category": "other",
+    "officialCategory": "Accessory",
+    "releaseDate": "2026-05-25"
+  },
+  "hCO01": {
+    "name": "オフィシャルホロカコレクション-2025ライブセット-",
+    "category": "other",
+    "officialCategory": "Accessory",
+    "releaseDate": "2026-05-02"
+  },
+  "hSD14": {
+    "name": "ライブスタートデッキ 白上フブキ",
+    "nameEn": "Live Start Deck – Shirakami Fubuki",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2026-04-24"
+  },
+  "hSD15": {
+    "name": "ライブスタートデッキ 儒烏風亭らでん",
+    "nameEn": "Live Start Deck – Juufuutei Raden",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2026-04-24"
+  },
+  "hSD16": {
+    "name": "ライブスタートデッキ さくらみこ",
+    "nameEn": "Live Start Deck – Sakura Miko",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2026-04-24"
+  },
+  "hSD17": {
+    "name": "ライブスタートデッキ 星街すいせい",
+    "nameEn": "Live Start Deck – Hoshimachi Suisei",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2026-04-24"
+  },
+  "hSD18": {
+    "name": "ライブスタートデッキ 森カリオペ",
+    "nameEn": "Live Start Deck – Mori Calliope",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2026-04-24"
+  },
+  "hSD19": {
+    "name": "ライブスタートデッキ 大空スバル",
+    "nameEn": "Live Start Deck – Oozora Subaru",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2026-04-24"
+  },
+  "hBP07": {
+    "name": "ブースターパック「ディーヴァフィーバー」",
+    "nameEn": "Booster Pack - Diva Fever",
+    "category": "booster",
+    "subcategory": "regular",
+    "officialCategory": "BOOSTERS",
+    "releaseDate": "2026-03-13"
+  },
+  "hSD12": {
+    "name": "スタートデッキ 推し Advent",
+    "nameEn": "Start Deck – Oshi Advent",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2026-02-20"
+  },
+  "hSD13": {
+    "name": "スタートデッキ 推し Justice",
+    "nameEn": "Start Deck – Oshi Justice",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2026-02-20"
+  },
+  "hBP06": {
+    "name": "ブースターパック「アヤカシヴァーミリオン」",
+    "nameEn": "Booster Pack – Ayakashi Vermilion",
+    "category": "booster",
+    "subcategory": "regular",
+    "officialCategory": "BOOSTERS",
+    "releaseDate": "2025-12-19"
+  },
+  "hSD10": {
+    "name": "スタートデッキ FLOW GLOW 推し 輪堂千速",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2025-11-21"
+  },
+  "hSD11": {
+    "name": "スタートデッキ FLOW GLOW 推し 虎金妃笑虎",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2025-11-21"
+  },
+  "hBP05": {
+    "name": "ブースターパック「エンチャントレガリア」",
+    "nameEn": "Booster Pack – Enchant Regalia",
+    "category": "booster",
+    "subcategory": "regular",
+    "officialCategory": "BOOSTERS",
+    "releaseDate": "2025-09-19"
+  },
+  "hSD08": {
+    "name": "スタートデッキ 白 天音かなた",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2025-08-29"
+  },
+  "hSD09": {
+    "name": "スタートデッキ 赤 宝鐘マリン",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2025-08-29"
+  },
+  "hSD2025summer": {
+    "name": "【イベント物販限定商品】スタートデッキセット-2025 ホロナツパラダイスver.",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2025-08-16"
+  },
+  "hCS01": {
+    "name": "【hololive production OFFICIAL SHOP限定】hololive OFFICIAL CARD GAME 1st Anniversary Celebration Set",
+    "category": "other",
+    "officialCategory": "Accessory",
+    "releaseDate": "2025-06-27"
+  },
+  "hBP04": {
+    "name": "ブースターパック「キュリアスユニバース」",
+    "nameEn": "Booster Pack – Curious Universe",
+    "category": "booster",
+    "subcategory": "regular",
+    "officialCategory": "BOOSTERS",
+    "releaseDate": "2025-06-20"
+  },
+  "hPC01": {
+    "name": "【イベント物販／hololive production OFFICIAL SHOP限定商品】オフィシャルホロカコレクション-PCセット-",
+    "category": "other",
+    "officialCategory": "Accessory",
+    "releaseDate": "2025-05-02"
+  },
+  "hBP03": {
+    "name": "ブースターパック「エリートスパーク」",
+    "nameEn": "Booster Pack – Elite Spark",
+    "category": "booster",
+    "subcategory": "regular",
+    "officialCategory": "BOOSTERS",
+    "releaseDate": "2025-03-21"
+  },
+  "hSD05": {
+    "name": "スタートデッキ 白 轟はじめ",
+    "nameEn": "Start Deck – White Todoroki Hajime",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2025-02-28"
+  },
+  "hSD06": {
+    "name": "スタートデッキ 緑 風真いろは",
+    "nameEn": "Start Deck – Green Kazama Iroha",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2025-02-28"
+  },
+  "hSD07": {
+    "name": "スタートデッキ 黄 不知火フレア",
+    "nameEn": "Start Deck – Yellow Shiranui Flare",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2025-02-28"
+  },
+  "hBP02": {
+    "name": "ブースターパック「クインテットスペクトラム」",
+    "nameEn": "Booster Pack – Quintet Spectrum",
+    "category": "booster",
+    "subcategory": "regular",
+    "officialCategory": "BOOSTERS",
+    "releaseDate": "2024-12-20"
+  },
+  "hSD02": {
+    "name": "スタートデッキ 赤 百鬼あやめ",
+    "nameEn": "Start Deck – Red Nakiri Ayame",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2024-12-20"
+  },
+  "hSD03": {
+    "name": "スタートデッキ 青 猫又おかゆ",
+    "nameEn": "Start Deck – Blue Nekomata Okayu",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2024-12-20"
+  },
+  "hSD04": {
+    "name": "スタートデッキ 紫 癒月ちょこ",
+    "nameEn": "Start Deck – Purple Yuzuki Choco",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2024-12-20"
+  },
+  "hBP01": {
+    "name": "ブースターパック「ブルーミングレディアンス」",
+    "nameEn": "Booster Pack – Blooming Radiance",
+    "category": "booster",
+    "subcategory": "regular",
+    "officialCategory": "BOOSTERS",
+    "releaseDate": "2024-09-20"
+  },
+  "hSD01": {
+    "name": "スタートデッキ「ときのそら＆AZKi」",
+    "nameEn": "Start Deck – Tokino Sora & AZKi",
+    "category": "deck",
+    "officialCategory": "DECKS",
+    "releaseDate": "2024-09-20"
+  },
+  "hYS01": {
+    "name": "スタートエールセット",
+    "nameEn": "Start Cheer Set",
+    "category": "other",
+    "officialCategory": "Accessory",
+    "releaseDate": "2024-09-20"
+  },
+  "hPR": {
+    "name": "PRカード",
+    "nameEn": "PROMO CARDS",
+    "category": "other",
+    "officialCategory": "PRカード",
+    "releaseDate": null
+  }
+}

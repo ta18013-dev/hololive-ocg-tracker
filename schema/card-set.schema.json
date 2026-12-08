@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Card set file（規劃 3.3）",
+  "type": "object",
+  "required": [
+    "game",
+    "set",
+    "setName",
+    "cards"
+  ],
+  "properties": {
+    "game": {
+      "type": "string"
+    },
+    "set": {
+      "type": "string"
+    },
+    "setName": {
+      "type": "string"
+    },
+    "_sample": {
+      "type": "boolean"
+    },
+    "cards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "number",
+          "name",
+          "variants"
+        ],
+        "properties": {
+          "number": {
+            "type": "string"
+          },
+          "name": {
+            "type": "object",
+            "required": [
+              "ja"
+            ],
+            "properties": {
+              "ja": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              }
+            }
+          },
+          "type": {
+            "enum": [
+              "holomem",
+              "buzz",
+              "oshi",
+              "support",
+              "cheer"
+            ]
+          },
+          "subtype": {
+            "enum": [
+              "staff",
+              "item",
+              "tool",
+              "event",
+              "fan"
+            ]
+          },
+          "limited": {
+            "type": "boolean"
+          },
+          "typeRaw": {
+            "type": "string"
+          },
+          "colors": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "white",
+                "green",
+                "red",
+                "blue",
+                "purple",
+                "yellow",
+                "none"
+              ]
+            }
+          },
+          "bloomLevel": {
+            "enum": [
+              "Debut",
+              "1st",
+              "2nd",
+              "Spot"
+            ]
+          },
+          "hp": {
+            "type": "number"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "branches": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "groups": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "artist": {
+            "type": "string"
+          },
+          "mentions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "text": {
+            "type": "string"
+          },
+          "variants": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "label",
+                "rarity",
+                "products"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "description": "<卡號>:<稀有度>[:<圖檔尾碼>]，建立後不可更改"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "rarity": {
+                  "type": "string"
+                },
+                "suffix": {
+                  "type": "string"
+                },
+                "officialId": {
+                  "type": "string"
+                },
+                "imageUrl": {
+                  "type": "string"
+                },
+                "illustrator": {
+                  "type": "string"
+                },
+                "products": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

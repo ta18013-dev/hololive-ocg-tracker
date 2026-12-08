@@ -1,0 +1,536 @@
+{
+  "_note": "所屬團體下拉選單（10.1.1）。分部 → 團體 → 成員；topGroups 與分部同層、成員直接在下一層。tags 不含 #，比對時忽略 # 與全形／半形。成員名單依官方藝人頁（2026-12-08），畢業／停止活動成員只保留已有卡片者。英文名依官方英文版藝人頁。",
+  "branches": [
+    {
+      "id": "jp",
+      "label": {
+        "en": "JP"
+      },
+      "tag": "JP",
+      "groups": [
+        {
+          "id": "gen-0",
+          "label": {
+            "ja": "0期生",
+            "en": "Gen 0"
+          },
+          "tags": [
+            "0期生"
+          ],
+          "members": [
+            {
+              "ja": "ときのそら",
+              "en": "Tokino Sora"
+            },
+            {
+              "ja": "ロボ子さん",
+              "en": "Robocosan"
+            },
+            {
+              "ja": "AZKi",
+              "en": "AZKi"
+            },
+            {
+              "ja": "さくらみこ",
+              "en": "Sakura Miko"
+            },
+            {
+              "ja": "星街すいせい",
+              "en": "Hoshimachi Suisei"
+            }
+          ]
+        },
+        {
+          "id": "gen-1",
+          "label": {
+            "ja": "1期生",
+            "en": "Gen 1"
+          },
+          "tags": [
+            "1期生"
+          ],
+          "members": [
+            {
+              "ja": "アキ・ローゼンタール",
+              "en": "Aki Rosenthal"
+            },
+            {
+              "ja": "赤井はあと",
+              "en": "Akai Haato"
+            },
+            {
+              "ja": "白上フブキ",
+              "en": "Shirakami Fubuki"
+            },
+            {
+              "ja": "夏色まつり",
+              "en": "Natsuiro Matsuri"
+            }
+          ]
+        },
+        {
+          "id": "gen-2",
+          "label": {
+            "ja": "2期生",
+            "en": "Gen 2"
+          },
+          "tags": [
+            "2期生"
+          ],
+          "members": [
+            {
+              "ja": "百鬼あやめ",
+              "en": "Nakiri Ayame"
+            },
+            {
+              "ja": "癒月ちょこ",
+              "en": "Yuzuki Choco"
+            },
+            {
+              "ja": "大空スバル",
+              "en": "Oozora Subaru"
+            },
+            {
+              "ja": "紫咲シオン",
+              "en": "Murasaki Shion"
+            }
+          ]
+        },
+        {
+          "id": "gamers",
+          "label": {
+            "ja": "ゲーマーズ",
+            "en": "hololive GAMERS"
+          },
+          "tags": [
+            "ゲーマーズ"
+          ],
+          "members": [
+            {
+              "ja": "白上フブキ",
+              "en": "Shirakami Fubuki"
+            },
+            {
+              "ja": "大神ミオ",
+              "en": "Ookami Mio"
+            },
+            {
+              "ja": "猫又おかゆ",
+              "en": "Nekomata Okayu"
+            },
+            {
+              "ja": "戌神ころね",
+              "en": "Inugami Korone"
+            }
+          ]
+        },
+        {
+          "id": "gen-3",
+          "label": {
+            "ja": "3期生",
+            "en": "Gen 3"
+          },
+          "tags": [
+            "3期生"
+          ],
+          "members": [
+            {
+              "ja": "兎田ぺこら",
+              "en": "Usada Pekora"
+            },
+            {
+              "ja": "不知火フレア",
+              "en": "Shiranui Flare"
+            },
+            {
+              "ja": "白銀ノエル",
+              "en": "Shirogane Noel"
+            },
+            {
+              "ja": "宝鐘マリン",
+              "en": "Houshou Marine"
+            }
+          ]
+        },
+        {
+          "id": "gen-4",
+          "label": {
+            "ja": "4期生",
+            "en": "Gen 4"
+          },
+          "tags": [
+            "4期生"
+          ],
+          "members": [
+            {
+              "ja": "角巻わため",
+              "en": "Tsunomaki Watame"
+            },
+            {
+              "ja": "常闇トワ",
+              "en": "Tokoyami Towa"
+            },
+            {
+              "ja": "姫森ルーナ",
+              "en": "Himemori Luna"
+            },
+            {
+              "ja": "天音かなた",
+              "en": "Amane Kanata"
+            }
+          ]
+        },
+        {
+          "id": "gen-5",
+          "label": {
+            "ja": "5期生",
+            "en": "Gen 5"
+          },
+          "tags": [
+            "5期生"
+          ],
+          "members": [
+            {
+              "ja": "雪花ラミィ",
+              "en": "Yukihana Lamy"
+            },
+            {
+              "ja": "桃鈴ねね",
+              "en": "Momosuzu Nene"
+            },
+            {
+              "ja": "獅白ぼたん",
+              "en": "Shishiro Botan"
+            },
+            {
+              "ja": "尾丸ポルカ",
+              "en": "Omaru Polka"
+            }
+          ]
+        },
+        {
+          "id": "holox",
+          "label": {
+            "ja": "秘密結社holoX",
+            "en": "Secret Society holoX"
+          },
+          "tags": [
+            "秘密結社holoX"
+          ],
+          "members": [
+            {
+              "ja": "ラプラス・ダークネス",
+              "en": "La+ Darknesss"
+            },
+            {
+              "ja": "鷹嶺ルイ",
+              "en": "Takane Lui"
+            },
+            {
+              "ja": "博衣こより",
+              "en": "Hakui Koyori"
+            },
+            {
+              "ja": "風真いろは",
+              "en": "Kazama Iroha"
+            },
+            {
+              "ja": "沙花叉クロヱ",
+              "en": "Sakamata Chloe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "label": {
+        "en": "EN"
+      },
+      "tag": "EN",
+      "groups": [
+        {
+          "id": "myth",
+          "label": {
+            "en": "Myth"
+          },
+          "tags": [
+            "Myth"
+          ],
+          "members": [
+            {
+              "ja": "森カリオペ",
+              "en": "Mori Calliope"
+            },
+            {
+              "ja": "小鳥遊キアラ",
+              "en": "Takanashi Kiara"
+            },
+            {
+              "ja": "一伊那尓栖",
+              "en": "Ninomae Ina'nis"
+            }
+          ]
+        },
+        {
+          "id": "promise",
+          "label": {
+            "en": "Promise"
+          },
+          "tags": [
+            "Promise"
+          ],
+          "members": [
+            {
+              "ja": "IRyS",
+              "en": "IRyS"
+            },
+            {
+              "ja": "オーロ・クロニー",
+              "en": "Ouro Kronii"
+            },
+            {
+              "ja": "ハコス・ベールズ",
+              "en": "Hakos Baelz"
+            },
+            {
+              "ja": "七詩ムメイ",
+              "en": "Nanashi Mumei"
+            }
+          ]
+        },
+        {
+          "id": "advent",
+          "label": {
+            "en": "Advent"
+          },
+          "tags": [
+            "Advent"
+          ],
+          "members": [
+            {
+              "ja": "シオリ・ノヴェラ",
+              "en": "Shiori Novella"
+            },
+            {
+              "ja": "古石ビジュー",
+              "en": "Koseki Bijou"
+            },
+            {
+              "ja": "ネリッサ・レイヴンクロフト",
+              "en": "Nerissa Ravencroft"
+            },
+            {
+              "ja": "フワワ・アビスガード",
+              "en": "Fuwawa Abyssgard"
+            },
+            {
+              "ja": "モココ・アビスガード",
+              "en": "Mococo Abyssgard"
+            }
+          ]
+        },
+        {
+          "id": "justice",
+          "label": {
+            "en": "Justice"
+          },
+          "tags": [
+            "Justice"
+          ],
+          "members": [
+            {
+              "ja": "エリザベス・ローズ・ブラッドフレイム",
+              "en": "Elizabeth Rose Bloodflame"
+            },
+            {
+              "ja": "ジジ・ムリン",
+              "en": "Gigi Murin"
+            },
+            {
+              "ja": "セシリア・イマーグリーン",
+              "en": "Cecilia Immergreen"
+            },
+            {
+              "ja": "ラオーラ・パンテーラ",
+              "en": "Raora Panthera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "id",
+      "label": {
+        "en": "ID"
+      },
+      "tag": "ID",
+      "groups": [
+        {
+          "id": "id-gen-1",
+          "label": {
+            "ja": "ID1期生",
+            "en": "AREA15"
+          },
+          "tags": [
+            "ID1期生"
+          ],
+          "members": [
+            {
+              "ja": "アユンダ・リス",
+              "en": "Ayunda Risu"
+            },
+            {
+              "ja": "ムーナ・ホシノヴァ",
+              "en": "Moona Hoshinova"
+            },
+            {
+              "ja": "アイラニ・イオフィフティーン",
+              "en": "Airani Iofifteen"
+            }
+          ]
+        },
+        {
+          "id": "id-gen-2",
+          "label": {
+            "ja": "ID2期生",
+            "en": "holoro"
+          },
+          "tags": [
+            "ID2期生"
+          ],
+          "members": [
+            {
+              "ja": "クレイジー・オリー",
+              "en": "Kureiji Ollie"
+            },
+            {
+              "ja": "アーニャ・メルフィッサ",
+              "en": "Anya Melfissa"
+            },
+            {
+              "ja": "パヴォリア・レイネ",
+              "en": "Pavolia Reine"
+            }
+          ]
+        },
+        {
+          "id": "id-gen-3",
+          "label": {
+            "ja": "ID3期生",
+            "en": "holoh3ro"
+          },
+          "tags": [
+            "ID3期生"
+          ],
+          "members": [
+            {
+              "ja": "ベスティア・ゼータ",
+              "en": "Vestia Zeta"
+            },
+            {
+              "ja": "カエラ・コヴァルスキア",
+              "en": "Kaela Kovalskia"
+            },
+            {
+              "ja": "こぼ・かなえる",
+              "en": "Kobo Kanaeru"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "topGroups": [
+    {
+      "id": "regloss",
+      "label": {
+        "en": "ReGLOSS"
+      },
+      "tags": [
+        "ReGLOSS"
+      ],
+      "members": [
+        {
+          "ja": "音乃瀬奏",
+          "en": "Otonose Kanade"
+        },
+        {
+          "ja": "一条莉々華",
+          "en": "Ichijou Ririka"
+        },
+        {
+          "ja": "儒烏風亭らでん",
+          "en": "Juufuutei Raden"
+        },
+        {
+          "ja": "轟はじめ",
+          "en": "Todoroki Hajime"
+        },
+        {
+          "ja": "火威青",
+          "en": "Hiodoshi Ao"
+        }
+      ]
+    },
+    {
+      "id": "flow-glow",
+      "label": {
+        "en": "FLOW GLOW"
+      },
+      "tags": [
+        "FLOW GLOW"
+      ],
+      "members": [
+        {
+          "ja": "響咲リオナ",
+          "en": "Isaki Riona"
+        },
+        {
+          "ja": "虎金妃笑虎",
+          "en": "Koganei Niko"
+        },
+        {
+          "ja": "水宮枢",
+          "en": "Mizumiya Su"
+        },
+        {
+          "ja": "輪堂千速",
+          "en": "Rindo Chihaya"
+        },
+        {
+          "ja": "綺々羅々ヴィヴィ",
+          "en": "Kikirara Vivi"
+        }
+      ]
+    },
+    {
+      "id": "asobi-mawari-tai",
+      "label": {
+        "ja": "アソビ★まわり隊！",
+        "en": "ASOBI★MAWARI-TAI!"
+      },
+      "tags": [
+        "アソビ★まわり隊！"
+      ],
+      "members": [
+        {
+          "ja": "熱千めら",
+          "en": "Achichi Mela"
+        },
+        {
+          "ja": "宙科そぴあ",
+          "en": "Sorashina Sopia"
+        },
+        {
+          "ja": "鈴鳴つづり",
+          "en": "Suzuna Tsuzuri"
+        },
+        {
+          "ja": "百灯キョーコ",
+          "en": "Hyakuto Kyoko"
+        }
+      ]
+    }
+  ]
+}

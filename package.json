@@ -1,0 +1,35 @@
+{
+  "name": "hololive-ocg-tracker",
+  "private": true,
+  "version": "0.3.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "validate": "tsx scripts/validate-data.ts",
+    "prices": "tsx scripts/update-prices.ts",
+    "test": "tsx --test scripts/*.test.ts",
+    "fetch-official": "tsx scripts/fetch-official-cards.ts",
+    "build-cards": "tsx scripts/build-cards.ts",
+    "fetch-details": "tsx scripts/fetch-official-details.ts",
+    "fetch-products": "tsx scripts/fetch-products.ts"
+  },
+  "dependencies": {
+    "dexie": "^4.0.8",
+    "dexie-react-hooks": "^1.1.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "cheerio": "^1.0.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.0",
+    "vite-plugin-pwa": "^0.20.5"
+  }
+}

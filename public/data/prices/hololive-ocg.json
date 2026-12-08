@@ -1,0 +1,113 @@
+{
+  "generatedAt": "2026-12-07T03:00:00Z",
+  "_sample": true,
+  "fx": {
+    "JPYTWD": 0.21,
+    "source": "sample",
+    "fetchedAt": "2026-12-07T03:00:00Z"
+  },
+  "sources": {
+    "yuyu-tei": {
+      "lastSuccessAt": "2026-12-07T03:00:00Z",
+      "lastAttemptAt": "2026-12-07T03:00:00Z",
+      "status": "ok"
+    },
+    "ruten-yinanliao": {
+      "lastSuccessAt": "2026-11-10T00:00:00Z",
+      "lastAttemptAt": "2026-11-10T00:00:00Z",
+      "status": "manual"
+    }
+  },
+  "prices": {
+    "SAMPLE-001:OSR": [
+      {
+        "shop": "yuyu-tei",
+        "currency": "JPY",
+        "price": 980,
+        "inStock": true,
+        "fetchedAt": "2026-12-07T03:00:00Z",
+        "checkedAt": "2026-12-07T03:00:00Z"
+      }
+    ],
+    "SAMPLE-001:SEC": [
+      {
+        "shop": "yuyu-tei",
+        "currency": "JPY",
+        "price": 39800,
+        "inStock": false,
+        "fetchedAt": "2026-11-20T03:00:00Z",
+        "checkedAt": "2026-12-07T03:00:00Z"
+      }
+    ],
+    "SAMPLE-002:C": [
+      {
+        "shop": "yuyu-tei",
+        "currency": "JPY",
+        "price": 30,
+        "inStock": true,
+        "fetchedAt": "2026-12-07T03:00:00Z",
+        "checkedAt": "2026-12-07T03:00:00Z"
+      }
+    ],
+    "SAMPLE-002:C:02": [
+      {
+        "shop": "yuyu-tei",
+        "currency": "JPY",
+        "price": 150,
+        "inStock": true,
+        "fetchedAt": "2026-12-07T03:00:00Z",
+        "checkedAt": "2026-12-07T03:00:00Z"
+      }
+    ],
+    "SAMPLE-003:RR": [
+      {
+        "shop": "yuyu-tei",
+        "currency": "JPY",
+        "price": 480,
+        "inStock": true,
+        "fetchedAt": "2026-12-07T03:00:00Z",
+        "checkedAt": "2026-12-07T03:00:00Z"
+      }
+    ],
+    "SAMPLE-004:U": [
+      {
+        "shop": "yuyu-tei",
+        "currency": "JPY",
+        "price": 50,
+        "inStock": true,
+        "fetchedAt": "2026-12-07T03:00:00Z",
+        "checkedAt": "2026-12-07T03:00:00Z"
+      }
+    ],
+    "SAMPLE-005:RR": [
+      {
+        "shop": "yuyu-tei",
+        "currency": "JPY",
+        "price": 1280,
+        "inStock": true,
+        "fetchedAt": "2026-12-07T03:00:00Z",
+        "checkedAt": "2026-12-07T03:00:00Z"
+      }
+    ],
+    "SAMPLE-010:U": [
+      {
+        "shop": "yuyu-tei",
+        "currency": "JPY",
+        "price": 80,
+        "inStock": true,
+        "fetchedAt": "2026-12-07T03:00:00Z",
+        "checkedAt": "2026-12-07T03:00:00Z"
+      }
+    ],
+    "SAMPLE-016:OC": [
+      {
+        "shop": "yuyu-tei",
+        "currency": "JPY",
+        "price": 300,
+        "inStock": true,
+        "fetchedAt": "2026-11-01T03:00:00Z",
+        "checkedAt": "2026-12-07T03:00:00Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_note": "畫面顯示文字（10.1.2、10.1.3）：有 ja 與 en 時顯示「ja (en)」，只有 en 或兩者相同時只顯示 en，只有 ja 時只顯示 ja。source：en-cardlist＝官方英文版卡表、en-talents＝官方英文版藝人頁、user＝使用者確認、custom＝自訂。",
+  "cardType": {
+    "all": { "ja": "すべて", "en": "All", "source": "en-cardlist" },
+    "holomem": { "ja": "ホロメン", "en": "holomem", "source": "en-cardlist" },
+    "buzz": { "ja": "Buzzホロメン", "en": "Buzz holomem", "source": "en-cardlist" },
+    "oshi": { "ja": "推しホロメン", "en": "Oshi", "source": "en-cardlist" },
+    "support": { "ja": "サポート", "en": "Support", "source": "en-cardlist" },
+    "staff": { "ja": "スタッフ", "en": "Staff", "source": "user" },
+    "item": { "ja": "アイテム", "en": "Item", "source": "en-cardlist" },
+    "tool": { "ja": "ツール", "en": "Tool", "source": "user" },
+    "event": { "ja": "イベント", "en": "Event", "source": "user" },
+    "fan": { "ja": "ファン", "en": "Fan", "source": "user" },
+    "limited": { "en": "LIMITED", "source": "en-cardlist" },
+    "cheer": { "ja": "エール", "en": "Cheer", "source": "en-cardlist" }
+  },
+  "color": {
+    "white": { "ja": "白", "en": "White", "source": "en-cardlist" },
+    "green": { "ja": "緑", "en": "Green", "source": "en-cardlist" },
+    "red": { "ja": "赤", "en": "Red", "source": "en-cardlist" },
+    "blue": { "ja": "青", "en": "Blue", "source": "en-cardlist" },
+    "purple": { "ja": "紫", "en": "Purple", "source": "en-cardlist" },
+    "yellow": { "ja": "黄", "en": "Yellow", "source": "en-cardlist" },
+    "none": { "ja": "無", "en": "Neutral", "source": "en-cardlist" }
+  },
+  "bloom": {
+    "Debut": { "en": "Debut", "source": "en-cardlist" },
+    "1st": { "en": "1st", "source": "en-cardlist" },
+    "2nd": { "en": "2nd", "source": "en-cardlist" },
+    "Spot": { "en": "Spot", "source": "en-cardlist" }
+  },
+  "productCategory": {
+    "booster": { "ja": "補充包", "en": "Boosters", "source": "en-cardlist" },
+    "booster/regular": { "ja": "常規補充包", "en": "Booster Pack", "source": "en-cardlist" },
+    "booster/extra": { "ja": "特殊產品包", "en": "Extra Booster", "source": "en-cardlist" },
+    "deck": { "ja": "預組", "en": "Decks", "source": "en-cardlist" },
+    "other": { "ja": "其他", "en": "Others", "source": "custom" }
+  }
+}

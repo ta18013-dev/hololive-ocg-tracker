@@ -1,0 +1,10 @@
+{
+  "_note": "稀有度由低到高（10.5）。子陣列＝同級。使用哪張表由卡片種類決定（typeToTable）；untiered 不參與最低階級比較。不在任何表中的稀有度視為最高階。",
+  "tables": {
+    "default": ["C", "U", "R", "RR", "S", "SR", "UR", "SEC"],
+    "oshi": [["OC", "OSR"], "OUR", "SEC"],
+    "cheer": ["SY", "HR"]
+  },
+  "untiered": ["P"],
+  "typeToTable": { "oshi": "oshi", "cheer": "cheer", "*": "default" }
+}
