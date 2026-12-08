@@ -1,0 +1,296 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD21",
+  "setName": "スタートデッキ アソビ★まわり隊！推し 熱千めら",
+  "cards": [
+    {
+      "number": "hSD21-001",
+      "name": {
+        "ja": "熱千めら"
+      },
+      "variants": [
+        {
+          "id": "hSD21-001:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "3043",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-001_OSR.png",
+          "products": [
+            "hSD21"
+          ],
+          "illustrator": "夕城"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：サラマンダーの恩返し自分のホロメンがコラボした時、自分のセンターが〈熱千めら〉なら、自分のデッキを1枚引き、手札1枚をアーカイブする。\n推しスキル：[ホロパワー:-2]ご利益じゃ！[ターンに1回]自分のステージのホロメン1人を選ぶ。自分のアーカイブのギフトを持つホロメン1枚につき、このターンの間、選んだホロメンのアーツ+10。さらに、選んだホロメンが〈熱千めら〉なら、そのホロメンのアーツに必要な無色-1。",
+      "mentions": [
+        "熱千めら"
+      ],
+      "artist": "熱千めら"
+    },
+    {
+      "number": "hSD21-002",
+      "name": {
+        "ja": "熱千めら"
+      },
+      "variants": [
+        {
+          "id": "hSD21-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "3044",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-002_C.png",
+          "products": [
+            "hSD21"
+          ]
+        },
+        {
+          "id": "hSD21-002:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3073",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD21-002_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：ギフト防火対策 基礎！　\nこのホロメンが受けるアーツダメージ-10。\nアーツ：◇火の用心じゃ～！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "熱千めら"
+    },
+    {
+      "number": "hSD21-003",
+      "name": {
+        "ja": "熱千めら"
+      },
+      "variants": [
+        {
+          "id": "hSD21-003:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "3045",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-003_U.png",
+          "products": [
+            "hSD21"
+          ],
+          "illustrator": "那桜"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：コラボエフェクト炎を鎮める不思議な力　\n自分が後攻で最初のターンなら、自分のデッキから、ギフトを持つ〈熱千めら〉2枚を公開する。その中から1枚を手札に加え、残ったカードをアーカイブする。そしてデッキをシャッフルする。\nアーツ：◇響く拍子木　20",
+      "mentions": [
+        "熱千めら"
+      ],
+      "artist": "熱千めら"
+    },
+    {
+      "number": "hSD21-004",
+      "name": {
+        "ja": "熱千めら"
+      },
+      "variants": [
+        {
+          "id": "hSD21-004:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "3046",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-004_C.png",
+          "products": [
+            "hSD21"
+          ],
+          "illustrator": "にゃまそ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：ギフト防火対策 応用！　\nこのホロメンが受けるアーツダメージ-20。\nアーツ：紫元気な頑張り屋　30\n自分のデッキを1枚引き、手札1枚をアーカイブする。",
+      "mentions": [],
+      "artist": "熱千めら"
+    },
+    {
+      "number": "hSD21-005",
+      "name": {
+        "ja": "熱千めら"
+      },
+      "variants": [
+        {
+          "id": "hSD21-005:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "3047",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-005_U.png",
+          "products": [
+            "hSD21"
+          ],
+          "illustrator": "gaha"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：コラボエフェクトハジけるアソビの渦　\n自分のアーカイブにギフトを持つホロメンが3枚以上あるなら、相手のセンターホロメンかコラボホロメンに特殊ダメージ20を与える。\nアーツ：紫最高の非日常へ　40",
+      "mentions": [],
+      "artist": "熱千めら"
+    },
+    {
+      "number": "hSD21-006",
+      "name": {
+        "ja": "熱千めら"
+      },
+      "variants": [
+        {
+          "id": "hSD21-006:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "3048",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-006_R.png",
+          "products": [
+            "hSD21"
+          ],
+          "illustrator": "梅之シイ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：ギフトご利益パワー　\nこのホロメンがダウンした時、このホロメンのエール1～2枚を選び、自分の他のホロメンに割り振って付け替えられる。\nアーツ：紫◇火消しの本領発揮じゃ！　60",
+      "mentions": [],
+      "artist": "熱千めら"
+    },
+    {
+      "number": "hSD21-007",
+      "name": {
+        "ja": "熱千めら"
+      },
+      "variants": [
+        {
+          "id": "hSD21-007:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "3049",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-007_RR.png",
+          "products": [
+            "hSD21"
+          ],
+          "illustrator": "TOH."
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：ギフト火消しのサラマンダー　\nこのホロメンがダウンした時、自分のデッキを2枚引く。\nアーツ：紫◇「ご利益」担当　100+黄+50\n自分のアーカイブにギフトを持つホロメンが3枚以上あるなら、このアーツ+50。",
+      "mentions": [],
+      "artist": "熱千めら"
+    },
+    {
+      "number": "hSD21-008",
+      "name": {
+        "ja": "熱千めらの拍子木"
+      },
+      "variants": [
+        {
+          "id": "hSD21-008:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "3050",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-008_U.png",
+          "products": [
+            "hSD21"
+          ],
+          "illustrator": "にゃまそ"
+        }
+      ],
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このツールが付いている〈熱千めら〉のアーツ+20。\n\n◆1st以上の〈熱千めら〉に付いていたら能力追加\n\nこのホロメンが相手のホロメンをダウンさせた時、自分のデッキを1枚引き、手札1枚をアーカイブする。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "熱千めら"
+      ]
+    }
+  ]
+}

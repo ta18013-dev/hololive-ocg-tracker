@@ -1,0 +1,444 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD11",
+  "setName": "スタートデッキ FLOW GLOW 推し 虎金妃笑虎",
+  "cards": [
+    {
+      "number": "hSD11-001",
+      "name": {
+        "ja": "虎金妃笑虎"
+      },
+      "variants": [
+        {
+          "id": "hSD11-001:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "1469",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-001_OSR.png",
+          "products": [
+            "hSD11"
+          ],
+          "illustrator": "トマル"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]虎視眈々[ターンに1回]自分のアーカイブのエール1～2枚を自分のエールが付いていない#FLOW GLOWを持つホロメン1人に送る。\nSP推しスキル：[ホロパワー:-2]ニコたんの名を呼ぶがいいさ！[ゲームに1回]自分の#FLOW GLOWを持つホロメンの能力でエールをアーカイブした時に使える:相手のセンターホロメンかコラボホロメンどちらかに、アーカイブしたエール1枚につき、特殊ダメージ30を与える。",
+      "mentions": [],
+      "artist": "虎金妃笑虎"
+    },
+    {
+      "number": "hSD11-002",
+      "name": {
+        "ja": "虎金妃笑虎"
+      },
+      "variants": [
+        {
+          "id": "hSD11-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1470",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-002_C.png",
+          "products": [
+            "hSD11"
+          ]
+        },
+        {
+          "id": "hSD11-002:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1726",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD11-002_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "おげげ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "アーツ：◇ニコたんが～来たァー！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "虎金妃笑虎"
+    },
+    {
+      "number": "hSD11-002_02",
+      "name": {
+        "ja": "虎金妃笑虎"
+      },
+      "variants": [
+        {
+          "id": "hSD11-002_02:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1907",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hSD11-002_02_C.png",
+          "products": [
+            "hBP07"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "アーツ：◇ニコたんが～来たァー！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "虎金妃笑虎"
+    },
+    {
+      "number": "hSD11-003_C",
+      "name": {
+        "ja": "虎金妃笑虎"
+      },
+      "variants": [
+        {
+          "id": "hSD11-003_C:re",
+          "label": "re",
+          "rarity": "re",
+          "officialId": "1471",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-003_C_re.png",
+          "products": [
+            "hSD11"
+          ],
+          "illustrator": "Whoami"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 180,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "アーツ：◇◇にこと出会えたの何かのキセキ　50\nアーツ：◇◇◇期待せよ 牙で噛まれちゃうシゲキ　80",
+      "mentions": [],
+      "artist": "虎金妃笑虎"
+    },
+    {
+      "number": "hSD11-004_U",
+      "name": {
+        "ja": "虎金妃笑虎"
+      },
+      "variants": [
+        {
+          "id": "hSD11-004_U:re",
+          "label": "re",
+          "rarity": "re",
+          "officialId": "1472",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-004_U_re.png",
+          "products": [
+            "hSD11"
+          ],
+          "illustrator": "猫山 桜梨"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：ブルームエフェクト人を笑顔にするためならば　\n自分のステージのエール2枚をアーカイブできる:自分のアーカイブの〈虎金妃笑虎〉1枚を手札に戻す。\nアーツ：黄◇自分の人生すらも捧げられる　30\n自分のエールデッキの上から1枚を自分の〈虎金妃笑虎〉に送れる。",
+      "mentions": [
+        "虎金妃笑虎"
+      ],
+      "artist": "虎金妃笑虎"
+    },
+    {
+      "number": "hSD11-005",
+      "name": {
+        "ja": "虎金妃笑虎"
+      },
+      "variants": [
+        {
+          "id": "hSD11-005:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1473",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-005_U.png",
+          "products": [
+            "hSD11"
+          ],
+          "illustrator": "鉄一"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：コラボエフェクトFLOW GLOWのお笑い担当　\n自分のアーカイブのエール1枚を自分の#FLOW GLOWを持つバックホロメンに送れる。\nアーツ：黄百折不撓　30+\n自分のステージにエールが5枚以上あるなら、このアーツ+20。",
+      "mentions": [],
+      "artist": "虎金妃笑虎"
+    },
+    {
+      "number": "hSD11-006",
+      "name": {
+        "ja": "虎金妃笑虎"
+      },
+      "variants": [
+        {
+          "id": "hSD11-006:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2147",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD11-006_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "株式会社スタジオヴィガ"
+        },
+        {
+          "id": "hSD11-006:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "1474",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-006_RR.png",
+          "products": [
+            "hSD11"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：ギフト戯笑の使者　\n自分のパフォーマンスステップが開始する時、自分の手札の#FLOW GLOWを持つホロメン1枚をアーカイブできる:自分のアーカイブの黄エール1枚を自分の〈虎金妃笑虎〉に送る。\nアーツ：黄虎嘯風生　40+赤+50\nこのホロメンのエールを好きな枚数アーカイブできる:アーカイブしたエール1枚につき、このアーツ+40。",
+      "mentions": [
+        "虎金妃笑虎"
+      ],
+      "artist": "虎金妃笑虎"
+    },
+    {
+      "number": "hSD11-007",
+      "name": {
+        "ja": "水宮枢"
+      },
+      "variants": [
+        {
+          "id": "hSD11-007:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1475",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-007_C.png",
+          "products": [
+            "hSD11"
+          ]
+        },
+        {
+          "id": "hSD11-007:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2321",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hSD11-007_C_02.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hSD11-007:HR",
+          "label": "HR",
+          "rarity": "HR",
+          "officialId": "2447",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hSD11-007_HR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ふじさわ犬一"
+        },
+        {
+          "id": "hSD11-007:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1724",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD11-007_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "アーツ：◇しゅぴしゅわー　20\n相手のセンターホロメンを選ぶ。次の相手のターンが終了するまで、選んだホロメンのバトンタッチに必要な無色+1。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "水宮枢"
+    },
+    {
+      "number": "hSD11-008",
+      "name": {
+        "ja": "水宮枢"
+      },
+      "variants": [
+        {
+          "id": "hSD11-008:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1476",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-008_C.png",
+          "products": [
+            "hSD11"
+          ]
+        },
+        {
+          "id": "hSD11-008:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1742",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD11-008_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ぶくろて"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：コラボエフェクトFLOW GLOWのえらい宣伝担当　\n相手のセンターポジションのホロメン1人は、次の相手のターンが終了するまでバトンタッチに必要な無色+1。\nアーツ：◇愛は時間ですよ　30\nこのアーツの対象が相手のバトンタッチに必要な無色が2つ以上のホロメンなら、自分のエールデッキの上から1枚を自分のバックホロメンに送る。",
+      "mentions": [],
+      "artist": "水宮枢"
+    },
+    {
+      "number": "hSD11-009",
+      "name": {
+        "ja": "水宮枢"
+      },
+      "variants": [
+        {
+          "id": "hSD11-009:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2148",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD11-009_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "株式会社スタジオヴィガ"
+        },
+        {
+          "id": "hSD11-009:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "1477",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-009_RR.png",
+          "products": [
+            "hSD11"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：コラボエフェクト感情の伝令者　\n相手のセンターポジションのホロメン1人は、次の相手のターンが終了するまでバトンタッチに必要な無色+3。\nアーツ：青◇スゥイートオブセッション　100紫+50\nこのアーツの対象のホロメンに、そのホロメンのバトンタッチに必要な無色1つにつき、特殊ダメージ10を与える。",
+      "mentions": [],
+      "artist": "水宮枢"
+    }
+  ]
+}

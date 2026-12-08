@@ -1,0 +1,53 @@
+{
+  "expansion": "hCS01",
+  "name": "【hololive production OFFICIAL SHOP限定】hololive OFFICIAL CARD GAME 1st Anniversary Celebration Set",
+  "total": 5,
+  "fetchedAt": "2026-12-08T06:49:16.128Z",
+  "items": [
+    {
+      "id": "1174",
+      "number": "hBP01-081_02",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "星街すいせい",
+      "imageFile": "hBP01-081_02_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS01/hBP01-081_02_SR.png"
+    },
+    {
+      "id": "1175",
+      "number": "hBP02-013_02",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-013_02_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS01/hBP02-013_02_SR.png"
+    },
+    {
+      "id": "1176",
+      "number": "hBP03-030_02",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "さくらみこ",
+      "imageFile": "hBP03-030_02_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS01/hBP03-030_02_SR.png"
+    },
+    {
+      "id": "1177",
+      "number": "hBP04-013_02",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "博衣こより",
+      "imageFile": "hBP04-013_02_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS01/hBP04-013_02_SR.png"
+    },
+    {
+      "id": "1178",
+      "number": "hBP04-059_02",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "ラプラス・ダークネス",
+      "imageFile": "hBP04-059_02_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS01/hBP04-059_02_SR.png"
+    }
+  ]
+}

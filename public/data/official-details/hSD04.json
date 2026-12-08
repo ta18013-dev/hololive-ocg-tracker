@@ -1,0 +1,408 @@
+{
+  "hSD04-009": {
+    "name": "癒月ちょこ",
+    "number": "hSD04-009",
+    "rarity": "SR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：紫◇33… 22… 11…　50緑+50\nアーツ：紫紫◇あくとっ　60+緑+50\nこのターンに自分が使っていたイベント1枚につき、このアーツ+40。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "saihate",
+    "officialId": "447",
+    "fetchedAt": "2026-12-08T07:03:13.055Z"
+  },
+  "hSD04-002_02": {
+    "name": "癒月ちょこ",
+    "number": "hSD04-002",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP05",
+        "name": "ブースターパック「エンチャントレガリア」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-09-19"
+      }
+    ],
+    "text": "アーツ：◇魔界の保健医　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "1261",
+    "fetchedAt": "2026-12-08T07:16:46.346Z"
+  },
+  "hSD04-007": {
+    "name": "癒月ちょこ",
+    "number": "hSD04-007",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトちょっこーん！　\n自分のアーカイブのLIMITED以外のイベント1枚を手札に戻せる。\nアーツ：◇◇大好き！ちゅっ♡　30\n自分のバックホロメン1人のHP20回復。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 110,
+    "bloom": "1st",
+    "officialId": "499",
+    "fetchedAt": "2026-12-08T07:38:37.508Z"
+  },
+  "hSD04-002": {
+    "name": "癒月ちょこ",
+    "number": "hSD04-002",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "アーツ：◇魔界の保健医　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "819",
+    "fetchedAt": "2026-12-08T07:42:50.320Z"
+  },
+  "hSD04-001": {
+    "name": "癒月ちょこ",
+    "number": "hSD04-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD04",
+        "name": "スタートデッキ 紫 癒月ちょこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]パープルマイク[ターンに1回]このターンの間、自分の紫センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]カードチェンジ[ゲームに1回]自分のデッキを2枚引いた後、手札1枚をアーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "松尾 省吾",
+    "officialId": "253",
+    "fetchedAt": "2026-12-08T07:46:31.555Z"
+  },
+  "hSD04-003": {
+    "name": "癒月ちょこ",
+    "number": "hSD04-003",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hSD04",
+        "name": "スタートデッキ 紫 癒月ちょこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトグッイブニ～ング　\n自分の推しホロメンの色が紫の時、自分のデッキを1枚引く。\nアーツ：紫◇マイキュ～トスチュ～デ～ンツ　30",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 60,
+    "bloom": "Debut",
+    "illustrator": "さとうぽて",
+    "officialId": "255",
+    "fetchedAt": "2026-12-08T07:46:33.934Z"
+  },
+  "hSD04-004": {
+    "name": "癒月ちょこ",
+    "number": "hSD04-004",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hSD04",
+        "name": "スタートデッキ 紫 癒月ちょこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト地獄盛りごはん　\n自分の手札1枚をアーカイブできる:自分のデッキから、#食べ物を持つイベント1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：紫いっぱい食べてね♡　20",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 60,
+    "bloom": "Debut",
+    "illustrator": "とぴあ",
+    "officialId": "256",
+    "fetchedAt": "2026-12-08T07:46:37.192Z"
+  },
+  "hSD04-005": {
+    "name": "癒月ちょこ",
+    "number": "hSD04-005",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hSD04",
+        "name": "スタートデッキ 紫 癒月ちょこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：紫おつかれいと……　20\nアーツ：紫◇あ～む（ﾁｭｯ）　40",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "桝石きのと",
+    "officialId": "257",
+    "fetchedAt": "2026-12-08T07:46:40.944Z"
+  },
+  "hSD04-006": {
+    "name": "癒月ちょこ",
+    "number": "hSD04-006",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hSD04",
+        "name": "スタートデッキ 紫 癒月ちょこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：紫◇禁断のキッス　30\nこのアーツで相手のホロメンにダメージを与えた時、与えたダメージ10につき、このホロメンのHP10回復。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "Nardack",
+    "officialId": "258",
+    "fetchedAt": "2026-12-08T07:46:51.615Z"
+  },
+  "hSD04-008": {
+    "name": "癒月ちょこ",
+    "number": "hSD04-008",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hSD04",
+        "name": "スタートデッキ 紫 癒月ちょこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：紫◇がんばってつくったよ　40\nアーツ：紫紫◇召し上がれ　60+\n自分のアーカイブの#食べ物を持つイベント1枚を手札に戻せる:このアーツ+20。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 230,
+    "bloom": "1st",
+    "illustrator": "いちかわはる",
+    "officialId": "260",
+    "fetchedAt": "2026-12-08T07:46:54.030Z"
+  },
+  "hSD04-010": {
+    "name": "大空スバル",
+    "number": "hSD04-010",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生"
+    ],
+    "products": [
+      {
+        "code": "hSD04",
+        "name": "スタートデッキ 紫 癒月ちょこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトちよこーーッ！！　\n自分のセンターホロメンが〈癒月ちょこ〉の時、自分のアーカイブのエール1枚を自分のホロメンに送れる。\nアーツ：◇◇地獄くじ引き、引かせるぞっ　20\nエクストラ：このホロメンはBloomできない",
+    "mentions": [
+      "癒月ちょこ"
+    ],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 60,
+    "bloom": "Spot",
+    "officialId": "262",
+    "fetchedAt": "2026-12-08T07:46:56.360Z"
+  },
+  "hSD04-011": {
+    "name": "姫森ルーナ",
+    "number": "hSD04-011",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生"
+    ],
+    "products": [
+      {
+        "code": "hSD04",
+        "name": "スタートデッキ 紫 癒月ちょこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトちょこてんて～　\n自分のホロパワーを見る。その中から1枚を公開し、手札に加える。そして自分の手札1枚をホロパワーにする。\nアーツ：◇んな～～～～～～～～　10\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 60,
+    "bloom": "Spot",
+    "officialId": "263",
+    "fetchedAt": "2026-12-08T07:46:58.935Z"
+  },
+  "hSD04-012": {
+    "name": "スバちょこルーナ",
+    "number": "hSD04-012",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD04",
+        "name": "スタートデッキ 紫 癒月ちょこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、〈大空スバル〉と〈癒月ちょこ〉と〈姫森ルーナ〉を好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [
+      "大空スバル",
+      "癒月ちょこ",
+      "姫森ルーナ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "ガゥ",
+    "officialId": "264",
+    "fetchedAt": "2026-12-08T07:47:01.244Z"
+  },
+  "hSD04-013": {
+    "name": "ちょこのオムライス",
+    "number": "hSD04-013",
+    "rarity": "C",
+    "typeRaw": "サポート・イベント",
+    "tags": [
+      "#食べ物"
+    ],
+    "products": [
+      {
+        "code": "hSD04",
+        "name": "スタートデッキ 紫 癒月ちょこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "自分のホロメン1人を選ぶ。選んだホロメンのHP20回復。自分のステージに#料理を持つホロメンがいる時、さらに、このターンの間、選んだホロメンのアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "265",
+    "fetchedAt": "2026-12-08T07:47:03.561Z"
+  },
+  "hSD04-014": {
+    "name": "しょこら",
+    "number": "hSD04-014",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD04",
+        "name": "スタートデッキ 紫 癒月ちょこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈癒月ちょこ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがBloomした時、このホロメンのHP20回復。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "癒月ちょこ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "266",
+    "fetchedAt": "2026-12-08T07:47:06.095Z"
+  }
+}

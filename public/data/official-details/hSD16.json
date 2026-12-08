@@ -1,0 +1,264 @@
+{
+  "hSD16-004": {
+    "name": "さくらみこ",
+    "number": "hSD16-004",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト後攻なんですｹｰﾄﾞ　\n自分が後攻で最初のターンなら、自分のデッキから〈35P〉1枚を公開し、このホロメンに付ける。そしてデッキをシャッフルする。\nアーツ：◇でゃまれ！　20",
+    "mentions": [
+      "35P"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "ミュシャ",
+    "officialId": "2989",
+    "fetchedAt": "2026-12-08T07:44:27.685Z"
+  },
+  "hSD16-001": {
+    "name": "さくらみこ",
+    "number": "hSD16-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD16",
+        "name": "ライブスタートデッキ さくらみこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]35Pこっちこっちー[ターンに1回]自分の〈35P〉が付いているホロメンがいるなら、自分のデッキを1枚引く。\nSP推しスキル：[ホロパワー:-2]35Pいくぞー！[ゲームに1回]自分のファンが付いている〈さくらみこ〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+50。",
+    "mentions": [
+      "35P",
+      "さくらみこ"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "古弥月",
+    "officialId": "2088",
+    "fetchedAt": "2026-12-08T07:50:40.092Z"
+  },
+  "hSD16-002": {
+    "name": "さくらみこ",
+    "number": "hSD16-002",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD16",
+        "name": "ライブスタートデッキ さくらみこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇さくらみこだよ～　20",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "七海喜つゆり",
+    "officialId": "2089",
+    "fetchedAt": "2026-12-08T07:50:42.638Z"
+  },
+  "hSD16-003": {
+    "name": "さくらみこ",
+    "number": "hSD16-003",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD16",
+        "name": "ライブスタートデッキ さくらみこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：赤エリート巫女アイドル！ さくらみこだよ～　30",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "officialId": "2090",
+    "fetchedAt": "2026-12-08T07:50:45.172Z"
+  },
+  "hSD16-005": {
+    "name": "さくらみこ",
+    "number": "hSD16-005",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD16",
+        "name": "ライブスタートデッキ さくらみこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇桜風ランニング　20\nサイコロを1回振る。3か5なら、自分のデッキを1枚引く。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "月森もち",
+    "officialId": "2092",
+    "fetchedAt": "2026-12-08T07:50:47.623Z"
+  },
+  "hSD16-006": {
+    "name": "さくらみこ",
+    "number": "hSD16-006",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD16",
+        "name": "ライブスタートデッキ さくらみこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇みんなみててにぇ　20\nアーツ：赤◇いっくぞぉおおおお　50",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "まるえり",
+    "officialId": "2093",
+    "fetchedAt": "2026-12-08T07:50:50.051Z"
+  },
+  "hSD16-007": {
+    "name": "さくらみこ",
+    "number": "hSD16-007",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD16",
+        "name": "ライブスタートデッキ さくらみこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：ギフトみこの膝にごろーんってして　\n相手のターンで、このホロメンがダウンした時、自分のデッキを1枚引く。\nアーツ：◇みこの耳かきスキルに蕩けちゃえ　30+\n[センターポジション限定]サイコロを1回振る。3か5なら、このアーツ+10。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "みずあめ",
+    "officialId": "2094",
+    "fetchedAt": "2026-12-08T07:50:52.496Z"
+  },
+  "hSD16-008": {
+    "name": "さくらみこ",
+    "number": "hSD16-008",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD16",
+        "name": "ライブスタートデッキ さくらみこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト待ってたにぇ　\nサイコロを1回振る。3か5なら、自分のアーカイブの〈35P〉1枚を手札に戻す。\nアーツ：◇いっぱい遊ぼっ　30",
+    "mentions": [
+      "35P"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "ぷらこ",
+    "officialId": "2095",
+    "fetchedAt": "2026-12-08T07:50:54.982Z"
+  },
+  "hSD16-009": {
+    "name": "さくらみこ",
+    "number": "hSD16-009",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD16",
+        "name": "ライブスタートデッキ さくらみこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト35P、ありがとうだよー！　\nこのターンの間、自分のステージの〈35P〉1枚につき、このホロメンのアーツ+10。\nアーツ：赤◇◇この瞬間を見せてあげたいなって　100黄+30",
+    "mentions": [
+      "35P"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 170,
+    "bloom": "2nd",
+    "illustrator": "wasabi60",
+    "officialId": "2096",
+    "fetchedAt": "2026-12-08T07:50:57.524Z"
+  }
+}

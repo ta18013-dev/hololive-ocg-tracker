@@ -1,0 +1,459 @@
+{
+  "hSD07-009": {
+    "name": "不知火フレア",
+    "number": "hSD07-009",
+    "rarity": "SR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ギフト疲れ知らず　\n[センターポジション限定]このホロメンが受けるダメージ-10。\nアーツ：黄◇◇情熱ステージ　70+赤+50\n自分のライフが3以下の時、このアーツ+70。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 180,
+    "bloom": "2nd",
+    "illustrator": "呱々唄七つ",
+    "officialId": "766",
+    "fetchedAt": "2026-12-08T07:08:11.952Z"
+  },
+  "hSD07-002_02": {
+    "name": "不知火フレア",
+    "number": "hSD07-002",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hBP05",
+        "name": "ブースターパック「エンチャントレガリア」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-09-19"
+      }
+    ],
+    "text": "アーツ：◇こんぬいー！　20\nアーツ：◇◇◇不知火フレアだよ！　60\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "officialId": "1263",
+    "fetchedAt": "2026-12-08T07:16:48.787Z"
+  },
+  "hSD07-002": {
+    "name": "不知火フレア",
+    "number": "hSD07-002",
+    "rarity": "HR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hBP05",
+        "name": "ブースターパック「エンチャントレガリア」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-09-19"
+      }
+    ],
+    "text": "アーツ：◇こんぬいー！　20\nアーツ：◇◇◇不知火フレアだよ！　60\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "illustrator": "Re*non",
+    "officialId": "1374",
+    "fetchedAt": "2026-12-08T07:16:58.624Z"
+  },
+  "hSD07-007": {
+    "name": "不知火フレア",
+    "number": "hSD07-007",
+    "rarity": "SR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトまた一つ成長した私を　\n[バックポジション限定]自分の残りHP70以下のコラボホロメンとこのホロメンを交代できる。\nアーツ：黄◇キミに見てほしいな！　40",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "lack",
+    "officialId": "1705",
+    "fetchedAt": "2026-12-08T07:22:02.379Z"
+  },
+  "hSD07-014": {
+    "name": "不知火建設",
+    "number": "hSD07-014",
+    "rarity": "P",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、〈不知火フレア〉と〈尾丸ポルカ〉と〈さくらみこ〉と〈星街すいせい〉と〈白銀ノエル〉を好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [
+      "不知火フレア",
+      "尾丸ポルカ",
+      "さくらみこ",
+      "星街すいせい",
+      "白銀ノエル"
+    ],
+    "colorsRaw": [],
+    "illustrator": "茨乃",
+    "officialId": "860",
+    "fetchedAt": "2026-12-08T07:42:59.902Z"
+  },
+  "hSD07-001": {
+    "name": "不知火フレア",
+    "number": "hSD07-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]イエローマイク[ターンに1回]このターンの間、自分の黄センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]後は引き受けた！[ゲームに1回]自分のセンターホロメンとお休みしていないバックホロメン1人を交代させる。さらに、バックポジションに移動したホロメンのHP30回復。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "松尾 省吾",
+    "officialId": "546",
+    "fetchedAt": "2026-12-08T07:47:50.399Z"
+  },
+  "hSD07-003": {
+    "name": "不知火フレア",
+    "number": "hSD07-003",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト大切な仲間たちと　\n自分のステージのホロメンが5人以下の時、自分のデッキから、Debutホロメンの[〈尾丸ポルカ〉か〈さくらみこ〉か〈星街すいせい〉か〈白銀ノエル〉]1枚を公開できる:公開したホロメンをステージに出す。そしてデッキをシャッフルする。\nアーツ：黄キミといっしょにお出かけ　20",
+    "mentions": [
+      "尾丸ポルカ",
+      "さくらみこ",
+      "星街すいせい",
+      "白銀ノエル"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 50,
+    "bloom": "Debut",
+    "illustrator": "サクミチ",
+    "officialId": "548",
+    "fetchedAt": "2026-12-08T07:47:52.739Z"
+  },
+  "hSD07-004": {
+    "name": "不知火フレア",
+    "number": "hSD07-004",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "アーツ：黄ワンダフルライフ　30+\n自分の手札の枚数が相手より少ない時、このアーツ+10。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "lack",
+    "officialId": "549",
+    "fetchedAt": "2026-12-08T07:47:55.278Z"
+  },
+  "hSD07-005": {
+    "name": "不知火フレア",
+    "number": "hSD07-005",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "アーツ：黄私からキミへ　30\nアーツ：黄◇キミとティータイム　50",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "サクミチ",
+    "officialId": "550",
+    "fetchedAt": "2026-12-08T07:47:57.592Z"
+  },
+  "hSD07-006": {
+    "name": "不知火フレア",
+    "number": "hSD07-006",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトエルフレンドのさえずり　\n自分のデッキから、〈エルフレンド〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇キミを1番好きなのはわたしぃ～♡　30+\n自分のライフが3以下の時、このアーツ+30。",
+    "mentions": [
+      "エルフレンド"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "illustrator": "lack",
+    "officialId": "551",
+    "fetchedAt": "2026-12-08T07:48:00.130Z"
+  },
+  "hSD07-008": {
+    "name": "不知火フレア",
+    "number": "hSD07-008",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "アーツ：黄◇エルフレパーティー　50\n自分のアーカイブの〈エルフレンド〉1枚をこのホロメンに付けられる。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [
+      "エルフレンド"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 250,
+    "bloom": "1st",
+    "illustrator": "lack",
+    "officialId": "553",
+    "fetchedAt": "2026-12-08T07:48:02.582Z"
+  },
+  "hSD07-010": {
+    "name": "白銀ノエル",
+    "number": "hSD07-010",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト大物の確証　\nこのターンの間、自分のセンターホロメンのアーツ+10。\nアーツ：◇いっぱい建築したいです　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "officialId": "555",
+    "fetchedAt": "2026-12-08T07:48:05.002Z"
+  },
+  "hSD07-011": {
+    "name": "さくらみこ",
+    "number": "hSD07-011",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトバーニン♪ バーニン♪　\n相手のセンターホロメンに特殊ダメージ10を与える。\nアーツ：◇魔王軍は無くなりました　20",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 60,
+    "bloom": "Debut",
+    "officialId": "556",
+    "fetchedAt": "2026-12-08T07:48:07.440Z"
+  },
+  "hSD07-012": {
+    "name": "尾丸ポルカ",
+    "number": "hSD07-012",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト僕らに水を　\n自分のセンターホロメンが〈不知火フレア〉の時、自分の手札の枚数が相手より少なければ、自分のデッキを1枚引く。\nアーツ：◇骨を埋める覚悟　20",
+    "mentions": [
+      "不知火フレア"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 50,
+    "bloom": "Debut",
+    "officialId": "557",
+    "fetchedAt": "2026-12-08T07:48:09.869Z"
+  },
+  "hSD07-013": {
+    "name": "星街すいせい",
+    "number": "hSD07-013",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトご飯が底をつきそう……　\n自分のセンターホロメンが〈不知火フレア〉の時、自分のアーカイブのエール1枚を、このホロメン以外の自分のホロメンに送れる。\nアーツ：◇雇ってください‼　20",
+    "mentions": [
+      "不知火フレア"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "officialId": "558",
+    "fetchedAt": "2026-12-08T07:48:12.416Z"
+  },
+  "hSD07-015": {
+    "name": "エルフレンド",
+    "number": "hSD07-015",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "このファンが付いているホロメンのHP+10。\n\nこのファンは、自分の〈不知火フレア〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "不知火フレア"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "560",
+    "fetchedAt": "2026-12-08T07:48:14.723Z"
+  }
+}

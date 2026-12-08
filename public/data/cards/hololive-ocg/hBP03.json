@@ -4,11 +4,3072 @@
   "setName": "ブースターパック「エリートスパーク」",
   "cards": [
     {
+      "number": "hBP03-001",
+      "name": {
+        "ja": "姫森ルーナ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-001:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "565",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-001_OSR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "gaha"
+        },
+        {
+          "id": "hBP03-001:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "678",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-001_OUR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]パソコンならわかるのら[ターンに1回]自分のデッキから、カード名に「パソコン」を含むアイテム1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nSP推しスキル：[ホロパワー:-2]ルーナイト集合[ゲームに1回]自分のセンターホロメンが〈姫森ルーナ〉の時に使える:自分のデッキから、〈ルーナイト〉1～4枚を公開し、自分のホロメンに割り振って付ける。そしてデッキをシャッフルする。",
+      "mentions": [
+        "姫森ルーナ",
+        "ルーナイト"
+      ],
+      "artist": "姫森ルーナ"
+    },
+    {
+      "number": "hBP03-002",
+      "name": {
+        "ja": "獅白ぼたん"
+      },
+      "variants": [
+        {
+          "id": "hBP03-002:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "566",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-002_OSR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "すなれ"
+        },
+        {
+          "id": "hBP03-002:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "679",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-002_OUR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-002:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "680",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-002_SEC.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]poi[ターンに1回]自分のアーカイブのエール1枚を、自分のバックホロメンの〈獅白ぼたん〉に送る。\nSP推しスキル：[ホロパワー:-2]狙撃[ゲームに1回]自分のセンターホロメンの色が緑の時に使える:相手のDebut以外のセンターホロメンに特殊ダメージ100を与える。",
+      "mentions": [
+        "獅白ぼたん"
+      ],
+      "artist": "獅白ぼたん"
+    },
+    {
+      "number": "hBP03-003",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-003:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "567",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-003_OSR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "kobuta"
+        },
+        {
+          "id": "hBP03-003:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "681",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-003_OUR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-003:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "682",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-003_SEC.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]35P帰ってくるのかッ！？って！[ターンに1回]サイコロを1回振れる:1か2か4か6の時、自分のアーカイブの〈35P〉1枚を手札に戻す。3か5の時、自分のアーカイブの〈35P〉2枚を手札に戻す。\nSP推しスキル：[ホロパワー:-2]あきらめない心にぇ[ゲームに1回]自分のセンターホロメンの色が赤の時に使える:自分の手札を好きな枚数選んで好きな順でデッキの下に戻す。そして手札が5枚になるまで、自分のデッキを引く。",
+      "mentions": [
+        "35P"
+      ],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hBP03-004",
+      "name": {
+        "ja": "FUWAMOCO"
+      },
+      "variants": [
+        {
+          "id": "hBP03-004:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "568",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-004_OSR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "みゃーこ"
+        },
+        {
+          "id": "hBP03-004:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "683",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-004_OUR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-3]モコちゃん！[ターンに1回]自分のエールデッキの上から1枚を、自分の1stホロメンの〈モココ・アビスガード〉に送る。\nSP推しスキル：[ホロパワー:-2]BAU BAU![ゲームに1回]自分の#Adventを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツは、相手のバックホロメンも対象にできる。",
+      "mentions": [
+        "モココ・アビスガード"
+      ],
+      "artist": "FUWAMOCO"
+    },
+    {
+      "number": "hBP03-005",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-005:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "569",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-005_OSR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "夕城"
+        },
+        {
+          "id": "hBP03-005:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "684",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-005_OUR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-005:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "685",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-005_SEC.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]デビルズヴォイス[ターンに1回]このターンの間、自分の#歌を持つ[センターホロメンとコラボホロメン]のアーツ+20。\nSP推しスキル：[ホロパワー:-2]悪魔的所業[ゲームに1回]相手のターンで、自分の〈常闇トワ〉がダウンした時に使える:相手のセンターホロメンとコラボホロメンのエール2枚ずつを好きな順でエールデッキの下に戻す。",
+      "mentions": [
+        "常闇トワ"
+      ],
+      "artist": "常闇トワ"
+    },
+    {
+      "number": "hBP03-006",
+      "name": {
+        "ja": "戌神ころね"
+      },
+      "variants": [
+        {
+          "id": "hBP03-006:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "570",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-006_OSR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "nima"
+        },
+        {
+          "id": "hBP03-006:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "686",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-006_OUR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-006:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "835",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-006_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]無限の体力[ターンに1回]自分のお休みしている〈戌神ころね〉1人をアクティブにする。\nSP推しスキル：[ホロパワー:-3]ウォウウォウウォウウォウ[ゲームに1回]自分の黄ホロメンがダウンした時に使える:そのホロメンのエール1枚を自分の他のホロメンに付け替え、そのダウンしたホロメンを含め重なっているホロメンの中から1枚を手札に戻す。",
+      "mentions": [
+        "戌神ころね"
+      ],
+      "artist": "戌神ころね"
+    },
+    {
+      "number": "hBP03-007",
+      "name": {
+        "ja": "角巻わため"
+      },
+      "variants": [
+        {
+          "id": "hBP03-007:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "571",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-007_OSR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "望田とうり"
+        },
+        {
+          "id": "hBP03-007:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "687",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-007_OUR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-007:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "688",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-007_SEC.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]Member sheep いらっしゃい！[ターンに1回]自分のデッキから、ファン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nSP推しスキル：[ホロパワー:-2]わためは悪くないよねぇ？[ゲームに1回]自分のエールデッキの上から2枚を、自分の〈角巻わため〉1人に送る。",
+      "mentions": [
+        "角巻わため"
+      ],
+      "artist": "角巻わため"
+    },
+    {
+      "number": "hBP03-008",
+      "name": {
+        "ja": "アユンダ・リス"
+      },
+      "variants": [
+        {
+          "id": "hBP03-008:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "572",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-008_OSR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "砂利さや(か)"
+        },
+        {
+          "id": "hBP03-008:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "689",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-008_OUR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホロライブID一家[ターンに1回]自分の#ID1期生を持つホロメンがダウンした時に使える:自分のデッキを1枚引く。\nSP推しスキル：[ホロパワー:-2]がんばり～リス！[ゲームに1回]このターンの間、自分のステージの〈アユンダ・リス〉全員のアーツ+50。",
+      "mentions": [
+        "アユンダ・リス"
+      ],
+      "artist": "アユンダ・リス"
+    },
+    {
+      "number": "hBP03-009",
+      "name": {
+        "ja": "姫森ルーナ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-009:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "573",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-009_C.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-009:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "812",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-009_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "アーツ：◇みんな～、おりゅ～？　10\n自分の〈ルーナイト〉が付いているホロメンがいない時、自分のデッキから、〈ルーナイト〉1枚を公開し、自分のホロメンに付ける。そしてデッキをシャッフルする。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [
+        "ルーナイト"
+      ],
+      "artist": "姫森ルーナ"
+    },
+    {
+      "number": "hBP03-009_02",
+      "name": {
+        "ja": "姫森ルーナ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-009_02:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1584",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP03-009_02_C.png",
+          "products": [
+            "hBP06"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "アーツ：◇みんな～、おりゅ～？　10\n自分の〈ルーナイト〉が付いているホロメンがいないなら、自分のデッキから、〈ルーナイト〉1枚を公開し、自分のホロメンに付ける。そしてデッキをシャッフルする。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [
+        "ルーナイト"
+      ],
+      "artist": "姫森ルーナ"
+    },
+    {
+      "number": "hBP03-010",
+      "name": {
+        "ja": "姫森ルーナ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-010:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2163",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hBP03-010_P.png",
+          "products": [
+            "hWF01"
+          ]
+        },
+        {
+          "id": "hBP03-010:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "690",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-010_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-010:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "574",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-010_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "しぐれうい"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：コラボエフェクトお菓子の国のお姫様　\n自分のセンターホロメンが〈姫森ルーナ〉の時、自分のデッキを1枚引く。\nアーツ：白お菓子たべるのら？　20",
+      "mentions": [
+        "姫森ルーナ"
+      ],
+      "artist": "姫森ルーナ"
+    },
+    {
+      "number": "hBP03-011",
+      "name": {
+        "ja": "姫森ルーナ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-011:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "575",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-011_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "かんざきひろ"
+        },
+        {
+          "id": "hBP03-011:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2164",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hBP03-011_P.png",
+          "products": [
+            "hWF01"
+          ]
+        },
+        {
+          "id": "hBP03-011:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "691",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-011_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "アーツ：白おつルーナ　40\nアーツ：白◇ぐっどないと～　60",
+      "mentions": [],
+      "artist": "姫森ルーナ"
+    },
+    {
+      "number": "hBP03-012",
+      "name": {
+        "ja": "姫森ルーナ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-012:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "692",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-012_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-012:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "576",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-012_U.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：ブルームエフェクト一緒に最高のライブにしようね　\nこのターンの間、自分のファンが付いているホロメン1人のアーツ+20。\nアーツ：白◇約束なのら！　40",
+      "mentions": [],
+      "artist": "姫森ルーナ"
+    },
+    {
+      "number": "hBP03-013",
+      "name": {
+        "ja": "姫森ルーナ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-013:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "577",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-013_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "かんざきひろ"
+        },
+        {
+          "id": "hBP03-013:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "693",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-013_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 110,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：ギフトんなたんと一緒に、宇宙に行くのら～！　\n[コラボポジション限定]自分のファンが付いているセンターホロメンの〈姫森ルーナ〉のアーツ+20。\nアーツ：白ムーンギャラクシー　20\n自分のアーカイブの〈ルーナイト〉1枚を自分の〈姫森ルーナ〉に付けられる。",
+      "mentions": [
+        "姫森ルーナ",
+        "ルーナイト"
+      ],
+      "artist": "姫森ルーナ"
+    },
+    {
+      "number": "hBP03-014",
+      "name": {
+        "ja": "姫森ルーナ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-014:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "836",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-014_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-014:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "578",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-014_RR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "かんざきひろ"
+        },
+        {
+          "id": "hBP03-014:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "694",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-014_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-014:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "695",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-014_UR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 180,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：ブルームエフェクトルーナについてくるのら～　\n自分の推しホロメンが〈姫森ルーナ〉の時、自分のアーカイブの〈ルーナイト〉1枚を自分の〈姫森ルーナ〉に付けられる。\nアーツ：白白◇お疲れ様なのらね　100+紫+50\nこのホロメンに〈ルーナイト〉が付いている時、このアーツ+50。",
+      "mentions": [
+        "姫森ルーナ",
+        "ルーナイト"
+      ],
+      "artist": "姫森ルーナ"
+    },
+    {
+      "number": "hBP03-015",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-015:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "579",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-015_RR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "© 2016 COVER Corp. MariA"
+        },
+        {
+          "id": "hBP03-015:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "696",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-015_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-015:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "697",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-015_UR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 190,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#ベイビー"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：ギフトメランコリャック　\n[センターポジション限定]自分の#ReGLOSSを持つコラボホロメンが受けるダメージ-20。\nアーツ：白◇◇これが番長の実力ってやつよ　110+赤+50\n自分の#ReGLOSSを持つバックホロメンが4人以上いる時、このホロメンのアーツ+40。",
+      "mentions": [],
+      "artist": "轟はじめ"
+    },
+    {
+      "number": "hBP03-016",
+      "name": {
+        "ja": "獅白ぼたん"
+      },
+      "variants": [
+        {
+          "id": "hBP03-016:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "580",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-016_C.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-016:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "849",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-016_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-016:P:02",
+          "label": "P パラレル02",
+          "rarity": "P",
+          "suffix": "02",
+          "officialId": "2994",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-016_P_02.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#5期生",
+        "#ケモミミ",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-5"
+      ],
+      "text": "アーツ：◇ららーいおん♪　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "獅白ぼたん"
+    },
+    {
+      "number": "hBP03-017",
+      "name": {
+        "ja": "獅白ぼたん"
+      },
+      "variants": [
+        {
+          "id": "hBP03-017:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "698",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-017_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-017:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "581",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-017_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "東西"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#5期生",
+        "#ケモミミ",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-5"
+      ],
+      "text": "キーワード：コラボエフェクトプリペア　\n自分の推しホロメンが〈獅白ぼたん〉の時、自分のエールデッキの上から1枚をアーカイブできる:自分のホロメン1人のHP10回復。\nアーツ：緑ぼ。　20",
+      "mentions": [
+        "獅白ぼたん"
+      ],
+      "artist": "獅白ぼたん"
+    },
+    {
+      "number": "hBP03-018",
+      "name": {
+        "ja": "獅白ぼたん"
+      },
+      "variants": [
+        {
+          "id": "hBP03-018:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "582",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-018_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "トマリ"
+        },
+        {
+          "id": "hBP03-018:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2165",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hBP03-018_P.png",
+          "products": [
+            "hWF01"
+          ]
+        },
+        {
+          "id": "hBP03-018:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "699",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-018_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#JP",
+        "#5期生",
+        "#ケモミミ",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-5"
+      ],
+      "text": "アーツ：緑ぼたんがアイドルになったら…　40\nアーツ：緑◇絶対、ドキドキさせるから　60",
+      "mentions": [],
+      "artist": "獅白ぼたん"
+    },
+    {
+      "number": "hBP03-019",
+      "name": {
+        "ja": "獅白ぼたん"
+      },
+      "variants": [
+        {
+          "id": "hBP03-019:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "700",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-019_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-019:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "583",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-019_U.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#5期生",
+        "#ケモミミ",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-5"
+      ],
+      "text": "キーワード：ブルームエフェクト歌う事は楽しい事　\n自分のバックホロメンのエール1枚をアーカイブできる:相手のセンターホロメンかコラボホロメンに特殊ダメージ30を与える。自分のブルームエフェクト「歌う事は楽しい事」はターンに1回しか使えない。\nアーツ：◇じゅるり　30\n自分の手札の〈角巻わため〉1枚を公開し、デッキの下に戻せる:このホロメンのHP20回復。",
+      "mentions": [
+        "角巻わため"
+      ],
+      "artist": "獅白ぼたん"
+    },
+    {
+      "number": "hBP03-020",
+      "name": {
+        "ja": "獅白ぼたん"
+      },
+      "variants": [
+        {
+          "id": "hBP03-020:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2038",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-020_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-020:P:02",
+          "label": "P パラレル02",
+          "rarity": "P",
+          "suffix": "02",
+          "officialId": "2995",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-020_P_02.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-020:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "584",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-020_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "薫子"
+        },
+        {
+          "id": "hBP03-020:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "701",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-020_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 110,
+      "tags": [
+        "#JP",
+        "#5期生",
+        "#ケモミミ",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-5"
+      ],
+      "text": "キーワード：ブルームエフェクトSSSSR　\n自分のエールデッキの上から1枚を、自分のバックホロメンの〈獅白ぼたん〉に送る。\nアーツ：緑◇ショッピングカートで来た　50",
+      "mentions": [
+        "獅白ぼたん"
+      ],
+      "artist": "獅白ぼたん"
+    },
+    {
+      "number": "hBP03-021",
+      "name": {
+        "ja": "獅白ぼたん"
+      },
+      "variants": [
+        {
+          "id": "hBP03-021:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "585",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-021_RR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "江田藤"
+        },
+        {
+          "id": "hBP03-021:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "702",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-021_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-021:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "703",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-021_UR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 190,
+      "tags": [
+        "#JP",
+        "#5期生",
+        "#ケモミミ",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-5"
+      ],
+      "text": "キーワード：ブルームエフェクトなんとかしてくれる獅白ぼたん　\n自分のアーカイブの緑エール1枚ずつを、自分の#シューターを持つバックホロメン1～2人に送れる。\nアーツ：緑◇◇神エイム　110青+50\n自分の推しホロメンが〈獅白ぼたん〉の時、自分のバックホロメンのエール1枚をアーカイブできる:相手のセンターホロメンかコラボホロメンに特殊ダメージ40を与える。",
+      "mentions": [
+        "獅白ぼたん"
+      ],
+      "artist": "獅白ぼたん"
+    },
+    {
+      "number": "hBP03-022",
+      "name": {
+        "ja": "アキ・ローゼンタール"
+      },
+      "variants": [
+        {
+          "id": "hBP03-022:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "586",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-022_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "鴨見カモミ"
+        },
+        {
+          "id": "hBP03-022:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "704",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-022_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 250,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#ハーフエルフ",
+        "#お酒"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1"
+      ],
+      "text": "キーワード：ギフト異国の世界の姿　\n[センターポジション・コラボポジション限定]相手のパフォーマンスステップが開始する時に使える:このターンの間、自分のライフは相手の能力で減らない。\nアーツ：緑緑情熱のベリーダンサー　50\n自分の推しホロメンが〈アキ・ローゼンタール〉の時、自分のツールが付いているホロメン全員のHP10回復。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [
+        "アキ・ローゼンタール"
+      ],
+      "artist": "アキ・ローゼンタール"
+    },
+    {
+      "number": "hBP03-023",
+      "name": {
+        "ja": "兎田ぺこら"
+      },
+      "variants": [
+        {
+          "id": "hBP03-023:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "587",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-023_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "さいとうなおき"
+        },
+        {
+          "id": "hBP03-023:R:02",
+          "label": "R パラレル02",
+          "rarity": "R",
+          "suffix": "02",
+          "officialId": "2540",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-023_R_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hBP03-023:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "705",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-023_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-023:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2640",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-023_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 230,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：コラボエフェクトあんたたちぃ　\nサイコロを1回振れる:偶数の時、自分のデッキから、ファン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：緑◇◇カードするぺこ　80+\nこのターンに自分の〈兎田ぺこら〉の能力でサイコロを1回以上振っていた時、このアーツ+40。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [
+        "兎田ぺこら"
+      ],
+      "artist": "兎田ぺこら"
+    },
+    {
+      "number": "hBP03-024",
+      "name": {
+        "ja": "風真いろは"
+      },
+      "variants": [
+        {
+          "id": "hBP03-024:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "588",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-024_RR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "古弥月"
+        },
+        {
+          "id": "hBP03-024:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "706",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-024_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-024:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "707",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-024_UR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：ブルームエフェクト風真が護る　\n自分のアーカイブのエール1枚ずつを、自分の[〈風真いろは〉と〈星街すいせい〉]1人ずつに送れる。\nアーツ：緑◇◇◇風真が斬る　100+白+50\nこのホロメンに緑以外のエールが2枚以上付いている時、このアーツ+50。",
+      "mentions": [
+        "風真いろは",
+        "星街すいせい"
+      ],
+      "artist": "風真いろは"
+    },
+    {
+      "number": "hBP03-025",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-025:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "589",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-025_C.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-025:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "850",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-025_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇にゃっはろ～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hBP03-025_02",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-025_02:HR",
+          "label": "HR",
+          "rarity": "HR",
+          "officialId": "2022",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP03-025_02_HR.png",
+          "products": [
+            "hBP07"
+          ],
+          "illustrator": "アのひと"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇にゃっはろ～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hBP03-026",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-026:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "804",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-026_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-026:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "708",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-026_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-026:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "590",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-026_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "おるだん"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：コラボエフェクト君と待ち合わせ　\nサイコロを1回振れる:2か4か6の時、相手のセンターホロメンに特殊ダメージ10を与える。3か5の時、自分のデッキを1枚引き、相手のセンターホロメンに特殊ダメージ10を与える。\nアーツ：赤◇さくらの季節　30",
+      "mentions": [],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hBP03-027",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-027:C:2",
+          "label": "C パラレル2",
+          "rarity": "C",
+          "suffix": "2",
+          "officialId": "591",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-027_C_2.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-027:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2166",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hBP03-027_P.png",
+          "products": [
+            "hWF01"
+          ],
+          "illustrator": "さこもち"
+        },
+        {
+          "id": "hBP03-027:S:2",
+          "label": "S パラレル2",
+          "rarity": "S",
+          "suffix": "2",
+          "officialId": "709",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-027_S_2.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇エリートな水着　40\nアーツ：赤◇ぷにち　60",
+      "mentions": [],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hBP03-028",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-028:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "710",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-028_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-028:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "592",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-028_U.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇応援頼んだぞ　30\nアーツ：赤◇みこぴー！(｀・ω・´)🌸　50\nサイコロを1回振れる:2か4か6の時、相手のセンターホロメンに特殊ダメージ20を与える。3か5の時、相手のセンターホロメンとコラボホロメンに特殊ダメージ20を与える。",
+      "mentions": [],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hBP03-029",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-029:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "593",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-029_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "おるだん"
+        },
+        {
+          "id": "hBP03-029:R:02",
+          "label": "R パラレル02",
+          "rarity": "R",
+          "suffix": "02",
+          "officialId": "2541",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-029_R_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hBP03-029:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "711",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-029_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-029:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2641",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-029_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ブルームエフェクトにぇ　\n自分のデッキから、〈35P〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：赤◇35Pと記念写真　30+\nこのホロメンに〈35P〉が付いている時、このアーツ+30。",
+      "mentions": [
+        "35P"
+      ],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hBP03-030",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-030:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1102",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-030_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-030:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "594",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-030_RR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "黒兎"
+        },
+        {
+          "id": "hBP03-030:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "712",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-030_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-030:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "713",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-030_UR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ギフトエリートギャンブル　\n[センターポジション限定][ターンに1回]自分のメインステップで、このホロメンに〈35P〉が付いている時、サイコロを1回振れる:3か5の時、このターンの間、このホロメンのアーツ+50。\nアーツ：赤◇◇エリート巫女　120+緑+50\nこのホロメンに付いている〈35P〉1枚につき、このアーツ+20。",
+      "mentions": [
+        "35P"
+      ],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hBP03-030_02",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-030_02:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "1176",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS01/hBP03-030_02_SR.png",
+          "products": [
+            "hCS01"
+          ],
+          "illustrator": "雪子"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ギフトエリートギャンブル　\n[センターポジション限定][ターンに1回]自分のメインステップで、このホロメンに〈35P〉が付いている時、サイコロを1回振れる:3か5の時、このターンの間、このホロメンのアーツ+50。\nアーツ：赤◇◇エリート巫女　120+緑+50\nこのホロメンに付いている〈35P〉1枚につき、このアーツ+20。",
+      "mentions": [
+        "35P"
+      ],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hBP03-031",
+      "name": {
+        "ja": "赤井はあと"
+      },
+      "variants": [
+        {
+          "id": "hBP03-031:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "595",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-031_C.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-031:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "813",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-031_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1"
+      ],
+      "text": "アーツ：◇おはるーじゅ！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "赤井はあと"
+    },
+    {
+      "number": "hBP03-031_02",
+      "name": {
+        "ja": "赤井はあと"
+      },
+      "variants": [
+        {
+          "id": "hBP03-031_02:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1901",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP03-031_02_C.png",
+          "products": [
+            "hBP07"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1"
+      ],
+      "text": "アーツ：◇おはるーじゅ！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "赤井はあと"
+    },
+    {
+      "number": "hBP03-032",
+      "name": {
+        "ja": "赤井はあと"
+      },
+      "variants": [
+        {
+          "id": "hBP03-032:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "596",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-032_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "はる雪"
+        },
+        {
+          "id": "hBP03-032:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "714",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-032_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1"
+      ],
+      "text": "アーツ：赤◇おつるーじゅ！　60",
+      "mentions": [],
+      "artist": "赤井はあと"
+    },
+    {
+      "number": "hBP03-033",
+      "name": {
+        "ja": "赤井はあと"
+      },
+      "variants": [
+        {
+          "id": "hBP03-033:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "715",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-033_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-033:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "597",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-033_U.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1"
+      ],
+      "text": "キーワード：ブルームエフェクト全力でいくぞおおお！　\n相手のセンターホロメンに特殊ダメージ10を与える。その相手のセンターホロメンにツールが付いている時、かわりに、相手のセンターホロメンに特殊ダメージ30を与える。\nアーツ：◇はあちゃまっちゃま～！　40",
+      "mentions": [],
+      "artist": "赤井はあと"
+    },
+    {
+      "number": "hBP03-034",
+      "name": {
+        "ja": "赤井はあと"
+      },
+      "variants": [
+        {
+          "id": "hBP03-034:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "598",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-034_RR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "ハナモト"
+        },
+        {
+          "id": "hBP03-034:RR:02",
+          "label": "RR パラレル02",
+          "rarity": "RR",
+          "suffix": "02",
+          "officialId": "2542",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-034_RR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hBP03-034:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "716",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-034_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-034:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2642",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-034_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hBP03-034:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "717",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-034_UR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-034:UR:02",
+          "label": "UR パラレル02",
+          "rarity": "UR",
+          "suffix": "02",
+          "officialId": "2608",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-034_UR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 240,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1"
+      ],
+      "text": "キーワード：ブルームエフェクトもう1人のはあと　\n自分のアーカイブの#1期生を持つBuzz以外の[1stホロメンか2ndホロメン]1枚を手札に戻せる。\nアーツ：赤◇レッド オア ルージュ　40+\nサイコロを1回振れる:奇数の時、相手のセンターホロメンとコラボホロメンに特殊ダメージ20を与える。偶数の時、このアーツ+40。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [],
+      "artist": "赤井はあと"
+    },
+    {
+      "number": "hBP03-035",
+      "name": {
+        "ja": "鷹嶺ルイ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-035:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "599",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-035_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "かかげ"
+        },
+        {
+          "id": "hBP03-035:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "718",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-035_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 240,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#トリ",
+        "#お酒"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "アーツ：赤◇challenger　50\n自分の推しホロメンが〈鷹嶺ルイ〉の時、自分の手札2枚をアーカイブできる:自分のデッキを3枚引く。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [
+        "鷹嶺ルイ"
+      ],
+      "artist": "鷹嶺ルイ"
+    },
+    {
+      "number": "hBP03-036",
+      "name": {
+        "ja": "小鳥遊キアラ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-036:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2043",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-036_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-036:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "600",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-036_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "huke"
+        },
+        {
+          "id": "hBP03-036:R:02",
+          "label": "R パラレル02",
+          "rarity": "R",
+          "suffix": "02",
+          "officialId": "2543",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-036_R_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hBP03-036:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "719",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-036_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-036:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2643",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-036_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#トリ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：ブルームエフェクトハッピータイム　\n自分のデッキから、〈小鳥遊キアラ〉1～4枚を公開し、アーカイブできる。そしてデッキをシャッフルする。\nアーツ：赤◇鋼の翼　50",
+      "mentions": [
+        "小鳥遊キアラ"
+      ],
+      "artist": "小鳥遊キアラ"
+    },
+    {
+      "number": "hBP03-037",
+      "name": {
+        "ja": "モココ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP03-037:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "601",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-037_C.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-037:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2319",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP03-037_C_02.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP03-037:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1108",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-037_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "アーツ：◇フワワじゃないよ、モココだよ　20\nこのアーツは、自分のセンターホロメンが〈フワワ・アビスガード〉の時、エール1枚を必要とせずに使える。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [
+        "フワワ・アビスガード"
+      ],
+      "artist": "モココ・アビスガード"
+    },
+    {
+      "number": "hBP03-038",
+      "name": {
+        "ja": "モココ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP03-038:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "602",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-038_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "蒼樹うめ"
+        },
+        {
+          "id": "hBP03-038:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2700",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-038_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-038:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "720",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-038_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：ブルームエフェクト遊びの時間だー！　\nDebutからBloomした時、自分のデッキから、1stホロメンの〈フワワ・アビスガード〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇モココとドーナツクッキング　30",
+      "mentions": [
+        "フワワ・アビスガード"
+      ],
+      "artist": "モココ・アビスガード"
+    },
+    {
+      "number": "hBP03-039",
+      "name": {
+        "ja": "モココ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP03-039:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "603",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-039_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "茶椿"
+        },
+        {
+          "id": "hBP03-039:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "721",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-039_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 240,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：ギフト魔界乃番犬の暴れん坊　\n自分のリセットステップで、自分のセンターホロメンが〈フワワ・アビスガード〉の時、このホロメンはバックポジションに移動してもお休みしない。\nアーツ：赤青もこもこしてる方　50+\n[コラボポジション限定]自分のセンターホロメンが〈フワワ・アビスガード〉の時、このアーツ+30。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [
+        "フワワ・アビスガード"
+      ],
+      "artist": "モココ・アビスガード"
+    },
+    {
+      "number": "hBP03-040",
+      "name": {
+        "ja": "フワワ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP03-040:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "604",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-040_C.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-040:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2320",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP03-040_C_02.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP03-040:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "851",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-040_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "アーツ：◇チワワじゃないよ、フワワだよ　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "フワワ・アビスガード"
+    },
+    {
+      "number": "hBP03-041",
+      "name": {
+        "ja": "フワワ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP03-041:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "605",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-041_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "茶椿"
+        },
+        {
+          "id": "hBP03-041:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "722",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-041_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "アーツ：◇魔界乃番犬のまとめ役　40\nアーツ：青◇ふわふわしてる方　60",
+      "mentions": [],
+      "artist": "フワワ・アビスガード"
+    },
+    {
+      "number": "hBP03-042",
+      "name": {
+        "ja": "フワワ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP03-042:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "723",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-042_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-042:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "606",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-042_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "みわべさくら"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：ブルームエフェクトフワ花流水　\n自分のステージに〈モココ・アビスガード〉がいる時、相手のセンターホロメンかバックホロメン1人に特殊ダメージ20を与える。ただし、ダウンしても相手のライフは減らない。\nアーツ：◇◇フワワと森のお散歩　50",
+      "mentions": [
+        "モココ・アビスガード"
+      ],
+      "artist": "フワワ・アビスガード"
+    },
+    {
+      "number": "hBP03-043",
+      "name": {
+        "ja": "フワワ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP03-043:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "607",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-043_RR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "茶ちえ"
+        },
+        {
+          "id": "hBP03-043:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "724",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-043_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-043:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "725",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-043_UR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 190,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "アーツ：青ドーナツ大好き　60紫+50\nアーツ：青赤◇一緒に食べる？　100紫+50\n[センターポジション限定]自分の推しホロメンが〈FUWAMOCO〉の時、このホロメンのエール1枚を、自分の〈モココ・アビスガード〉に付け替えられる:相手のセンターホロメンに特殊ダメージ50を与える。",
+      "mentions": [
+        "FUWAMOCO",
+        "モココ・アビスガード"
+      ],
+      "artist": "フワワ・アビスガード"
+    },
+    {
+      "number": "hBP03-044",
+      "name": {
+        "ja": "星街すいせい"
+      },
+      "variants": [
+        {
+          "id": "hBP03-044:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "608",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-044_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "えいひ"
+        },
+        {
+          "id": "hBP03-044:R:02",
+          "label": "R パラレル02",
+          "rarity": "R",
+          "suffix": "02",
+          "officialId": "2544",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-044_R_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hBP03-044:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "726",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-044_SR.png",
+          "products": [
+            "hBP03",
+            "hCO01"
+          ]
+        },
+        {
+          "id": "hBP03-044:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2644",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-044_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ブルームエフェクトプラネットステージ　\n自分のデッキの上から4枚を見る。その中から、〈星街すいせい〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：青◇バーチャルゴースト　40\n自分の推しホロメンが〈星街すいせい〉の時、このホロメンの青エール1枚を、自分のバックホロメンの〈星街すいせい〉に付け替えられる。",
+      "mentions": [
+        "星街すいせい"
+      ],
+      "artist": "星街すいせい"
+    },
+    {
+      "number": "hBP03-045",
+      "name": {
+        "ja": "こぼ・かなえる"
+      },
+      "variants": [
+        {
+          "id": "hBP03-045:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "609",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-045_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "きな"
+        },
+        {
+          "id": "hBP03-045:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "727",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-045_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 230,
+      "tags": [
+        "#ID",
+        "#ID3期生"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-3"
+      ],
+      "text": "キーワード：ブルームエフェクトブルーレイン　\n自分の#IDを持つホロメンのエール1枚をアーカイブできる:相手のバックホロメンに特殊ダメージ30を10ずつ割り振って与える。ただし、ダウンしても相手のライフは減らない。\nアーツ：青◇元気いっぱい！　40+\n相手のHPが減っているバックホロメン1人につき、このアーツ+10。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [],
+      "artist": "こぼ・かなえる"
+    },
+    {
+      "number": "hBP03-046",
+      "name": {
+        "ja": "火威青"
+      },
+      "variants": [
+        {
+          "id": "hBP03-046:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "610",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-046_C.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-046:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "852",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-046_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#絵"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：◇可愛い女の子かと思った？　10\nアーツ：◇◇じゃじゃーん！ 青くんでした。　40\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "火威青"
+    },
+    {
+      "number": "hBP03-047",
+      "name": {
+        "ja": "火威青"
+      },
+      "variants": [
+        {
+          "id": "hBP03-047:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "611",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-047_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "むっしゅ"
+        },
+        {
+          "id": "hBP03-047:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "728",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-047_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#絵"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：青◇アフタヌーンティーデートのその後に…　60",
+      "mentions": [],
+      "artist": "火威青"
+    },
+    {
+      "number": "hBP03-048",
+      "name": {
+        "ja": "火威青"
+      },
+      "variants": [
+        {
+          "id": "hBP03-048:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "729",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-048_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-048:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "612",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-048_U.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#絵"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：◇僕、カッコいいでしょ？　30\nアーツ：◇◇ReGLOSSのボーイッシュ担当　40\nこのホロメンのエール1枚を、自分の#ReGLOSSを持つバックホロメンに付け替えられる。",
+      "mentions": [],
+      "artist": "火威青"
+    },
+    {
+      "number": "hBP03-049",
+      "name": {
+        "ja": "火威青"
+      },
+      "variants": [
+        {
+          "id": "hBP03-049:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "613",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-049_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "Qiu"
+        },
+        {
+          "id": "hBP03-049:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "730",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-049_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 230,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#絵"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：ブルームエフェクト困ったお姫様たちだね　\n自分のエールデッキから、自分の#ReGLOSSを持つセンターホロメンと同色のエール1枚を公開し、自分の#ReGLOSSを持つホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：青◇◇イケメンにお任せを　50\n相手のセンターホロメンかバックホロメン1人どちらかに、自分の異なるカード名の#ReGLOSSを持つバックホロメン1人につき、特殊ダメージ10を与える。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [],
+      "artist": "火威青"
+    },
+    {
+      "number": "hBP03-050",
+      "name": {
+        "ja": "FUWAMOCO"
+      },
+      "variants": [
+        {
+          "id": "hBP03-050:P:03",
+          "label": "P パラレル03",
+          "rarity": "P",
+          "suffix": "03",
+          "officialId": "2475",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-050_P_03.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-050:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "614",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-050_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "© 2016 COVER Corp. MariA"
+        },
+        {
+          "id": "hBP03-050:R:02",
+          "label": "R パラレル02",
+          "rarity": "R",
+          "suffix": "02",
+          "officialId": "2545",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-050_R_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hBP03-050:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "731",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-050_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-050:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2645",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-050_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "アーツ：◇◇魔界乃番犬シスターズ　40\n自分のエールデッキから、[赤エールか青エール]1枚を公開し、自分の#Adventを持つホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：青赤2人揃ってFUWAMOCOです！　60\nエクストラ：このホロメンは〈フワワ・アビスガード〉〈モココ・アビスガード〉としても扱う",
+      "mentions": [
+        "フワワ・アビスガード",
+        "モココ・アビスガード"
+      ],
+      "artist": "FUWAMOCO"
+    },
+    {
       "number": "hBP03-051",
       "name": {
         "ja": "常闇トワ"
       },
       "variants": [
+        {
+          "id": "hBP03-051:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "615",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-051_C.png",
+          "products": [
+            "hBP03"
+          ]
+        },
         {
           "id": "hBP03-051:C:02",
           "label": "C パラレル02",
@@ -30,6 +3091,27 @@
             "hBP09"
           ],
           "illustrator": "がり"
+        },
+        {
+          "id": "hBP03-051:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "814",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-051_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-051:P:02",
+          "label": "P パラレル02",
+          "rarity": "P",
+          "suffix": "02",
+          "officialId": "1396",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-051_P_02.png",
+          "products": [
+            "hPR"
+          ]
         }
       ],
       "type": "holomem",
@@ -54,6 +3136,3287 @@
       "text": "アーツ：◇こんやっぴー　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
       "mentions": [],
       "artist": "常闇トワ"
+    },
+    {
+      "number": "hBP03-052",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-052:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "732",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-052_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-052:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "616",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-052_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "秋赤音"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#歌",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "アーツ：紫そういう感じなんだ　20\n相手のセンターホロメンに特殊ダメージ10を与える。その後、自分の推しホロメンが〈常闇トワ〉の時、相手の[センターホロメンかコラボホロメン]に付いているツール1枚をアーカイブできる。",
+      "mentions": [
+        "常闇トワ"
+      ],
+      "artist": "常闇トワ"
+    },
+    {
+      "number": "hBP03-053",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-053:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "617",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-053_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "Guchico"
+        },
+        {
+          "id": "hBP03-053:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2167",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hBP03-053_P.png",
+          "products": [
+            "hWF01"
+          ]
+        },
+        {
+          "id": "hBP03-053:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "733",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-053_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#歌",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "アーツ：◇おつやっぴー　30\nアーツ：紫◇きゅりん　60",
+      "mentions": [],
+      "artist": "常闇トワ"
+    },
+    {
+      "number": "hBP03-054",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-054:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2037",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-054_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-054:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "734",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-054_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-054:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "618",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-054_U.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#歌",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：コラボエフェクトトワにしか出せない色　\n相手のセンターホロメンかコラボホロメンに特殊ダメージ20を与える。\nアーツ：◇大爆発させちゃうぜ！　30\nこのホロメンの紫エール4枚をアーカイブできる:相手のステージのエール1枚をエールデッキの下に戻す。",
+      "mentions": [],
+      "artist": "常闇トワ"
+    },
+    {
+      "number": "hBP03-055",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-055:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "619",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-055_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "雨傘ゆん"
+        },
+        {
+          "id": "hBP03-055:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "735",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-055_SR.png",
+          "products": [
+            "hBP03",
+            "hCO01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#歌",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "アーツ：紫トワとお家デートしたっていい　40\nアーツ：紫◇てんQ　50\n自分の#歌を持つバックホロメンがいる時、相手のコラボホロメンに特殊ダメージ20を与える。",
+      "mentions": [],
+      "artist": "常闇トワ"
+    },
+    {
+      "number": "hBP03-056",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-056:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "620",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-056_RR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "Mr.Lime"
+        },
+        {
+          "id": "hBP03-056:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "736",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-056_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-056:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "737",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-056_UR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 190,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#歌",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "アーツ：紫私を縛る固定概念を壊せ　30黄+50\n相手のセンターホロメンかコラボホロメンに特殊ダメージ30を与える。\nアーツ：紫紫◇Break your ×××　80黄+50\n相手のセンターホロメンかコラボホロメンどちらかに、自分の#歌を持つバックホロメン1人につき、特殊ダメージ20を与える。ただし、数える人数は4人まで。",
+      "mentions": [],
+      "artist": "常闇トワ"
+    },
+    {
+      "number": "hBP03-057",
+      "name": {
+        "ja": "ロボ子さん"
+      },
+      "variants": [
+        {
+          "id": "hBP03-057:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "621",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-057_C.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-057:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "853",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-057_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-057:P:02",
+          "label": "P パラレル02",
+          "rarity": "P",
+          "suffix": "02",
+          "officialId": "3063",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-057_P_02.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇はろーぼー！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "ロボ子さん"
+    },
+    {
+      "number": "hBP03-057_02",
+      "name": {
+        "ja": "ロボ子さん"
+      },
+      "variants": [
+        {
+          "id": "hBP03-057_02:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1590",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP03-057_02_C.png",
+          "products": [
+            "hBP06"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇はろーぼー！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "ロボ子さん"
+    },
+    {
+      "number": "hBP03-058",
+      "name": {
+        "ja": "ロボ子さん"
+      },
+      "variants": [
+        {
+          "id": "hBP03-058:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "622",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-058_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "イコモチ"
+        },
+        {
+          "id": "hBP03-058:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2168",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hBP03-058_P.png",
+          "products": [
+            "hWF01"
+          ]
+        },
+        {
+          "id": "hBP03-058:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "738",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-058_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇おつろぼー　30\nアーツ：紫◇いちゃあま彼女　60",
+      "mentions": [],
+      "artist": "ロボ子さん"
+    },
+    {
+      "number": "hBP03-059",
+      "name": {
+        "ja": "ロボ子さん"
+      },
+      "variants": [
+        {
+          "id": "hBP03-059:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2131",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-059_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-059:P:02",
+          "label": "P パラレル02",
+          "rarity": "P",
+          "suffix": "02",
+          "officialId": "2701",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-059_P_02.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-059:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "739",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-059_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-059:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2646",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-059_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hBP03-059:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "623",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-059_U.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-059:U:02",
+          "label": "U パラレル02",
+          "rarity": "U",
+          "suffix": "02",
+          "officialId": "2546",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-059_U_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ブルームエフェクトPONしたらその分　\n自分のデッキの上から3枚を見る。その中から、#0期生を持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：◇笑顔になーーれっ　40",
+      "mentions": [],
+      "artist": "ロボ子さん"
+    },
+    {
+      "number": "hBP03-060",
+      "name": {
+        "ja": "ロボ子さん"
+      },
+      "variants": [
+        {
+          "id": "hBP03-060:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "624",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-060_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "81"
+        },
+        {
+          "id": "hBP03-060:R:02",
+          "label": "R パラレル02",
+          "rarity": "R",
+          "suffix": "02",
+          "officialId": "2547",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-060_R_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hBP03-060:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "740",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-060_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-060:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2647",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-060_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇自称【高性能】　70+緑+50\n相手のステージにエールが7枚以上ある時、このアーツ+70。",
+      "mentions": [],
+      "artist": "ロボ子さん"
+    },
+    {
+      "number": "hBP03-061",
+      "name": {
+        "ja": "戌神ころね"
+      },
+      "variants": [
+        {
+          "id": "hBP03-061:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "625",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-061_C.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-061:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1109",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-061_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "アーツ：◇ぉぁよ～　20\nアーツ：◇◇◇ゆびゆび～　60\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "戌神ころね"
+    },
+    {
+      "number": "hBP03-061_02",
+      "name": {
+        "ja": "戌神ころね"
+      },
+      "variants": [
+        {
+          "id": "hBP03-061_02:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1591",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP03-061_02_C.png",
+          "products": [
+            "hBP06"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "アーツ：◇ぉぁよ～　20\nアーツ：◇◇◇ゆびゆび～　60\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "戌神ころね"
+    },
+    {
+      "number": "hBP03-062",
+      "name": {
+        "ja": "戌神ころね"
+      },
+      "variants": [
+        {
+          "id": "hBP03-062:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "741",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-062_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-062:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "626",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-062_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "フカヒレ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "キーワード：コラボエフェクトころねダイナー　\nこのホロメンのエール1枚をアーカイブできる:自分のデッキから、#ゲーマーズを持つDebutホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：黄ご注文はこれだでな　30",
+      "mentions": [],
+      "artist": "戌神ころね"
+    },
+    {
+      "number": "hBP03-063",
+      "name": {
+        "ja": "戌神ころね"
+      },
+      "variants": [
+        {
+          "id": "hBP03-063:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "627",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-063_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "フカヒレ"
+        },
+        {
+          "id": "hBP03-063:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2169",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hBP03-063_P.png",
+          "products": [
+            "hWF01"
+          ]
+        },
+        {
+          "id": "hBP03-063:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "742",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-063_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "アーツ：黄おつころ～ん　30",
+      "mentions": [],
+      "artist": "戌神ころね"
+    },
+    {
+      "number": "hBP03-064",
+      "name": {
+        "ja": "戌神ころね"
+      },
+      "variants": [
+        {
+          "id": "hBP03-064:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "743",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-064_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-064:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "628",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-064_U.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "アーツ：黄◇ぶるぁあああああ!!!!!!!!!!!!!!　40+\n自分の初期ライフから減っているライフ1につき、このアーツ+10。\nアーツ：◇◇◇おーしぇーい　70",
+      "mentions": [],
+      "artist": "戌神ころね"
+    },
+    {
+      "number": "hBP03-065",
+      "name": {
+        "ja": "戌神ころね"
+      },
+      "variants": [
+        {
+          "id": "hBP03-065:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "629",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-065_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "フカヒレ"
+        },
+        {
+          "id": "hBP03-065:R:02",
+          "label": "R パラレル02",
+          "rarity": "R",
+          "suffix": "02",
+          "officialId": "2548",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-065_R_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hBP03-065:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "744",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-065_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-065:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2648",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-065_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "キーワード：ギフトボクシングスタイル　\n[コラボポジション限定]相手のメインステップの間、自分のセンターホロメンの〈戌神ころね〉のHPは相手の能力で減らず、変動しない。\nアーツ：◇◇ほらよ～　30\n自分のエールデッキの上から1枚を、自分の#ゲーマーズを持つホロメンに送る。",
+      "mentions": [
+        "戌神ころね"
+      ],
+      "artist": "戌神ころね"
+    },
+    {
+      "number": "hBP03-066",
+      "name": {
+        "ja": "戌神ころね"
+      },
+      "variants": [
+        {
+          "id": "hBP03-066:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "630",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-066_RR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "砂利さや(か)"
+        },
+        {
+          "id": "hBP03-066:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "745",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-066_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-066:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "746",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-066_UR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "キーワード：ギフトわんだふぉ～♡　\nこのホロメンがダウンした時、自分のエールデッキの上から1枚を自分の〈戌神ころね〉に送る。\nアーツ：黄黄◇最凶天災　120+白+50\nこのアーツの対象が相手の2ndホロメンの時、このホロメンに重なっている1stホロメン1枚をアーカイブできる:このアーツ+50。",
+      "mentions": [
+        "戌神ころね"
+      ],
+      "artist": "戌神ころね"
+    },
+    {
+      "number": "hBP03-067",
+      "name": {
+        "ja": "角巻わため"
+      },
+      "variants": [
+        {
+          "id": "hBP03-067:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "631",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-067_C.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-067:HR",
+          "label": "HR",
+          "rarity": "HR",
+          "officialId": "2025",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP03-067_HR.png",
+          "products": [
+            "hBP07"
+          ]
+        },
+        {
+          "id": "hBP03-067:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "815",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-067_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 110,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "アーツ：◇こんばんドドド～！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "角巻わため"
+    },
+    {
+      "number": "hBP03-067_02",
+      "name": {
+        "ja": "角巻わため"
+      },
+      "variants": [
+        {
+          "id": "hBP03-067_02:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1905",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP03-067_02_C.png",
+          "products": [
+            "hBP07"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 110,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "アーツ：◇こんばんドドド～！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "角巻わため"
+    },
+    {
+      "number": "hBP03-068",
+      "name": {
+        "ja": "角巻わため"
+      },
+      "variants": [
+        {
+          "id": "hBP03-068:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "747",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-068_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-068:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "632",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-068_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "ふーみ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "アーツ：黄わためのうた　20\n自分の〈わためいと〉が付いているホロメンがいる時、自分のアーカイブのエール1枚を自分の黄ホロメンに送れる。",
+      "mentions": [
+        "わためいと"
+      ],
+      "artist": "角巻わため"
+    },
+    {
+      "number": "hBP03-069",
+      "name": {
+        "ja": "角巻わため"
+      },
+      "variants": [
+        {
+          "id": "hBP03-069:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "633",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-069_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "ふーみ"
+        },
+        {
+          "id": "hBP03-069:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2170",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hBP03-069_P.png",
+          "products": [
+            "hWF01"
+          ]
+        },
+        {
+          "id": "hBP03-069:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "748",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-069_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 190,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "アーツ：黄癒しのひととき　30\nアーツ：◇◇◇応援してくれるよねぇ？　90",
+      "mentions": [],
+      "artist": "角巻わため"
+    },
+    {
+      "number": "hBP03-070",
+      "name": {
+        "ja": "角巻わため"
+      },
+      "variants": [
+        {
+          "id": "hBP03-070:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "749",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-070_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-070:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2649",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-070_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hBP03-070:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "634",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-070_U.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-070:U:02",
+          "label": "U パラレル02",
+          "rarity": "U",
+          "suffix": "02",
+          "officialId": "2549",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP03-070_U_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：ブルームエフェクトめいっぱい歌って踊ります！　\n自分のステージのホロメンが5人以下の時、自分のデッキから、Debutホロメンの〈角巻わため〉1枚を公開し、ステージに出せる。そしてデッキをシャッフルする。\nアーツ：◇◇最後まで見ててね、わためいと！　30\n自分のエールデッキの上から1枚を、自分のバックホロメンの〈角巻わため〉に送る。",
+      "mentions": [
+        "角巻わため"
+      ],
+      "artist": "角巻わため"
+    },
+    {
+      "number": "hBP03-071",
+      "name": {
+        "ja": "角巻わため"
+      },
+      "variants": [
+        {
+          "id": "hBP03-071:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "635",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-071_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "久蒼穹"
+        },
+        {
+          "id": "hBP03-071:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "750",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-071_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：ブルームエフェクトMember sheep おかえり～　\n自分のアーカイブの〈わためいと〉1枚を手札に戻せる。\nアーツ：黄◇つのまきじゃんけん　50\n相手と勝敗が決まるまでじゃんけんできる:自分が勝った時、このターンの間、このホロメンは赤特攻+30を得る。",
+      "mentions": [
+        "わためいと"
+      ],
+      "artist": "角巻わため"
+    },
+    {
+      "number": "hBP03-072",
+      "name": {
+        "ja": "角巻わため"
+      },
+      "variants": [
+        {
+          "id": "hBP03-072:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "636",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-072_RR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "ふーみ"
+        },
+        {
+          "id": "hBP03-072:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "751",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-072_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-072:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "752",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-072_UR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：ギフトまだまだいくよー！　\nこのホロメンがダウンした時、このホロメンのエール1枚を、自分の他の〈角巻わため〉に付け替えられる。\nアーツ：黄◇◇わためぇ Night Fever!!　80+青+50\n[センターポジション限定]このホロメンにエールが6枚以上付いている時、このターンの間、このホロメンと自分のコラボホロメンのアーツ+100。",
+      "mentions": [
+        "角巻わため"
+      ],
+      "artist": "角巻わため"
+    },
+    {
+      "number": "hBP03-073",
+      "name": {
+        "ja": "アユンダ・リス"
+      },
+      "variants": [
+        {
+          "id": "hBP03-073:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "637",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-073_C.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-073:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "854",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-073_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 110,
+      "tags": [
+        "#ID",
+        "#ID1期生",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-1"
+      ],
+      "text": "アーツ：◇こんリス　20\nアーツ：◇◇◇ぷるぷる～　60\nこのホロメンのエール1枚を、自分の〈戌神ころね〉に付け替えられる。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [
+        "戌神ころね"
+      ],
+      "artist": "アユンダ・リス"
+    },
+    {
+      "number": "hBP03-074",
+      "name": {
+        "ja": "アユンダ・リス"
+      },
+      "variants": [
+        {
+          "id": "hBP03-074:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "753",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-074_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-074:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "638",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-074_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "きな"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#ID",
+        "#ID1期生",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-1"
+      ],
+      "text": "アーツ：◇繋がる願い　20+\n■自分のステージに〈アイラニ・イオフィフティーン〉がいる時、このアーツ+10。\n\n■自分のステージに〈ムーナ･ホシノヴァ〉がいる時、このアーツ+10。",
+      "mentions": [
+        "アイラニ・イオフィフティーン",
+        "ムーナ･ホシノヴァ"
+      ],
+      "artist": "アユンダ・リス"
+    },
+    {
+      "number": "hBP03-075",
+      "name": {
+        "ja": "アユンダ・リス"
+      },
+      "variants": [
+        {
+          "id": "hBP03-075:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "639",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-075_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "やとみ"
+        },
+        {
+          "id": "hBP03-075:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "754",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-075_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#ID",
+        "#ID1期生",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-1"
+      ],
+      "text": "アーツ：◇おつリスー　30\nアーツ：黄◇◇おやすみの思い出　70",
+      "mentions": [],
+      "artist": "アユンダ・リス"
+    },
+    {
+      "number": "hBP03-076",
+      "name": {
+        "ja": "アユンダ・リス"
+      },
+      "variants": [
+        {
+          "id": "hBP03-076:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2040",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-076_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-076:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "755",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-076_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-076:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "640",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-076_U.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#ID",
+        "#ID1期生",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-1"
+      ],
+      "text": "キーワード：ブルームエフェクトいやっほー！ みんな元気？　\n自分のエールデッキから、[緑エールか黄エール]1枚を公開し、自分のホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：◇ぷるぷる、おつリス！！！　20",
+      "mentions": [],
+      "artist": "アユンダ・リス"
+    },
+    {
+      "number": "hBP03-077",
+      "name": {
+        "ja": "アユンダ・リス"
+      },
+      "variants": [
+        {
+          "id": "hBP03-077:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "641",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-077_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "やとみ"
+        },
+        {
+          "id": "hBP03-077:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "756",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-077_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#ID",
+        "#ID1期生",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-1"
+      ],
+      "text": "キーワード：ブルームエフェクト同期の絆　\n自分のステージのホロメンが5人以下の時、自分のデッキから、#ID1期生を持つDebutホロメン1枚を公開し、ステージに出せる。そしてデッキをシャッフルする。\nアーツ：黄◇ナッツ　40",
+      "mentions": [],
+      "artist": "アユンダ・リス"
+    },
+    {
+      "number": "hBP03-078",
+      "name": {
+        "ja": "アユンダ・リス"
+      },
+      "variants": [
+        {
+          "id": "hBP03-078:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "642",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-078_RR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "ねづみどし"
+        },
+        {
+          "id": "hBP03-078:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "757",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-078_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-078:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "758",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-078_UR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 190,
+      "tags": [
+        "#ID",
+        "#ID1期生",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-1"
+      ],
+      "text": "キーワード：ブルームエフェクトマジカルサポート　\n自分の#ID1期生を持つホロメンのエール1枚を、自分の他のホロメンに付け替えられる。\nアーツ：黄◇◇魔法の森のリスの女の子　50+青+50\n■このホロメンに緑エールが付いている時、このアーツ+50。\n\n■このホロメンに青エールが付いている時、このアーツ+50。",
+      "mentions": [],
+      "artist": "アユンダ・リス"
+    },
+    {
+      "number": "hBP03-079",
+      "name": {
+        "ja": "不知火フレア"
+      },
+      "variants": [
+        {
+          "id": "hBP03-079:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "643",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-079_RR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "紅緒"
+        },
+        {
+          "id": "hBP03-079:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "759",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-079_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-079:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "760",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-079_UR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 240,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#ハーフエルフ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：ブルームエフェクト今日はステキな日　\n自分のエールデッキから、黄エール1枚を公開し、このホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：黄◇サンライズエール　50+\nこのホロメンにエールが3枚以上付いている時、このアーツ+30。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [],
+      "artist": "不知火フレア"
+    },
+    {
+      "number": "hBP03-080",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hBP03-080:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "644",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-080_C.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-080:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2323",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP03-080_C_02.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP03-080:HR",
+          "label": "HR",
+          "rarity": "HR",
+          "officialId": "2449",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP03-080_HR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP03-080:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "816",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-080_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#歌"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：◇ドレミファソラシド～！　20\nアーツ：◇◇◇音楽家の卵！ 音乃瀬～奏で～～～す！　50\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hBP03-081",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hBP03-081:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "645",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-081_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "ルジエ"
+        },
+        {
+          "id": "hBP03-081:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "761",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-081_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 180,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#歌"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：◇明日は月曜日～っ♪　30",
+      "mentions": [],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hBP03-082",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hBP03-082:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "762",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-082_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-082:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "646",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-082_U.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#歌"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：ブルームエフェクトここが私のステージだから！　\n自分のステージのエール1～2枚を、このホロメンに付け替えられる。\nアーツ：黄◇◇ぷにぷにじゃないっ　60",
+      "mentions": [],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hBP03-083",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hBP03-083:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "647",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-083_R.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "有芳"
+        },
+        {
+          "id": "hBP03-083:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "763",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-083_SR.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 250,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#歌"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：ギフトなんちゅーこった　\n相手のパフォーマンスステップが終了する時、そのパフォーマンスステップに自分のライフが減っていたら、自分のアーカイブのエール1枚をこのホロメンに送れる。\nアーツ：黄◇◇◇歌姫 音乃瀬奏さん　120\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hBP03-084",
+      "name": {
+        "ja": "ゴージャスパソコン"
+      },
+      "variants": [
+        {
+          "id": "hBP03-084:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "767",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-084_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-084:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "648",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-084_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "六九導イツキ"
+        }
+      ],
+      "type": "support",
+      "subtype": "item",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分のホロパワー1枚をアーカイブしなければ使えない。\n\n自分のデッキから、自分の推しホロメンと同色の1stホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-085",
+      "name": {
+        "ja": "スーパーパソコン"
+      },
+      "variants": [
+        {
+          "id": "hBP03-085:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "768",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-085_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-085:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "649",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-085_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "株式会社unieef"
+        }
+      ],
+      "type": "support",
+      "subtype": "item",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "自分のデッキの上から4枚を見る。その中から、[Debutホロメンと1stホロメン]1枚ずつを公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-086",
+      "name": {
+        "ja": "デュアルモニターパソコン"
+      },
+      "variants": [
+        {
+          "id": "hBP03-086:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "650",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-086_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "株式会社unieef"
+        },
+        {
+          "id": "hBP03-086:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "769",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-086_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "item",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "自分のデッキから、エクストラ「このホロメンはデッキに何枚でも入れられる」を持つDebutホロメン1～2枚を公開し、ステージに出す。そしてデッキをシャッフルする。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-087",
+      "name": {
+        "ja": "コールアンドレスポンス"
+      },
+      "variants": [
+        {
+          "id": "hBP03-087:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "651",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-087_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "ちぇりっしゅ"
+        },
+        {
+          "id": "hBP03-087:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "770",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-087_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "自分のステージのエール1枚を、自分のホロメンに付け替える。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-088",
+      "name": {
+        "ja": "凸待ち"
+      },
+      "variants": [
+        {
+          "id": "hBP03-088:P:1",
+          "label": "P パラレル1",
+          "rarity": "P",
+          "suffix": "1",
+          "officialId": "820",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-088_P_1.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-088:P:2",
+          "label": "P パラレル2",
+          "rarity": "P",
+          "suffix": "2",
+          "officialId": "821",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-088_P_2.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-088:P:3",
+          "label": "P パラレル3",
+          "rarity": "P",
+          "suffix": "3",
+          "officialId": "822",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-088_P_3.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-088:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "771",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-088_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-088:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "652",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-088_U.png",
+          "products": [
+            "hBP03",
+            "hEB01",
+            "hSD13"
+          ],
+          "illustrator": "さかなへん"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分のライフが相手より少ない時にしか使えない。\n\n相手のコラボホロメンがいない時、相手は、自身のバックホロメン1人をコラボポジションに移動させる（移動はコラボとしては扱わない）。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-089",
+      "name": {
+        "ja": "ファンミーティング"
+      },
+      "variants": [
+        {
+          "id": "hBP03-089:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "772",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-089_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-089:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "653",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-089_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "さかなへん"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "自分のデッキから、ファン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-090",
+      "name": {
+        "ja": "ホロライブ言えるかな？"
+      },
+      "variants": [
+        {
+          "id": "hBP03-090:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "773",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-090_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-090:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "654",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-090_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "丸山奈都希"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "自分のデッキの上から4枚を見る。その中から、Debutホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-091",
+      "name": {
+        "ja": "ホロライブインドネシア1期生"
+      },
+      "variants": [
+        {
+          "id": "hBP03-091:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "774",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-091_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-091:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "655",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-091_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "SAKON"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#ID1期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-092",
+      "name": {
+        "ja": "ホロライブ0期生"
+      },
+      "variants": [
+        {
+          "id": "hBP03-092:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1397",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-092_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-092:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "775",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-092_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-092:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "656",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-092_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "misyune"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#0期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-093",
+      "name": {
+        "ja": "ホロライブ4期生"
+      },
+      "variants": [
+        {
+          "id": "hBP03-093:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "776",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-093_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-093:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "657",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-093_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "成海七海"
+        },
+        {
+          "id": "hBP03-093:U:02",
+          "label": "U パラレル02",
+          "rarity": "U",
+          "suffix": "02",
+          "officialId": "1146",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD08/hBP03-093_U_02.png",
+          "products": [
+            "hSD08"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#4期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-093_02",
+      "name": {
+        "ja": "ホロライブ4期生"
+      },
+      "variants": [
+        {
+          "id": "hBP03-093_02:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1159",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-093_02_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "TAYA"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#4期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-094",
+      "name": {
+        "ja": "FPS配信"
+      },
+      "variants": [
+        {
+          "id": "hBP03-094:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "777",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-094_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-094:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "658",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-094_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "Gum Shrew"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#シューターを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-095",
+      "name": {
+        "ja": "ホロキャップ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-095:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "659",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-095_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "ぱとり"
+        },
+        {
+          "id": "hBP03-095:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "778",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-095_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "◆DebutホロメンかSpotホロメンに付いていたら能力追加\n\n■このツールが付いているホロメンのHP+30。\n\n■このツールが付いているホロメンは相手から特殊ダメージを受けない。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-096",
+      "name": {
+        "ja": "ライフル"
+      },
+      "variants": [
+        {
+          "id": "hBP03-096:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "779",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-096_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-096:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "660",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-096_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "わにたろー。"
+        }
+      ],
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このツールが付いているホロメンのアーツ+10。\n\n◆#シューターを持つ1st以上のホロメンに付いていたら能力追加\n\nこのツールが付いているホロメンが、相手のホロメン1人に与える特殊ダメージ+10。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": []
+    },
+    {
+      "number": "hBP03-097",
+      "name": {
+        "ja": "リコーダー"
+      },
+      "variants": [
+        {
+          "id": "hBP03-097:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "661",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-097_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "住咲ゆづな"
+        },
+        {
+          "id": "hBP03-097:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "780",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-097_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このツールが付いているホロメンのアーツ+10。\n\n◆1st以上の〈音乃瀬奏〉に付いていたら能力追加\n\nこのツールが付いているホロメンが相手のホロメンをダウンさせた時、自分のデッキを1枚引く。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "音乃瀬奏"
+      ]
+    },
+    {
+      "number": "hBP03-098",
+      "name": {
+        "ja": "金時"
+      },
+      "variants": [
+        {
+          "id": "hBP03-098:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "781",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-098_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-098:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "662",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-098_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈さくらみこ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがコラボした時、自分のデッキを1枚引く。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "さくらみこ"
+      ]
+    },
+    {
+      "number": "hBP03-099",
+      "name": {
+        "ja": "マグチ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-099:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "663",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-099_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        },
+        {
+          "id": "hBP03-099:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "782",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-099_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈さくらみこ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがコラボした時、このターンの間、自分のセンターホロメンの〈さくらみこ〉のアーツ+10。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "さくらみこ"
+      ]
+    },
+    {
+      "number": "hBP03-100",
+      "name": {
+        "ja": "ペロ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-100:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "664",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-100_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        },
+        {
+          "id": "hBP03-100:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "783",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-100_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈フワワ・アビスガード〉か〈モココ・アビスガード〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンのアーツに必要なエールの色すべてを無色エールにする。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "フワワ・アビスガード",
+        "モココ・アビスガード"
+      ]
+    },
+    {
+      "number": "hBP03-101",
+      "name": {
+        "ja": "ビビ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-101:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "665",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-101_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        },
+        {
+          "id": "hBP03-101:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "784",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-101_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈常闇トワ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンが、相手のホロメン1人に与える特殊ダメージ+10。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "常闇トワ"
+      ]
+    },
+    {
+      "number": "hBP03-102",
+      "name": {
+        "ja": "フトイヌ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-102:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "785",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-102_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-102:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "666",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-102_U.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈戌神ころね〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがコラボした時、自分のアーカイブの黄エール1枚をこのホロメンに送れる。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "戌神ころね"
+      ]
+    },
+    {
+      "number": "hBP03-103",
+      "name": {
+        "ja": "ホソイヌ"
+      },
+      "variants": [
+        {
+          "id": "hBP03-103:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "667",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-103_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        },
+        {
+          "id": "hBP03-103:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "786",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-103_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈戌神ころね〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがダウンした時、自分のホロパワー1枚をアーカイブできる:このマスコットを手札に戻す。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "戌神ころね"
+      ]
+    },
+    {
+      "number": "hBP03-104",
+      "name": {
+        "ja": "Riscot"
+      },
+      "variants": [
+        {
+          "id": "hBP03-104:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "668",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-104_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        },
+        {
+          "id": "hBP03-104:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "787",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-104_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈アユンダ・リス〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがコラボした時、自分のステージのエール1枚を、このホロメンに付け替えられる。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "アユンダ・リス"
+      ]
+    },
+    {
+      "number": "hBP03-105",
+      "name": {
+        "ja": "ルーナイト"
+      },
+      "variants": [
+        {
+          "id": "hBP03-105:P:02",
+          "label": "P パラレル02",
+          "rarity": "P",
+          "suffix": "02",
+          "officialId": "855",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-105_P_02.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-105:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "788",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-105_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-105:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "669",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hBP03-105_U.png",
+          "products": [
+            "hBP03",
+            "hBP06"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "相手のターンで、このファンが付いているホロメンがダメージを受ける時、このファンをアーカイブできる:このファンが付いていたホロメンの受けるダメージ-30。\n\nこのファンは、自分の〈姫森ルーナ〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "姫森ルーナ"
+      ]
+    },
+    {
+      "number": "hBP03-106",
+      "name": {
+        "ja": "SSRB"
+      },
+      "variants": [
+        {
+          "id": "hBP03-106:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "670",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-106_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        },
+        {
+          "id": "hBP03-106:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "789",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-106_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このファンが付いているホロメンの能力でエールをアーカイブする時、アーカイブするエール1枚のかわりに、このファンをアーカイブできる。\n\nこのファンは、自分の〈獅白ぼたん〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "獅白ぼたん"
+      ]
+    },
+    {
+      "number": "hBP03-107",
+      "name": {
+        "ja": "35P"
+      },
+      "variants": [
+        {
+          "id": "hBP03-107:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "823",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-107_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-107:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "790",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-107_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-107:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "671",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-107_U.png",
+          "products": [
+            "hBP03",
+            "hSD16"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■このファンが付いているホロメンがアーツを使う時、このファンを赤エールとしても扱う。\n\n■このファンが付いているホロメンがダウンした時、相手は、自身のデッキを1枚引ける。\n\nこのファンは、自分の〈さくらみこ〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "さくらみこ"
+      ]
+    },
+    {
+      "number": "hBP03-108",
+      "name": {
+        "ja": "はあとん"
+      },
+      "variants": [
+        {
+          "id": "hBP03-108:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "672",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-108_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        },
+        {
+          "id": "hBP03-108:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "791",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-108_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [
+        "#白上'sキャラクター"
+      ],
+      "branches": [],
+      "groups": [],
+      "text": "このファンが付いているホロメンが能力でサイコロを振った時、このファンをアーカイブできる:そのサイコロの結果をすべて無くし、はじめからサイコロを振り直す。\n\nこのファンは、自分の〈赤井はあと〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "赤井はあと"
+      ]
+    },
+    {
+      "number": "hBP03-109",
+      "name": {
+        "ja": "Ruffians"
+      },
+      "variants": [
+        {
+          "id": "hBP03-109:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "673",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-109_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        },
+        {
+          "id": "hBP03-109:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "792",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-109_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "相手のターンで、このファンが付いているホロメンがダウンした時、自分のアーカイブの青エール1枚を、自分の〈フワワ・アビスガード〉に送れる。\n\nこのファンは、自分の〈フワワ・アビスガード〉か〈モココ・アビスガード〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "フワワ・アビスガード",
+        "モココ・アビスガード"
+      ]
+    },
+    {
+      "number": "hBP03-110",
+      "name": {
+        "ja": "ろぼさー"
+      },
+      "variants": [
+        {
+          "id": "hBP03-110:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "793",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-110_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-110:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "674",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hBP03-110_U.png",
+          "products": [
+            "hBP03",
+            "hBP06"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■このファンが付いているホロメンがアーツを使う時、このファンを紫エールとしても扱う。\n\n■このファンが付いているホロメンのアーツ-10。\n\nこのファンは、自分の〈ロボ子さん〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "ロボ子さん"
+      ]
+    },
+    {
+      "number": "hBP03-111",
+      "name": {
+        "ja": "ころねすきー"
+      },
+      "variants": [
+        {
+          "id": "hBP03-111:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "675",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-111_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        },
+        {
+          "id": "hBP03-111:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "794",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-111_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このファンが付いているホロメンのバトンタッチに必要な無色エール-1。\n\nこのファンは、自分の〈戌神ころね〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "戌神ころね"
+      ]
+    },
+    {
+      "number": "hBP03-112",
+      "name": {
+        "ja": "わためいと"
+      },
+      "variants": [
+        {
+          "id": "hBP03-112:P:02",
+          "label": "P パラレル02",
+          "rarity": "P",
+          "suffix": "02",
+          "officialId": "856",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP03-112_P_02.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP03-112:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "795",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-112_S.png",
+          "products": [
+            "hBP03"
+          ]
+        },
+        {
+          "id": "hBP03-112:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "676",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-112_U.png",
+          "products": [
+            "hBP03",
+            "hBP07"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "相手のターンで、このファンが付いているホロメンがダウンした時、このホロメンの黄エール1～2枚を、自分の他の〈角巻わため〉1人に付け替えられる。\n\nこのファンは、自分の〈角巻わため〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "角巻わため"
+      ]
+    },
+    {
+      "number": "hBP03-113",
+      "name": {
+        "ja": "Risuners"
+      },
+      "variants": [
+        {
+          "id": "hBP03-113:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "677",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-113_C.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        },
+        {
+          "id": "hBP03-113:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "796",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-113_S.png",
+          "products": [
+            "hBP03"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "[ターンに1回]このファンが付いているホロメンにエールが付いた時、このターンの間、このホロメンのアーツ+10。\n\nこのファンは、自分の〈アユンダ・リス〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "アユンダ・リス"
+      ]
     }
   ]
 }

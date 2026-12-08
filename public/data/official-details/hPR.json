@@ -1,0 +1,51 @@
+{
+  "hPR-001": {
+    "name": "さくらみこ",
+    "number": "hPR-001",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト誰かの芽吹きになれたら　\nサイコロを1回振れる:１か３か５の時、自分のエールデッキから、[赤エールか青エール]1枚を公開し、自分のバックホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：◇flower rhapsody　10\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 50,
+    "bloom": "Spot",
+    "illustrator": "信澤 収/もちぷよ",
+    "officialId": "197",
+    "fetchedAt": "2026-12-08T07:42:08.269Z"
+  },
+  "hPR-002": {
+    "name": "ReGLOSS",
+    "number": "hPR-002",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#ReGLOSSを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "メレ",
+    "officialId": "530",
+    "fetchedAt": "2026-12-08T07:42:10.578Z"
+  }
+}

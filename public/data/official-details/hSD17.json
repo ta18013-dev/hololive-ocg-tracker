@@ -1,0 +1,280 @@
+{
+  "hSD17-004": {
+    "name": "星街すいせい",
+    "number": "hSD17-004",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトファーストスター　\n自分が後攻で最初のターンなら、相手のバックホロメン1人に特殊ダメージ20を与える。\nアーツ：◇私だけの輝き　20",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "ぶし",
+    "officialId": "2471",
+    "fetchedAt": "2026-12-08T07:44:30.115Z"
+  },
+  "hSD17-010": {
+    "name": "ステラ",
+    "number": "hSD17-010",
+    "rarity": "C",
+    "typeRaw": "サポート・イベント",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD17",
+        "name": "ライブスタートデッキ 星街すいせい",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "相手のDebut以外のバックホロメン1人に特殊ダメージ20を与える。自分の〈ステラ〉はターンに1回しか使えない。",
+    "mentions": [
+      "ステラ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "みゃーこ",
+    "officialId": "2107",
+    "fetchedAt": "2026-12-08T07:44:32.552Z"
+  },
+  "hSD17-001": {
+    "name": "星街すいせい",
+    "number": "hSD17-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD17",
+        "name": "ライブスタートデッキ 星街すいせい",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-3]張り切ってがんばろーー!!![ターンに1回]自分のエールデッキの上から1枚を自分のホロメンに送る。\nSP推しスキル：[ホロパワー:-2]流れ星[ゲームに1回]自分のセンターホロメンが〈星街すいせい〉なら、相手のバックホロメン1人に特殊ダメージ50を与える。",
+    "mentions": [
+      "星街すいせい"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "玲汰",
+    "officialId": "2098",
+    "fetchedAt": "2026-12-08T07:51:02.387Z"
+  },
+  "hSD17-002": {
+    "name": "星街すいせい",
+    "number": "hSD17-002",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD17",
+        "name": "ライブスタートデッキ 星街すいせい",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇バーチャルアイドル・星街すいせい　20",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "七海喜つゆり",
+    "officialId": "2099",
+    "fetchedAt": "2026-12-08T07:51:04.829Z"
+  },
+  "hSD17-003": {
+    "name": "星街すいせい",
+    "number": "hSD17-003",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD17",
+        "name": "ライブスタートデッキ 星街すいせい",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：青今日もあなたのそばに -すいせい-　30",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "officialId": "2100",
+    "fetchedAt": "2026-12-08T07:51:07.374Z"
+  },
+  "hSD17-005": {
+    "name": "星街すいせい",
+    "number": "hSD17-005",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD17",
+        "name": "ライブスタートデッキ 星街すいせい",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇よーし、レッスン開始だー！　20\n相手のバックホロメン1人に特殊ダメージ10を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "みゃーこ",
+    "officialId": "2102",
+    "fetchedAt": "2026-12-08T07:51:09.697Z"
+  },
+  "hSD17-006": {
+    "name": "星街すいせい",
+    "number": "hSD17-006",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD17",
+        "name": "ライブスタートデッキ 星街すいせい",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇そろそろ始まるよ！　30\nアーツ：青◇みんな準備はできてる？　50",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "まるえり",
+    "officialId": "2103",
+    "fetchedAt": "2026-12-08T07:51:12.072Z"
+  },
+  "hSD17-007": {
+    "name": "星街すいせい",
+    "number": "hSD17-007",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD17",
+        "name": "ライブスタートデッキ 星街すいせい",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトMessage for You -すいせい-　\n[バックポジション限定]相手のバックホロメン1人に特殊ダメージ10を与える。\nアーツ：◇バレンタイン……か……　30",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "のずみ",
+    "officialId": "2104",
+    "fetchedAt": "2026-12-08T07:51:14.406Z"
+  },
+  "hSD17-008": {
+    "name": "星街すいせい",
+    "number": "hSD17-008",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD17",
+        "name": "ライブスタートデッキ 星街すいせい",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：ギフト明日への歌　\n相手のターンで、このホロメンがダウンした時、自分のデッキを1枚引く。\nアーツ：青◇あなたの一番星　40\n相手のバックホロメン1人に特殊ダメージ10を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "玲汰",
+    "officialId": "2105",
+    "fetchedAt": "2026-12-08T07:51:16.737Z"
+  },
+  "hSD17-009": {
+    "name": "星街すいせい",
+    "number": "hSD17-009",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD17",
+        "name": "ライブスタートデッキ 星街すいせい",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト踊ったもん勝ち！　\nこのターンの間、このホロメンのアーツ+20。\nアーツ：青青◇キラキラの向こう側へ　110紫+30",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 170,
+    "bloom": "2nd",
+    "illustrator": "green322",
+    "officialId": "2106",
+    "fetchedAt": "2026-12-08T07:51:19.283Z"
+  }
+}

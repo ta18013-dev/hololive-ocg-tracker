@@ -1,0 +1,511 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD20",
+  "setName": "スタートデッキ アソビ★まわり隊！推し 百灯キョーコ",
+  "cards": [
+    {
+      "number": "hSD20-001",
+      "name": {
+        "ja": "百灯キョーコ"
+      },
+      "variants": [
+        {
+          "id": "hSD20-001:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "3028",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-001_OSR.png",
+          "products": [
+            "hSD20"
+          ],
+          "illustrator": "耳ン"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：広がる情熱自分のホロメンがコラボした時、自分のセンターが〈百灯キョーコ〉なら、自分のエールデッキの上から1枚を自分のコラボホロメンに送る。\n推しスキル：[ホロパワー:-3]ヒーローポリス疾走！[ターンに1回]相手のDebut以外の[センターホロメンとコラボホロメン]に、自分のステージのエール1枚につき、特殊ダメージ10を与える。",
+      "mentions": [
+        "百灯キョーコ"
+      ],
+      "artist": "百灯キョーコ"
+    },
+    {
+      "number": "hSD20-002",
+      "name": {
+        "ja": "百灯キョーコ"
+      },
+      "variants": [
+        {
+          "id": "hSD20-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "3029",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-002_C.png",
+          "products": [
+            "hSD20"
+          ]
+        },
+        {
+          "id": "hSD20-002:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3071",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD20-002_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "アーツ：赤笑顔にさせちゃっていいですか！？？　20+\n[センターポジション限定]自分のステージにエールが2枚以上あるなら、このアーツ+20。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "百灯キョーコ"
+    },
+    {
+      "number": "hSD20-003",
+      "name": {
+        "ja": "百灯キョーコ"
+      },
+      "variants": [
+        {
+          "id": "hSD20-003:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "3030",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-003_U.png",
+          "products": [
+            "hSD20"
+          ],
+          "illustrator": "兎未枝"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：コラボエフェクト即集合！　\n自分が後攻で最初のターンなら、自分のデッキから、[#アソビ★まわり隊！を持つDebutホロメンと1st〈百灯キョーコ〉]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇ドンチャン大騒ぎの始まり　20",
+      "mentions": [
+        "百灯キョーコ"
+      ],
+      "artist": "百灯キョーコ"
+    },
+    {
+      "number": "hSD20-004",
+      "name": {
+        "ja": "百灯キョーコ"
+      },
+      "variants": [
+        {
+          "id": "hSD20-004:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "3031",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-004_C.png",
+          "products": [
+            "hSD20"
+          ],
+          "illustrator": "鉢谷ナギ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 180,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "アーツ：赤◇出勤準備完了！　60\nアーツ：赤◇◇◇拡声器いらずのビッグボイス　140",
+      "mentions": [],
+      "artist": "百灯キョーコ"
+    },
+    {
+      "number": "hSD20-005",
+      "name": {
+        "ja": "百灯キョーコ"
+      },
+      "variants": [
+        {
+          "id": "hSD20-005:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "3032",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-005_U.png",
+          "products": [
+            "hSD20"
+          ],
+          "illustrator": "TOH."
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：ブルームエフェクト差し伸べる手　\n自分のステージの#アソビ★まわり隊！を持つホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。\nアーツ：◇考えるより先に動く　30",
+      "mentions": [],
+      "artist": "百灯キョーコ"
+    },
+    {
+      "number": "hSD20-006",
+      "name": {
+        "ja": "百灯キョーコ"
+      },
+      "variants": [
+        {
+          "id": "hSD20-006:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "3033",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-006_R.png",
+          "products": [
+            "hSD20"
+          ],
+          "illustrator": "宮波"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：コラボエフェクト誰にだって手を伸ばす！　\n自分のステージのエール1枚をアーカイブできる:自分のアーカイブの#アソビ★まわり隊！を持つホロメン1枚を手札に戻す。\nアーツ：赤◇渦巻くハイテンション　50+\n自分のステージにエールが6枚以上あるなら、このアーツ+20。",
+      "mentions": [],
+      "artist": "百灯キョーコ"
+    },
+    {
+      "number": "hSD20-007",
+      "name": {
+        "ja": "百灯キョーコ"
+      },
+      "variants": [
+        {
+          "id": "hSD20-007:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "3034",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-007_RR.png",
+          "products": [
+            "hSD20"
+          ],
+          "illustrator": "gaha"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 190,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：ギフト情熱系ヒーローポリス　\n[センターポジション限定]自分のコラボホロメンのアーツ+20。\nアーツ：赤赤◇「最強」担当　150+緑+50\n自分のステージにエールが6枚以上あるなら、このアーツ+50。",
+      "mentions": [],
+      "artist": "百灯キョーコ"
+    },
+    {
+      "number": "hSD20-008",
+      "name": {
+        "ja": "宙科そぴあ"
+      },
+      "variants": [
+        {
+          "id": "hSD20-008:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "3035",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-008_C.png",
+          "products": [
+            "hSD20",
+            "hSD21"
+          ]
+        },
+        {
+          "id": "hSD20-008:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3072",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD20-008_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：ギフト夢は弾けるビッグバン！　\n相手のターンで、このホロメンがダウンした時、自分のデッキを1枚引く。\nアーツ：◇全部この目で確かめにいくよ！　10\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "宙科そぴあ"
+    },
+    {
+      "number": "hSD20-009",
+      "name": {
+        "ja": "宙科そぴあ"
+      },
+      "variants": [
+        {
+          "id": "hSD20-009:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "3036",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-009_U.png",
+          "products": [
+            "hSD20",
+            "hSD21"
+          ],
+          "illustrator": "カロクチトセ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：ブルームエフェクト面白さの探求　\n自分のステージに#アソビ★まわり隊！を持つホロメンが3人以上いるなら、このホロメンのエール1枚をアーカイブできる：自分のデッキを2枚引く。\nアーツ：◇抑えきれない知的好奇心　30",
+      "mentions": [],
+      "artist": "宙科そぴあ"
+    },
+    {
+      "number": "hSD20-010",
+      "name": {
+        "ja": "宙科そぴあ"
+      },
+      "variants": [
+        {
+          "id": "hSD20-010:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "3037",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-010_R.png",
+          "products": [
+            "hSD20",
+            "hSD21"
+          ],
+          "illustrator": "大熊まい"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：ブルームエフェクト仲間を探すぞ～！　\n自分のデッキの上から3枚を見る。その中から、#アソビ★まわり隊！を持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：青◇面白いもの見つけたよ！　50\nこのホロメンのエール1枚を自分の他の#アソビ★まわり隊！を持つホロメンに付け替えられる。",
+      "mentions": [],
+      "artist": "宙科そぴあ"
+    },
+    {
+      "number": "hSD20-011",
+      "name": {
+        "ja": "宙科そぴあ"
+      },
+      "variants": [
+        {
+          "id": "hSD20-011:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "3038",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-011_RR.png",
+          "products": [
+            "hSD20",
+            "hSD21"
+          ],
+          "illustrator": "夕城"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#アソビ★まわり隊！"
+      ],
+      "branches": [],
+      "groups": [
+        "asobi-mawari-tai"
+      ],
+      "text": "キーワード：コラボエフェクト（自称）天才宇宙飛行士　\n自分のアーカイブのエール2枚を自分の#アソビ★まわり隊！を持つホロメン1人に送れる。\nアーツ：青◇「ひらめき」担当　80+白+50\nこのホロメンのエール1～3枚をアーカイブできる:アーカイブしたエール1枚につき、このアーツ+20。",
+      "mentions": [],
+      "artist": "宙科そぴあ"
+    },
+    {
+      "number": "hSD20-012",
+      "name": {
+        "ja": "アソビ★まわり隊！"
+      },
+      "variants": [
+        {
+          "id": "hSD20-012:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "3039",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-012_U.png",
+          "products": [
+            "hSD20",
+            "hSD21"
+          ],
+          "illustrator": "緜"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#アソビ★まわり隊！を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hSD20-013",
+      "name": {
+        "ja": "ぐるぐるTIME！"
+      },
+      "variants": [
+        {
+          "id": "hSD20-013:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "3040",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-013_U.png",
+          "products": [
+            "hSD20",
+            "hSD21"
+          ],
+          "illustrator": "deru"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分のステージのホロメン全員が#アソビ★まわり隊！を持つホロメンでなければ使えない。\n\n相手のバックホロメン1人を選ぶ。選んだホロメンと相手のセンターホロメンを交代させる。その後、相手と勝敗が決まるまでじゃんけんする。自分が勝ったなら、自分のデッキを3枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hSD20-014",
+      "name": {
+        "ja": "百灯キョーコの拡声器"
+      },
+      "variants": [
+        {
+          "id": "hSD20-014:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "3041",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-014_U.png",
+          "products": [
+            "hSD20"
+          ],
+          "illustrator": "那桜"
+        }
+      ],
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このツールが付いている〈百灯キョーコ〉のアーツ+20。\n\n◆1st以上の〈百灯キョーコ〉に付いていたら能力追加\n\nこのホロメンが相手のホロメンをダウンさせた時、自分のアーカイブのエール1枚を自分の#アソビ★まわり隊！を持つバックホロメンに送れる。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "百灯キョーコ"
+      ]
+    }
+  ]
+}

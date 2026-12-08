@@ -4,11 +4,51 @@
   "setName": "スタートデッキ 白 轟はじめ",
   "cards": [
     {
+      "number": "hSD05-001",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hSD05-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "517",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-001_OC.png",
+          "products": [
+            "hSD05"
+          ],
+          "illustrator": "おぐち"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトマイク[ターンに1回]このターンの間、自分の白センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]クイックガード[ゲームに1回]相手のターンで、自分の白ホロメンが相手からダメージを受ける時に使える:そのホロメン1人が受けるダメージ-20。",
+      "mentions": [],
+      "artist": "轟はじめ"
+    },
+    {
       "number": "hSD05-002",
       "name": {
         "ja": "轟はじめ"
       },
       "variants": [
+        {
+          "id": "hSD05-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "518",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-002_C.png",
+          "products": [
+            "hSD05"
+          ]
+        },
         {
           "id": "hSD05-002:C:02",
           "label": "C パラレル02",
@@ -28,8 +68,527 @@
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hSD05-002_HR.png",
           "products": [
             "hBP09"
+          ],
+          "illustrator": "耳ン"
+        },
+        {
+          "id": "hSD05-002:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "858",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD05-002_P.png",
+          "products": [
+            "hPR"
           ]
         }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#ベイビー"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：◇ぶんぶんぶーん！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "轟はじめ"
+    },
+    {
+      "number": "hSD05-003",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hSD05-003:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "519",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-003_C.png",
+          "products": [
+            "hSD05"
+          ],
+          "illustrator": "ナナテトラ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 60,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#ベイビー"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：コラボエフェクトこんちくわ　\nこのターンの間、自分の#ReGLOSSを持つセンターホロメンのアーツ+10。\nアーツ：◇お洒落番長　30",
+      "mentions": [],
+      "artist": "轟はじめ"
+    },
+    {
+      "number": "hSD05-004",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hSD05-004:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "520",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-004_U.png",
+          "products": [
+            "hSD05"
+          ],
+          "illustrator": "Watersnake"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#ベイビー"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：白◇ReGLOSSの番長　40",
+      "mentions": [],
+      "artist": "轟はじめ"
+    },
+    {
+      "number": "hSD05-005",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hSD05-005:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "521",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-005_C.png",
+          "products": [
+            "hSD05"
+          ],
+          "illustrator": "詰め木"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#ベイビー"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：白夜路紫駆！　40\nアーツ：◇◇うぃー！　60",
+      "mentions": [],
+      "artist": "轟はじめ"
+    },
+    {
+      "number": "hSD05-006",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hSD05-006:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "522",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-006_C.png",
+          "products": [
+            "hSD05"
+          ],
+          "illustrator": "HASU"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 100,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#ベイビー"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：◇足取り軽め、轟はじめ　30\nアーツ：白◇ありあとりゃあすっ　50+\n自分のステージに異なるカード名の#ReGLOSSを持つホロメンが3人以上いる時、このアーツ+20。",
+      "mentions": [],
+      "artist": "轟はじめ"
+    },
+    {
+      "number": "hSD05-007",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hSD05-007:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2662",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD05-007_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hSD05-007:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "523",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-007_U.png",
+          "products": [
+            "hSD05"
+          ]
+        },
+        {
+          "id": "hSD05-007:U:02",
+          "label": "U パラレル02",
+          "rarity": "U",
+          "suffix": "02",
+          "officialId": "2563",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD05-007_U_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 120,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#ベイビー"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：ブルームエフェクト宇宙一の番長を目指すなんでも屋　\n自分のデッキを1枚引く。\nアーツ：◇度胸、愛嬌、最強　20",
+      "mentions": [],
+      "artist": "轟はじめ"
+    },
+    {
+      "number": "hSD05-008",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hSD05-008:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "524",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-008_R.png",
+          "products": [
+            "hSD05"
+          ],
+          "illustrator": "Fajyobore"
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 230,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#ベイビー"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：白白……なんか、番長っぽくなってきたかも！　50\nこのターンの間、自分のステージの#ReGLOSSを持つDebutホロメン1人のアーツ+40。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [],
+      "artist": "轟はじめ"
+    },
+    {
+      "number": "hSD05-009",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hSD05-009:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "525",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-009_RR.png",
+          "products": [
+            "hSD05"
+          ]
+        },
+        {
+          "id": "hSD05-009:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "764",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hSD05-009_SR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "BISAI"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 180,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#ベイビー"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：ブルームエフェクトダンスでこの世界に彩を！　\n自分のデッキから、#ReGLOSSを持つ[Debutホロメンか1stホロメン]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：白白◇滅紫の雷　80+紫+50\n自分のステージに〈轟はじめ〉以外の#ReGLOSSを持つホロメンがいる時、このアーツ+30。",
+      "mentions": [
+        "轟はじめ"
+      ],
+      "artist": "轟はじめ"
+    },
+    {
+      "number": "hSD05-010",
+      "name": {
+        "ja": "儒烏風亭らでん"
+      },
+      "variants": [
+        {
+          "id": "hSD05-010:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "526",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-010_U.png",
+          "products": [
+            "hSD05"
+          ],
+          "illustrator": "Watersnake"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#お酒"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：◇ちょいと一席　20\n自分のアーカイブのエール1枚を、自分の#ReGLOSSを持つホロメンに送れる。",
+      "mentions": [],
+      "artist": "儒烏風亭らでん"
+    },
+    {
+      "number": "hSD05-011",
+      "name": {
+        "ja": "一条莉々華"
+      },
+      "variants": [
+        {
+          "id": "hSD05-011:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1723",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD05-011_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "Watersnake"
+        },
+        {
+          "id": "hSD05-011:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "527",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-011_U.png",
+          "products": [
+            "hSD05"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 70,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#料理"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：コラボエフェクト任せておきなさい！　\n自分のセンターホロメンが#ReGLOSSを持つ時、自分の手札が5枚以下なら、自分のデッキを1枚引く。\nアーツ：◇社長の推し事　20",
+      "mentions": [],
+      "artist": "一条莉々華"
+    },
+    {
+      "number": "hSD05-012",
+      "name": {
+        "ja": "火威青"
+      },
+      "variants": [
+        {
+          "id": "hSD05-012:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "528",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-012_U.png",
+          "products": [
+            "hSD05"
+          ],
+          "illustrator": "Watersnake"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 70,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#絵"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：コラボエフェクトドーンッ！　\n相手のセンターホロメンかバックホロメン1人に特殊ダメージ10を与える。\nアーツ：◇世界一かわいいよ　20",
+      "mentions": [],
+      "artist": "火威青"
+    },
+    {
+      "number": "hSD05-013",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hSD05-013:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "529",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-013_U.png",
+          "products": [
+            "hSD05"
+          ],
+          "illustrator": "Watersnake"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#歌"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：コラボエフェクトクレッシェンドな日々　\n自分のステージのエール1枚を、このホロメン以外の自分のホロメンに付け替えられる。\nアーツ：◇ガハw　20",
+      "mentions": [],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hSD05-014",
+      "name": {
+        "ja": "ばんぺん"
+      },
+      "variants": [
+        {
+          "id": "hSD05-014:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "531",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-014_C.png",
+          "products": [
+            "hSD05"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈轟はじめ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンのHP+20。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "轟はじめ"
       ]
     }
   ]

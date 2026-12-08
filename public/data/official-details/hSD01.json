@@ -1,0 +1,690 @@
+{
+  "hSD01-016": {
+    "name": "春先のどか",
+    "number": "hSD01-016",
+    "rarity": "C",
+    "typeRaw": "サポート・スタッフ・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP01",
+        "name": "ブースターパック「ブルーミングレディアンス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-09-20"
+      },
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      },
+      {
+        "code": "hSD02",
+        "name": "スタートデッキ 赤 百鬼あやめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hSD03",
+        "name": "スタートデッキ 青 猫又おかゆ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hSD04",
+        "name": "スタートデッキ 紫 癒月ちょこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      },
+      {
+        "code": "hSD06",
+        "name": "スタートデッキ 緑 風真いろは",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      },
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      },
+      {
+        "code": "hSD10",
+        "name": "スタートデッキ FLOW GLOW 推し 輪堂千速",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-11-21"
+      },
+      {
+        "code": "hSD11",
+        "name": "スタートデッキ FLOW GLOW 推し 虎金妃笑虎",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-11-21"
+      },
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      },
+      {
+        "code": "hSD13",
+        "name": "スタートデッキ 推し Justice",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "自分のデッキを3枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "Yoshimo",
+    "officialId": "16",
+    "fetchedAt": "2026-12-08T06:58:46.171Z"
+  },
+  "hSD01-019": {
+    "name": "スゴイパソコン",
+    "number": "hSD01-019",
+    "rarity": "SR",
+    "typeRaw": "サポート・アイテム・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPC01",
+        "name": "【イベント物販／hololive production OFFICIAL SHOP限定商品】オフィシャルホロカコレクション-PCセット-",
+        "officialCategory": "Accessories",
+        "releaseDate": "2025-05-02"
+      }
+    ],
+    "text": "このカードは、自分のステージのエール1枚をアーカイブしなければ使えない。\n\n自分のデッキから、Buzz以外の[1stホロメンか2ndホロメン]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "yuki",
+    "officialId": "843",
+    "fetchedAt": "2026-12-08T06:58:48.454Z"
+  },
+  "hSD01-020": {
+    "name": "ホロリスの輪",
+    "number": "hSD01-020",
+    "rarity": "C",
+    "typeRaw": "サポート・イベント",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP01",
+        "name": "ブースターパック「ブルーミングレディアンス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-09-20"
+      },
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "サイコロを1回振る:3以上の時、自分のアーカイブのエール1枚を自分のホロメンに送る。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "JinArt KABAKURA",
+    "officialId": "20",
+    "fetchedAt": "2026-12-08T06:58:50.769Z"
+  },
+  "hSD01-017_02": {
+    "name": "マネちゃん",
+    "number": "hSD01-017",
+    "rarity": "C",
+    "typeRaw": "サポート・スタッフ・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに1枚以上なければ使えない。\n\n自分の手札すべてをデッキに戻してシャッフルする。そして自分のデッキを5枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "こまいぬ",
+    "officialId": "951",
+    "fetchedAt": "2026-12-08T07:12:39.252Z"
+  },
+  "hSD01-018": {
+    "name": "サブパソコン",
+    "number": "hSD01-018",
+    "rarity": "C",
+    "typeRaw": "サポート・アイテム",
+    "tags": [],
+    "products": [
+      {
+        "code": "hEB01",
+        "name": "エクストラブースター サマー・ホログラム",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-08-21"
+      },
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      },
+      {
+        "code": "hSD02",
+        "name": "スタートデッキ 赤 百鬼あやめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "自分のデッキの上から5枚を見る。その中から、LIMITEDのサポートカード1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "18",
+    "fetchedAt": "2026-12-08T07:38:49.406Z"
+  },
+  "hSD01-004": {
+    "name": "ときのそら",
+    "number": "hSD01-004",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトレッツダンス！　\nこのターンの間、自分のセンターホロメンのアーツ+20。\nアーツ：◇オンステージ！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 50,
+    "bloom": "Debut",
+    "illustrator": "しゅがお",
+    "officialId": "186",
+    "fetchedAt": "2026-12-08T07:42:13.106Z"
+  },
+  "hSD01-006": {
+    "name": "ときのそら",
+    "number": "hSD01-006",
+    "rarity": "P",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "アーツ：白◇ドリームライブ　50\nアーツ：白緑◇SorAZ シンパシー　60+\n自分のステージにホロメンの〈AZKi〉がいる時、このアーツ+50。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [
+      "AZKi"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 240,
+    "bloom": "1st",
+    "illustrator": "I☆LA",
+    "officialId": "495",
+    "fetchedAt": "2026-12-08T07:42:15.453Z"
+  },
+  "hSD01-007": {
+    "name": "IRyS",
+    "number": "hSD01-007",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトHOPE　\n自分のホロパワーを見る。その中から1枚を公開し、手札に加える。そして自分の手札1枚をホロパワーにする。\nアーツ：白希望の化身　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 50,
+    "bloom": "Debut",
+    "officialId": "223",
+    "fetchedAt": "2026-12-08T07:42:17.768Z"
+  },
+  "hSD01-009": {
+    "name": "AZKi",
+    "number": "hSD01-009",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト広がる地図　\nサイコロを1回振れる:４以下の時、自分のエールデッキの上から1枚を、自分のバックホロメンに送る。１の時、さらに、このホロメンをバックポジションに移動できる。\nアーツ：◇ほいでほいで　10",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 60,
+    "bloom": "Debut",
+    "illustrator": "三九呂",
+    "officialId": "187",
+    "fetchedAt": "2026-12-08T07:42:20.303Z"
+  },
+  "hSD01-011": {
+    "name": "AZKi",
+    "number": "hSD01-011",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "アーツ：緑SorAZ グラビティ　60青+50\n自分のステージにホロメンの〈ときのそら〉がいる時、自分のエールデッキの上から1枚を、自分のホロメンに送る。\nアーツ：緑緑◇デスティニーソング　100+青+50\nサイコロを1回振れる:奇数の時、このアーツ+50。１の時、さらに、このアーツ+50。",
+    "mentions": [
+      "ときのそら"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "I☆LA",
+    "officialId": "496",
+    "fetchedAt": "2026-12-08T07:42:22.757Z"
+  },
+  "hSD01-012": {
+    "name": "アイラニ・イオフィフティーン",
+    "number": "hSD01-012",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID1期生",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト一緒にお絵かき！　\n自分のアーカイブの[白エールか緑エール]1枚を自分のセンターホロメンに送れる。\nアーツ：緑お絵かきたのしー！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "officialId": "224",
+    "fetchedAt": "2026-12-08T07:42:25.511Z"
+  },
+  "hSD01-013": {
+    "name": "SorAZ",
+    "number": "hSD01-013",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "アーツ：◇◇越えたい未来　50\nサイコロを1回振れる:奇数の時、自分のエールデッキの上から1枚を、このホロメンに送る。偶数の時、自分のデッキを1枚引く。\nエクストラ：このホロメンは〈ときのそら〉〈AZKi〉としても扱う",
+    "mentions": [
+      "ときのそら",
+      "AZKi"
+    ],
+    "colorsRaw": [
+      "白緑"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "はたほまめ",
+    "officialId": "833",
+    "fetchedAt": "2026-12-08T07:42:28.540Z"
+  },
+  "hSD01-017": {
+    "name": "マネちゃん",
+    "number": "hSD01-017",
+    "rarity": "P",
+    "typeRaw": "サポート・スタッフ・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに1枚以上なければ使えない。\n\n自分の手札すべてをデッキに戻してシャッフルする。そして自分のデッキを5枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "株式会社HIKE / Trigono",
+    "officialId": "505",
+    "fetchedAt": "2026-12-08T07:42:32.848Z"
+  },
+  "hSD01-001": {
+    "name": "ときのそら",
+    "number": "hSD01-001",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-1]リプレイスメント[ターンに1回]自分のステージのエール1枚を、自分のホロメンに付け替える。\nSP推しスキル：[ホロパワー:-2]じゃあ敵だね？[ゲームに1回]相手のセンターホロメンとバックホロメン1人を交代させる。その後、このターンの間、自分の白センターホロメンのアーツ+50。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "でいりー",
+    "officialId": "1",
+    "fetchedAt": "2026-12-08T07:45:30.445Z"
+  },
+  "hSD01-002": {
+    "name": "AZKi",
+    "number": "hSD01-002",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-3]左手に地図[ターンに1回]自分のホロメンの能力でサイコロを振る時に使える:サイコロの目の数１つを宣言し、次に出る目の数を宣言した目として扱う。\nSP推しスキル：[ホロパワー:-3]右手にマイク[ゲームに1回]自分のアーカイブのエールを自分の緑ホロメン1人に好きな枚数送る。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "Hachi",
+    "officialId": "2",
+    "fetchedAt": "2026-12-08T07:45:32.985Z"
+  },
+  "hSD01-003": {
+    "name": "ときのそら",
+    "number": "hSD01-003",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "アーツ：◇(๑╹ᆺ╹)ぬんぬん　30",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 60,
+    "bloom": "Debut",
+    "illustrator": "はこに",
+    "officialId": "3",
+    "fetchedAt": "2026-12-08T07:45:35.536Z"
+  },
+  "hSD01-005": {
+    "name": "ときのそら",
+    "number": "hSD01-005",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "アーツ：白ぬんぬんしよう　30\nアーツ：白◇あなたの心は…くもりのち晴れ！　50",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "おるだん",
+    "officialId": "5",
+    "fetchedAt": "2026-12-08T07:45:37.958Z"
+  },
+  "hSD01-008": {
+    "name": "AZKi",
+    "number": "hSD01-008",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "アーツ：◇がんばれてえらい！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "illustrator": "はこに",
+    "officialId": "8",
+    "fetchedAt": "2026-12-08T07:45:40.460Z"
+  },
+  "hSD01-010": {
+    "name": "AZKi",
+    "number": "hSD01-010",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "アーツ：緑◇きみとあてのない旅　50",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "松うに",
+    "officialId": "10",
+    "fetchedAt": "2026-12-08T07:45:42.906Z"
+  },
+  "hSD01-014": {
+    "name": "天音かなた",
+    "number": "hSD01-014",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "アーツ：白緑へい　30\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 150,
+    "bloom": "Spot",
+    "officialId": "14",
+    "fetchedAt": "2026-12-08T07:45:45.390Z"
+  },
+  "hSD01-015": {
+    "name": "博衣こより",
+    "number": "hSD01-015",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトSoAzKo　\n■〈ときのそら〉とコラボした時、自分のデッキを1枚引く。\n\n■〈AZKi〉とコラボした時、自分のエールデッキの上から1枚を、自分のセンターホロメンに送る。\nアーツ：◇ピュアピュアピュア～　10\nエクストラ：このホロメンはBloomできない",
+    "mentions": [
+      "ときのそら",
+      "AZKi"
+    ],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 50,
+    "bloom": "Spot",
+    "officialId": "15",
+    "fetchedAt": "2026-12-08T07:45:47.927Z"
+  },
+  "hSD01-021": {
+    "name": "First Gravity",
+    "number": "hSD01-021",
+    "rarity": "C",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、〈ときのそら〉と〈AZKi〉を好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [
+      "ときのそら",
+      "AZKi"
+    ],
+    "colorsRaw": [],
+    "illustrator": "© 2023 Victor Entertainment. © 2016 COVER Corp.",
+    "officialId": "21",
+    "fetchedAt": "2026-12-08T07:45:50.371Z"
+  },
+  "hSD01-016_02": {
+    "name": "春先のどか",
+    "number": "hSD01-016",
+    "rarity": "C",
+    "typeRaw": "サポート・スタッフ・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD08",
+        "name": "スタートデッキ 白 天音かなた",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-08-29"
+      },
+      {
+        "code": "hSD09",
+        "name": "スタートデッキ 赤 宝鐘マリン",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-08-29"
+      }
+    ],
+    "text": "自分のデッキを3枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "ミシュネ",
+    "officialId": "1145",
+    "fetchedAt": "2026-12-08T07:48:21.724Z"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "expansion": "hSD07",
+  "name": "スタートデッキ 黄 不知火フレア",
+  "total": 20,
+  "fetchedAt": "2026-12-08T06:50:55.236Z",
+  "items": [
+    {
+      "id": "546",
+      "number": "hSD07-001",
+      "rarity": "OC",
+      "suffix": "",
+      "name": "不知火フレア",
+      "imageFile": "hSD07-001_OC.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-001_OC.png"
+    },
+    {
+      "id": "547",
+      "number": "hSD07-002",
+      "rarity": "C",
+      "suffix": "",
+      "name": "不知火フレア",
+      "imageFile": "hSD07-002_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-002_C.png"
+    },
+    {
+      "id": "548",
+      "number": "hSD07-003",
+      "rarity": "C",
+      "suffix": "",
+      "name": "不知火フレア",
+      "imageFile": "hSD07-003_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-003_C.png"
+    },
+    {
+      "id": "549",
+      "number": "hSD07-004",
+      "rarity": "U",
+      "suffix": "",
+      "name": "不知火フレア",
+      "imageFile": "hSD07-004_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-004_U.png"
+    },
+    {
+      "id": "550",
+      "number": "hSD07-005",
+      "rarity": "C",
+      "suffix": "",
+      "name": "不知火フレア",
+      "imageFile": "hSD07-005_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-005_C.png"
+    },
+    {
+      "id": "551",
+      "number": "hSD07-006",
+      "rarity": "C",
+      "suffix": "",
+      "name": "不知火フレア",
+      "imageFile": "hSD07-006_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-006_C.png"
+    },
+    {
+      "id": "552",
+      "number": "hSD07-007",
+      "rarity": "U",
+      "suffix": "",
+      "name": "不知火フレア",
+      "imageFile": "hSD07-007_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-007_U.png"
+    },
+    {
+      "id": "553",
+      "number": "hSD07-008",
+      "rarity": "R",
+      "suffix": "",
+      "name": "不知火フレア",
+      "imageFile": "hSD07-008_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-008_R.png"
+    },
+    {
+      "id": "554",
+      "number": "hSD07-009",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "不知火フレア",
+      "imageFile": "hSD07-009_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-009_RR.png"
+    },
+    {
+      "id": "555",
+      "number": "hSD07-010",
+      "rarity": "U",
+      "suffix": "",
+      "name": "白銀ノエル",
+      "imageFile": "hSD07-010_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-010_U.png"
+    },
+    {
+      "id": "556",
+      "number": "hSD07-011",
+      "rarity": "U",
+      "suffix": "",
+      "name": "さくらみこ",
+      "imageFile": "hSD07-011_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-011_U.png"
+    },
+    {
+      "id": "557",
+      "number": "hSD07-012",
+      "rarity": "U",
+      "suffix": "",
+      "name": "尾丸ポルカ",
+      "imageFile": "hSD07-012_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-012_U.png"
+    },
+    {
+      "id": "558",
+      "number": "hSD07-013",
+      "rarity": "U",
+      "suffix": "",
+      "name": "星街すいせい",
+      "imageFile": "hSD07-013_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-013_U.png"
+    },
+    {
+      "id": "559",
+      "number": "hSD07-014",
+      "rarity": "U",
+      "suffix": "",
+      "name": "不知火建設",
+      "imageFile": "hSD07-014_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-014_U.png"
+    },
+    {
+      "id": "560",
+      "number": "hSD07-015",
+      "rarity": "C",
+      "suffix": "",
+      "name": "エルフレンド",
+      "imageFile": "hSD07-015_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hSD07-015_C.png"
+    },
+    {
+      "id": "145",
+      "number": "hBP01-104",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ふつうのパソコン",
+      "imageFile": "hBP01-104_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png"
+    },
+    {
+      "id": "16",
+      "number": "hSD01-016",
+      "rarity": "C",
+      "suffix": "",
+      "name": "春先のどか",
+      "imageFile": "hSD01-016_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-016_C.png"
+    },
+    {
+      "id": "17",
+      "number": "hSD01-017",
+      "rarity": "C",
+      "suffix": "",
+      "name": "マネちゃん",
+      "imageFile": "hSD01-017_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-017_C.png"
+    },
+    {
+      "id": "18",
+      "number": "hSD01-018",
+      "rarity": "C",
+      "suffix": "",
+      "name": "サブパソコン",
+      "imageFile": "hSD01-018_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-018_C.png"
+    },
+    {
+      "id": "561",
+      "number": "hY06-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "黄エール",
+      "imageFile": "hY06-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hY06-001_C.png"
+    }
+  ]
+}

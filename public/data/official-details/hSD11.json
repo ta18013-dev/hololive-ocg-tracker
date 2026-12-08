@@ -1,0 +1,276 @@
+{
+  "hSD11-002_02": {
+    "name": "虎金妃笑虎",
+    "number": "hSD11-002",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：◇ニコたんが～来たァー！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "officialId": "1907",
+    "fetchedAt": "2026-12-08T07:27:15.450Z"
+  },
+  "hSD11-007": {
+    "name": "水宮枢",
+    "number": "hSD11-007",
+    "rarity": "HR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "アーツ：◇しゅぴしゅわー　20\n相手のセンターホロメンを選ぶ。次の相手のターンが終了するまで、選んだホロメンのバトンタッチに必要な無色+1。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "ふじさわ犬一",
+    "officialId": "2447",
+    "fetchedAt": "2026-12-08T07:32:03.974Z"
+  },
+  "hSD11-002": {
+    "name": "虎金妃笑虎",
+    "number": "hSD11-002",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "アーツ：◇ニコたんが～来たァー！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "おげげ",
+    "officialId": "1726",
+    "fetchedAt": "2026-12-08T07:43:42.326Z"
+  },
+  "hSD11-006": {
+    "name": "虎金妃笑虎",
+    "number": "hSD11-006",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：ギフト戯笑の使者　\n自分のパフォーマンスステップが開始する時、自分の手札の#FLOW GLOWを持つホロメン1枚をアーカイブできる:自分のアーカイブの黄エール1枚を自分の〈虎金妃笑虎〉に送る。\nアーツ：黄虎嘯風生　40+赤+50\nこのホロメンのエールを好きな枚数アーカイブできる:アーカイブしたエール1枚につき、このアーツ+40。",
+    "mentions": [
+      "虎金妃笑虎"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "株式会社スタジオヴィガ",
+    "officialId": "2147",
+    "fetchedAt": "2026-12-08T07:43:44.642Z"
+  },
+  "hSD11-008": {
+    "name": "水宮枢",
+    "number": "hSD11-008",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトFLOW GLOWのえらい宣伝担当　\n相手のセンターポジションのホロメン1人は、次の相手のターンが終了するまでバトンタッチに必要な無色+1。\nアーツ：◇愛は時間ですよ　30\nこのアーツの対象が相手のバトンタッチに必要な無色が2つ以上のホロメンなら、自分のエールデッキの上から1枚を自分のバックホロメンに送る。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "ぶくろて",
+    "officialId": "1742",
+    "fetchedAt": "2026-12-08T07:43:46.970Z"
+  },
+  "hSD11-009": {
+    "name": "水宮枢",
+    "number": "hSD11-009",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト感情の伝令者　\n相手のセンターポジションのホロメン1人は、次の相手のターンが終了するまでバトンタッチに必要な無色+3。\nアーツ：青◇スゥイートオブセッション　100紫+50\nこのアーツの対象のホロメンに、そのホロメンのバトンタッチに必要な無色1つにつき、特殊ダメージ10を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "株式会社スタジオヴィガ",
+    "officialId": "2148",
+    "fetchedAt": "2026-12-08T07:43:49.289Z"
+  },
+  "hSD11-001": {
+    "name": "虎金妃笑虎",
+    "number": "hSD11-001",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD11",
+        "name": "スタートデッキ FLOW GLOW 推し 虎金妃笑虎",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-11-21"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]虎視眈々[ターンに1回]自分のアーカイブのエール1～2枚を自分のエールが付いていない#FLOW GLOWを持つホロメン1人に送る。\nSP推しスキル：[ホロパワー:-2]ニコたんの名を呼ぶがいいさ！[ゲームに1回]自分の#FLOW GLOWを持つホロメンの能力でエールをアーカイブした時に使える:相手のセンターホロメンかコラボホロメンどちらかに、アーカイブしたエール1枚につき、特殊ダメージ30を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "トマル",
+    "officialId": "1469",
+    "fetchedAt": "2026-12-08T07:48:42.746Z"
+  },
+  "hSD11-003_C": {
+    "name": "虎金妃笑虎",
+    "number": "hSD11-003",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hSD11",
+        "name": "スタートデッキ FLOW GLOW 推し 虎金妃笑虎",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-11-21"
+      }
+    ],
+    "text": "アーツ：◇◇にこと出会えたの何かのキセキ　50\nアーツ：◇◇◇期待せよ 牙で噛まれちゃうシゲキ　80",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "Whoami",
+    "officialId": "1471",
+    "fetchedAt": "2026-12-08T07:48:45.066Z"
+  },
+  "hSD11-004_U": {
+    "name": "虎金妃笑虎",
+    "number": "hSD11-004",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hSD11",
+        "name": "スタートデッキ FLOW GLOW 推し 虎金妃笑虎",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-11-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト人を笑顔にするためならば　\n自分のステージのエール2枚をアーカイブできる:自分のアーカイブの〈虎金妃笑虎〉1枚を手札に戻す。\nアーツ：黄◇自分の人生すらも捧げられる　30\n自分のエールデッキの上から1枚を自分の〈虎金妃笑虎〉に送れる。",
+    "mentions": [
+      "虎金妃笑虎"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "猫山 桜梨",
+    "officialId": "1472",
+    "fetchedAt": "2026-12-08T07:48:47.380Z"
+  },
+  "hSD11-005": {
+    "name": "虎金妃笑虎",
+    "number": "hSD11-005",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hSD11",
+        "name": "スタートデッキ FLOW GLOW 推し 虎金妃笑虎",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-11-21"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトFLOW GLOWのお笑い担当　\n自分のアーカイブのエール1枚を自分の#FLOW GLOWを持つバックホロメンに送れる。\nアーツ：黄百折不撓　30+\n自分のステージにエールが5枚以上あるなら、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "鉄一",
+    "officialId": "1473",
+    "fetchedAt": "2026-12-08T07:48:49.929Z"
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD19",
+  "setName": "ライブスタートデッキ 大空スバル",
+  "cards": [
+    {
+      "number": "hSD19-001",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hSD19-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "2119",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD19/hSD19-001_OC.png",
+          "products": [
+            "hSD19"
+          ],
+          "illustrator": "GIN"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-3]ごめんｹﾄﾞ[ターンに1回]自分のアーカイブのホロメン1枚を手札に戻す。\nSP推しスキル：[ホロパワー:-2]おさんぽスバル[ゲームに1回]自分のアーカイブのエールを自分の〈大空スバル〉1～2人に1枚ずつ送る。",
+      "mentions": [
+        "大空スバル"
+      ],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hSD19-002",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hSD19-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2120",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD19/hSD19-002_C.png",
+          "products": [
+            "hSD19"
+          ],
+          "illustrator": "七海喜つゆり"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#トリ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：◇あじまるあじまる～　10",
+      "mentions": [],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hSD19-003",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hSD19-003:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2121",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD19/hSD19-003_C.png",
+          "products": [
+            "hSD19"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#トリ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：黄今日もあなたのそばに -スバル-　20+\n自分のライフが2以下なら、このアーツ+10。",
+      "mentions": [],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hSD19-004",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hSD19-004:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2122",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD19/hSD19-004_C.png",
+          "products": [
+            "hSD19"
+          ]
+        },
+        {
+          "id": "hSD19-004:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2473",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD19-004_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "あす"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#トリ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：コラボエフェクト大空スマイル　\n自分が後攻で最初のターンなら、自分のデッキから、Debutホロメン1枚を公開し、ステージに出す。そしてデッキをシャッフルする。\nアーツ：◇しゅばぁ　20",
+      "mentions": [],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hSD19-005",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hSD19-005:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2123",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD19/hSD19-005_U.png",
+          "products": [
+            "hSD19"
+          ],
+          "illustrator": "月森もち"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#トリ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：ギフトダンスレッスンなんですｹｰﾄﾞ　\nこのホロメンが相手のセンターホロメンから受けるダメージ-10。\nアーツ：◇いっちにー、ホワッ、ホワッ！　20",
+      "mentions": [],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hSD19-006",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hSD19-006:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2124",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD19/hSD19-006_C.png",
+          "products": [
+            "hSD19"
+          ],
+          "illustrator": "まるえり"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#トリ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：◇いっぱい頑張る！　20\nアーツ：黄◇いっぱい楽しむ！　40",
+      "mentions": [],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hSD19-007",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hSD19-007:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2125",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD19/hSD19-007_U.png",
+          "products": [
+            "hSD19"
+          ],
+          "illustrator": "ごろー＊"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#トリ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：ブルームエフェクト青春エール　\n自分のアーカイブのエール1枚をこのホロメンに送る。\nアーツ：◇忘れてなんかやるもんか　30+\nこのホロメンにエールが2枚以上付いているなら、このアーツ+20。",
+      "mentions": [],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hSD19-008",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hSD19-008:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2126",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD19/hSD19-008_R.png",
+          "products": [
+            "hSD19"
+          ],
+          "illustrator": "ぷらこ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#トリ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：◇萌え萌えギュン　20+\n[コラボポジション限定]相手のステージに2ndホロメンがいるなら、このアーツ+20。",
+      "mentions": [],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hSD19-009",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hSD19-009:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2127",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD19/hSD19-009_RR.png",
+          "products": [
+            "hSD19"
+          ],
+          "illustrator": "ソンシル"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 180,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#トリ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：黄黄ダンシング・プレアデス　80+白+30\n自分のライフが2以下なら、このアーツ+10。",
+      "mentions": [],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hSD19-010",
+      "name": {
+        "ja": "ごきげんカレー"
+      },
+      "variants": [
+        {
+          "id": "hSD19-010:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2128",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD19/hSD19-010_C.png",
+          "products": [
+            "hSD19"
+          ],
+          "illustrator": "紅木春"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": false,
+      "colors": [],
+      "tags": [
+        "#食べ物"
+      ],
+      "branches": [],
+      "groups": [],
+      "text": "自分のホロメンのHP30回復。",
+      "mentions": []
+    }
+  ]
+}

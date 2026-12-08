@@ -1,0 +1,188 @@
+{
+  "expansion": "hSD05",
+  "name": "スタートデッキ 白 轟はじめ",
+  "total": 20,
+  "fetchedAt": "2026-12-08T06:50:44.282Z",
+  "items": [
+    {
+      "id": "530",
+      "number": "hPR-002",
+      "rarity": "U",
+      "suffix": "",
+      "name": "ReGLOSS",
+      "imageFile": "hPR-002_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hPR-002_U.png"
+    },
+    {
+      "id": "517",
+      "number": "hSD05-001",
+      "rarity": "OC",
+      "suffix": "",
+      "name": "轟はじめ",
+      "imageFile": "hSD05-001_OC.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-001_OC.png"
+    },
+    {
+      "id": "518",
+      "number": "hSD05-002",
+      "rarity": "C",
+      "suffix": "",
+      "name": "轟はじめ",
+      "imageFile": "hSD05-002_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-002_C.png"
+    },
+    {
+      "id": "519",
+      "number": "hSD05-003",
+      "rarity": "C",
+      "suffix": "",
+      "name": "轟はじめ",
+      "imageFile": "hSD05-003_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-003_C.png"
+    },
+    {
+      "id": "520",
+      "number": "hSD05-004",
+      "rarity": "U",
+      "suffix": "",
+      "name": "轟はじめ",
+      "imageFile": "hSD05-004_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-004_U.png"
+    },
+    {
+      "id": "521",
+      "number": "hSD05-005",
+      "rarity": "C",
+      "suffix": "",
+      "name": "轟はじめ",
+      "imageFile": "hSD05-005_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-005_C.png"
+    },
+    {
+      "id": "522",
+      "number": "hSD05-006",
+      "rarity": "C",
+      "suffix": "",
+      "name": "轟はじめ",
+      "imageFile": "hSD05-006_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-006_C.png"
+    },
+    {
+      "id": "523",
+      "number": "hSD05-007",
+      "rarity": "U",
+      "suffix": "",
+      "name": "轟はじめ",
+      "imageFile": "hSD05-007_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-007_U.png"
+    },
+    {
+      "id": "524",
+      "number": "hSD05-008",
+      "rarity": "R",
+      "suffix": "",
+      "name": "轟はじめ",
+      "imageFile": "hSD05-008_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-008_R.png"
+    },
+    {
+      "id": "525",
+      "number": "hSD05-009",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "轟はじめ",
+      "imageFile": "hSD05-009_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-009_RR.png"
+    },
+    {
+      "id": "526",
+      "number": "hSD05-010",
+      "rarity": "U",
+      "suffix": "",
+      "name": "儒烏風亭らでん",
+      "imageFile": "hSD05-010_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-010_U.png"
+    },
+    {
+      "id": "527",
+      "number": "hSD05-011",
+      "rarity": "U",
+      "suffix": "",
+      "name": "一条莉々華",
+      "imageFile": "hSD05-011_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-011_U.png"
+    },
+    {
+      "id": "528",
+      "number": "hSD05-012",
+      "rarity": "U",
+      "suffix": "",
+      "name": "火威青",
+      "imageFile": "hSD05-012_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-012_U.png"
+    },
+    {
+      "id": "529",
+      "number": "hSD05-013",
+      "rarity": "U",
+      "suffix": "",
+      "name": "音乃瀬奏",
+      "imageFile": "hSD05-013_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-013_U.png"
+    },
+    {
+      "id": "531",
+      "number": "hSD05-014",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ばんぺん",
+      "imageFile": "hSD05-014_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-014_C.png"
+    },
+    {
+      "id": "145",
+      "number": "hBP01-104",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ふつうのパソコン",
+      "imageFile": "hBP01-104_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png"
+    },
+    {
+      "id": "149",
+      "number": "hBP01-108",
+      "rarity": "U",
+      "suffix": "",
+      "name": "じゃあ敵だね",
+      "imageFile": "hBP01-108_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-108_U.png"
+    },
+    {
+      "id": "16",
+      "number": "hSD01-016",
+      "rarity": "C",
+      "suffix": "",
+      "name": "春先のどか",
+      "imageFile": "hSD01-016_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-016_C.png"
+    },
+    {
+      "id": "17",
+      "number": "hSD01-017",
+      "rarity": "C",
+      "suffix": "",
+      "name": "マネちゃん",
+      "imageFile": "hSD01-017_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-017_C.png"
+    },
+    {
+      "id": "168",
+      "number": "hY01-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白エール",
+      "imageFile": "hY01-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY01-001_C.png"
+    }
+  ]
+}

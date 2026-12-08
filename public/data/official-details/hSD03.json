@@ -1,0 +1,418 @@
+{
+  "hSD03-009": {
+    "name": "猫又おかゆ",
+    "number": "hSD03-009",
+    "rarity": "SR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：青◇MOGMOG　60白+50\nアーツ：青青◇◇おかゆ～　100白+50\nこのホロメンの青エール2枚をアーカイブできる:相手のセンターホロメンとバックホロメン1人に特殊ダメージ30を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "江田藤",
+    "officialId": "446",
+    "fetchedAt": "2026-12-08T07:03:10.691Z"
+  },
+  "hSD03-002_02": {
+    "name": "猫又おかゆ",
+    "number": "hSD03-002",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP05",
+        "name": "ブースターパック「エンチャントレガリア」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-09-19"
+      }
+    ],
+    "text": "アーツ：◇もぐもぐ～おかゆ～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "1259",
+    "fetchedAt": "2026-12-08T07:16:43.818Z"
+  },
+  "hSD03-007": {
+    "name": "猫又おかゆ",
+    "number": "hSD03-007",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトまた、たくさん笑ってよね！　\n自分のアーカイブのエール1枚を自分の#ゲーマーズを持つホロメンに送れる。\nアーツ：◇全力で僕なりの歌、お届けします！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 110,
+    "bloom": "1st",
+    "officialId": "498",
+    "fetchedAt": "2026-12-08T07:38:35.194Z"
+  },
+  "hSD03-002": {
+    "name": "猫又おかゆ",
+    "number": "hSD03-002",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "アーツ：◇もぐもぐ～おかゆ～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "818",
+    "fetchedAt": "2026-12-08T07:42:42.882Z"
+  },
+  "hSD03-003": {
+    "name": "猫又おかゆ",
+    "number": "hSD03-003",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトお家にお邪魔します…！　\n自分のセンターホロメンが#ゲーマーズを持つ時、相手のセンターホロメンとバックホロメン1人に特殊ダメージ10を与える。ただし、ダウンしても相手のライフは減らない。\nアーツ：青僕をお家に入れてください　10",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "illustrator": "はねこと",
+    "officialId": "562",
+    "fetchedAt": "2026-12-08T07:42:45.364Z"
+  },
+  "hSD03-013": {
+    "name": "おかにゃん",
+    "number": "hSD03-013",
+    "rarity": "P",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンがセンターポジションかコラボポジションで受けるダメージ-10。\n\n◆〈猫又おかゆ〉に付いていたら能力追加\n\nこのマスコットが付いてるホロメンの能力でエールをアーカイブする時、アーカイブする青エール1枚のかわりに、このマスコットをアーカイブできる。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "猫又おかゆ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "1410",
+    "fetchedAt": "2026-12-08T07:42:47.902Z"
+  },
+  "hSD03-001": {
+    "name": "猫又おかゆ",
+    "number": "hSD03-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD03",
+        "name": "スタートデッキ 青 猫又おかゆ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ブルーマイク[ターンに1回]このターンの間、自分の青センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]バックショット[ゲームに1回]自分のステージのホロメンが相手のバックホロメンにダメージを与えた時に使える:その相手のバックホロメン1人に特殊ダメージ50を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "松尾 省吾",
+    "officialId": "239",
+    "fetchedAt": "2026-12-08T07:46:09.690Z"
+  },
+  "hSD03-004": {
+    "name": "猫又おかゆ",
+    "number": "hSD03-004",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hSD03",
+        "name": "スタートデッキ 青 猫又おかゆ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト僕と登校しよう…？　\n自分のデッキの上から1枚を公開できる:公開したカードがDebutホロメンかSpotホロメンの時、自分のエールデッキの上から1枚をこのホロメンに送る。そして公開したカードをデッキの下に戻す。\nアーツ：◇学生猫　20",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "神岡ちろる",
+    "officialId": "242",
+    "fetchedAt": "2026-12-08T07:46:12.119Z"
+  },
+  "hSD03-005": {
+    "name": "猫又おかゆ",
+    "number": "hSD03-005",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hSD03",
+        "name": "スタートデッキ 青 猫又おかゆ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇ぎゅ～ってしてよね♡　30\nアーツ：青◇えへへないたずら　50",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "神岡ちろる",
+    "officialId": "243",
+    "fetchedAt": "2026-12-08T07:46:14.654Z"
+  },
+  "hSD03-006": {
+    "name": "猫又おかゆ",
+    "number": "hSD03-006",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD03",
+        "name": "スタートデッキ 青 猫又おかゆ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：青猫かぶり　30\nアーツ：青◇しゃー　40\nこのホロメンの青エール1枚をアーカイブできる:相手のセンターホロメンとバックホロメン1人に特殊ダメージ10を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "相音光",
+    "officialId": "244",
+    "fetchedAt": "2026-12-08T07:46:17.095Z"
+  },
+  "hSD03-008": {
+    "name": "猫又おかゆ",
+    "number": "hSD03-008",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hSD03",
+        "name": "スタートデッキ 青 猫又おかゆ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ギフト泥棒建設代表取締役 CEO　\n[センターポジション限定]自分のステージの[〈鷹嶺ルイ〉と〈大神ミオ〉と〈白上フブキ〉と〈ラプラス・ダークネス〉と〈戌神ころね〉]全員のアーツ+20。\nアーツ：青◇いちばんえらい猫又おかゆ～　60\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [
+      "鷹嶺ルイ",
+      "大神ミオ",
+      "白上フブキ",
+      "ラプラス・ダークネス",
+      "戌神ころね"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 240,
+    "bloom": "1st",
+    "illustrator": "ぴ助",
+    "officialId": "246",
+    "fetchedAt": "2026-12-08T07:46:19.483Z"
+  },
+  "hSD03-010": {
+    "name": "戌神ころね",
+    "number": "hSD03-010",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hSD03",
+        "name": "スタートデッキ 青 猫又おかゆ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト泥棒建設インターン　\n自分のセンターホロメンが〈猫又おかゆ〉の時、自分のデッキから、[マスコットかファン]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇おらよ～　30\nエクストラ：このホロメンはBloomできない",
+    "mentions": [
+      "猫又おかゆ"
+    ],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 70,
+    "bloom": "Spot",
+    "officialId": "248",
+    "fetchedAt": "2026-12-08T07:46:22.032Z"
+  },
+  "hSD03-011": {
+    "name": "ラプラス・ダークネス",
+    "number": "hSD03-011",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hSD03",
+        "name": "スタートデッキ 青 猫又おかゆ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇泥棒建設農業大臣　10\nアーツ：◇◇絶対、食わせてみせるわ　20\n自分の手札が2枚以下の時、手札が3枚になるまで、自分のデッキを引く。\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 60,
+    "bloom": "Spot",
+    "officialId": "249",
+    "fetchedAt": "2026-12-08T07:46:24.377Z"
+  },
+  "hSD03-012": {
+    "name": "泥棒建設",
+    "number": "hSD03-012",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD03",
+        "name": "スタートデッキ 青 猫又おかゆ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、〈猫又おかゆ〉と〈鷹嶺ルイ〉と〈大神ミオ〉と〈白上フブキ〉と〈ラプラス・ダークネス〉と〈戌神ころね〉を好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [
+      "猫又おかゆ",
+      "鷹嶺ルイ",
+      "大神ミオ",
+      "白上フブキ",
+      "ラプラス・ダークネス",
+      "戌神ころね"
+    ],
+    "colorsRaw": [],
+    "illustrator": "ぴ助",
+    "officialId": "250",
+    "fetchedAt": "2026-12-08T07:46:26.699Z"
+  },
+  "hSD03-014": {
+    "name": "おにぎりゃー",
+    "number": "hSD03-014",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD03",
+        "name": "スタートデッキ 青 猫又おかゆ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このファンが付いているホロメンのHP+10。\n\nこのファンは、自分の〈猫又おかゆ〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "猫又おかゆ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "252",
+    "fetchedAt": "2026-12-08T07:46:29.224Z"
+  }
+}

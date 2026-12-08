@@ -1,0 +1,526 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD06",
+  "setName": "スタートデッキ 緑 風真いろは",
+  "cards": [
+    {
+      "number": "hSD06-001",
+      "name": {
+        "ja": "風真いろは"
+      },
+      "variants": [
+        {
+          "id": "hSD06-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "532",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD06/hSD06-001_OC.png",
+          "products": [
+            "hSD06"
+          ],
+          "illustrator": "松尾 省吾"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]グリーンマイク[ターンに1回]このターンの間、自分の緑センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]みんな頑張ろー！[ゲームに1回]自分の緑ホロメン全員のHP20回復。",
+      "mentions": [],
+      "artist": "風真いろは"
+    },
+    {
+      "number": "hSD06-002",
+      "name": {
+        "ja": "風真いろは"
+      },
+      "variants": [
+        {
+          "id": "hSD06-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "534",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD06/hSD06-002_C.png",
+          "products": [
+            "hSD06"
+          ],
+          "illustrator": "広江礼威"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：コラボエフェクトのっと！ﾆﾝﾆﾝ！！　\n自分のホロメン1人のHP10回復。\nアーツ：◇いえす！ｼﾞｬｷﾝｼﾞｬｷﾝ！！　20",
+      "mentions": [],
+      "artist": "風真いろは"
+    },
+    {
+      "number": "hSD06-003",
+      "name": {
+        "ja": "風真いろは"
+      },
+      "variants": [
+        {
+          "id": "hSD06-003:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "535",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD06/hSD06-003_U.png",
+          "products": [
+            "hSD06"
+          ],
+          "illustrator": "TAiGA"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "アーツ：緑一刀両断叩き斬る　30+\n自分のセンターホロメンのHPが減っている時、このアーツ+10。",
+      "mentions": [],
+      "artist": "風真いろは"
+    },
+    {
+      "number": "hSD06-004",
+      "name": {
+        "ja": "風真いろは"
+      },
+      "variants": [
+        {
+          "id": "hSD06-004:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "536",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD06/hSD06-004_C.png",
+          "products": [
+            "hSD06"
+          ],
+          "illustrator": "ぴ助"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "アーツ：緑◇照れ屋な用心棒　60",
+      "mentions": [],
+      "artist": "風真いろは"
+    },
+    {
+      "number": "hSD06-005",
+      "name": {
+        "ja": "風真いろは"
+      },
+      "variants": [
+        {
+          "id": "hSD06-005:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "537",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD06/hSD06-005_C.png",
+          "products": [
+            "hSD06"
+          ]
+        },
+        {
+          "id": "hSD06-005:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2564",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD06-005_C_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hSD06-005:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1721",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD06-005_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "猫屋敷ぷしお"
+        },
+        {
+          "id": "hSD06-005:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2663",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD06-005_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：ブルームエフェクトかざまとおでかけ　\n自分のエールデッキの上から1枚を、自分の#秘密結社holoXを持つホロメンに送る。\nアーツ：緑かざまといっしょ！　30",
+      "mentions": [],
+      "artist": "風真いろは"
+    },
+    {
+      "number": "hSD06-006",
+      "name": {
+        "ja": "風真いろは"
+      },
+      "variants": [
+        {
+          "id": "hSD06-006:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1452",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD06-006_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "黒井ススム"
+        },
+        {
+          "id": "hSD06-006:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "539",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD06/hSD06-006_R.png",
+          "products": [
+            "hSD06"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 220,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：ブルームエフェクトサムライ少女　\n自分のデッキから、[〈ﾁｬｷ丸〉か〈ぽこべぇ〉]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：緑◇刀の錆になるでござる！　50\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [
+        "ﾁｬｷ丸",
+        "ぽこべぇ"
+      ],
+      "artist": "風真いろは"
+    },
+    {
+      "number": "hSD06-007",
+      "name": {
+        "ja": "風真いろは"
+      },
+      "variants": [
+        {
+          "id": "hSD06-007:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "540",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD06/hSD06-007_RR.png",
+          "products": [
+            "hSD06"
+          ]
+        },
+        {
+          "id": "hSD06-007:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "765",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hSD06-007_SR.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "しろみにみ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 180,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：ブルームエフェクト元気をお届け　\n自分の#秘密結社holoXを持つホロメン1人のHP30回復。\nアーツ：緑◇◇天才では？　70+青+50\n自分のステージにエールが5枚以上ある時、このアーツ+50。",
+      "mentions": [],
+      "artist": "風真いろは"
+    },
+    {
+      "number": "hSD06-008",
+      "name": {
+        "ja": "博衣こより"
+      },
+      "variants": [
+        {
+          "id": "hSD06-008:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1718",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD06-008_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "広江礼威"
+        },
+        {
+          "id": "hSD06-008:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "541",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD06/hSD06-008_U.png",
+          "products": [
+            "hSD06"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 70,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：コラボエフェクトずのー！　\n自分のセンターホロメンが#秘密結社holoXを持つ時、自分の手札が5枚以下なら、自分のデッキを1枚引く。\nアーツ：◇どやぁ　10",
+      "mentions": [],
+      "artist": "博衣こより"
+    },
+    {
+      "number": "hSD06-009",
+      "name": {
+        "ja": "鷹嶺ルイ"
+      },
+      "variants": [
+        {
+          "id": "hSD06-009:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "542",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD06/hSD06-009_U.png",
+          "products": [
+            "hSD06"
+          ],
+          "illustrator": "広江礼威"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#トリ",
+        "#お酒"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "アーツ：◇頼れる女幹部　20\n自分のアーカイブの#秘密結社holoXを持つDebutホロメン1枚を手札に戻せる。",
+      "mentions": [],
+      "artist": "鷹嶺ルイ"
+    },
+    {
+      "number": "hSD06-010",
+      "name": {
+        "ja": "ラプラス・ダークネス"
+      },
+      "variants": [
+        {
+          "id": "hSD06-010:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "543",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD06/hSD06-010_U.png",
+          "products": [
+            "hSD06"
+          ],
+          "illustrator": "広江礼威"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 60,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "アーツ：◇狂気の宴　30+\n[コラボポジション限定]このターンの自分のメインステップに自分のSP推しスキルを使っていた時、このアーツ+50。",
+      "mentions": [],
+      "artist": "ラプラス・ダークネス"
+    },
+    {
+      "number": "hSD06-011",
+      "name": {
+        "ja": "ﾁｬｷ丸"
+      },
+      "variants": [
+        {
+          "id": "hSD06-011:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "544",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD06/hSD06-011_C.png",
+          "products": [
+            "hEB01",
+            "hSD06"
+          ],
+          "illustrator": "なかだ絵眞"
+        },
+        {
+          "id": "hSD06-011:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1728",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD06-011_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このツールが付いているホロメンのアーツ+10。\n\n◆1st以上の〈風真いろは〉に付いていたら能力追加\n\n[ターンに1回]相手のターンで、このツールが付いているホロメンがダメージを受けた時、相手のセンターホロメンに特殊ダメージ20を与える。ただし、ダウンしても相手のライフは減らない。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "風真いろは"
+      ]
+    },
+    {
+      "number": "hSD06-012",
+      "name": {
+        "ja": "ぽこべぇ"
+      },
+      "variants": [
+        {
+          "id": "hSD06-012:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "545",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD06/hSD06-012_C.png",
+          "products": [
+            "hSD06"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのHP+10。\n\n◆〈風真いろは〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンのHP+20。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "風真いろは"
+      ]
+    }
+  ]
+}

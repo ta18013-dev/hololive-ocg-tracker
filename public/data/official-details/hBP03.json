@@ -28,5 +28,3347 @@
     "illustrator": "がり",
     "officialId": "2968",
     "fetchedAt": "2026-12-08T06:38:27.483Z"
+  },
+  "hBP03-001": {
+    "name": "姫森ルーナ",
+    "number": "hBP03-001",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]パソコンならわかるのら[ターンに1回]自分のデッキから、カード名に「パソコン」を含むアイテム1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nSP推しスキル：[ホロパワー:-2]ルーナイト集合[ゲームに1回]自分のセンターホロメンが〈姫森ルーナ〉の時に使える:自分のデッキから、〈ルーナイト〉1～4枚を公開し、自分のホロメンに割り振って付ける。そしてデッキをシャッフルする。",
+    "mentions": [
+      "姫森ルーナ",
+      "ルーナイト"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "gaha",
+    "officialId": "565",
+    "fetchedAt": "2026-12-08T07:03:27.580Z"
+  },
+  "hBP03-002": {
+    "name": "獅白ぼたん",
+    "number": "hBP03-002",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]poi[ターンに1回]自分のアーカイブのエール1枚を、自分のバックホロメンの〈獅白ぼたん〉に送る。\nSP推しスキル：[ホロパワー:-2]狙撃[ゲームに1回]自分のセンターホロメンの色が緑の時に使える:相手のDebut以外のセンターホロメンに特殊ダメージ100を与える。",
+    "mentions": [
+      "獅白ぼたん"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "すなれ",
+    "officialId": "566",
+    "fetchedAt": "2026-12-08T07:03:29.932Z"
+  },
+  "hBP03-003": {
+    "name": "さくらみこ",
+    "number": "hBP03-003",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]35P帰ってくるのかッ！？って！[ターンに1回]サイコロを1回振れる:1か2か4か6の時、自分のアーカイブの〈35P〉1枚を手札に戻す。3か5の時、自分のアーカイブの〈35P〉2枚を手札に戻す。\nSP推しスキル：[ホロパワー:-2]あきらめない心にぇ[ゲームに1回]自分のセンターホロメンの色が赤の時に使える:自分の手札を好きな枚数選んで好きな順でデッキの下に戻す。そして手札が5枚になるまで、自分のデッキを引く。",
+    "mentions": [
+      "35P"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "kobuta",
+    "officialId": "567",
+    "fetchedAt": "2026-12-08T07:03:32.214Z"
+  },
+  "hBP03-004": {
+    "name": "FUWAMOCO",
+    "number": "hBP03-004",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-3]モコちゃん！[ターンに1回]自分のエールデッキの上から1枚を、自分の1stホロメンの〈モココ・アビスガード〉に送る。\nSP推しスキル：[ホロパワー:-2]BAU BAU![ゲームに1回]自分の#Adventを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツは、相手のバックホロメンも対象にできる。",
+    "mentions": [
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "みゃーこ",
+    "officialId": "568",
+    "fetchedAt": "2026-12-08T07:03:34.759Z"
+  },
+  "hBP03-005": {
+    "name": "常闇トワ",
+    "number": "hBP03-005",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]デビルズヴォイス[ターンに1回]このターンの間、自分の#歌を持つ[センターホロメンとコラボホロメン]のアーツ+20。\nSP推しスキル：[ホロパワー:-2]悪魔的所業[ゲームに1回]相手のターンで、自分の〈常闇トワ〉がダウンした時に使える:相手のセンターホロメンとコラボホロメンのエール2枚ずつを好きな順でエールデッキの下に戻す。",
+    "mentions": [
+      "常闇トワ"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "夕城",
+    "officialId": "569",
+    "fetchedAt": "2026-12-08T07:03:37.188Z"
+  },
+  "hBP03-006": {
+    "name": "戌神ころね",
+    "number": "hBP03-006",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]無限の体力[ターンに1回]自分のお休みしている〈戌神ころね〉1人をアクティブにする。\nSP推しスキル：[ホロパワー:-3]ウォウウォウウォウウォウ[ゲームに1回]自分の黄ホロメンがダウンした時に使える:そのホロメンのエール1枚を自分の他のホロメンに付け替え、そのダウンしたホロメンを含め重なっているホロメンの中から1枚を手札に戻す。",
+    "mentions": [
+      "戌神ころね"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "nima",
+    "officialId": "570",
+    "fetchedAt": "2026-12-08T07:03:39.841Z"
+  },
+  "hBP03-007": {
+    "name": "角巻わため",
+    "number": "hBP03-007",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]Member sheep いらっしゃい！[ターンに1回]自分のデッキから、ファン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nSP推しスキル：[ホロパワー:-2]わためは悪くないよねぇ？[ゲームに1回]自分のエールデッキの上から2枚を、自分の〈角巻わため〉1人に送る。",
+    "mentions": [
+      "角巻わため"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "望田とうり",
+    "officialId": "571",
+    "fetchedAt": "2026-12-08T07:03:42.348Z"
+  },
+  "hBP03-008": {
+    "name": "アユンダ・リス",
+    "number": "hBP03-008",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホロライブID一家[ターンに1回]自分の#ID1期生を持つホロメンがダウンした時に使える:自分のデッキを1枚引く。\nSP推しスキル：[ホロパワー:-2]がんばり～リス！[ゲームに1回]このターンの間、自分のステージの〈アユンダ・リス〉全員のアーツ+50。",
+    "mentions": [
+      "アユンダ・リス"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "砂利さや(か)",
+    "officialId": "572",
+    "fetchedAt": "2026-12-08T07:03:44.653Z"
+  },
+  "hBP03-009": {
+    "name": "姫森ルーナ",
+    "number": "hBP03-009",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇みんな～、おりゅ～？　10\n自分の〈ルーナイト〉が付いているホロメンがいない時、自分のデッキから、〈ルーナイト〉1枚を公開し、自分のホロメンに付ける。そしてデッキをシャッフルする。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [
+      "ルーナイト"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "officialId": "573",
+    "fetchedAt": "2026-12-08T07:03:46.975Z"
+  },
+  "hBP03-010": {
+    "name": "姫森ルーナ",
+    "number": "hBP03-010",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトお菓子の国のお姫様　\n自分のセンターホロメンが〈姫森ルーナ〉の時、自分のデッキを1枚引く。\nアーツ：白お菓子たべるのら？　20",
+    "mentions": [
+      "姫森ルーナ"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "しぐれうい",
+    "officialId": "574",
+    "fetchedAt": "2026-12-08T07:03:49.510Z"
+  },
+  "hBP03-011": {
+    "name": "姫森ルーナ",
+    "number": "hBP03-011",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：白おつルーナ　40\nアーツ：白◇ぐっどないと～　60",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "かんざきひろ",
+    "officialId": "575",
+    "fetchedAt": "2026-12-08T07:03:51.843Z"
+  },
+  "hBP03-012": {
+    "name": "姫森ルーナ",
+    "number": "hBP03-012",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト一緒に最高のライブにしようね　\nこのターンの間、自分のファンが付いているホロメン1人のアーツ+20。\nアーツ：白◇約束なのら！　40",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "officialId": "576",
+    "fetchedAt": "2026-12-08T07:03:54.175Z"
+  },
+  "hBP03-013": {
+    "name": "姫森ルーナ",
+    "number": "hBP03-013",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ギフトんなたんと一緒に、宇宙に行くのら～！　\n[コラボポジション限定]自分のファンが付いているセンターホロメンの〈姫森ルーナ〉のアーツ+20。\nアーツ：白ムーンギャラクシー　20\n自分のアーカイブの〈ルーナイト〉1枚を自分の〈姫森ルーナ〉に付けられる。",
+    "mentions": [
+      "姫森ルーナ",
+      "ルーナイト"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 110,
+    "bloom": "1st",
+    "illustrator": "かんざきひろ",
+    "officialId": "577",
+    "fetchedAt": "2026-12-08T07:03:56.487Z"
+  },
+  "hBP03-014": {
+    "name": "姫森ルーナ",
+    "number": "hBP03-014",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトルーナについてくるのら～　\n自分の推しホロメンが〈姫森ルーナ〉の時、自分のアーカイブの〈ルーナイト〉1枚を自分の〈姫森ルーナ〉に付けられる。\nアーツ：白白◇お疲れ様なのらね　100+紫+50\nこのホロメンに〈ルーナイト〉が付いている時、このアーツ+50。",
+    "mentions": [
+      "姫森ルーナ",
+      "ルーナイト"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 180,
+    "bloom": "2nd",
+    "illustrator": "かんざきひろ",
+    "officialId": "578",
+    "fetchedAt": "2026-12-08T07:03:59.017Z"
+  },
+  "hBP03-015": {
+    "name": "轟はじめ",
+    "number": "hBP03-015",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ギフトメランコリャック　\n[センターポジション限定]自分の#ReGLOSSを持つコラボホロメンが受けるダメージ-20。\nアーツ：白◇◇これが番長の実力ってやつよ　110+赤+50\n自分の#ReGLOSSを持つバックホロメンが4人以上いる時、このホロメンのアーツ+40。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "© 2016 COVER Corp. MariA",
+    "officialId": "579",
+    "fetchedAt": "2026-12-08T07:04:01.460Z"
+  },
+  "hBP03-016": {
+    "name": "獅白ぼたん",
+    "number": "hBP03-016",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ケモミミ",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇ららーいおん♪　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "580",
+    "fetchedAt": "2026-12-08T07:04:04.037Z"
+  },
+  "hBP03-017": {
+    "name": "獅白ぼたん",
+    "number": "hBP03-017",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ケモミミ",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトプリペア　\n自分の推しホロメンが〈獅白ぼたん〉の時、自分のエールデッキの上から1枚をアーカイブできる:自分のホロメン1人のHP10回復。\nアーツ：緑ぼ。　20",
+    "mentions": [
+      "獅白ぼたん"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "東西",
+    "officialId": "581",
+    "fetchedAt": "2026-12-08T07:04:06.400Z"
+  },
+  "hBP03-018": {
+    "name": "獅白ぼたん",
+    "number": "hBP03-018",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ケモミミ",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：緑ぼたんがアイドルになったら…　40\nアーツ：緑◇絶対、ドキドキさせるから　60",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "トマリ",
+    "officialId": "582",
+    "fetchedAt": "2026-12-08T07:04:08.746Z"
+  },
+  "hBP03-019": {
+    "name": "獅白ぼたん",
+    "number": "hBP03-019",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ケモミミ",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト歌う事は楽しい事　\n自分のバックホロメンのエール1枚をアーカイブできる:相手のセンターホロメンかコラボホロメンに特殊ダメージ30を与える。自分のブルームエフェクト「歌う事は楽しい事」はターンに1回しか使えない。\nアーツ：◇じゅるり　30\n自分の手札の〈角巻わため〉1枚を公開し、デッキの下に戻せる:このホロメンのHP20回復。",
+    "mentions": [
+      "角巻わため"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "583",
+    "fetchedAt": "2026-12-08T07:04:11.269Z"
+  },
+  "hBP03-020": {
+    "name": "獅白ぼたん",
+    "number": "hBP03-020",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ケモミミ",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトSSSSR　\n自分のエールデッキの上から1枚を、自分のバックホロメンの〈獅白ぼたん〉に送る。\nアーツ：緑◇ショッピングカートで来た　50",
+    "mentions": [
+      "獅白ぼたん"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 110,
+    "bloom": "1st",
+    "illustrator": "薫子",
+    "officialId": "584",
+    "fetchedAt": "2026-12-08T07:04:13.681Z"
+  },
+  "hBP03-021": {
+    "name": "獅白ぼたん",
+    "number": "hBP03-021",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ケモミミ",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトなんとかしてくれる獅白ぼたん　\n自分のアーカイブの緑エール1枚ずつを、自分の#シューターを持つバックホロメン1～2人に送れる。\nアーツ：緑◇◇神エイム　110青+50\n自分の推しホロメンが〈獅白ぼたん〉の時、自分のバックホロメンのエール1枚をアーカイブできる:相手のセンターホロメンかコラボホロメンに特殊ダメージ40を与える。",
+    "mentions": [
+      "獅白ぼたん"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "江田藤",
+    "officialId": "585",
+    "fetchedAt": "2026-12-08T07:04:16.093Z"
+  },
+  "hBP03-022": {
+    "name": "アキ・ローゼンタール",
+    "number": "hBP03-022",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ハーフエルフ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ギフト異国の世界の姿　\n[センターポジション・コラボポジション限定]相手のパフォーマンスステップが開始する時に使える:このターンの間、自分のライフは相手の能力で減らない。\nアーツ：緑緑情熱のベリーダンサー　50\n自分の推しホロメンが〈アキ・ローゼンタール〉の時、自分のツールが付いているホロメン全員のHP10回復。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [
+      "アキ・ローゼンタール"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 250,
+    "bloom": "1st",
+    "illustrator": "鴨見カモミ",
+    "officialId": "586",
+    "fetchedAt": "2026-12-08T07:04:18.520Z"
+  },
+  "hBP03-023": {
+    "name": "兎田ぺこら",
+    "number": "hBP03-023",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトあんたたちぃ　\nサイコロを1回振れる:偶数の時、自分のデッキから、ファン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：緑◇◇カードするぺこ　80+\nこのターンに自分の〈兎田ぺこら〉の能力でサイコロを1回以上振っていた時、このアーツ+40。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [
+      "兎田ぺこら"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 230,
+    "bloom": "1st",
+    "illustrator": "さいとうなおき",
+    "officialId": "587",
+    "fetchedAt": "2026-12-08T07:04:21.352Z"
+  },
+  "hBP03-024": {
+    "name": "風真いろは",
+    "number": "hBP03-024",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト風真が護る　\n自分のアーカイブのエール1枚ずつを、自分の[〈風真いろは〉と〈星街すいせい〉]1人ずつに送れる。\nアーツ：緑◇◇◇風真が斬る　100+白+50\nこのホロメンに緑以外のエールが2枚以上付いている時、このアーツ+50。",
+    "mentions": [
+      "風真いろは",
+      "星街すいせい"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "古弥月",
+    "officialId": "588",
+    "fetchedAt": "2026-12-08T07:04:23.983Z"
+  },
+  "hBP03-025": {
+    "name": "さくらみこ",
+    "number": "hBP03-025",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇にゃっはろ～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "589",
+    "fetchedAt": "2026-12-08T07:04:26.295Z"
+  },
+  "hBP03-026": {
+    "name": "さくらみこ",
+    "number": "hBP03-026",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト君と待ち合わせ　\nサイコロを1回振れる:2か4か6の時、相手のセンターホロメンに特殊ダメージ10を与える。3か5の時、自分のデッキを1枚引き、相手のセンターホロメンに特殊ダメージ10を与える。\nアーツ：赤◇さくらの季節　30",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "おるだん",
+    "officialId": "590",
+    "fetchedAt": "2026-12-08T07:04:28.601Z"
+  },
+  "hBP03-027": {
+    "name": "さくらみこ",
+    "number": "hBP03-027",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hWF01",
+        "name": "hololive OFFICIAL CARD GAME ツインウエハース",
+        "officialCategory": "Accessories",
+        "releaseDate": "2026-05-25"
+      }
+    ],
+    "text": "アーツ：◇エリートな水着　40\nアーツ：赤◇ぷにち　60",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "さこもち",
+    "officialId": "2166",
+    "fetchedAt": "2026-12-08T07:04:31.142Z"
+  },
+  "hBP03-028": {
+    "name": "さくらみこ",
+    "number": "hBP03-028",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇応援頼んだぞ　30\nアーツ：赤◇みこぴー！(｀・ω・´)🌸　50\nサイコロを1回振れる:2か4か6の時、相手のセンターホロメンに特殊ダメージ20を与える。3か5の時、相手のセンターホロメンとコラボホロメンに特殊ダメージ20を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "592",
+    "fetchedAt": "2026-12-08T07:04:33.564Z"
+  },
+  "hBP03-029": {
+    "name": "さくらみこ",
+    "number": "hBP03-029",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトにぇ　\n自分のデッキから、〈35P〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：赤◇35Pと記念写真　30+\nこのホロメンに〈35P〉が付いている時、このアーツ+30。",
+    "mentions": [
+      "35P"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "おるだん",
+    "officialId": "593",
+    "fetchedAt": "2026-12-08T07:04:36.125Z"
+  },
+  "hBP03-030": {
+    "name": "さくらみこ",
+    "number": "hBP03-030",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ギフトエリートギャンブル　\n[センターポジション限定][ターンに1回]自分のメインステップで、このホロメンに〈35P〉が付いている時、サイコロを1回振れる:3か5の時、このターンの間、このホロメンのアーツ+50。\nアーツ：赤◇◇エリート巫女　120+緑+50\nこのホロメンに付いている〈35P〉1枚につき、このアーツ+20。",
+    "mentions": [
+      "35P"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "黒兎",
+    "officialId": "594",
+    "fetchedAt": "2026-12-08T07:04:38.554Z"
+  },
+  "hBP03-031": {
+    "name": "赤井はあと",
+    "number": "hBP03-031",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇おはるーじゅ！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "595",
+    "fetchedAt": "2026-12-08T07:04:40.880Z"
+  },
+  "hBP03-032": {
+    "name": "赤井はあと",
+    "number": "hBP03-032",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：赤◇おつるーじゅ！　60",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "はる雪",
+    "officialId": "596",
+    "fetchedAt": "2026-12-08T07:04:43.205Z"
+  },
+  "hBP03-033": {
+    "name": "赤井はあと",
+    "number": "hBP03-033",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト全力でいくぞおおお！　\n相手のセンターホロメンに特殊ダメージ10を与える。その相手のセンターホロメンにツールが付いている時、かわりに、相手のセンターホロメンに特殊ダメージ30を与える。\nアーツ：◇はあちゃまっちゃま～！　40",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "officialId": "597",
+    "fetchedAt": "2026-12-08T07:04:45.542Z"
+  },
+  "hBP03-034": {
+    "name": "赤井はあと",
+    "number": "hBP03-034",
+    "rarity": "RR",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトもう1人のはあと　\n自分のアーカイブの#1期生を持つBuzz以外の[1stホロメンか2ndホロメン]1枚を手札に戻せる。\nアーツ：赤◇レッド オア ルージュ　40+\nサイコロを1回振れる:奇数の時、相手のセンターホロメンとコラボホロメンに特殊ダメージ20を与える。偶数の時、このアーツ+40。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 240,
+    "bloom": "1st",
+    "illustrator": "ハナモト",
+    "officialId": "598",
+    "fetchedAt": "2026-12-08T07:04:47.865Z"
+  },
+  "hBP03-035": {
+    "name": "鷹嶺ルイ",
+    "number": "hBP03-035",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#トリ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：赤◇challenger　50\n自分の推しホロメンが〈鷹嶺ルイ〉の時、自分の手札2枚をアーカイブできる:自分のデッキを3枚引く。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [
+      "鷹嶺ルイ"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 240,
+    "bloom": "1st",
+    "illustrator": "かかげ",
+    "officialId": "599",
+    "fetchedAt": "2026-12-08T07:04:50.396Z"
+  },
+  "hBP03-036": {
+    "name": "小鳥遊キアラ",
+    "number": "hBP03-036",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトハッピータイム　\n自分のデッキから、〈小鳥遊キアラ〉1～4枚を公開し、アーカイブできる。そしてデッキをシャッフルする。\nアーツ：赤◇鋼の翼　50",
+    "mentions": [
+      "小鳥遊キアラ"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "huke",
+    "officialId": "600",
+    "fetchedAt": "2026-12-08T07:04:52.817Z"
+  },
+  "hBP03-037": {
+    "name": "モココ・アビスガード",
+    "number": "hBP03-037",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇フワワじゃないよ、モココだよ　20\nこのアーツは、自分のセンターホロメンが〈フワワ・アビスガード〉の時、エール1枚を必要とせずに使える。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [
+      "フワワ・アビスガード"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "officialId": "601",
+    "fetchedAt": "2026-12-08T07:04:55.343Z"
+  },
+  "hBP03-038": {
+    "name": "モココ・アビスガード",
+    "number": "hBP03-038",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト遊びの時間だー！　\nDebutからBloomした時、自分のデッキから、1stホロメンの〈フワワ・アビスガード〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇モココとドーナツクッキング　30",
+    "mentions": [
+      "フワワ・アビスガード"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "蒼樹うめ",
+    "officialId": "602",
+    "fetchedAt": "2026-12-08T07:04:57.654Z"
+  },
+  "hBP03-039": {
+    "name": "モココ・アビスガード",
+    "number": "hBP03-039",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ギフト魔界乃番犬の暴れん坊　\n自分のリセットステップで、自分のセンターホロメンが〈フワワ・アビスガード〉の時、このホロメンはバックポジションに移動してもお休みしない。\nアーツ：赤青もこもこしてる方　50+\n[コラボポジション限定]自分のセンターホロメンが〈フワワ・アビスガード〉の時、このアーツ+30。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [
+      "フワワ・アビスガード"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 240,
+    "bloom": "1st",
+    "illustrator": "茶椿",
+    "officialId": "603",
+    "fetchedAt": "2026-12-08T07:04:59.964Z"
+  },
+  "hBP03-040": {
+    "name": "フワワ・アビスガード",
+    "number": "hBP03-040",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇チワワじゃないよ、フワワだよ　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "604",
+    "fetchedAt": "2026-12-08T07:05:02.543Z"
+  },
+  "hBP03-041": {
+    "name": "フワワ・アビスガード",
+    "number": "hBP03-041",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇魔界乃番犬のまとめ役　40\nアーツ：青◇ふわふわしてる方　60",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "茶椿",
+    "officialId": "605",
+    "fetchedAt": "2026-12-08T07:05:04.871Z"
+  },
+  "hBP03-042": {
+    "name": "フワワ・アビスガード",
+    "number": "hBP03-042",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトフワ花流水　\n自分のステージに〈モココ・アビスガード〉がいる時、相手のセンターホロメンかバックホロメン1人に特殊ダメージ20を与える。ただし、ダウンしても相手のライフは減らない。\nアーツ：◇◇フワワと森のお散歩　50",
+    "mentions": [
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "みわべさくら",
+    "officialId": "606",
+    "fetchedAt": "2026-12-08T07:05:07.196Z"
+  },
+  "hBP03-043": {
+    "name": "フワワ・アビスガード",
+    "number": "hBP03-043",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：青ドーナツ大好き　60紫+50\nアーツ：青赤◇一緒に食べる？　100紫+50\n[センターポジション限定]自分の推しホロメンが〈FUWAMOCO〉の時、このホロメンのエール1枚を、自分の〈モココ・アビスガード〉に付け替えられる:相手のセンターホロメンに特殊ダメージ50を与える。",
+    "mentions": [
+      "FUWAMOCO",
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "茶ちえ",
+    "officialId": "607",
+    "fetchedAt": "2026-12-08T07:05:13.193Z"
+  },
+  "hBP03-044": {
+    "name": "星街すいせい",
+    "number": "hBP03-044",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトプラネットステージ　\n自分のデッキの上から4枚を見る。その中から、〈星街すいせい〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：青◇バーチャルゴースト　40\n自分の推しホロメンが〈星街すいせい〉の時、このホロメンの青エール1枚を、自分のバックホロメンの〈星街すいせい〉に付け替えられる。",
+    "mentions": [
+      "星街すいせい"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "えいひ",
+    "officialId": "608",
+    "fetchedAt": "2026-12-08T07:05:15.750Z"
+  },
+  "hBP03-045": {
+    "name": "こぼ・かなえる",
+    "number": "hBP03-045",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#ID",
+      "#ID3期生"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトブルーレイン　\n自分の#IDを持つホロメンのエール1枚をアーカイブできる:相手のバックホロメンに特殊ダメージ30を10ずつ割り振って与える。ただし、ダウンしても相手のライフは減らない。\nアーツ：青◇元気いっぱい！　40+\n相手のHPが減っているバックホロメン1人につき、このアーツ+10。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 230,
+    "bloom": "1st",
+    "illustrator": "きな",
+    "officialId": "609",
+    "fetchedAt": "2026-12-08T07:05:18.079Z"
+  },
+  "hBP03-046": {
+    "name": "火威青",
+    "number": "hBP03-046",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇可愛い女の子かと思った？　10\nアーツ：◇◇じゃじゃーん！ 青くんでした。　40\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "610",
+    "fetchedAt": "2026-12-08T07:05:20.399Z"
+  },
+  "hBP03-047": {
+    "name": "火威青",
+    "number": "hBP03-047",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：青◇アフタヌーンティーデートのその後に…　60",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "むっしゅ",
+    "officialId": "611",
+    "fetchedAt": "2026-12-08T07:05:23.001Z"
+  },
+  "hBP03-048": {
+    "name": "火威青",
+    "number": "hBP03-048",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇僕、カッコいいでしょ？　30\nアーツ：◇◇ReGLOSSのボーイッシュ担当　40\nこのホロメンのエール1枚を、自分の#ReGLOSSを持つバックホロメンに付け替えられる。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "612",
+    "fetchedAt": "2026-12-08T07:05:25.330Z"
+  },
+  "hBP03-049": {
+    "name": "火威青",
+    "number": "hBP03-049",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト困ったお姫様たちだね　\n自分のエールデッキから、自分の#ReGLOSSを持つセンターホロメンと同色のエール1枚を公開し、自分の#ReGLOSSを持つホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：青◇◇イケメンにお任せを　50\n相手のセンターホロメンかバックホロメン1人どちらかに、自分の異なるカード名の#ReGLOSSを持つバックホロメン1人につき、特殊ダメージ10を与える。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 230,
+    "bloom": "1st",
+    "illustrator": "Qiu",
+    "officialId": "613",
+    "fetchedAt": "2026-12-08T07:05:27.645Z"
+  },
+  "hBP03-050": {
+    "name": "FUWAMOCO",
+    "number": "hBP03-050",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇◇魔界乃番犬シスターズ　40\n自分のエールデッキから、[赤エールか青エール]1枚を公開し、自分の#Adventを持つホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：青赤2人揃ってFUWAMOCOです！　60\nエクストラ：このホロメンは〈フワワ・アビスガード〉〈モココ・アビスガード〉としても扱う",
+    "mentions": [
+      "フワワ・アビスガード",
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [
+      "青赤"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "© 2016 COVER Corp. MariA",
+    "officialId": "614",
+    "fetchedAt": "2026-12-08T07:05:30.289Z"
+  },
+  "hBP03-052": {
+    "name": "常闇トワ",
+    "number": "hBP03-052",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#歌",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：紫そういう感じなんだ　20\n相手のセンターホロメンに特殊ダメージ10を与える。その後、自分の推しホロメンが〈常闇トワ〉の時、相手の[センターホロメンかコラボホロメン]に付いているツール1枚をアーカイブできる。",
+    "mentions": [
+      "常闇トワ"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "秋赤音",
+    "officialId": "616",
+    "fetchedAt": "2026-12-08T07:05:32.607Z"
+  },
+  "hBP03-053": {
+    "name": "常闇トワ",
+    "number": "hBP03-053",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#歌",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇おつやっぴー　30\nアーツ：紫◇きゅりん　60",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "Guchico",
+    "officialId": "617",
+    "fetchedAt": "2026-12-08T07:05:34.933Z"
+  },
+  "hBP03-054": {
+    "name": "常闇トワ",
+    "number": "hBP03-054",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#歌",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトトワにしか出せない色　\n相手のセンターホロメンかコラボホロメンに特殊ダメージ20を与える。\nアーツ：◇大爆発させちゃうぜ！　30\nこのホロメンの紫エール4枚をアーカイブできる:相手のステージのエール1枚をエールデッキの下に戻す。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "officialId": "618",
+    "fetchedAt": "2026-12-08T07:05:37.287Z"
+  },
+  "hBP03-055": {
+    "name": "常闇トワ",
+    "number": "hBP03-055",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#歌",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：紫トワとお家デートしたっていい　40\nアーツ：紫◇てんQ　50\n自分の#歌を持つバックホロメンがいる時、相手のコラボホロメンに特殊ダメージ20を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "雨傘ゆん",
+    "officialId": "619",
+    "fetchedAt": "2026-12-08T07:05:39.837Z"
+  },
+  "hBP03-056": {
+    "name": "常闇トワ",
+    "number": "hBP03-056",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#歌",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：紫私を縛る固定概念を壊せ　30黄+50\n相手のセンターホロメンかコラボホロメンに特殊ダメージ30を与える。\nアーツ：紫紫◇Break your ×××　80黄+50\n相手のセンターホロメンかコラボホロメンどちらかに、自分の#歌を持つバックホロメン1人につき、特殊ダメージ20を与える。ただし、数える人数は4人まで。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "Mr.Lime",
+    "officialId": "620",
+    "fetchedAt": "2026-12-08T07:05:42.267Z"
+  },
+  "hBP03-057": {
+    "name": "ロボ子さん",
+    "number": "hBP03-057",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇はろーぼー！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "621",
+    "fetchedAt": "2026-12-08T07:05:44.732Z"
+  },
+  "hBP03-058": {
+    "name": "ロボ子さん",
+    "number": "hBP03-058",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇おつろぼー　30\nアーツ：紫◇いちゃあま彼女　60",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "イコモチ",
+    "officialId": "622",
+    "fetchedAt": "2026-12-08T07:05:47.044Z"
+  },
+  "hBP03-059": {
+    "name": "ロボ子さん",
+    "number": "hBP03-059",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトPONしたらその分　\n自分のデッキの上から3枚を見る。その中から、#0期生を持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：◇笑顔になーーれっ　40",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "623",
+    "fetchedAt": "2026-12-08T07:05:49.573Z"
+  },
+  "hBP03-060": {
+    "name": "ロボ子さん",
+    "number": "hBP03-060",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇自称【高性能】　70+緑+50\n相手のステージにエールが7枚以上ある時、このアーツ+70。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "81",
+    "officialId": "624",
+    "fetchedAt": "2026-12-08T07:05:52.037Z"
+  },
+  "hBP03-061": {
+    "name": "戌神ころね",
+    "number": "hBP03-061",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇ぉぁよ～　20\nアーツ：◇◇◇ゆびゆび～　60\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "officialId": "625",
+    "fetchedAt": "2026-12-08T07:05:54.569Z"
+  },
+  "hBP03-062": {
+    "name": "戌神ころね",
+    "number": "hBP03-062",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトころねダイナー　\nこのホロメンのエール1枚をアーカイブできる:自分のデッキから、#ゲーマーズを持つDebutホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：黄ご注文はこれだでな　30",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "フカヒレ",
+    "officialId": "626",
+    "fetchedAt": "2026-12-08T07:05:57.108Z"
+  },
+  "hBP03-063": {
+    "name": "戌神ころね",
+    "number": "hBP03-063",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：黄おつころ～ん　30",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 200,
+    "bloom": "1st",
+    "illustrator": "フカヒレ",
+    "officialId": "627",
+    "fetchedAt": "2026-12-08T07:05:59.433Z"
+  },
+  "hBP03-064": {
+    "name": "戌神ころね",
+    "number": "hBP03-064",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：黄◇ぶるぁあああああ!!!!!!!!!!!!!!　40+\n自分の初期ライフから減っているライフ1につき、このアーツ+10。\nアーツ：◇◇◇おーしぇーい　70",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "officialId": "628",
+    "fetchedAt": "2026-12-08T07:06:01.772Z"
+  },
+  "hBP03-065": {
+    "name": "戌神ころね",
+    "number": "hBP03-065",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ギフトボクシングスタイル　\n[コラボポジション限定]相手のメインステップの間、自分のセンターホロメンの〈戌神ころね〉のHPは相手の能力で減らず、変動しない。\nアーツ：◇◇ほらよ～　30\n自分のエールデッキの上から1枚を、自分の#ゲーマーズを持つホロメンに送る。",
+    "mentions": [
+      "戌神ころね"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "フカヒレ",
+    "officialId": "629",
+    "fetchedAt": "2026-12-08T07:06:04.094Z"
+  },
+  "hBP03-066": {
+    "name": "戌神ころね",
+    "number": "hBP03-066",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ギフトわんだふぉ～♡　\nこのホロメンがダウンした時、自分のエールデッキの上から1枚を自分の〈戌神ころね〉に送る。\nアーツ：黄黄◇最凶天災　120+白+50\nこのアーツの対象が相手の2ndホロメンの時、このホロメンに重なっている1stホロメン1枚をアーカイブできる:このアーツ+50。",
+    "mentions": [
+      "戌神ころね"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "砂利さや(か)",
+    "officialId": "630",
+    "fetchedAt": "2026-12-08T07:06:06.637Z"
+  },
+  "hBP03-067": {
+    "name": "角巻わため",
+    "number": "hBP03-067",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇こんばんドドド～！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "officialId": "631",
+    "fetchedAt": "2026-12-08T07:06:09.189Z"
+  },
+  "hBP03-068": {
+    "name": "角巻わため",
+    "number": "hBP03-068",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：黄わためのうた　20\n自分の〈わためいと〉が付いているホロメンがいる時、自分のアーカイブのエール1枚を自分の黄ホロメンに送れる。",
+    "mentions": [
+      "わためいと"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "illustrator": "ふーみ",
+    "officialId": "632",
+    "fetchedAt": "2026-12-08T07:06:11.730Z"
+  },
+  "hBP03-069": {
+    "name": "角巻わため",
+    "number": "hBP03-069",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：黄癒しのひととき　30\nアーツ：◇◇◇応援してくれるよねぇ？　90",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 190,
+    "bloom": "1st",
+    "illustrator": "ふーみ",
+    "officialId": "633",
+    "fetchedAt": "2026-12-08T07:06:14.085Z"
+  },
+  "hBP03-070": {
+    "name": "角巻わため",
+    "number": "hBP03-070",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトめいっぱい歌って踊ります！　\n自分のステージのホロメンが5人以下の時、自分のデッキから、Debutホロメンの〈角巻わため〉1枚を公開し、ステージに出せる。そしてデッキをシャッフルする。\nアーツ：◇◇最後まで見ててね、わためいと！　30\n自分のエールデッキの上から1枚を、自分のバックホロメンの〈角巻わため〉に送る。",
+    "mentions": [
+      "角巻わため"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "634",
+    "fetchedAt": "2026-12-08T07:06:16.440Z"
+  },
+  "hBP03-071": {
+    "name": "角巻わため",
+    "number": "hBP03-071",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトMember sheep おかえり～　\n自分のアーカイブの〈わためいと〉1枚を手札に戻せる。\nアーツ：黄◇つのまきじゃんけん　50\n相手と勝敗が決まるまでじゃんけんできる:自分が勝った時、このターンの間、このホロメンは赤特攻+30を得る。",
+    "mentions": [
+      "わためいと"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "久蒼穹",
+    "officialId": "635",
+    "fetchedAt": "2026-12-08T07:06:18.755Z"
+  },
+  "hBP03-072": {
+    "name": "角巻わため",
+    "number": "hBP03-072",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ギフトまだまだいくよー！　\nこのホロメンがダウンした時、このホロメンのエール1枚を、自分の他の〈角巻わため〉に付け替えられる。\nアーツ：黄◇◇わためぇ Night Fever!!　80+青+50\n[センターポジション限定]このホロメンにエールが6枚以上付いている時、このターンの間、このホロメンと自分のコラボホロメンのアーツ+100。",
+    "mentions": [
+      "角巻わため"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "ふーみ",
+    "officialId": "636",
+    "fetchedAt": "2026-12-08T07:06:21.077Z"
+  },
+  "hBP03-073": {
+    "name": "アユンダ・リス",
+    "number": "hBP03-073",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID1期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇こんリス　20\nアーツ：◇◇◇ぷるぷる～　60\nこのホロメンのエール1枚を、自分の〈戌神ころね〉に付け替えられる。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [
+      "戌神ころね"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "officialId": "637",
+    "fetchedAt": "2026-12-08T07:06:23.613Z"
+  },
+  "hBP03-074": {
+    "name": "アユンダ・リス",
+    "number": "hBP03-074",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID1期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇繋がる願い　20+\n■自分のステージに〈アイラニ・イオフィフティーン〉がいる時、このアーツ+10。\n\n■自分のステージに〈ムーナ･ホシノヴァ〉がいる時、このアーツ+10。",
+    "mentions": [
+      "アイラニ・イオフィフティーン",
+      "ムーナ･ホシノヴァ"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "きな",
+    "officialId": "638",
+    "fetchedAt": "2026-12-08T07:06:25.943Z"
+  },
+  "hBP03-075": {
+    "name": "アユンダ・リス",
+    "number": "hBP03-075",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID1期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇おつリスー　30\nアーツ：黄◇◇おやすみの思い出　70",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "やとみ",
+    "officialId": "639",
+    "fetchedAt": "2026-12-08T07:06:28.252Z"
+  },
+  "hBP03-076": {
+    "name": "アユンダ・リス",
+    "number": "hBP03-076",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID1期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトいやっほー！ みんな元気？　\n自分のエールデッキから、[緑エールか黄エール]1枚を公開し、自分のホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：◇ぷるぷる、おつリス！！！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "officialId": "640",
+    "fetchedAt": "2026-12-08T07:06:30.761Z"
+  },
+  "hBP03-077": {
+    "name": "アユンダ・リス",
+    "number": "hBP03-077",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID1期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト同期の絆　\n自分のステージのホロメンが5人以下の時、自分のデッキから、#ID1期生を持つDebutホロメン1枚を公開し、ステージに出せる。そしてデッキをシャッフルする。\nアーツ：黄◇ナッツ　40",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "やとみ",
+    "officialId": "641",
+    "fetchedAt": "2026-12-08T07:06:33.073Z"
+  },
+  "hBP03-078": {
+    "name": "アユンダ・リス",
+    "number": "hBP03-078",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID1期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトマジカルサポート　\n自分の#ID1期生を持つホロメンのエール1枚を、自分の他のホロメンに付け替えられる。\nアーツ：黄◇◇魔法の森のリスの女の子　50+青+50\n■このホロメンに緑エールが付いている時、このアーツ+50。\n\n■このホロメンに青エールが付いている時、このアーツ+50。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "ねづみどし",
+    "officialId": "642",
+    "fetchedAt": "2026-12-08T07:06:35.423Z"
+  },
+  "hBP03-079": {
+    "name": "不知火フレア",
+    "number": "hBP03-079",
+    "rarity": "RR",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト今日はステキな日　\n自分のエールデッキから、黄エール1枚を公開し、このホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：黄◇サンライズエール　50+\nこのホロメンにエールが3枚以上付いている時、このアーツ+30。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 240,
+    "bloom": "1st",
+    "illustrator": "紅緒",
+    "officialId": "643",
+    "fetchedAt": "2026-12-08T07:06:38.004Z"
+  },
+  "hBP03-080": {
+    "name": "音乃瀬奏",
+    "number": "hBP03-080",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇ドレミファソラシド～！　20\nアーツ：◇◇◇音楽家の卵！ 音乃瀬～奏で～～～す！　50\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "officialId": "644",
+    "fetchedAt": "2026-12-08T07:06:40.341Z"
+  },
+  "hBP03-081": {
+    "name": "音乃瀬奏",
+    "number": "hBP03-081",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "アーツ：◇明日は月曜日～っ♪　30",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "ルジエ",
+    "officialId": "645",
+    "fetchedAt": "2026-12-08T07:06:42.679Z"
+  },
+  "hBP03-082": {
+    "name": "音乃瀬奏",
+    "number": "hBP03-082",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトここが私のステージだから！　\n自分のステージのエール1～2枚を、このホロメンに付け替えられる。\nアーツ：黄◇◇ぷにぷにじゃないっ　60",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "officialId": "646",
+    "fetchedAt": "2026-12-08T07:06:45.014Z"
+  },
+  "hBP03-083": {
+    "name": "音乃瀬奏",
+    "number": "hBP03-083",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ギフトなんちゅーこった　\n相手のパフォーマンスステップが終了する時、そのパフォーマンスステップに自分のライフが減っていたら、自分のアーカイブのエール1枚をこのホロメンに送れる。\nアーツ：黄◇◇◇歌姫 音乃瀬奏さん　120\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 250,
+    "bloom": "1st",
+    "illustrator": "有芳",
+    "officialId": "647",
+    "fetchedAt": "2026-12-08T07:06:47.397Z"
+  },
+  "hBP03-084": {
+    "name": "ゴージャスパソコン",
+    "number": "hBP03-084",
+    "rarity": "U",
+    "typeRaw": "サポート・アイテム・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このカードは、自分のホロパワー1枚をアーカイブしなければ使えない。\n\n自分のデッキから、自分の推しホロメンと同色の1stホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "六九導イツキ",
+    "officialId": "648",
+    "fetchedAt": "2026-12-08T07:06:50.367Z"
+  },
+  "hBP03-085": {
+    "name": "スーパーパソコン",
+    "number": "hBP03-085",
+    "rarity": "U",
+    "typeRaw": "サポート・アイテム・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "自分のデッキの上から4枚を見る。その中から、[Debutホロメンと1stホロメン]1枚ずつを公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "株式会社unieef",
+    "officialId": "649",
+    "fetchedAt": "2026-12-08T07:06:52.681Z"
+  },
+  "hBP03-086": {
+    "name": "デュアルモニターパソコン",
+    "number": "hBP03-086",
+    "rarity": "C",
+    "typeRaw": "サポート・アイテム・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "自分のデッキから、エクストラ「このホロメンはデッキに何枚でも入れられる」を持つDebutホロメン1～2枚を公開し、ステージに出す。そしてデッキをシャッフルする。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "株式会社unieef",
+    "officialId": "650",
+    "fetchedAt": "2026-12-08T07:06:54.992Z"
+  },
+  "hBP03-087": {
+    "name": "コールアンドレスポンス",
+    "number": "hBP03-087",
+    "rarity": "C",
+    "typeRaw": "サポート・イベント",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "自分のステージのエール1枚を、自分のホロメンに付け替える。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "ちぇりっしゅ",
+    "officialId": "651",
+    "fetchedAt": "2026-12-08T07:06:57.856Z"
+  },
+  "hBP03-089": {
+    "name": "ファンミーティング",
+    "number": "hBP03-089",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "自分のデッキから、ファン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "さかなへん",
+    "officialId": "653",
+    "fetchedAt": "2026-12-08T07:07:00.523Z"
+  },
+  "hBP03-090": {
+    "name": "ホロライブ言えるかな？",
+    "number": "hBP03-090",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "自分のデッキの上から4枚を見る。その中から、Debutホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "丸山奈都希",
+    "officialId": "654",
+    "fetchedAt": "2026-12-08T07:07:02.979Z"
+  },
+  "hBP03-091": {
+    "name": "ホロライブインドネシア1期生",
+    "number": "hBP03-091",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#ID1期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "SAKON",
+    "officialId": "655",
+    "fetchedAt": "2026-12-08T07:07:05.467Z"
+  },
+  "hBP03-092": {
+    "name": "ホロライブ0期生",
+    "number": "hBP03-092",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#0期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "misyune",
+    "officialId": "656",
+    "fetchedAt": "2026-12-08T07:07:08.330Z"
+  },
+  "hBP03-093": {
+    "name": "ホロライブ4期生",
+    "number": "hBP03-093",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#4期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "成海七海",
+    "officialId": "657",
+    "fetchedAt": "2026-12-08T07:07:10.800Z"
+  },
+  "hBP03-094": {
+    "name": "FPS配信",
+    "number": "hBP03-094",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#シューターを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "Gum Shrew",
+    "officialId": "658",
+    "fetchedAt": "2026-12-08T07:07:13.242Z"
+  },
+  "hBP03-095": {
+    "name": "ホロキャップ",
+    "number": "hBP03-095",
+    "rarity": "C",
+    "typeRaw": "サポート・ツール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "◆DebutホロメンかSpotホロメンに付いていたら能力追加\n\n■このツールが付いているホロメンのHP+30。\n\n■このツールが付いているホロメンは相手から特殊ダメージを受けない。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "ぱとり",
+    "officialId": "659",
+    "fetchedAt": "2026-12-08T07:07:15.660Z"
+  },
+  "hBP03-096": {
+    "name": "ライフル",
+    "number": "hBP03-096",
+    "rarity": "U",
+    "typeRaw": "サポート・ツール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このツールが付いているホロメンのアーツ+10。\n\n◆#シューターを持つ1st以上のホロメンに付いていたら能力追加\n\nこのツールが付いているホロメンが、相手のホロメン1人に与える特殊ダメージ+10。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "わにたろー。",
+    "officialId": "660",
+    "fetchedAt": "2026-12-08T07:07:18.201Z"
+  },
+  "hBP03-097": {
+    "name": "リコーダー",
+    "number": "hBP03-097",
+    "rarity": "C",
+    "typeRaw": "サポート・ツール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このツールが付いているホロメンのアーツ+10。\n\n◆1st以上の〈音乃瀬奏〉に付いていたら能力追加\n\nこのツールが付いているホロメンが相手のホロメンをダウンさせた時、自分のデッキを1枚引く。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "音乃瀬奏"
+    ],
+    "colorsRaw": [],
+    "illustrator": "住咲ゆづな",
+    "officialId": "661",
+    "fetchedAt": "2026-12-08T07:07:20.527Z"
+  },
+  "hBP03-098": {
+    "name": "金時",
+    "number": "hBP03-098",
+    "rarity": "U",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈さくらみこ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがコラボした時、自分のデッキを1枚引く。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "さくらみこ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "662",
+    "fetchedAt": "2026-12-08T07:07:23.056Z"
+  },
+  "hBP03-099": {
+    "name": "マグチ",
+    "number": "hBP03-099",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈さくらみこ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがコラボした時、このターンの間、自分のセンターホロメンの〈さくらみこ〉のアーツ+10。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "さくらみこ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "663",
+    "fetchedAt": "2026-12-08T07:07:25.397Z"
+  },
+  "hBP03-100": {
+    "name": "ペロ",
+    "number": "hBP03-100",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈フワワ・アビスガード〉か〈モココ・アビスガード〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンのアーツに必要なエールの色すべてを無色エールにする。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "フワワ・アビスガード",
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "664",
+    "fetchedAt": "2026-12-08T07:07:27.713Z"
+  },
+  "hBP03-101": {
+    "name": "ビビ",
+    "number": "hBP03-101",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈常闇トワ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンが、相手のホロメン1人に与える特殊ダメージ+10。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "常闇トワ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "665",
+    "fetchedAt": "2026-12-08T07:07:30.040Z"
+  },
+  "hBP03-102": {
+    "name": "フトイヌ",
+    "number": "hBP03-102",
+    "rarity": "U",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈戌神ころね〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがコラボした時、自分のアーカイブの黄エール1枚をこのホロメンに送れる。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "戌神ころね"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "666",
+    "fetchedAt": "2026-12-08T07:07:32.365Z"
+  },
+  "hBP03-103": {
+    "name": "ホソイヌ",
+    "number": "hBP03-103",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈戌神ころね〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがダウンした時、自分のホロパワー1枚をアーカイブできる:このマスコットを手札に戻す。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "戌神ころね"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "667",
+    "fetchedAt": "2026-12-08T07:07:34.683Z"
+  },
+  "hBP03-104": {
+    "name": "Riscot",
+    "number": "hBP03-104",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈アユンダ・リス〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがコラボした時、自分のステージのエール1枚を、このホロメンに付け替えられる。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "アユンダ・リス"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "668",
+    "fetchedAt": "2026-12-08T07:07:37.228Z"
+  },
+  "hBP03-106": {
+    "name": "SSRB",
+    "number": "hBP03-106",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このファンが付いているホロメンの能力でエールをアーカイブする時、アーカイブするエール1枚のかわりに、このファンをアーカイブできる。\n\nこのファンは、自分の〈獅白ぼたん〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "獅白ぼたん"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "670",
+    "fetchedAt": "2026-12-08T07:07:39.554Z"
+  },
+  "hBP03-108": {
+    "name": "はあとん",
+    "number": "hBP03-108",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [
+      "#白上'sキャラクター"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このファンが付いているホロメンが能力でサイコロを振った時、このファンをアーカイブできる:そのサイコロの結果をすべて無くし、はじめからサイコロを振り直す。\n\nこのファンは、自分の〈赤井はあと〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "赤井はあと"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "672",
+    "fetchedAt": "2026-12-08T07:07:41.924Z"
+  },
+  "hBP03-109": {
+    "name": "Ruffians",
+    "number": "hBP03-109",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "相手のターンで、このファンが付いているホロメンがダウンした時、自分のアーカイブの青エール1枚を、自分の〈フワワ・アビスガード〉に送れる。\n\nこのファンは、自分の〈フワワ・アビスガード〉か〈モココ・アビスガード〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "フワワ・アビスガード",
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "673",
+    "fetchedAt": "2026-12-08T07:07:44.249Z"
+  },
+  "hBP03-111": {
+    "name": "ころねすきー",
+    "number": "hBP03-111",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "このファンが付いているホロメンのバトンタッチに必要な無色エール-1。\n\nこのファンは、自分の〈戌神ころね〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "戌神ころね"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "675",
+    "fetchedAt": "2026-12-08T07:07:46.786Z"
+  },
+  "hBP03-113": {
+    "name": "Risuners",
+    "number": "hBP03-113",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "[ターンに1回]このファンが付いているホロメンにエールが付いた時、このターンの間、このホロメンのアーツ+10。\n\nこのファンは、自分の〈アユンダ・リス〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "アユンダ・リス"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "677",
+    "fetchedAt": "2026-12-08T07:07:49.376Z"
+  },
+  "hBP03-088": {
+    "name": "凸待ち",
+    "number": "hBP03-088",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      },
+      {
+        "code": "hEB01",
+        "name": "エクストラブースター サマー・ホログラム",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-08-21"
+      },
+      {
+        "code": "hSD13",
+        "name": "スタートデッキ 推し Justice",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "このカードは、自分のライフが相手より少ない時にしか使えない。\n\n相手のコラボホロメンがいない時、相手は、自身のバックホロメン1人をコラボポジションに移動させる（移動はコラボとしては扱わない）。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "さかなへん",
+    "officialId": "652",
+    "fetchedAt": "2026-12-08T07:07:52.102Z"
+  },
+  "hBP03-105": {
+    "name": "ルーナイト",
+    "number": "hBP03-105",
+    "rarity": "U",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      },
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "相手のターンで、このファンが付いているホロメンがダメージを受ける時、このファンをアーカイブできる:このファンが付いていたホロメンの受けるダメージ-30。\n\nこのファンは、自分の〈姫森ルーナ〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "姫森ルーナ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "669",
+    "fetchedAt": "2026-12-08T07:07:54.667Z"
+  },
+  "hBP03-107": {
+    "name": "35P",
+    "number": "hBP03-107",
+    "rarity": "U",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      },
+      {
+        "code": "hSD16",
+        "name": "ライブスタートデッキ さくらみこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "■このファンが付いているホロメンがアーツを使う時、このファンを赤エールとしても扱う。\n\n■このファンが付いているホロメンがダウンした時、相手は、自身のデッキを1枚引ける。\n\nこのファンは、自分の〈さくらみこ〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "さくらみこ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "671",
+    "fetchedAt": "2026-12-08T07:07:57.206Z"
+  },
+  "hBP03-110": {
+    "name": "ろぼさー",
+    "number": "hBP03-110",
+    "rarity": "U",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      },
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "■このファンが付いているホロメンがアーツを使う時、このファンを紫エールとしても扱う。\n\n■このファンが付いているホロメンのアーツ-10。\n\nこのファンは、自分の〈ロボ子さん〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "ロボ子さん"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "674",
+    "fetchedAt": "2026-12-08T07:07:59.751Z"
+  },
+  "hBP03-112": {
+    "name": "わためいと",
+    "number": "hBP03-112",
+    "rarity": "U",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      },
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "相手のターンで、このファンが付いているホロメンがダウンした時、このホロメンの黄エール1～2枚を、自分の他の〈角巻わため〉1人に付け替えられる。\n\nこのファンは、自分の〈角巻わため〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "角巻わため"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "676",
+    "fetchedAt": "2026-12-08T07:08:02.696Z"
+  },
+  "hBP03-009_02": {
+    "name": "姫森ルーナ",
+    "number": "hBP03-009",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "アーツ：◇みんな～、おりゅ～？　10\n自分の〈ルーナイト〉が付いているホロメンがいないなら、自分のデッキから、〈ルーナイト〉1枚を公開し、自分のホロメンに付ける。そしてデッキをシャッフルする。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [
+      "ルーナイト"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "officialId": "1584",
+    "fetchedAt": "2026-12-08T07:17:25.444Z"
+  },
+  "hBP03-057_02": {
+    "name": "ロボ子さん",
+    "number": "hBP03-057",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "アーツ：◇はろーぼー！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "1590",
+    "fetchedAt": "2026-12-08T07:17:27.856Z"
+  },
+  "hBP03-061_02": {
+    "name": "戌神ころね",
+    "number": "hBP03-061",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "アーツ：◇ぉぁよ～　20\nアーツ：◇◇◇ゆびゆび～　60\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "officialId": "1591",
+    "fetchedAt": "2026-12-08T07:17:30.193Z"
+  },
+  "hBP03-031_02": {
+    "name": "赤井はあと",
+    "number": "hBP03-031",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：◇おはるーじゅ！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "1901",
+    "fetchedAt": "2026-12-08T07:22:29.753Z"
+  },
+  "hBP03-067_02": {
+    "name": "角巻わため",
+    "number": "hBP03-067",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：◇こんばんドドド～！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "officialId": "1905",
+    "fetchedAt": "2026-12-08T07:22:32.294Z"
+  },
+  "hBP03-025_02": {
+    "name": "さくらみこ",
+    "number": "hBP03-025",
+    "rarity": "HR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：◇にゃっはろ～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "アのひと",
+    "officialId": "2022",
+    "fetchedAt": "2026-12-08T07:27:20.362Z"
+  },
+  "hBP03-030_02": {
+    "name": "さくらみこ",
+    "number": "hBP03-030",
+    "rarity": "SR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hCS01",
+        "name": "【hololive production OFFICIAL SHOP限定】hololive OFFICIAL CARD GAME 1st Anniversary Celebration Set",
+        "officialCategory": "Accessories",
+        "releaseDate": "2025-06-27"
+      }
+    ],
+    "text": "キーワード：ギフトエリートギャンブル　\n[センターポジション限定][ターンに1回]自分のメインステップで、このホロメンに〈35P〉が付いている時、サイコロを1回振れる:3か5の時、このターンの間、このホロメンのアーツ+50。\nアーツ：赤◇◇エリート巫女　120+緑+50\nこのホロメンに付いている〈35P〉1枚につき、このアーツ+20。",
+    "mentions": [
+      "35P"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "雪子",
+    "officialId": "1176",
+    "fetchedAt": "2026-12-08T07:36:59.822Z"
+  },
+  "hBP03-093_02": {
+    "name": "ホロライブ4期生",
+    "number": "hBP03-093",
+    "rarity": "P",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#4期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "TAYA",
+    "officialId": "1159",
+    "fetchedAt": "2026-12-08T07:42:01.097Z"
   }
 }

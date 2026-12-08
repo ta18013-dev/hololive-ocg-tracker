@@ -1,0 +1,409 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD17",
+  "setName": "ライブスタートデッキ 星街すいせい",
+  "cards": [
+    {
+      "number": "hSD17-001",
+      "name": {
+        "ja": "星街すいせい"
+      },
+      "variants": [
+        {
+          "id": "hSD17-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "2098",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD17/hSD17-001_OC.png",
+          "products": [
+            "hSD17"
+          ],
+          "illustrator": "玲汰"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-3]張り切ってがんばろーー!!![ターンに1回]自分のエールデッキの上から1枚を自分のホロメンに送る。\nSP推しスキル：[ホロパワー:-2]流れ星[ゲームに1回]自分のセンターホロメンが〈星街すいせい〉なら、相手のバックホロメン1人に特殊ダメージ50を与える。",
+      "mentions": [
+        "星街すいせい"
+      ],
+      "artist": "星街すいせい"
+    },
+    {
+      "number": "hSD17-002",
+      "name": {
+        "ja": "星街すいせい"
+      },
+      "variants": [
+        {
+          "id": "hSD17-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2099",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD17/hSD17-002_C.png",
+          "products": [
+            "hSD17"
+          ],
+          "illustrator": "七海喜つゆり"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇バーチャルアイドル・星街すいせい　20",
+      "mentions": [],
+      "artist": "星街すいせい"
+    },
+    {
+      "number": "hSD17-003",
+      "name": {
+        "ja": "星街すいせい"
+      },
+      "variants": [
+        {
+          "id": "hSD17-003:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2100",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD17/hSD17-003_C.png",
+          "products": [
+            "hSD17"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 70,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：青今日もあなたのそばに -すいせい-　30",
+      "mentions": [],
+      "artist": "星街すいせい"
+    },
+    {
+      "number": "hSD17-004",
+      "name": {
+        "ja": "星街すいせい"
+      },
+      "variants": [
+        {
+          "id": "hSD17-004:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2101",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD17/hSD17-004_C.png",
+          "products": [
+            "hSD17"
+          ]
+        },
+        {
+          "id": "hSD17-004:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2471",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD17-004_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ぶし"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：コラボエフェクトファーストスター　\n自分が後攻で最初のターンなら、相手のバックホロメン1人に特殊ダメージ20を与える。\nアーツ：◇私だけの輝き　20",
+      "mentions": [],
+      "artist": "星街すいせい"
+    },
+    {
+      "number": "hSD17-005",
+      "name": {
+        "ja": "星街すいせい"
+      },
+      "variants": [
+        {
+          "id": "hSD17-005:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2102",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD17/hSD17-005_U.png",
+          "products": [
+            "hSD17"
+          ],
+          "illustrator": "みゃーこ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇よーし、レッスン開始だー！　20\n相手のバックホロメン1人に特殊ダメージ10を与える。",
+      "mentions": [],
+      "artist": "星街すいせい"
+    },
+    {
+      "number": "hSD17-006",
+      "name": {
+        "ja": "星街すいせい"
+      },
+      "variants": [
+        {
+          "id": "hSD17-006:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2103",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD17/hSD17-006_C.png",
+          "products": [
+            "hSD17"
+          ],
+          "illustrator": "まるえり"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇そろそろ始まるよ！　30\nアーツ：青◇みんな準備はできてる？　50",
+      "mentions": [],
+      "artist": "星街すいせい"
+    },
+    {
+      "number": "hSD17-007",
+      "name": {
+        "ja": "星街すいせい"
+      },
+      "variants": [
+        {
+          "id": "hSD17-007:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2104",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD17/hSD17-007_U.png",
+          "products": [
+            "hSD17"
+          ],
+          "illustrator": "のずみ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ブルームエフェクトMessage for You -すいせい-　\n[バックポジション限定]相手のバックホロメン1人に特殊ダメージ10を与える。\nアーツ：◇バレンタイン……か……　30",
+      "mentions": [],
+      "artist": "星街すいせい"
+    },
+    {
+      "number": "hSD17-008",
+      "name": {
+        "ja": "星街すいせい"
+      },
+      "variants": [
+        {
+          "id": "hSD17-008:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2105",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD17/hSD17-008_R.png",
+          "products": [
+            "hSD17"
+          ],
+          "illustrator": "玲汰"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ギフト明日への歌　\n相手のターンで、このホロメンがダウンした時、自分のデッキを1枚引く。\nアーツ：青◇あなたの一番星　40\n相手のバックホロメン1人に特殊ダメージ10を与える。",
+      "mentions": [],
+      "artist": "星街すいせい"
+    },
+    {
+      "number": "hSD17-009",
+      "name": {
+        "ja": "星街すいせい"
+      },
+      "variants": [
+        {
+          "id": "hSD17-009:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2106",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD17/hSD17-009_RR.png",
+          "products": [
+            "hSD17"
+          ],
+          "illustrator": "green322"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 170,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：コラボエフェクト踊ったもん勝ち！　\nこのターンの間、このホロメンのアーツ+20。\nアーツ：青青◇キラキラの向こう側へ　110紫+30",
+      "mentions": [],
+      "artist": "星街すいせい"
+    },
+    {
+      "number": "hSD17-010",
+      "name": {
+        "ja": "ステラ"
+      },
+      "variants": [
+        {
+          "id": "hSD17-010:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2107",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD17/hSD17-010_C.png",
+          "products": [
+            "hSD17"
+          ],
+          "illustrator": "みゃーこ"
+        },
+        {
+          "id": "hSD17-010:P:01",
+          "label": "P パラレル01",
+          "rarity": "P",
+          "suffix": "01",
+          "officialId": "2696",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD17-010_P_01.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "相手のDebut以外のバックホロメン1人に特殊ダメージ20を与える。自分の〈ステラ〉はターンに1回しか使えない。",
+      "mentions": [
+        "ステラ"
+      ]
+    }
+  ]
+}

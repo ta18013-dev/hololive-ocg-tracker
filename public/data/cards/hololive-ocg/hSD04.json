@@ -1,0 +1,620 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD04",
+  "setName": "スタートデッキ 紫 癒月ちょこ",
+  "cards": [
+    {
+      "number": "hSD04-001",
+      "name": {
+        "ja": "癒月ちょこ"
+      },
+      "variants": [
+        {
+          "id": "hSD04-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "253",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-001_OC.png",
+          "products": [
+            "hSD04"
+          ],
+          "illustrator": "松尾 省吾"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]パープルマイク[ターンに1回]このターンの間、自分の紫センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]カードチェンジ[ゲームに1回]自分のデッキを2枚引いた後、手札1枚をアーカイブする。",
+      "mentions": [],
+      "artist": "癒月ちょこ"
+    },
+    {
+      "number": "hSD04-002",
+      "name": {
+        "ja": "癒月ちょこ"
+      },
+      "variants": [
+        {
+          "id": "hSD04-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "254",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-002_C.png",
+          "products": [
+            "hSD04"
+          ]
+        },
+        {
+          "id": "hSD04-002:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "819",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD04-002_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：◇魔界の保健医　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "癒月ちょこ"
+    },
+    {
+      "number": "hSD04-002_02",
+      "name": {
+        "ja": "癒月ちょこ"
+      },
+      "variants": [
+        {
+          "id": "hSD04-002_02:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1261",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hSD04-002_02_C.png",
+          "products": [
+            "hBP05"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：◇魔界の保健医　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "癒月ちょこ"
+    },
+    {
+      "number": "hSD04-003",
+      "name": {
+        "ja": "癒月ちょこ"
+      },
+      "variants": [
+        {
+          "id": "hSD04-003:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "255",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-003_C.png",
+          "products": [
+            "hSD04"
+          ],
+          "illustrator": "さとうぽて"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 60,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：コラボエフェクトグッイブニ～ング　\n自分の推しホロメンの色が紫の時、自分のデッキを1枚引く。\nアーツ：紫◇マイキュ～トスチュ～デ～ンツ　30",
+      "mentions": [],
+      "artist": "癒月ちょこ"
+    },
+    {
+      "number": "hSD04-004",
+      "name": {
+        "ja": "癒月ちょこ"
+      },
+      "variants": [
+        {
+          "id": "hSD04-004:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "256",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-004_U.png",
+          "products": [
+            "hSD04"
+          ],
+          "illustrator": "とぴあ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 60,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：コラボエフェクト地獄盛りごはん　\n自分の手札1枚をアーカイブできる:自分のデッキから、#食べ物を持つイベント1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：紫いっぱい食べてね♡　20",
+      "mentions": [],
+      "artist": "癒月ちょこ"
+    },
+    {
+      "number": "hSD04-005",
+      "name": {
+        "ja": "癒月ちょこ"
+      },
+      "variants": [
+        {
+          "id": "hSD04-005:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "257",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-005_C.png",
+          "products": [
+            "hSD04"
+          ],
+          "illustrator": "桝石きのと"
+        },
+        {
+          "id": "hSD04-005:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2185",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hSD04-005_P.png",
+          "products": [
+            "hWF01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：紫おつかれいと……　20\nアーツ：紫◇あ～む（ﾁｭｯ）　40",
+      "mentions": [],
+      "artist": "癒月ちょこ"
+    },
+    {
+      "number": "hSD04-006",
+      "name": {
+        "ja": "癒月ちょこ"
+      },
+      "variants": [
+        {
+          "id": "hSD04-006:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "258",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-006_C.png",
+          "products": [
+            "hSD04"
+          ],
+          "illustrator": "Nardack"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：紫◇禁断のキッス　30\nこのアーツで相手のホロメンにダメージを与えた時、与えたダメージ10につき、このホロメンのHP10回復。",
+      "mentions": [],
+      "artist": "癒月ちょこ"
+    },
+    {
+      "number": "hSD04-007",
+      "name": {
+        "ja": "癒月ちょこ"
+      },
+      "variants": [
+        {
+          "id": "hSD04-007:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "499",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD04-007_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hSD04-007:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2661",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD04-007_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hSD04-007:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "259",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-007_U.png",
+          "products": [
+            "hSD04"
+          ]
+        },
+        {
+          "id": "hSD04-007:U:02",
+          "label": "U パラレル02",
+          "rarity": "U",
+          "suffix": "02",
+          "officialId": "2562",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD04-007_U_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 110,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：ブルームエフェクトちょっこーん！　\n自分のアーカイブのLIMITED以外のイベント1枚を手札に戻せる。\nアーツ：◇◇大好き！ちゅっ♡　30\n自分のバックホロメン1人のHP20回復。",
+      "mentions": [],
+      "artist": "癒月ちょこ"
+    },
+    {
+      "number": "hSD04-008",
+      "name": {
+        "ja": "癒月ちょこ"
+      },
+      "variants": [
+        {
+          "id": "hSD04-008:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "260",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-008_R.png",
+          "products": [
+            "hSD04"
+          ],
+          "illustrator": "いちかわはる"
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 230,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：紫◇がんばってつくったよ　40\nアーツ：紫紫◇召し上がれ　60+\n自分のアーカイブの#食べ物を持つイベント1枚を手札に戻せる:このアーツ+20。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [],
+      "artist": "癒月ちょこ"
+    },
+    {
+      "number": "hSD04-009",
+      "name": {
+        "ja": "癒月ちょこ"
+      },
+      "variants": [
+        {
+          "id": "hSD04-009:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "261",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-009_RR.png",
+          "products": [
+            "hSD04"
+          ]
+        },
+        {
+          "id": "hSD04-009:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "447",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hSD04-009_SR.png",
+          "products": [
+            "hBP02"
+          ],
+          "illustrator": "saihate"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 190,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：紫◇33… 22… 11…　50緑+50\nアーツ：紫紫◇あくとっ　60+緑+50\nこのターンに自分が使っていたイベント1枚につき、このアーツ+40。",
+      "mentions": [],
+      "artist": "癒月ちょこ"
+    },
+    {
+      "number": "hSD04-010",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hSD04-010:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "262",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-010_U.png",
+          "products": [
+            "hSD04"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [],
+      "bloomLevel": "Spot",
+      "hp": 60,
+      "tags": [
+        "#JP",
+        "#2期生"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：コラボエフェクトちよこーーッ！！　\n自分のセンターホロメンが〈癒月ちょこ〉の時、自分のアーカイブのエール1枚を自分のホロメンに送れる。\nアーツ：◇◇地獄くじ引き、引かせるぞっ　20\nエクストラ：このホロメンはBloomできない",
+      "mentions": [
+        "癒月ちょこ"
+      ],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hSD04-011",
+      "name": {
+        "ja": "姫森ルーナ"
+      },
+      "variants": [
+        {
+          "id": "hSD04-011:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "263",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-011_U.png",
+          "products": [
+            "hSD04"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [],
+      "bloomLevel": "Spot",
+      "hp": 60,
+      "tags": [
+        "#JP",
+        "#4期生"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：コラボエフェクトちょこてんて～　\n自分のホロパワーを見る。その中から1枚を公開し、手札に加える。そして自分の手札1枚をホロパワーにする。\nアーツ：◇んな～～～～～～～～　10\nエクストラ：このホロメンはBloomできない",
+      "mentions": [],
+      "artist": "姫森ルーナ"
+    },
+    {
+      "number": "hSD04-012",
+      "name": {
+        "ja": "スバちょこルーナ"
+      },
+      "variants": [
+        {
+          "id": "hSD04-012:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "264",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-012_U.png",
+          "products": [
+            "hSD04"
+          ],
+          "illustrator": "ガゥ"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、〈大空スバル〉と〈癒月ちょこ〉と〈姫森ルーナ〉を好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": [
+        "大空スバル",
+        "癒月ちょこ",
+        "姫森ルーナ"
+      ]
+    },
+    {
+      "number": "hSD04-013",
+      "name": {
+        "ja": "ちょこのオムライス"
+      },
+      "variants": [
+        {
+          "id": "hSD04-013:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "265",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-013_C.png",
+          "products": [
+            "hSD04"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": false,
+      "colors": [],
+      "tags": [
+        "#食べ物"
+      ],
+      "branches": [],
+      "groups": [],
+      "text": "自分のホロメン1人を選ぶ。選んだホロメンのHP20回復。自分のステージに#料理を持つホロメンがいる時、さらに、このターンの間、選んだホロメンのアーツ+20。",
+      "mentions": []
+    },
+    {
+      "number": "hSD04-014",
+      "name": {
+        "ja": "しょこら"
+      },
+      "variants": [
+        {
+          "id": "hSD04-014:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "266",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD04-014_C.png",
+          "products": [
+            "hSD04"
+          ],
+          "illustrator": "はずき"
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈癒月ちょこ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがBloomした時、このホロメンのHP20回復。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "癒月ちょこ"
+      ]
+    }
+  ]
+}

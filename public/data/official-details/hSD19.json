@@ -1,0 +1,280 @@
+{
+  "hSD19-004": {
+    "name": "大空スバル",
+    "number": "hSD19-004",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト大空スマイル　\n自分が後攻で最初のターンなら、自分のデッキから、Debutホロメン1枚を公開し、ステージに出す。そしてデッキをシャッフルする。\nアーツ：◇しゅばぁ　20",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "あす",
+    "officialId": "2473",
+    "fetchedAt": "2026-12-08T07:44:37.388Z"
+  },
+  "hSD19-001": {
+    "name": "大空スバル",
+    "number": "hSD19-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD19",
+        "name": "ライブスタートデッキ 大空スバル",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-3]ごめんｹﾄﾞ[ターンに1回]自分のアーカイブのホロメン1枚を手札に戻す。\nSP推しスキル：[ホロパワー:-2]おさんぽスバル[ゲームに1回]自分のアーカイブのエールを自分の〈大空スバル〉1～2人に1枚ずつ送る。",
+    "mentions": [
+      "大空スバル"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "GIN",
+    "officialId": "2119",
+    "fetchedAt": "2026-12-08T07:51:45.957Z"
+  },
+  "hSD19-002": {
+    "name": "大空スバル",
+    "number": "hSD19-002",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hSD19",
+        "name": "ライブスタートデッキ 大空スバル",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇あじまるあじまる～　10",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "illustrator": "七海喜つゆり",
+    "officialId": "2120",
+    "fetchedAt": "2026-12-08T07:51:48.380Z"
+  },
+  "hSD19-003": {
+    "name": "大空スバル",
+    "number": "hSD19-003",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hSD19",
+        "name": "ライブスタートデッキ 大空スバル",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：黄今日もあなたのそばに -スバル-　20+\n自分のライフが2以下なら、このアーツ+10。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "officialId": "2121",
+    "fetchedAt": "2026-12-08T07:51:50.921Z"
+  },
+  "hSD19-005": {
+    "name": "大空スバル",
+    "number": "hSD19-005",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hSD19",
+        "name": "ライブスタートデッキ 大空スバル",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：ギフトダンスレッスンなんですｹｰﾄﾞ　\nこのホロメンが相手のセンターホロメンから受けるダメージ-10。\nアーツ：◇いっちにー、ホワッ、ホワッ！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "月森もち",
+    "officialId": "2123",
+    "fetchedAt": "2026-12-08T07:51:53.352Z"
+  },
+  "hSD19-006": {
+    "name": "大空スバル",
+    "number": "hSD19-006",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hSD19",
+        "name": "ライブスタートデッキ 大空スバル",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇いっぱい頑張る！　20\nアーツ：黄◇いっぱい楽しむ！　40",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "まるえり",
+    "officialId": "2124",
+    "fetchedAt": "2026-12-08T07:51:55.813Z"
+  },
+  "hSD19-007": {
+    "name": "大空スバル",
+    "number": "hSD19-007",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hSD19",
+        "name": "ライブスタートデッキ 大空スバル",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト青春エール　\n自分のアーカイブのエール1枚をこのホロメンに送る。\nアーツ：◇忘れてなんかやるもんか　30+\nこのホロメンにエールが2枚以上付いているなら、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "ごろー＊",
+    "officialId": "2125",
+    "fetchedAt": "2026-12-08T07:51:58.130Z"
+  },
+  "hSD19-008": {
+    "name": "大空スバル",
+    "number": "hSD19-008",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hSD19",
+        "name": "ライブスタートデッキ 大空スバル",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇萌え萌えギュン　20+\n[コラボポジション限定]相手のステージに2ndホロメンがいるなら、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "ぷらこ",
+    "officialId": "2126",
+    "fetchedAt": "2026-12-08T07:52:00.553Z"
+  },
+  "hSD19-009": {
+    "name": "大空スバル",
+    "number": "hSD19-009",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hSD19",
+        "name": "ライブスタートデッキ 大空スバル",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：黄黄ダンシング・プレアデス　80+白+30\n自分のライフが2以下なら、このアーツ+10。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 180,
+    "bloom": "2nd",
+    "illustrator": "ソンシル",
+    "officialId": "2127",
+    "fetchedAt": "2026-12-08T07:52:03.087Z"
+  },
+  "hSD19-010": {
+    "name": "ごきげんカレー",
+    "number": "hSD19-010",
+    "rarity": "C",
+    "typeRaw": "サポート・イベント",
+    "tags": [
+      "#食べ物"
+    ],
+    "products": [
+      {
+        "code": "hSD19",
+        "name": "ライブスタートデッキ 大空スバル",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "自分のホロメンのHP30回復。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "紅木春",
+    "officialId": "2128",
+    "fetchedAt": "2026-12-08T07:52:05.514Z"
+  }
+}

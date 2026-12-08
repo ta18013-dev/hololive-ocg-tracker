@@ -1,0 +1,396 @@
+{
+  "hSD05-009": {
+    "name": "轟はじめ",
+    "number": "hSD05-009",
+    "rarity": "SR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトダンスでこの世界に彩を！　\n自分のデッキから、#ReGLOSSを持つ[Debutホロメンか1stホロメン]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：白白◇滅紫の雷　80+紫+50\n自分のステージに〈轟はじめ〉以外の#ReGLOSSを持つホロメンがいる時、このアーツ+30。",
+    "mentions": [
+      "轟はじめ"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 180,
+    "bloom": "2nd",
+    "illustrator": "BISAI",
+    "officialId": "764",
+    "fetchedAt": "2026-12-08T07:08:07.331Z"
+  },
+  "hSD05-002": {
+    "name": "轟はじめ",
+    "number": "hSD05-002",
+    "rarity": "HR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP09",
+        "name": "ブースターパック「ボリュームヴォルテックス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-09-19"
+      }
+    ],
+    "text": "アーツ：◇ぶんぶんぶーん！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "耳ン",
+    "officialId": "2970",
+    "fetchedAt": "2026-12-08T07:36:33.118Z"
+  },
+  "hSD05-007": {
+    "name": "轟はじめ",
+    "number": "hSD05-007",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト宇宙一の番長を目指すなんでも屋　\n自分のデッキを1枚引く。\nアーツ：◇度胸、愛嬌、最強　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "officialId": "523",
+    "fetchedAt": "2026-12-08T07:38:39.817Z"
+  },
+  "hSD05-011": {
+    "name": "一条莉々華",
+    "number": "hSD05-011",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト任せておきなさい！　\n自分のセンターホロメンが#ReGLOSSを持つ時、自分の手札が5枚以下なら、自分のデッキを1枚引く。\nアーツ：◇社長の推し事　20",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "illustrator": "Watersnake",
+    "officialId": "1723",
+    "fetchedAt": "2026-12-08T07:42:52.741Z"
+  },
+  "hSD05-001": {
+    "name": "轟はじめ",
+    "number": "hSD05-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトマイク[ターンに1回]このターンの間、自分の白センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]クイックガード[ゲームに1回]相手のターンで、自分の白ホロメンが相手からダメージを受ける時に使える:そのホロメン1人が受けるダメージ-20。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "おぐち",
+    "officialId": "517",
+    "fetchedAt": "2026-12-08T07:47:08.392Z"
+  },
+  "hSD05-003": {
+    "name": "轟はじめ",
+    "number": "hSD05-003",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトこんちくわ　\nこのターンの間、自分の#ReGLOSSを持つセンターホロメンのアーツ+10。\nアーツ：◇お洒落番長　30",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 60,
+    "bloom": "Debut",
+    "illustrator": "ナナテトラ",
+    "officialId": "519",
+    "fetchedAt": "2026-12-08T07:47:10.922Z"
+  },
+  "hSD05-004": {
+    "name": "轟はじめ",
+    "number": "hSD05-004",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "アーツ：白◇ReGLOSSの番長　40",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "Watersnake",
+    "officialId": "520",
+    "fetchedAt": "2026-12-08T07:47:13.361Z"
+  },
+  "hSD05-005": {
+    "name": "轟はじめ",
+    "number": "hSD05-005",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "アーツ：白夜路紫駆！　40\nアーツ：◇◇うぃー！　60",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "詰め木",
+    "officialId": "521",
+    "fetchedAt": "2026-12-08T07:47:15.884Z"
+  },
+  "hSD05-006": {
+    "name": "轟はじめ",
+    "number": "hSD05-006",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "アーツ：◇足取り軽め、轟はじめ　30\nアーツ：白◇ありあとりゃあすっ　50+\n自分のステージに異なるカード名の#ReGLOSSを持つホロメンが3人以上いる時、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 100,
+    "bloom": "1st",
+    "illustrator": "HASU",
+    "officialId": "522",
+    "fetchedAt": "2026-12-08T07:47:18.314Z"
+  },
+  "hSD05-008": {
+    "name": "轟はじめ",
+    "number": "hSD05-008",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "アーツ：白白……なんか、番長っぽくなってきたかも！　50\nこのターンの間、自分のステージの#ReGLOSSを持つDebutホロメン1人のアーツ+40。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 230,
+    "bloom": "1st",
+    "illustrator": "Fajyobore",
+    "officialId": "524",
+    "fetchedAt": "2026-12-08T07:47:20.724Z"
+  },
+  "hSD05-010": {
+    "name": "儒烏風亭らでん",
+    "number": "hSD05-010",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "アーツ：◇ちょいと一席　20\n自分のアーカイブのエール1枚を、自分の#ReGLOSSを持つホロメンに送れる。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "Watersnake",
+    "officialId": "526",
+    "fetchedAt": "2026-12-08T07:47:23.154Z"
+  },
+  "hSD05-012": {
+    "name": "火威青",
+    "number": "hSD05-012",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトドーンッ！　\n相手のセンターホロメンかバックホロメン1人に特殊ダメージ10を与える。\nアーツ：◇世界一かわいいよ　20",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "illustrator": "Watersnake",
+    "officialId": "528",
+    "fetchedAt": "2026-12-08T07:47:25.703Z"
+  },
+  "hSD05-013": {
+    "name": "音乃瀬奏",
+    "number": "hSD05-013",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトクレッシェンドな日々　\n自分のステージのエール1枚を、このホロメン以外の自分のホロメンに付け替えられる。\nアーツ：◇ガハw　20",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "illustrator": "Watersnake",
+    "officialId": "529",
+    "fetchedAt": "2026-12-08T07:47:28.121Z"
+  },
+  "hSD05-014": {
+    "name": "ばんぺん",
+    "number": "hSD05-014",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈轟はじめ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンのHP+20。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "轟はじめ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "531",
+    "fetchedAt": "2026-12-08T07:47:30.580Z"
+  }
+}

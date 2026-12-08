@@ -1,0 +1,368 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD18",
+  "setName": "ライブスタートデッキ 森カリオペ",
+  "cards": [
+    {
+      "number": "hSD18-001",
+      "name": {
+        "ja": "森カリオペ"
+      },
+      "variants": [
+        {
+          "id": "hSD18-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "2109",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD18/hSD18-001_OC.png",
+          "products": [
+            "hSD18"
+          ],
+          "illustrator": "古弥月"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ライミング[ターンに1回]自分のデッキの上から2枚をアーカイブする。その後、自分のデッキを1枚引く。\nSP推しスキル：[ホロパワー:-2]世界を繋げるラップ[ゲームに1回]自分のアーカイブにホロメンが6枚以上あるなら、このターンの間、自分のステージの〈森カリオペ〉全員のアーツ+30。",
+      "mentions": [
+        "森カリオペ"
+      ],
+      "artist": "森カリオペ"
+    },
+    {
+      "number": "hSD18-002",
+      "name": {
+        "ja": "森カリオペ"
+      },
+      "variants": [
+        {
+          "id": "hSD18-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2110",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD18/hSD18-002_C.png",
+          "products": [
+            "hSD18"
+          ],
+          "illustrator": "七海喜つゆり"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "アーツ：◇Nice to reap you　20",
+      "mentions": [],
+      "artist": "森カリオペ"
+    },
+    {
+      "number": "hSD18-003",
+      "name": {
+        "ja": "森カリオペ"
+      },
+      "variants": [
+        {
+          "id": "hSD18-003:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2111",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD18/hSD18-003_C.png",
+          "products": [
+            "hSD18"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 70,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "アーツ：紫今日もあなたのそばに -カリオペ-　30",
+      "mentions": [],
+      "artist": "森カリオペ"
+    },
+    {
+      "number": "hSD18-004",
+      "name": {
+        "ja": "森カリオペ"
+      },
+      "variants": [
+        {
+          "id": "hSD18-004:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2112",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD18/hSD18-004_C.png",
+          "products": [
+            "hSD18"
+          ]
+        },
+        {
+          "id": "hSD18-004:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2472",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD18-004_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ぷらこ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：コラボエフェクトみーなさんっ　\n自分が後攻で最初のターンなら、自分のデッキの上から1枚をアーカイブする。その後、自分のデッキを1枚引く。\nアーツ：◇あたためて貰えますか…？　20",
+      "mentions": [],
+      "artist": "森カリオペ"
+    },
+    {
+      "number": "hSD18-005",
+      "name": {
+        "ja": "森カリオペ"
+      },
+      "variants": [
+        {
+          "id": "hSD18-005:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2113",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD18/hSD18-005_U.png",
+          "products": [
+            "hSD18"
+          ],
+          "illustrator": "ぱとり"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：コラボエフェクト死神式ストレッチ　\n自分のツールが付いているホロメンがいるなら、相手のセンターホロメンに特殊ダメージ10を与える。\nアーツ：◇一緒に、どう？　20",
+      "mentions": [],
+      "artist": "森カリオペ"
+    },
+    {
+      "number": "hSD18-006",
+      "name": {
+        "ja": "森カリオペ"
+      },
+      "variants": [
+        {
+          "id": "hSD18-006:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2114",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD18/hSD18-006_C.png",
+          "products": [
+            "hSD18"
+          ],
+          "illustrator": "げぜるん。"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "アーツ：◇これから、頑張る。　30\nアーツ：紫◇負けない。諦めない。　50",
+      "mentions": [],
+      "artist": "森カリオペ"
+    },
+    {
+      "number": "hSD18-007",
+      "name": {
+        "ja": "森カリオペ"
+      },
+      "variants": [
+        {
+          "id": "hSD18-007:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2115",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD18/hSD18-007_U.png",
+          "products": [
+            "hSD18"
+          ],
+          "illustrator": "はねゆき"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：ギフトちょっとした特別なプレゼント　\n相手のターンで、このホロメンがダウンした時、自分のデッキの上から1枚をアーカイブする。\nアーツ：◇手伝ってもらって助かるよ　30+\nこのホロメンにツールが付いているなら、このアーツ+10。",
+      "mentions": [],
+      "artist": "森カリオペ"
+    },
+    {
+      "number": "hSD18-008",
+      "name": {
+        "ja": "森カリオペ"
+      },
+      "variants": [
+        {
+          "id": "hSD18-008:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2116",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD18/hSD18-008_R.png",
+          "products": [
+            "hSD18"
+          ],
+          "illustrator": "green322"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：ブルームエフェクトロックンロールリッパー　\n自分のデッキの上から1枚をアーカイブする。\nアーツ：紫◇OK、もう一曲行こう！　40\n[センターポジション限定]自分のアーカイブのツール1枚を手札に戻す。",
+      "mentions": [],
+      "artist": "森カリオペ"
+    },
+    {
+      "number": "hSD18-009",
+      "name": {
+        "ja": "森カリオペ"
+      },
+      "variants": [
+        {
+          "id": "hSD18-009:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2117",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD18/hSD18-009_RR.png",
+          "products": [
+            "hSD18"
+          ],
+          "illustrator": "green322"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 160,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：コラボエフェクトペイルライダー　\n自分のアーカイブにホロメンが6枚以上あるなら、相手のセンターホロメンに特殊ダメージ20を与える。\nアーツ：紫紫刻むぞ冥界のビート　90緑+30",
+      "mentions": [],
+      "artist": "森カリオペ"
+    }
+  ]
+}

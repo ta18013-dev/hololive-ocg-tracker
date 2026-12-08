@@ -1,0 +1,5612 @@
+{
+  "game": "hololive-ocg",
+  "set": "hBP08",
+  "setName": "ブースターパック バウンサーバウンド",
+  "cards": [
+    {
+      "number": "hBP08-001",
+      "name": {
+        "ja": "IRyS"
+      },
+      "variants": [
+        {
+          "id": "hBP08-001:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2204",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-001_OSR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "砂利さや(か)"
+        },
+        {
+          "id": "hBP08-001:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2331",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-001_OUR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ネフィリムの祝福[ターンに1回]自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。選んだホロメンに紫エールが付いているなら、かわりに、そのホロメンのアーツ+50。\nSP推しスキル：[ホロパワー:-2]HOPE and DESPAIR[ゲームに1回]自分の〈IRyS〉全員のエール1枚につき、自分のデッキを1枚引く。その後、自分の〈IRyS〉全員の紫エール1枚につき、自分のデッキの上から1枚をホロパワーにする。",
+      "mentions": [
+        "IRyS"
+      ],
+      "artist": "IRyS"
+    },
+    {
+      "number": "hBP08-002",
+      "name": {
+        "ja": "セシリア・イマーグリーン"
+      },
+      "variants": [
+        {
+          "id": "hBP08-002:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2205",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-002_OSR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "むっちりしいたけ"
+        },
+        {
+          "id": "hBP08-002:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2332",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-002_OUR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：Justiceの古代自動人形自分の〈セシリア・イマーグリーン〉全員は、リセットステップでアクティブにならない。\n推しスキル：[ホロパワー:-2]SPIN TO WIN![ターンに1回]自分のエールデッキの上から2枚を自分のお休みしている〈セシリア・イマーグリーン〉に割り振って送る。その後、この能力でエールを送られたホロメン全員をアクティブにする。",
+      "mentions": [
+        "セシリア・イマーグリーン"
+      ],
+      "artist": "セシリア・イマーグリーン"
+    },
+    {
+      "number": "hBP08-003",
+      "name": {
+        "ja": "FUWAMOCO"
+      },
+      "variants": [
+        {
+          "id": "hBP08-003:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2206",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-003_OSR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "望田とうり"
+        },
+        {
+          "id": "hBP08-003:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2333",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-003_OUR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-003:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "2326",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-003_SEC.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：準備は出来てるよね!自分の[〈フワワ・アビスガード〉と〈モココ・アビスガード〉]に付いている赤エールすべては、青エールとしても扱う。\n推しスキル：[ホロパワー:-2]みんなの笑顔はモココが守る![ターンに1回]自分のステージに赤エールがあるなら、自分のアーカイブの#Adventを持つホロメン1枚を手札に戻す。青エールがあるなら、自分のアーカイブのエール1枚を自分の#Adventを持つホロメンに送る。",
+      "mentions": [
+        "フワワ・アビスガード",
+        "モココ・アビスガード"
+      ],
+      "artist": "FUWAMOCO"
+    },
+    {
+      "number": "hBP08-004",
+      "name": {
+        "ja": "水宮枢"
+      },
+      "variants": [
+        {
+          "id": "hBP08-004:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2207",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-004_OSR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "おにねこ"
+        },
+        {
+          "id": "hBP08-004:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2334",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-004_OUR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-004:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "2327",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-004_SEC.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-1]すうだけ見てたらいいのにね[ターンに1回]相手のセンターホロメンを選ぶ。次の相手のターンが終了するまで、選んだホロメンのバトンタッチに必要な無色+3。\nSP推しスキル：[ホロパワー:-2]いけいけどんどん！[ゲームに1回]相手のバックホロメン1人に、相手のセンターホロメンが受けているダメージと同じ数値の特殊ダメージを与える。",
+      "mentions": [],
+      "artist": "水宮枢"
+    },
+    {
+      "number": "hBP08-005",
+      "name": {
+        "ja": "鷹嶺ルイ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-005:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2208",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-005_OSR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "GULI"
+        },
+        {
+          "id": "hBP08-005:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2335",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-005_OUR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-005:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2456",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-005_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-005:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "2328",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-005_SEC.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：もう金曜だねルイ姉自分のターンが終了する時、自分のセンターホロメンが〈鷹嶺ルイ〉で、自分のコラボホロメンがいるなら、手札が4枚になるまで、自分のデッキを引く。\n推しスキル：[ホロパワー:-2]ホイサホイサ[ターンに1回]自分の手札2枚をアーカイブする。この能力で2枚アーカイブしたなら、相手のDebut以外の[センターホロメンとコラボホロメン]に特殊ダメージ50を与える。",
+      "mentions": [
+        "鷹嶺ルイ"
+      ],
+      "artist": "鷹嶺ルイ"
+    },
+    {
+      "number": "hBP08-006",
+      "name": {
+        "ja": "一伊那尓栖"
+      },
+      "variants": [
+        {
+          "id": "hBP08-006:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2209",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-006_OSR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ツバメノ"
+        },
+        {
+          "id": "hBP08-006:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2336",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-006_OUR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-006:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "2329",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-006_SEC.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：WORLD DOMINATION相手のステージのホロメン全員が、相手の推しホロメンと異なる色を持つなら、自分の〈一伊那尓栖〉全員のアーツは、エールを必要とせずに使える。\n推しスキル：[ホロパワー:-X]Ina'nisの色彩[ターンに1回]この能力でアーカイブしたホロパワー1枚につき、相手のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンは、すべての色を持つホロメンとして扱う。",
+      "mentions": [
+        "一伊那尓栖"
+      ],
+      "artist": "一伊那尓栖"
+    },
+    {
+      "number": "hBP08-007",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hBP08-007:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2210",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-007_OSR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "81"
+        },
+        {
+          "id": "hBP08-007:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2337",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-007_OUR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-007:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "2330",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-007_SEC.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]奏でるメロディー[ターンに1回]自分のターンが終了する時、このターンに自分の〈音乃瀬奏〉がセンターポジションでアーツを使っていたなら使える:自分のセンターホロメンと自分の#ReGLOSSを持つバックホロメン1人を交代させる。\nSP推しスキル：[ホロパワー:-1]ぱちぱちありがとう！[ゲームに1回]自分のエールデッキの上から3枚を自分のセンターホロメンの〈音乃瀬奏〉に送る。このターンが終了する時、自分のステージのエール3枚をアーカイブする。",
+      "mentions": [
+        "音乃瀬奏"
+      ],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hBP08-008",
+      "name": {
+        "ja": "IRyS"
+      },
+      "variants": [
+        {
+          "id": "hBP08-008:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2211",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-008_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "なかゥま"
+        },
+        {
+          "id": "hBP08-008:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2461",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-008_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#EN",
+        "#Promise",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "promise"
+      ],
+      "text": "キーワード：コラボエフェクトPromise of Spring　\n自分が後攻で最初のターンなら、自分のステージの#Promiseを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+30。さらに、自分のステージに紫エールがあるなら、自分のデッキを1枚引く。\nアーツ：◇芽吹く春　30",
+      "mentions": [],
+      "artist": "IRyS"
+    },
+    {
+      "number": "hBP08-009",
+      "name": {
+        "ja": "IRyS"
+      },
+      "variants": [
+        {
+          "id": "hBP08-009:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2387",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-009_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-009:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2212",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-009_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ムロマキ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 110,
+      "tags": [
+        "#EN",
+        "#Promise",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "promise"
+      ],
+      "text": "キーワード：コラボエフェクト分かり合える日が来るかもね　\n自分のホロパワーを見る。その中からサポートカード1枚を公開し、手札に加える。そしてホロパワーをシャッフルする。手札に加えたなら、自分のデッキの上から1枚をホロパワーにする。\nアーツ：◇あたしはもっと深いところを見てるの　20",
+      "mentions": [],
+      "artist": "IRyS"
+    },
+    {
+      "number": "hBP08-010",
+      "name": {
+        "ja": "IRyS"
+      },
+      "variants": [
+        {
+          "id": "hBP08-010:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2213",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-010_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "せき"
+        },
+        {
+          "id": "hBP08-010:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2388",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-010_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#EN",
+        "#Promise",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "promise"
+      ],
+      "text": "キーワード：ブルームエフェクトRace with Me!!　\n自分のデッキから、[〈Bloom＆Gloom〉か〈GuyRyS〉]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇I am Lightning Speed　40",
+      "mentions": [
+        "Bloom＆Gloom",
+        "GuyRyS"
+      ],
+      "artist": "IRyS"
+    },
+    {
+      "number": "hBP08-011",
+      "name": {
+        "ja": "IRyS"
+      },
+      "variants": [
+        {
+          "id": "hBP08-011:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2214",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-011_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "VIGORE"
+        },
+        {
+          "id": "hBP08-011:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2389",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-011_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#EN",
+        "#Promise",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "promise"
+      ],
+      "text": "キーワード：コラボエフェクトThe Hot Pink One　\nこのホロメンに白エールが付いているなら、自分のデッキを1枚引く。\nアーツ：◇Hot Ending　30\nこのホロメンに紫エールが付いているなら、自分のデッキを1枚引く。",
+      "mentions": [],
+      "artist": "IRyS"
+    },
+    {
+      "number": "hBP08-012",
+      "name": {
+        "ja": "IRyS"
+      },
+      "variants": [
+        {
+          "id": "hBP08-012:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2711",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-012_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-012:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2215",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-012_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "せき"
+        },
+        {
+          "id": "hBP08-012:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2350",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-012_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#EN",
+        "#Promise",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "promise"
+      ],
+      "text": "キーワード：ブルームエフェクト希望が照らす轍　\n自分のステージのエール1枚をエールデッキの下に戻せる:自分のエールデッキの上から1枚を自分の〈IRyS〉に送る。\nアーツ：白◇片や天使 片や悪魔　50\nこのホロメンに紫エールが付いているなら、相手のセンターホロメンに特殊ダメージ20を与える。",
+      "mentions": [
+        "IRyS"
+      ],
+      "artist": "IRyS"
+    },
+    {
+      "number": "hBP08-013",
+      "name": {
+        "ja": "IRyS"
+      },
+      "variants": [
+        {
+          "id": "hBP08-013:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2390",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-013_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-013:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2216",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-013_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "xu chan"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#EN",
+        "#Promise",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "promise"
+      ],
+      "text": "キーワード：ギフト勝利のティータイム　\nこのホロメンが相手のホロメンをダウンさせた時、自分のデッキの上から1枚をホロパワーにする。\nアーツ：白◇萌え萌えキュンしちゃった？　70+紫+50\nこのホロメンに紫エールが付いているなら、このアーツ+50。",
+      "mentions": [],
+      "artist": "IRyS"
+    },
+    {
+      "number": "hBP08-014",
+      "name": {
+        "ja": "IRyS"
+      },
+      "variants": [
+        {
+          "id": "hBP08-014:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2217",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-014_RR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "EEJU"
+        },
+        {
+          "id": "hBP08-014:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2351",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-014_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-014:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2338",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-014_UR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#EN",
+        "#Promise",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "promise"
+      ],
+      "text": "キーワード：ブルームエフェクト絶望に残った光　\n相手のセンターホロメンに特殊ダメージ30を与える。さらに、このホロメンに紫エールが付いているなら、相手のコラボホロメンに特殊ダメージ30を与える。\nアーツ：白◇◇プリズマティック・アンセム　130+赤+50\nこのターンの間、このホロメンの紫エール1枚につき、自分のステージのホロメン全員のアーツ+20。",
+      "mentions": [],
+      "artist": "IRyS"
+    },
+    {
+      "number": "hBP08-015",
+      "name": {
+        "ja": "ときのそら"
+      },
+      "variants": [
+        {
+          "id": "hBP08-015:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2218",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-015_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "Amone"
+        },
+        {
+          "id": "hBP08-015:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2391",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-015_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ギフト私に勝てるかな？　\nこのホロメンが相手のホロメンから受けるアーツダメージ-10。\nアーツ：◇ナインダーツ　20",
+      "mentions": [],
+      "artist": "ときのそら"
+    },
+    {
+      "number": "hBP08-016",
+      "name": {
+        "ja": "ときのそら"
+      },
+      "variants": [
+        {
+          "id": "hBP08-016:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2392",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-016_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-016:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2219",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-016_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "Wan1"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 180,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇Stairway to the Stars　30\n自分のステージに〈ときのそら〉が3人以上いるなら、自分のデッキを1枚引く。\nアーツ：白◇◇あの時の空へ…　90",
+      "mentions": [
+        "ときのそら"
+      ],
+      "artist": "ときのそら"
+    },
+    {
+      "number": "hBP08-017",
+      "name": {
+        "ja": "ときのそら"
+      },
+      "variants": [
+        {
+          "id": "hBP08-017:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3051",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-017_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-017:P:02",
+          "label": "P パラレル02",
+          "rarity": "P",
+          "suffix": "02",
+          "officialId": "3052",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-017_P_02.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-017:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2220",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-017_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "おるだん"
+        },
+        {
+          "id": "hBP08-017:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2352",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-017_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：コラボエフェクト「ヴァ！」　\n自分のデッキから、〈あん肝〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：白◇みんな、ぬんぬん進んでいこーう　40+\n自分のステージに#0期生を持つ2ndホロメンがいるなら、このアーツ+20。",
+      "mentions": [
+        "あん肝"
+      ],
+      "artist": "ときのそら"
+    },
+    {
+      "number": "hBP08-018",
+      "name": {
+        "ja": "ときのそら"
+      },
+      "variants": [
+        {
+          "id": "hBP08-018:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2221",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-018_RR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "つなかわ"
+        },
+        {
+          "id": "hBP08-018:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2353",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-018_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-018:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2339",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-018_UR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ブルームエフェクトアイドルになりたいわたし　\n[センターポジション・コラボポジション限定]自分のデッキを2枚引く。\nアーツ：白◇◇◇盛り上がってくれたらうれしいな！　150赤+50\n自分の推しホロメンが〈ときのそら〉なら、自分のステージの他の〈ときのそら〉1人を選ぶ。このターンの間、選んだホロメンのアーツは、相手の2ndのバックホロメンも対象にできる。",
+      "mentions": [
+        "ときのそら"
+      ],
+      "artist": "ときのそら"
+    },
+    {
+      "number": "hBP08-019",
+      "name": {
+        "ja": "ラオーラ・パンテーラ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-019:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2393",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-019_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-019:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2222",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-019_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "にゃまそ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#ケモミミ",
+        "#絵"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ギフトボナペティート -楽しい食事-　\n■このホロメンに〈Chattino〉が付いていないなら、このホロメンのアーツに必要な白-1。\n\n■このホロメンに〈Chattino〉が付いているなら、このホロメンのHP+30。\nアーツ：白この幸せをシェアしよう　10\nこのホロメンに〈Chattino〉が付いていないなら、自分のデッキから、〈Chattino〉1枚をこのホロメンに付ける。そしてデッキをシャッフルする。",
+      "mentions": [
+        "Chattino"
+      ],
+      "artist": "ラオーラ・パンテーラ"
+    },
+    {
+      "number": "hBP08-020",
+      "name": {
+        "ja": "響咲リオナ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-020:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2223",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-020_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "耳ン"
+        },
+        {
+          "id": "hBP08-020:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2354",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-020_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 180,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：コラボエフェクトセクシーダンスクィーン　\n自分のデッキの上から1～2枚をアーカイブできる:アーカイブしたカード1枚につき、自分のデッキを1枚引く。\nアーツ：白◇挑戦のまなざし　110+赤+50\nこのターンに自分のデッキからカードを3枚以上アーカイブしていたなら、このアーツ+40。",
+      "mentions": [],
+      "artist": "響咲リオナ"
+    },
+    {
+      "number": "hBP08-021",
+      "name": {
+        "ja": "セシリア・イマーグリーン"
+      },
+      "variants": [
+        {
+          "id": "hBP08-021:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2224",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-021_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "misyune"
+        },
+        {
+          "id": "hBP08-021:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2977",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-021_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#語学"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：コラボエフェクトAutomaton，Roll Out!　\n自分が後攻で最初のターンなら、自分のデッキから、〈Otomo〉2枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇祝祭を響かせよう　30",
+      "mentions": [
+        "Otomo"
+      ],
+      "artist": "セシリア・イマーグリーン"
+    },
+    {
+      "number": "hBP08-022",
+      "name": {
+        "ja": "セシリア・イマーグリーン"
+      },
+      "variants": [
+        {
+          "id": "hBP08-022:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2394",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-022_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-022:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2225",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-022_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "おとうふ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#語学"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ギフトエスケープメント　\nこのホロメンがバトンタッチしてバックポジションに移動した時、このホロメンをお休みさせる。\nアーツ：◇エレガントに行くのです　20",
+      "mentions": [],
+      "artist": "セシリア・イマーグリーン"
+    },
+    {
+      "number": "hBP08-023",
+      "name": {
+        "ja": "セシリア・イマーグリーン"
+      },
+      "variants": [
+        {
+          "id": "hBP08-023:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2226",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-023_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "加川壱互"
+        },
+        {
+          "id": "hBP08-023:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2395",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-023_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#語学"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ブルームエフェクト一緒に居てくれる時間　\nこのホロメンをお休みさせることができる。その後、自分のお休みしている#Justiceを持つホロメンが2人以上いるなら、自分のホロメン1人のHP50回復。\nアーツ：緑とってもとっても特別！　40",
+      "mentions": [],
+      "artist": "セシリア・イマーグリーン"
+    },
+    {
+      "number": "hBP08-024",
+      "name": {
+        "ja": "セシリア・イマーグリーン"
+      },
+      "variants": [
+        {
+          "id": "hBP08-024:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2227",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-024_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "雨ノ坂のの"
+        },
+        {
+          "id": "hBP08-024:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2396",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-024_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#語学"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ギフトグーテ・ライゼ -良き旅を-　\n[センターポジション・コラボポジション限定]相手のメインステップの間、自分のお休みしている〈セシリア・イマーグリーン〉全員のHPは相手の能力で減らず、変動しない。\nアーツ：緑風の赴くままに　60\nこのホロメンをお休みさせる。",
+      "mentions": [
+        "セシリア・イマーグリーン"
+      ],
+      "artist": "セシリア・イマーグリーン"
+    },
+    {
+      "number": "hBP08-025",
+      "name": {
+        "ja": "セシリア・イマーグリーン"
+      },
+      "variants": [
+        {
+          "id": "hBP08-025:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2228",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-025_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "宮波"
+        },
+        {
+          "id": "hBP08-025:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2355",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-025_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#語学"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：コラボエフェクト喫茶の時間　\n自分のお休みしている#Justiceを持つホロメンが2人以上いるなら、このターンの間、自分のステージのホロメン全員のアーツ+20。\nアーツ：◇休憩も大事でしょ？　30",
+      "mentions": [],
+      "artist": "セシリア・イマーグリーン"
+    },
+    {
+      "number": "hBP08-026",
+      "name": {
+        "ja": "セシリア・イマーグリーン"
+      },
+      "variants": [
+        {
+          "id": "hBP08-026:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2397",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-026_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-026:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2229",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-026_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "moguta"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#語学"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：コラボエフェクト機巧のシュトライヒ　\n自分のお休みしている#Justiceを持つホロメンが2人以上いるなら、このターンの間、このホロメンのアーツ+50。\nアーツ：緑◇奏楽のヴィンデ　90青+50",
+      "mentions": [],
+      "artist": "セシリア・イマーグリーン"
+    },
+    {
+      "number": "hBP08-027",
+      "name": {
+        "ja": "セシリア・イマーグリーン"
+      },
+      "variants": [
+        {
+          "id": "hBP08-027:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2230",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-027_RR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "たゆたれお"
+        },
+        {
+          "id": "hBP08-027:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2356",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-027_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-027:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2340",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-027_UR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#語学"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ブルームエフェクト絡繰のラプソディー　\n自分のお休みしている#Justiceを持つホロメン1人につき、自分のアーカイブのエール1枚をこのホロメンに送る。\nアーツ：緑◇◇◇翠嵐のシュトルム　200黄+50\n自分のお休みしている#Justiceを持つホロメン1人につき、自分のデッキを1枚引く。その後、このホロメンをお休みさせる。",
+      "mentions": [],
+      "artist": "セシリア・イマーグリーン"
+    },
+    {
+      "number": "hBP08-028",
+      "name": {
+        "ja": "アキ・ローゼンタール"
+      },
+      "variants": [
+        {
+          "id": "hBP08-028:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2231",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-028_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "宮間知佳慕"
+        },
+        {
+          "id": "hBP08-028:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2357",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-028_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#ハーフエルフ",
+        "#お酒",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1"
+      ],
+      "text": "キーワード：ブルームエフェクトホロナツ大盛りパフェ　\n自分のツールが付いている〈アキ・ローゼンタール〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。選んだホロメンがBuzzホロメンか2ndホロメンなら、かわりに、そのホロメンのアーツ+50。\nアーツ：緑◇一口食べる？　50\n自分のツールが付いているホロメン1人のHP30回復。",
+      "mentions": [
+        "アキ・ローゼンタール"
+      ],
+      "artist": "アキ・ローゼンタール"
+    },
+    {
+      "number": "hBP08-029",
+      "name": {
+        "ja": "風真いろは"
+      },
+      "variants": [
+        {
+          "id": "hBP08-029:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2398",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-029_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-029:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2232",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-029_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "墓無"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：ギフトSecret Love -Iroha-　\n[コラボポジション限定][ターンに1回]相手のターンで、自分の#秘密結社holoXを持つセンターホロメンがアーツダメージを受けた時、自分のデッキの上から1枚をホロパワーにする。\nアーツ：緑極秘任務遂行中でござる　20",
+      "mentions": [],
+      "artist": "風真いろは"
+    },
+    {
+      "number": "hBP08-030",
+      "name": {
+        "ja": "パヴォリア・レイネ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-030:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2233",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-030_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "WOODDAK"
+        },
+        {
+          "id": "hBP08-030:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2399",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-030_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#ID",
+        "#ID2期生",
+        "#トリ",
+        "#絵"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-2"
+      ],
+      "text": "キーワード：コラボエフェクト一歩ずつ　\n自分の手札の#ID2期生を持つホロメン1枚をアーカイブできる:自分のエールデッキの上から1枚を自分のバックホロメンに送る。\nアーツ：◇以後　お見知りおきを…　10",
+      "mentions": [],
+      "artist": "パヴォリア・レイネ"
+    },
+    {
+      "number": "hBP08-031",
+      "name": {
+        "ja": "パヴォリア・レイネ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-031:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2234",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-031_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "飯田ぽち。"
+        },
+        {
+          "id": "hBP08-031:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2358",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-031_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 250,
+      "tags": [
+        "#ID",
+        "#ID2期生",
+        "#トリ",
+        "#絵"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-2"
+      ],
+      "text": "キーワード：ギフトSPY-C1000　\n[センターポジション・コラボポジション限定][ターンに1回]自分のターンで、自分のエールがアーカイブに置かれた時、自分のデッキを1枚引く。\nアーツ：緑◇GWS+　60\n自分のエールデッキの上から1枚をアーカイブする。その後、自分のステージのエール1色につき、自分のホロメン1人のHP10回復。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [],
+      "artist": "パヴォリア・レイネ"
+    },
+    {
+      "number": "hBP08-032",
+      "name": {
+        "ja": "パヴォリア・レイネ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-032:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2400",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-032_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-032:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2235",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-032_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "chida"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 180,
+      "tags": [
+        "#ID",
+        "#ID2期生",
+        "#トリ",
+        "#絵"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-2"
+      ],
+      "text": "キーワード：ブルームエフェクト新しい旅へ　\n自分のステージの2ndホロメンの[〈クレイジー・オリー〉か〈アーニャ・メルフィッサ〉]1人を選ぶ。このターンの間、選んだホロメンのアーツ+70。\nアーツ：◇◇ストラクチュラル・カラー　80+青+50\n自分の〈パヴォリア・レイネ〉以外の#ID2期生を持つホロメンに紫エールか黄エールが付いているなら、このアーツ+70。",
+      "mentions": [
+        "クレイジー・オリー",
+        "アーニャ・メルフィッサ",
+        "パヴォリア・レイネ"
+      ],
+      "artist": "パヴォリア・レイネ"
+    },
+    {
+      "number": "hBP08-033",
+      "name": {
+        "ja": "パヴォリア・レイネ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-033:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2236",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-033_RR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "Ritae"
+        },
+        {
+          "id": "hBP08-033:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2359",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-033_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-033:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2341",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-033_UR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 190,
+      "tags": [
+        "#ID",
+        "#ID2期生",
+        "#トリ",
+        "#絵"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-2"
+      ],
+      "text": "キーワード：コラボエフェクト監視者の眼差し　\n自分のエールデッキから、エール1枚を自分の#IDを持つホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：緑◇◇ノックアウト・ツイスト　140青+50\n自分のアーカイブのエール1～2枚を自分の〈パヴォリア・レイネ〉1人に送る。",
+      "mentions": [
+        "パヴォリア・レイネ"
+      ],
+      "artist": "パヴォリア・レイネ"
+    },
+    {
+      "number": "hBP08-034",
+      "name": {
+        "ja": "モココ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP08-034:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2237",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-034_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "marumoru"
+        },
+        {
+          "id": "hBP08-034:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2462",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-034_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：コラボエフェクトFUWAMOCOを信じて！　\n自分が後攻で最初のターンなら、自分のデッキから、Debutホロメンの[〈フワワ・アビスガード〉と〈モココ・アビスガード〉]1枚ずつをステージに出す。そしてデッキをシャッフルする。\nアーツ：◇あなたのもこもこなモココ　30",
+      "mentions": [
+        "フワワ・アビスガード",
+        "モココ・アビスガード"
+      ],
+      "artist": "モココ・アビスガード"
+    },
+    {
+      "number": "hBP08-035",
+      "name": {
+        "ja": "モココ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP08-035:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2401",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-035_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-035:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2238",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-035_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "VIGORE"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "アーツ：赤やったぁ大勝ちだ！！　10+\nこのホロメンに青エールが付いているなら、このアーツ+30。",
+      "mentions": [],
+      "artist": "モココ・アビスガード"
+    },
+    {
+      "number": "hBP08-036",
+      "name": {
+        "ja": "モココ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP08-036:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2239",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-036_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "松浦健人"
+        },
+        {
+          "id": "hBP08-036:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2402",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-036_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：ブルームエフェクトドキドキDoggy -Mococo-　\n自分のデッキから、[〈ペロ〉か〈Ruffians〉か〈いたずらなRuffians〉]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇ふたりは“BAU” DOL☆★　40",
+      "mentions": [
+        "ペロ",
+        "Ruffians",
+        "いたずらなRuffians"
+      ],
+      "artist": "モココ・アビスガード"
+    },
+    {
+      "number": "hBP08-037",
+      "name": {
+        "ja": "モココ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP08-037:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2240",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-037_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "株式会社スタジオヴィガ"
+        },
+        {
+          "id": "hBP08-037:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2360",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-037_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：ブルームエフェクトトゥインクル・アイドル　\n自分のステージに〈フワワ・アビスガード〉がいるなら、相手のセンターホロメンかコラボホロメンに特殊ダメージ20を与える。\nアーツ：赤赤がんBAUるねー！　30\nこのホロメンに青エールが2枚以上付いているなら、自分のエールデッキの上から1枚を自分の〈フワワ・アビスガード〉に送る。",
+      "mentions": [
+        "フワワ・アビスガード"
+      ],
+      "artist": "モココ・アビスガード"
+    },
+    {
+      "number": "hBP08-038",
+      "name": {
+        "ja": "モココ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP08-038:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2241",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-038_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "Honshin"
+        },
+        {
+          "id": "hBP08-038:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2361",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-038_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 190,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：コラボエフェクト魔法の武器だもん！　\n自分の推しホロメンが青の〈FUWAMOCO〉なら、自分のアーカイブの#Adventを持つホロメン1枚を手札に戻す。\nアーツ：◇◇勝つのはモココだよ！　100緑+50",
+      "mentions": [
+        "FUWAMOCO"
+      ],
+      "artist": "モココ・アビスガード"
+    },
+    {
+      "number": "hBP08-039",
+      "name": {
+        "ja": "モココ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP08-039:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2242",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-039_RR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "茶ちえ"
+        },
+        {
+          "id": "hBP08-039:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2362",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-039_SR.png",
+          "products": [
+            "hBP08",
+            "hCS02"
+          ]
+        },
+        {
+          "id": "hBP08-039:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2342",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-039_UR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：ブルームエフェクト深淵からの信頼　\n自分のステージに青エールが6枚以上あるなら、自分のお休みしている〈フワワ・アビスガード〉1人をアクティブにする。\nアーツ：赤赤赤もこもこバウンティハンター　90+紫+50\nこのホロメンの青エール1枚につき、このアーツ+20。その後、このホロメンの青エールを好きな枚数選び、自分の〈フワワ・アビスガード〉1人に付け替える。",
+      "mentions": [
+        "フワワ・アビスガード"
+      ],
+      "artist": "モココ・アビスガード"
+    },
+    {
+      "number": "hBP08-040",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-040:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2243",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-040_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "氷菜"
+        },
+        {
+          "id": "hBP08-040:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2363",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-040_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 220,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：コラボエフェクト桜の気配に誘われて　\nこのホロメンに〈鬼神刀「阿修羅」〉が付いていて、相手のコラボホロメンがいないなら、相手は、自身のバックホロメン1人をコラボポジションに移動させる（移動はコラボとしては扱わない）。\nアーツ：赤◇お花見デート　30+\n自分のアーカイブの赤エール1枚につき、このアーツ+10。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [
+        "鬼神刀「阿修羅」"
+      ],
+      "artist": "百鬼あやめ"
+    },
+    {
+      "number": "hBP08-041",
+      "name": {
+        "ja": "小鳥遊キアラ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-041:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2244",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-041_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "chida"
+        },
+        {
+          "id": "hBP08-041:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2463",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-041_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-041:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2403",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-041_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#トリ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：ギフト不死鳥式エアロビ　\n相手のターンで、このホロメンがダウンした時、このホロメンをアーカイブするかわりに手札に戻せる。\nアーツ：◇\"熱狂的な夜\"は実在する!!!　20\n自分のデッキの上から1枚をアーカイブする。",
+      "mentions": [],
+      "artist": "小鳥遊キアラ"
+    },
+    {
+      "number": "hBP08-042",
+      "name": {
+        "ja": "小鳥遊キアラ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-042:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2404",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-042_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-042:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2245",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-042_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "Amone"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#トリ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：ブルームエフェクトグーテンモルゲン -穏やかな朝-　\n自分の手札1～3枚をアーカイブできる:自分のステージのホロメン1人を選ぶ。この能力でアーカイブしたカード1枚につき、このターンの間、選んだホロメンのアーツ+10。\nアーツ：赤キワワとチョンカーズ＆スムージー　40",
+      "mentions": [],
+      "artist": "小鳥遊キアラ"
+    },
+    {
+      "number": "hBP08-043",
+      "name": {
+        "ja": "小鳥遊キアラ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-043:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2246",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-043_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "huke"
+        },
+        {
+          "id": "hBP08-043:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2364",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-043_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 240,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#トリ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：コラボエフェクト火ノ鳥剣舞　\n自分のアーカイブにホロメンが10枚以上あるなら、このターンの間、このホロメンのアーツに必要な赤-2。\nアーツ：赤赤生き抜く覚悟　50\n自分のステージのホロメン全員が#Mythを持つホロメンなら、自分のデッキの上から1枚をホロパワーにする。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [],
+      "artist": "小鳥遊キアラ"
+    },
+    {
+      "number": "hBP08-044",
+      "name": {
+        "ja": "小鳥遊キアラ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-044:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2247",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-044_RR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "びび"
+        },
+        {
+          "id": "hBP08-044:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2365",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-044_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-044:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2343",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-044_UR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 170,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#トリ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：ギフト光、再び灯りて　\n自分のメインステップで、自分のアーカイブにホロメンが10枚以上あるなら、自分のホロメンを、アーカイブのこのホロメンを使ってBloomできる（この能力は、アーカイブにある時のみ使える）。\nアーツ：赤赤不敵なるファイヤーフォーゲル　100紫+50\n自分のデッキの上から1～3枚をアーカイブする。",
+      "mentions": [],
+      "artist": "小鳥遊キアラ"
+    },
+    {
+      "number": "hBP08-045",
+      "name": {
+        "ja": "ハコス・ベールズ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-045:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2248",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-045_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "Buri"
+        },
+        {
+          "id": "hBP08-045:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2366",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-045_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#EN",
+        "#Promise",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "promise"
+      ],
+      "text": "キーワード：コラボエフェクト今年は豊作になりそうやねん！　\nこのターンの間、自分の推しホロメンの〈ハコス・ベールズ〉と自分のステージの〈ハコス・ベールズ〉の能力でサイコロを振る時、そのサイコロの目の数すべてを倍の数として扱う。\nアーツ：赤ボクはボクらしく生きたい。　50+緑+50\n自分のステージのホロメン1人を選び、サイコロを1回振る。出た目の数1につき、このターンの間、選んだホロメンのアーツ+10。",
+      "mentions": [
+        "ハコス・ベールズ"
+      ],
+      "artist": "ハコス・ベールズ"
+    },
+    {
+      "number": "hBP08-046",
+      "name": {
+        "ja": "エリザベス・ローズ・ブラッドフレイム"
+      },
+      "variants": [
+        {
+          "id": "hBP08-046:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2249",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-046_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "WOODDAK"
+        },
+        {
+          "id": "hBP08-046:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2367",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-046_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ギフトマジェスティック・デヴォーション　\n[コラボポジション限定]相手のターンで、このホロメン以外の自分の#Justiceを持つホロメンがダウンした時、自分のデッキから、2ndホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：赤スイートトゥース　30",
+      "mentions": [],
+      "artist": "エリザベス・ローズ・ブラッドフレイム"
+    },
+    {
+      "number": "hBP08-047",
+      "name": {
+        "ja": "水宮枢"
+      },
+      "variants": [
+        {
+          "id": "hBP08-047:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2250",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-047_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ZETTO"
+        },
+        {
+          "id": "hBP08-047:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2978",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-047_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：コラボエフェクトはい、天才！　\n自分が後攻で最初のターンなら、自分のデッキを1枚引き、相手のセンターホロメンのバトンタッチに必要な無色1つにつき、自分のデッキを1枚引く。\nアーツ：青すうの充電たりてる？　30",
+      "mentions": [],
+      "artist": "水宮枢"
+    },
+    {
+      "number": "hBP08-048",
+      "name": {
+        "ja": "水宮枢"
+      },
+      "variants": [
+        {
+          "id": "hBP08-048:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2405",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-048_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-048:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2251",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-048_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "柚杞ゆぎな"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 110,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：コラボエフェクトけはいあり183cm　\n自分のステージのエール1枚をアーカイブできる:自分のデッキから、〈けはい〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇つよい。でかい。大きい。　30",
+      "mentions": [
+        "けはい"
+      ],
+      "artist": "水宮枢"
+    },
+    {
+      "number": "hBP08-049",
+      "name": {
+        "ja": "水宮枢"
+      },
+      "variants": [
+        {
+          "id": "hBP08-049:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2252",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-049_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "赤木渉"
+        },
+        {
+          "id": "hBP08-049:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2464",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-049_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-049:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2406",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-049_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：ギフト君との電話ひとりじめ　\n[コラボポジション限定]自分の#FLOW GLOWを持つセンターホロメンがいるなら、相手のホロメンのアーツは、自分のコラボホロメンしか対象にできない。ただし、特殊ダメージは除く。\nアーツ：青◇君さえよかったらもっとはなそ　50",
+      "mentions": [],
+      "artist": "水宮枢"
+    },
+    {
+      "number": "hBP08-050",
+      "name": {
+        "ja": "水宮枢"
+      },
+      "variants": [
+        {
+          "id": "hBP08-050:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2253",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-050_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "Cranee"
+        },
+        {
+          "id": "hBP08-050:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2407",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-050_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：ギフト君に任せちゃおうかな？　\n相手のターンで、このホロメンがダウンした時、自分のエールデッキの上から1枚を自分のバックホロメンに送る。\nアーツ：青雪だるまつくろっ　20\n自分のアーカイブのエール1枚を自分のホロメンに送る。",
+      "mentions": [],
+      "artist": "水宮枢"
+    },
+    {
+      "number": "hBP08-051",
+      "name": {
+        "ja": "水宮枢"
+      },
+      "variants": [
+        {
+          "id": "hBP08-051:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2254",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-051_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "れーかるる"
+        },
+        {
+          "id": "hBP08-051:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2368",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-051_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：ギフト愛のエゴサ　\n[センターポジション限定]自分の〈水宮枢〉がコラボした時、相手のセンターホロメンを選ぶ。次の相手のターンが終了するまで、選んだホロメンのバトンタッチに必要な無色+1。\nアーツ：青◇8時間35分　40\n自分のエールデッキの上から1枚を自分の〈水宮枢〉に送る。",
+      "mentions": [
+        "水宮枢"
+      ],
+      "artist": "水宮枢"
+    },
+    {
+      "number": "hBP08-052",
+      "name": {
+        "ja": "水宮枢"
+      },
+      "variants": [
+        {
+          "id": "hBP08-052:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2408",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-052_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-052:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2255",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-052_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ごろー＊"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "アーツ：青元気の出るグミ　70赤+50\n相手のセンターホロメンのバトンタッチに必要な無色が5つ以上なら、自分のエールデッキの上から1枚を自分の〈水宮枢〉に送る。\nアーツ：青◇◇◇グミうまい　180赤+50",
+      "mentions": [
+        "水宮枢"
+      ],
+      "artist": "水宮枢"
+    },
+    {
+      "number": "hBP08-053",
+      "name": {
+        "ja": "水宮枢"
+      },
+      "variants": [
+        {
+          "id": "hBP08-053:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2682",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-053_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-053:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2256",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-053_RR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "green322"
+        },
+        {
+          "id": "hBP08-053:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2369",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-053_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-053:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2344",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-053_UR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 160,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：ギフトしゅぴしゅわ～～っ！！！！　\n[センターポジション限定]相手のセンターホロメンのバトンタッチに必要な無色が5つ以上なら、相手のセンターホロメンのアーツに必要な無色+2。\nアーツ：青青◇届け、この愛　50白+50\n相手のセンターホロメンのバトンタッチに必要な無色が5つ以上なら、相手のDebut以外のホロメン1人に特殊ダメージ100を与える。",
+      "mentions": [],
+      "artist": "水宮枢"
+    },
+    {
+      "number": "hBP08-054",
+      "name": {
+        "ja": "ムーナ・ホシノヴァ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-054:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2257",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-054_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "よもさか"
+        },
+        {
+          "id": "hBP08-054:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2370",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-054_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#ID",
+        "#ID1期生",
+        "#歌"
+      ],
+      "branches": [
+        "id"
+      ],
+      "groups": [
+        "id-gen-1"
+      ],
+      "text": "キーワード：ブルームエフェクトこの絆が私達！　\n自分の推しホロメンの色が緑か青か黄なら、自分のアーカイブの青エールを自分の#ID1期生を持つホロメン1～3人に1枚ずつ送る。\nアーツ：◇◇◇ひとりじゃない、今は共に　130赤+50\nこのホロメンに付いているエール3枚をアーカイブできる:自分のデッキを3枚引く。",
+      "mentions": [],
+      "artist": "ムーナ・ホシノヴァ"
+    },
+    {
+      "number": "hBP08-055",
+      "name": {
+        "ja": "フワワ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP08-055:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2258",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-055_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "marumoru"
+        },
+        {
+          "id": "hBP08-055:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2409",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-055_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 110,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：コラボエフェクトFUWAMOCOとなら大丈夫　\n自分のアーカイブのエール1枚を自分の#Adventを持つホロメンに送る。\nアーツ：青あなたのふわふわなフワワ　20\nこのホロメンに赤エールが付いているなら、自分のデッキを1枚引く。",
+      "mentions": [],
+      "artist": "フワワ・アビスガード"
+    },
+    {
+      "number": "hBP08-056",
+      "name": {
+        "ja": "フワワ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP08-056:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2410",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-056_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-056:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2259",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-056_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "松浦健人"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：コラボエフェクトドキドキDoggy -Fuwawa-　\n自分のデッキから、1stホロメンの〈モココ・アビスガード〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇思いっきりやってくるよ！　40",
+      "mentions": [
+        "モココ・アビスガード"
+      ],
+      "artist": "フワワ・アビスガード"
+    },
+    {
+      "number": "hBP08-057",
+      "name": {
+        "ja": "フワワ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP08-057:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2712",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-057_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-057:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2260",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-057_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "カロクチトセ"
+        },
+        {
+          "id": "hBP08-057:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2371",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-057_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 180,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：コラボエフェクト木漏れ日のブランコ　\n自分のステージのエールを好きな枚数選び、自分の〈モココ・アビスガード〉1人に付け替えられる。その後、自分のステージにエールが8枚以上あるなら、このターンの間、このホロメンのアーツ+40。\nアーツ：青寄り添うふたり　30+\nこのホロメンに赤エールが付いているなら、このアーツ+20。",
+      "mentions": [
+        "モココ・アビスガード"
+      ],
+      "artist": "フワワ・アビスガード"
+    },
+    {
+      "number": "hBP08-058",
+      "name": {
+        "ja": "フワワ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP08-058:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2261",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-058_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "Honshin"
+        },
+        {
+          "id": "hBP08-058:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2372",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-058_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "アーツ：青◇勝てるわけないでしょ！　100白+50\n自分のアーカイブの青エール1～2枚を選び、自分の#Adventを持つホロメンに割り振って送る。\nアーツ：青青◇◇今度はこっちの番だよ！　160白+50\n自分の推しホロメンが青の〈FUWAMOCO〉なら、このホロメンのエール2枚をアーカイブできる:相手のDebut以外のホロメン1人に特殊ダメージ50を与える。",
+      "mentions": [
+        "FUWAMOCO"
+      ],
+      "artist": "フワワ・アビスガード"
+    },
+    {
+      "number": "hBP08-059",
+      "name": {
+        "ja": "フワワ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBP08-059:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2262",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-059_RR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "しちがつ"
+        },
+        {
+          "id": "hBP08-059:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2373",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-059_SR.png",
+          "products": [
+            "hBP08",
+            "hCS02"
+          ]
+        },
+        {
+          "id": "hBP08-059:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2345",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-059_UR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：ギフト深淵からの愛情　\n自分のステージに赤エールが6枚以上あるなら、このホロメンのアーツは、相手のDebut以外のバックホロメンも対象にできる。\nアーツ：青青青ふわふわバウンダリースパナー　80+白+50\nこのターンに自分の〈モココ・アビスガード〉がアーツを使っていたなら、このアーツ+50。その後、このホロメンの赤エールを好きな枚数選び、自分の〈モココ・アビスガード〉1人に付け替える。",
+      "mentions": [
+        "モココ・アビスガード"
+      ],
+      "artist": "フワワ・アビスガード"
+    },
+    {
+      "number": "hBP08-060",
+      "name": {
+        "ja": "FUWAMOCO"
+      },
+      "variants": [
+        {
+          "id": "hBP08-060:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2325",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-060_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-060:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2263",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-060_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "兎未枝"
+        },
+        {
+          "id": "hBP08-060:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2374",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-060_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：ギフト“BAU” DOL♡　\n[コラボポジション限定]自分の推しスキル「モコちゃん！」の[ホロパワー:-3]を[ホロパワー:-2]に変更する。\nアーツ：◇◇いっしょういっしょ♡　50\n自分の推しホロメンが青の〈FUWAMOCO〉なら、自分のデッキの上から1枚をホロパワーにする。\nエクストラ：このホロメンは〈フワワ・アビスガード〉〈モココ・アビスガード〉としても扱う",
+      "mentions": [
+        "FUWAMOCO",
+        "フワワ・アビスガード",
+        "モココ・アビスガード"
+      ],
+      "artist": "FUWAMOCO"
+    },
+    {
+      "number": "hBP08-061",
+      "name": {
+        "ja": "鷹嶺ルイ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-061:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2264",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-061_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "いずみけい"
+        },
+        {
+          "id": "hBP08-061:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2465",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-061_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#トリ",
+        "#お酒"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：コラボエフェクト秘密結社のおもてなし　\n自分が後攻で最初のターンで、自分の推しホロメンが〈鷹嶺ルイ〉なら、相手は、自身のホロパワーの上から1枚を手札に加える。\nアーツ：◇holoX Coffeeをどうぞ　30",
+      "mentions": [
+        "鷹嶺ルイ"
+      ],
+      "artist": "鷹嶺ルイ"
+    },
+    {
+      "number": "hBP08-062",
+      "name": {
+        "ja": "鷹嶺ルイ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-062:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3074",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-062_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-062:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2411",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-062_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-062:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2265",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-062_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "TAINO江511"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#トリ",
+        "#お酒"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：コラボエフェクトダウンさせられる覚悟　\n自分の手札1枚をアーカイブできる:自分のデッキから、エクストラ「このホロメンはデッキに何枚でも入れられる」を持つDebutホロメン1枚をステージに出す。そしてデッキをシャッフルする。\nアーツ：◇ダウンさせる意志　20",
+      "mentions": [],
+      "artist": "鷹嶺ルイ"
+    },
+    {
+      "number": "hBP08-063",
+      "name": {
+        "ja": "鷹嶺ルイ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-063:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2266",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-063_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ekao"
+        },
+        {
+          "id": "hBP08-063:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2713",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-063_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-063:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2412",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-063_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#トリ",
+        "#お酒"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：コラボエフェクトホロックス・ディール　\n自分のデッキの上から3枚を見る。その中から、#秘密結社holoXを持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：紫どう似合ってる？？？　40",
+      "mentions": [],
+      "artist": "鷹嶺ルイ"
+    },
+    {
+      "number": "hBP08-064",
+      "name": {
+        "ja": "鷹嶺ルイ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-064:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2267",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-064_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "有芳"
+        },
+        {
+          "id": "hBP08-064:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2413",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-064_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#トリ",
+        "#お酒"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：コラボエフェクト荒事上等　\n自分の手札1枚をアーカイブできる:相手のセンターホロメンかコラボホロメンに特殊ダメージ30を与える。\nアーツ：◇眠らない街の仕事屋　20\n自分のデッキから、〈ルイ友〉1枚を自分のホロメンに付ける。そしてデッキをシャッフルする。",
+      "mentions": [
+        "ルイ友"
+      ],
+      "artist": "鷹嶺ルイ"
+    },
+    {
+      "number": "hBP08-065",
+      "name": {
+        "ja": "鷹嶺ルイ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-065:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2268",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-065_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "yuki"
+        },
+        {
+          "id": "hBP08-065:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2375",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-065_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 180,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#トリ",
+        "#お酒"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：ブルームエフェクト大穴きちゃーーー！　\n[センターポジション限定]自分の手札1枚をアーカイブできる:サイコロを1回振る。1なら、自分のデッキを3枚引く。1以外なら、自分のデッキを1枚引く。\nアーツ：紫紫差していくよ！　50+\n自分の手札が2枚以下なら、このアーツ+30。",
+      "mentions": [],
+      "artist": "鷹嶺ルイ"
+    },
+    {
+      "number": "hBP08-066",
+      "name": {
+        "ja": "鷹嶺ルイ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-066:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2414",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-066_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-066:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2269",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-066_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "かかげ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#トリ",
+        "#お酒"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：コラボエフェクトそんなに顔赤い？　\n自分のアーカイブのサポートカード1枚をデッキの上に戻せる。\nアーツ：◇酔い、覚ましていこ？　60+黄+50\n自分の手札1～2枚をアーカイブできる:アーカイブしたカード1枚につき、このアーツ+20。",
+      "mentions": [],
+      "artist": "鷹嶺ルイ"
+    },
+    {
+      "number": "hBP08-067",
+      "name": {
+        "ja": "鷹嶺ルイ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-067:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2270",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-067_RR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "pbj"
+        },
+        {
+          "id": "hBP08-067:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2376",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-067_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-067:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2346",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-067_UR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#トリ",
+        "#お酒"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：ブルームエフェクトヴァイオレットドミネーション　\n[センターポジション限定]自分の手札2枚をアーカイブできる:相手のステージのエール1枚を、相手のホロメンに付け替える。\nアーツ：紫紫紫逆転の一手　130+緑+50\n自分の手札が2枚以下なら、このアーツ+50。自分の手札が0枚なら、かわりに、このアーツ+70。",
+      "mentions": [],
+      "artist": "鷹嶺ルイ"
+    },
+    {
+      "number": "hBP08-068",
+      "name": {
+        "ja": "一伊那尓栖"
+      },
+      "variants": [
+        {
+          "id": "hBP08-068:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2271",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-068_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "黒星紅白"
+        },
+        {
+          "id": "hBP08-068:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2466",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-068_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 140,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#絵",
+        "#海"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：コラボエフェクトきタコれ！　\n自分が後攻で最初のターンなら、このターンの間、相手のステージのホロメン全員は、すべての色を持つホロメンとして扱う。\nアーツ：紫引きこもり娘は外出の夢を見た　10\n相手の推しホロメンと異なる色を持つ相手のセンターホロメンとコラボホロメンに特殊ダメージ20を与える。",
+      "mentions": [],
+      "artist": "一伊那尓栖"
+    },
+    {
+      "number": "hBP08-069",
+      "name": {
+        "ja": "一伊那尓栖"
+      },
+      "variants": [
+        {
+          "id": "hBP08-069:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2415",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-069_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-069:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2272",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-069_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "古澤あつし"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#絵",
+        "#海"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：コラボエフェクト夏の訪れ　\n自分のステージに#絵を持つホロメンが3人以上いるなら、自分のデッキを1枚引く。\nアーツ：◇うまくいったでしょ、もっといけるよ　30",
+      "mentions": [],
+      "artist": "一伊那尓栖"
+    },
+    {
+      "number": "hBP08-070",
+      "name": {
+        "ja": "一伊那尓栖"
+      },
+      "variants": [
+        {
+          "id": "hBP08-070:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2273",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-070_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "こぶりな とま"
+        },
+        {
+          "id": "hBP08-070:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2714",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-070_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-070:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2416",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-070_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 180,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#絵",
+        "#海"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：コラボエフェクトイナ・イマジネーション　\n自分のデッキから、〈Takodachi〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：紫私の生涯の友人　30\n相手の推しホロメンと異なる色を持つ相手のステージのホロメン1人につき、自分の#Mythを持つホロメン1人のHP10回復。",
+      "mentions": [
+        "Takodachi"
+      ],
+      "artist": "一伊那尓栖"
+    },
+    {
+      "number": "hBP08-071",
+      "name": {
+        "ja": "一伊那尓栖"
+      },
+      "variants": [
+        {
+          "id": "hBP08-071:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2274",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-071_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "deru"
+        },
+        {
+          "id": "hBP08-071:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2417",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-071_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-071:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "3009",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO03/hBP08-071_SR.png",
+          "products": [
+            "hCO03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#絵",
+        "#海"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：ブルームエフェクトTOMORROW!?　\n相手の推しホロメンと異なる色を持つ相手のホロメン1人に特殊ダメージ20を与える。\nアーツ：◇◇Bonk!　50",
+      "mentions": [],
+      "artist": "一伊那尓栖"
+    },
+    {
+      "number": "hBP08-072",
+      "name": {
+        "ja": "一伊那尓栖"
+      },
+      "variants": [
+        {
+          "id": "hBP08-072:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2275",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-072_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "Loisning"
+        },
+        {
+          "id": "hBP08-072:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2377",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-072_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#絵",
+        "#海",
+        "#サマー"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：ブルームエフェクトNatsu Ina!!　\n自分のアーカイブに#Mythを持つホロメンが8枚以上あるなら、自分のアーカイブの#Mythを持つホロメン1枚を手札に戻す。自分のブルームエフェクト「Natsu Ina!!」はターンに1回しか使えない。\nアーツ：紫マルチカラー・スケッチ　30+\n相手の推しホロメンと異なる色を持つ相手のステージのホロメン1人につき、このアーツ+10。",
+      "mentions": [],
+      "artist": "一伊那尓栖"
+    },
+    {
+      "number": "hBP08-073",
+      "name": {
+        "ja": "一伊那尓栖"
+      },
+      "variants": [
+        {
+          "id": "hBP08-073:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2418",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-073_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-073:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2276",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-073_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "しえりあ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#絵",
+        "#海"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：コラボエフェクトお行儀よくしてね？　\n相手のステージのホロメン2人を選ぶ。このターンの間、選んだホロメンは、すべての色を持つホロメンとして扱う。\nアーツ：◇◇おやつのクッキー抜きだよ！　90青+50",
+      "mentions": [],
+      "artist": "一伊那尓栖"
+    },
+    {
+      "number": "hBP08-074",
+      "name": {
+        "ja": "一伊那尓栖"
+      },
+      "variants": [
+        {
+          "id": "hBP08-074:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2277",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-074_RR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "しえりあ"
+        },
+        {
+          "id": "hBP08-074:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2378",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-074_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-074:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2347",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-074_UR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#EN",
+        "#Myth",
+        "#絵",
+        "#海"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "myth"
+      ],
+      "text": "キーワード：ブルームエフェクト目覚めよ、赤き眼の黒龍　\n[センターポジション限定]相手の推しホロメンと異なる色を持つ相手のステージのホロメン1人につき、自分のデッキを1枚引く。\nアーツ：◇◇◇ネクロ・エリミネーション!!　110黄+50\n自分の手札1～3枚をアーカイブできる:この能力でアーカイブしたカード1枚につき、相手のホロメン1人を選ぶ。このターンの間、選んだホロメンは、すべての色を持つホロメンとして扱う。",
+      "mentions": [],
+      "artist": "一伊那尓栖"
+    },
+    {
+      "number": "hBP08-075",
+      "name": {
+        "ja": "ロボ子さん"
+      },
+      "variants": [
+        {
+          "id": "hBP08-075:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2278",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-075_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ももしき"
+        },
+        {
+          "id": "hBP08-075:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2379",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-075_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ブルームエフェクトロボ子さん↔ろぼさー　\n自分のデッキから、〈ろぼさー〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：紫紫一緒に外に行こうよ　110+黄+50\nこのホロメンに付いている〈ろぼさー〉1枚につき、このアーツ+20。",
+      "mentions": [
+        "ろぼさー"
+      ],
+      "artist": "ロボ子さん"
+    },
+    {
+      "number": "hBP08-076",
+      "name": {
+        "ja": "癒月ちょこ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-076:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2279",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-076_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ryota"
+        },
+        {
+          "id": "hBP08-076:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2380",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-076_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：コラボエフェクトおいしいごはんの夢　\n自分のデッキの上から3枚を見る。その中から、[#料理を持つホロメンと#食べ物を持つイベント]1枚ずつを公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：紫◇◇ごはんをいっぱい食べたあとには……　120青+50\n自分のアーカイブに#食べ物を持つイベントが3枚以上あるなら、このホロメンのHP100回復。",
+      "mentions": [],
+      "artist": "癒月ちょこ"
+    },
+    {
+      "number": "hBP08-077",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hBP08-077:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2280",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-077_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "hitokoto"
+        },
+        {
+          "id": "hBP08-077:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2467",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-077_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#歌"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：コラボエフェクト歌ってみた、聴いてください　\n自分が後攻で最初のターンなら、自分のデッキから、[1stホロメンの〈音乃瀬奏〉と〈リコーダー〉]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇奏スタンバイ　20",
+      "mentions": [
+        "音乃瀬奏",
+        "リコーダー"
+      ],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hBP08-078",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hBP08-078:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2419",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-078_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-078:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2281",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-078_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "xu chan"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#歌"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：コラボエフェクト楽しい月曜日だよー！！！！！！！！　\n自分のステージの#歌を持つ2ndホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。\nアーツ：◇れろれろれろれろ　20",
+      "mentions": [],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hBP08-079",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hBP08-079:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2282",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-079_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "紺屋"
+        },
+        {
+          "id": "hBP08-079:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2715",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-079_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-079:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2420",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-079_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#歌"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：ギフト黎明の歌姫　\n自分のステージに#ReGLOSSを持つ2ndホロメンがいるなら、このホロメンのHP+50。\nアーツ：◇清廉なる歌声　10\n自分のアーカイブのエール1枚を自分の#ReGLOSSを持つセンターホロメンに送れる。",
+      "mentions": [],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hBP08-080",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hBP08-080:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2283",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-080_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "謝謝いぬ"
+        },
+        {
+          "id": "hBP08-080:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2421",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-080_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#歌"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：ブルームエフェクトファイティングエール　\n自分のステージのエールの枚数が相手より多いなら、自分のデッキから、#ReGLOSSを持つDebutホロメン1枚をステージに出せる。そしてデッキをシャッフルする。\nアーツ：◇奏ストラクション　20",
+      "mentions": [],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hBP08-081",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hBP08-081:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2284",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-081_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "すすもく"
+        },
+        {
+          "id": "hBP08-081:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2381",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-081_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#歌"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：ブルームエフェクト音の饗宴　\n自分のアーカイブのエール1枚を自分のセンターホロメンの〈音乃瀬奏〉に送る。\nアーツ：黄◇今年も伸び盛り　40+\n[センターポジション限定]自分のステージのエールの枚数が相手より1枚多いなら、このアーツ+20。エールが2枚以上多いなら、かわりに、このアーツ+40。",
+      "mentions": [
+        "音乃瀬奏"
+      ],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hBP08-082",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hBP08-082:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2422",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-082_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-082:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2285",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-082_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "gomzi"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 190,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#歌"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：コラボエフェクトめでたい日なのに……　\n自分のステージのエールの枚数が相手より多いなら、このターンの間、このホロメンのアーツ+40。\nアーツ：黄◇涙が止まらないよ～　100白+50",
+      "mentions": [],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hBP08-083",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hBP08-083:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2286",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-083_RR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ZETTO"
+        },
+        {
+          "id": "hBP08-083:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2382",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-083_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-083:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2348",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-083_UR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 190,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#歌"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：ブルームエフェクトテンション超アップ！　\n自分のステージのエールの枚数が相手以下なら、自分のアーカイブのエール1～2枚をこのホロメンに送る。\nアーツ：黄黄◇奏オンステージ　120+青+50\n自分のステージのエールの枚数が相手より多いなら、多い枚数1枚につき、このアーツ+20。",
+      "mentions": [],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hBP08-084",
+      "name": {
+        "ja": "夏色まつり"
+      },
+      "variants": [
+        {
+          "id": "hBP08-084:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2287",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-084_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "おもちもなか"
+        },
+        {
+          "id": "hBP08-084:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2383",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-084_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 190,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1"
+      ],
+      "text": "キーワード：コラボエフェクト優雅なてぃーたいむ！　\n自分のライフが3以下なら、このターンの間、自分のステージの#1期生を持つホロメン全員のアーツ+20。\nアーツ：◇まちゅだってお姫さま♡　30+\n自分のステージに#1期生を持つ2ndホロメンがいるなら、このアーツ+30。",
+      "mentions": [],
+      "artist": "夏色まつり"
+    },
+    {
+      "number": "hBP08-085",
+      "name": {
+        "ja": "不知火フレア"
+      },
+      "variants": [
+        {
+          "id": "hBP08-085:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2288",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-085_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "サクミチ"
+        },
+        {
+          "id": "hBP08-085:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2716",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-085_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-085:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2423",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-085_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#ハーフエルフ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：コラボエフェクト手、繋いでいると温かいね　\n自分の手札1枚をアーカイブできる:自分のアーカイブの[Debutホロメンか1stホロメンかSpotホロメン]1枚を手札に戻す。\nアーツ：◇テレ隠しが下手ですな～　10",
+      "mentions": [],
+      "artist": "不知火フレア"
+    },
+    {
+      "number": "hBP08-086",
+      "name": {
+        "ja": "不知火フレア"
+      },
+      "variants": [
+        {
+          "id": "hBP08-086:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2424",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-086_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-086:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2289",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-086_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "おとうふ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#ハーフエルフ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：ブルームエフェクト俺のイナー！　\n自分のエールデッキの上から1枚を自分の[〈不知火フレア〉か#ENを持つホロメン]に送れる。\nアーツ：◇最高のともだち　20+\n自分のセンターホロメンが2ndホロメンなら、このアーツ+30。",
+      "mentions": [
+        "不知火フレア"
+      ],
+      "artist": "不知火フレア"
+    },
+    {
+      "number": "hBP08-087",
+      "name": {
+        "ja": "不知火フレア"
+      },
+      "variants": [
+        {
+          "id": "hBP08-087:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2290",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-087_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ひょん"
+        },
+        {
+          "id": "hBP08-087:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2384",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-087_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#ハーフエルフ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：コラボエフェクトドリーミングエール　\n自分のアーカイブのエール1～2枚を自分のセンターホロメンの[〈不知火フレア〉か#ENを持つホロメン]に送れる。\nアーツ：◇◇夢から醒めたら　90青+50",
+      "mentions": [
+        "不知火フレア"
+      ],
+      "artist": "不知火フレア"
+    },
+    {
+      "number": "hBP08-088",
+      "name": {
+        "ja": "不知火フレア"
+      },
+      "variants": [
+        {
+          "id": "hBP08-088:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2291",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-088_RR.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "那桜"
+        },
+        {
+          "id": "hBP08-088:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2385",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-088_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-088:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2349",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-088_UR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#ハーフエルフ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：ギフトメロゥ・フラワリー　\n[ターンに1回]自分のターンで、このホロメンがコラボポジションに移動した時、相手のセンターホロメンとコラボホロメンに特殊ダメージ20を与える。\nアーツ：黄黄◇リレーションファンタジー　140+白+50\n[コラボポジション限定]自分のセンターホロメンが#3期生を持つホロメンなら、このアーツ+30。",
+      "mentions": [],
+      "artist": "不知火フレア"
+    },
+    {
+      "number": "hBP08-089",
+      "name": {
+        "ja": "ジジ・ムリン"
+      },
+      "variants": [
+        {
+          "id": "hBP08-089:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2292",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-089_R.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "スライム"
+        },
+        {
+          "id": "hBP08-089:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2386",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-089_SR.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#EN",
+        "#Justice"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ブルームエフェクトラピッドファイア・ウィット　\nこのホロメンに重なっているホロメン1枚をアーカイブできる:自分のデッキから、〈Popo〉1枚を自分のホロメンに付ける。そしてデッキをシャッフルする。\nアーツ：黄アイアムアゲーマー　30\n自分のアーカイブのエール1枚を自分の#Justiceを持つホロメンに送る。",
+      "mentions": [
+        "Popo"
+      ],
+      "artist": "ジジ・ムリン"
+    },
+    {
+      "number": "hBP08-090",
+      "name": {
+        "ja": "エレガントパソコン"
+      },
+      "variants": [
+        {
+          "id": "hBP08-090:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2293",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-090_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "かがちさく"
+        },
+        {
+          "id": "hBP08-090:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2425",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-090_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "item",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "自分のアーカイブの[マスコットとファン]合計1～3枚をデッキに戻してシャッフルする。その後、自分のデッキを2枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP08-091",
+      "name": {
+        "ja": "クリエイターパソコン"
+      },
+      "variants": [
+        {
+          "id": "hBP08-091:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2426",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-091_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-091:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2294",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-091_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "kaerunrun"
+        }
+      ],
+      "type": "support",
+      "subtype": "item",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "自分のデッキから、エクストラ「このホロメンはデッキに何枚でも入れられる」を持つDebutホロメン1枚をステージに出す。そしてデッキをシャッフルする。その後、自分のアーカイブのDebutホロメン1枚をステージに出す。",
+      "mentions": []
+    },
+    {
+      "number": "hBP08-092",
+      "name": {
+        "ja": "思い出のドーナツショップ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-092:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2468",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-092_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-092:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2295",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-092_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ナナテトラ"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "自分のデッキから、[〈フワワ・アビスガード〉と〈モココ・アビスガード〉]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。その後、自分のライフが相手より少ないなら、相手のホロメン1人に特殊ダメージ20を与える。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": [
+        "フワワ・アビスガード",
+        "モココ・アビスガード"
+      ]
+    },
+    {
+      "number": "hBP08-093",
+      "name": {
+        "ja": "ちょこのなすユッケ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-093:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2427",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-093_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-093:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2296",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-093_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ノーマル：紅木春\nパラレル：Photo by 癒月ちょこ"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": false,
+      "colors": [],
+      "tags": [
+        "#食べ物"
+      ],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分のステージのホロメン全員が〈癒月ちょこ〉で、自分のライフが3以下でなければ使えない。\n\nこのターンの間、自分のステージの[Debutホロメンと1stホロメン]全員のアーツ+20。その後、自分のステージの2ndホロメン全員のアーツ+60。\n\n自分の〈ちょこのなすユッケ〉はターンに1回しか使えない。",
+      "mentions": [
+        "癒月ちょこ",
+        "ちょこのなすユッケ"
+      ]
+    },
+    {
+      "number": "hBP08-094",
+      "name": {
+        "ja": "パパは仕事を辞める"
+      },
+      "variants": [
+        {
+          "id": "hBP08-094:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2469",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP08-094_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hBP08-094:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2297",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-094_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "楪"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分のコラボホロメンがいる時にしか使えない。\n\n自分のセンターホロメンを選ぶ。次の相手のターンの間、選んだホロメンがセンターポジションで最初に受けるアーツダメージ-300。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP08-095",
+      "name": {
+        "ja": "破滅の呪文"
+      },
+      "variants": [
+        {
+          "id": "hBP08-095:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2298",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-095_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ごろー＊"
+        },
+        {
+          "id": "hBP08-095:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2428",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-095_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分のステージのホロメン全員が#ENを持つホロメンで、自分のライフが3以下でなければ使えない。\n\nお互いのセンターホロメンとコラボホロメンに特殊ダメージ50を与える。ただし、この能力でダウンしてもライフは減らない。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP08-096",
+      "name": {
+        "ja": "優しいモンスター"
+      },
+      "variants": [
+        {
+          "id": "hBP08-096:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2429",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-096_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-096:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2299",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-096_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "GIN"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の推しホロメンが〈一条莉々華〉でなければ使えない。\n\n自分のデッキから、[〈一条莉々華〉と〈限界飯〉]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。その後、自分のアーカイブに〈限界飯〉が3枚以上あるなら、このターンの間、自分のステージの〈一条莉々華〉全員のアーツ+50。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": [
+        "一条莉々華",
+        "限界飯"
+      ]
+    },
+    {
+      "number": "hBP08-097",
+      "name": {
+        "ja": "りっちしょこらのハンバーグ"
+      },
+      "variants": [
+        {
+          "id": "hBP08-097:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2300",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-097_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "かがちさく"
+        },
+        {
+          "id": "hBP08-097:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2430",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-097_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": false,
+      "colors": [],
+      "tags": [
+        "#食べ物"
+      ],
+      "branches": [],
+      "groups": [],
+      "text": "自分のステージのホロメン1人を選ぶ。選んだホロメンのHP20回復。その後、自分のアーカイブに#食べ物を持つイベントが2枚以上あるなら、自分のアーカイブのエール1枚をそのホロメンに送る。\n\n自分の〈りっちしょこらのハンバーグ〉はターンに1回しか使えない。",
+      "mentions": [
+        "りっちしょこらのハンバーグ"
+      ]
+    },
+    {
+      "number": "hBP08-098",
+      "name": {
+        "ja": "hololive Mythology"
+      },
+      "variants": [
+        {
+          "id": "hBP08-098:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2431",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-098_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-098:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2301",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-098_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "鏑木康隆"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分のステージのホロメン全員が#Mythを持つホロメンでなければ使えない。\n\n自分のデッキの上から4枚を公開する。その中から2枚を手札に加える。そして残ったカードをアーカイブする。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP08-099",
+      "name": {
+        "ja": "HOLOTORI"
+      },
+      "variants": [
+        {
+          "id": "hBP08-099:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2432",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-099_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-099:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2302",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-099_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "絢芽"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "以下の能力から1つを選んで使う。\n\n■自分の#トリを持つホロメンのエール1枚をアーカイブする。アーカイブしたなら、自分のデッキを2枚引いた後、手札1枚をデッキの下に戻す。\n\n■自分のアーカイブのエール1枚を自分の#トリを持つホロメンに送る。\n\n自分の〈HOLOTORI〉はターンに1回しか使えない。",
+      "mentions": [
+        "HOLOTORI"
+      ]
+    },
+    {
+      "number": "hBP08-100",
+      "name": {
+        "ja": "Myth"
+      },
+      "variants": [
+        {
+          "id": "hBP08-100:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2433",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-100_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-100:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2303",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-100_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "kaerunrun"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#Mythを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP08-101",
+      "name": {
+        "ja": "We are ReGLOSS"
+      },
+      "variants": [
+        {
+          "id": "hBP08-101:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2434",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-101_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-101:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2304",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-101_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "さかなへん"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分のステージのホロメン全員が#ReGLOSSを持つホロメンでなければ使えない。\n\n自分のデッキから、#ReGLOSSを持つホロメン2枚を公開し、手札に加える。そしてデッキをシャッフルする。その後、自分のステージのホロメンが相手より少ないなら、自分のデッキを1枚引いた後、手札1枚をアーカイブする。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hBP08-102",
+      "name": {
+        "ja": "クールなパーカー"
+      },
+      "variants": [
+        {
+          "id": "hBP08-102:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2305",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-102_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "GIN"
+        },
+        {
+          "id": "hBP08-102:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2435",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-102_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [
+        "#Buzzグッズ"
+      ],
+      "branches": [],
+      "groups": [],
+      "text": "このツールが付いているホロメンのアーツ+10。\n\n◆Buzzホロメンに付いていたら能力追加\n\n[ターンに1回]このホロメンが相手のホロメンをダウンさせた時、自分のデッキを2枚引く。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": []
+    },
+    {
+      "number": "hBP08-103",
+      "name": {
+        "ja": "ホロマント"
+      },
+      "variants": [
+        {
+          "id": "hBP08-103:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2436",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-103_S.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hBP08-103:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2306",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-103_U.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "BISAI"
+        }
+      ],
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■このツールが付いているホロメンのHP+50。\n\n■このツールが付いているホロメンがダウンした時、自分のライフ-1。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": []
+    },
+    {
+      "number": "hBP08-104",
+      "name": {
+        "ja": "けはい"
+      },
+      "variants": [
+        {
+          "id": "hBP08-104:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2307",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-104_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "Haる"
+        },
+        {
+          "id": "hBP08-104:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2437",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-104_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "◆〈水宮枢〉に付いていたら能力追加\n\n■[センターポジション・コラボポジション限定]相手のセンターホロメンのバトンタッチに必要な無色+1。\n\n■このホロメンのBloomレベルが上がった時、自分のデッキを1枚引く。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "水宮枢"
+      ]
+    },
+    {
+      "number": "hBP08-105",
+      "name": {
+        "ja": "Bloom＆Gloom"
+      },
+      "variants": [
+        {
+          "id": "hBP08-105:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2308",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-105_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "はたほまめ"
+        },
+        {
+          "id": "hBP08-105:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2438",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-105_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈IRyS〉に付いていたら能力追加\n\nこのホロメンに白エールと紫エールが付いているなら、このホロメンのアーツ+20。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "IRyS"
+      ]
+    },
+    {
+      "number": "hBP08-106",
+      "name": {
+        "ja": "GuyRyS"
+      },
+      "variants": [
+        {
+          "id": "hBP08-106:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2309",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-106_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "あす"
+        },
+        {
+          "id": "hBP08-106:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2439",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-106_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "相手のターンで、このファンが付いているホロメンがダウンした時、このファンが付いているホロメンのエール1枚を、自分の他のホロメンに付け替える。\n\nこのファンは、自分の〈IRyS〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "IRyS"
+      ]
+    },
+    {
+      "number": "hBP08-107",
+      "name": {
+        "ja": "Otomo"
+      },
+      "variants": [
+        {
+          "id": "hBP08-107:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2310",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-107_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "888BUN"
+        },
+        {
+          "id": "hBP08-107:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2440",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-107_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このファンが付いているホロメンのアーツ+10。\n\nこのファンをホロメンに手札かアーカイブから付けた時、このファンが付いているホロメンをアクティブにするかお休みさせる。\n\nこのファンは、自分の〈セシリア・イマーグリーン〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "セシリア・イマーグリーン"
+      ]
+    },
+    {
+      "number": "hBP08-108",
+      "name": {
+        "ja": "いたずらなRuffians"
+      },
+      "variants": [
+        {
+          "id": "hBP08-108:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2311",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-108_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "狛乃"
+        },
+        {
+          "id": "hBP08-108:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2441",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-108_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このファンが付いているホロメンのHP+10。\n\n相手のターンで、このファンが付いているホロメンがダウンした時、このファンが付いているホロメンに赤エールが付いているなら、自分のデッキを1枚引く。\n\nこのファンは、自分の〈フワワ・アビスガード〉か〈モココ・アビスガード〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "フワワ・アビスガード",
+        "モココ・アビスガード"
+      ]
+    },
+    {
+      "number": "hBP08-109",
+      "name": {
+        "ja": "ルイ友"
+      },
+      "variants": [
+        {
+          "id": "hBP08-109:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2312",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-109_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "しまりすゆきち"
+        },
+        {
+          "id": "hBP08-109:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2442",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-109_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このファンが付いているホロメンのアーツ+10。\n\n相手のターンで、このファンが付いているホロメンがダウンした時、このファンが付いているホロメンの[赤エールか紫エール]1枚を自分の他のホロメンに付け替える。\n\nこのファンは、自分の〈鷹嶺ルイ〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "鷹嶺ルイ"
+      ]
+    },
+    {
+      "number": "hBP08-110",
+      "name": {
+        "ja": "Takodachi"
+      },
+      "variants": [
+        {
+          "id": "hBP08-110:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2313",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-110_C.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "はたほまめ"
+        },
+        {
+          "id": "hBP08-110:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2443",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-110_S.png",
+          "products": [
+            "hBP08"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このファンが付いているホロメンのアーツ+10。\n\n[センターポジション限定]相手のセンターホロメンとコラボホロメンは、すべての色を持つホロメンとして扱う。\n\nこのファンは、自分の〈一伊那尓栖〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "一伊那尓栖"
+      ]
+    }
+  ]
+}

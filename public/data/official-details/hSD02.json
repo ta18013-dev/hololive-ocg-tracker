@@ -1,0 +1,448 @@
+{
+  "hSD02-009": {
+    "name": "百鬼あやめ",
+    "number": "hSD02-009",
+    "rarity": "SR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：赤あやふぶみの「あや」担当　60黄+50\nアーツ：赤赤◇余ーだ余　40黄+50\n自分の手札1～3枚をアーカイブできる:相手のセンターホロメンに、アーカイブしたカード1枚につき、特殊ダメージ40を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 180,
+    "bloom": "2nd",
+    "illustrator": "soriya",
+    "officialId": "445",
+    "fetchedAt": "2026-12-08T07:03:07.939Z"
+  },
+  "hSD02-002_02": {
+    "name": "百鬼あやめ",
+    "number": "hSD02-002",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "アーツ：赤こんなきり～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "officialId": "1585",
+    "fetchedAt": "2026-12-08T07:21:55.206Z"
+  },
+  "hSD02-014": {
+    "name": "ぽよ余",
+    "number": "hSD02-014",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [
+      "#白上'sキャラクター"
+    ],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      },
+      {
+        "code": "hSD02",
+        "name": "スタートデッキ 赤 百鬼あやめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈百鬼あやめ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがBloomした時、自分のデッキを1枚引く。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "百鬼あやめ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "238",
+    "fetchedAt": "2026-12-08T07:21:57.527Z"
+  },
+  "hSD02-002": {
+    "name": "百鬼あやめ",
+    "number": "hSD02-002",
+    "rarity": "HR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "アーツ：赤こんなきり～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "illustrator": "兎未枝",
+    "officialId": "1708",
+    "fetchedAt": "2026-12-08T07:21:59.824Z"
+  },
+  "hSD02-006": {
+    "name": "百鬼あやめ",
+    "number": "hSD02-006",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hSD02",
+        "name": "スタートデッキ 赤 百鬼あやめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトお誕生日会　\n自分の手札1枚をアーカイブできる:相手のセンターホロメンかコラボホロメンに特殊ダメージ20を与える。\nアーツ：赤一緒にお祝い　30",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "ななかぐら",
+    "officialId": "230",
+    "fetchedAt": "2026-12-08T07:38:30.295Z"
+  },
+  "hSD02-007": {
+    "name": "百鬼あやめ",
+    "number": "hSD02-007",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトどーっちどっち♪　\nDebutからBloomした時、自分のデッキの上から2枚を見る。その中から、1枚を公開し、手札に加える。そして残ったカードをアーカイブする。\nアーツ：◇輝いた余を見逃さないでね～～！！　30",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "officialId": "497",
+    "fetchedAt": "2026-12-08T07:38:32.824Z"
+  },
+  "hSD02-004": {
+    "name": "百鬼あやめ",
+    "number": "hSD02-004",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトあやめのひととせ　\nこのホロメンに〈ぽよ余〉が付いている時、このターンの間、自分のセンターホロメンのアーツ+20。\nアーツ：赤おだんごおいしい余　30",
+    "mentions": [
+      "ぽよ余"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 60,
+    "bloom": "Debut",
+    "illustrator": "ななかぐら",
+    "officialId": "2986",
+    "fetchedAt": "2026-12-08T07:42:35.562Z"
+  },
+  "hSD02-007_02": {
+    "name": "百鬼あやめ",
+    "number": "hSD02-007",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトどーっちどっち♪　\nDebutからBloomした時、自分のデッキの上から2枚を見る。その中から、1枚を公開し、手札に加える。そして残ったカードをアーカイブする。\nアーツ：◇輝いた余を見逃さないでね～～！！　30",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "officialId": "2035",
+    "fetchedAt": "2026-12-08T07:42:37.964Z"
+  },
+  "hSD02-012": {
+    "name": "いろはにほへっと あやふぶみ",
+    "number": "hSD02-012",
+    "rarity": "P",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、〈白上フブキ〉と〈大神ミオ〉と〈百鬼あやめ〉を好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [
+      "白上フブキ",
+      "大神ミオ",
+      "百鬼あやめ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "林けゐ",
+    "officialId": "803",
+    "fetchedAt": "2026-12-08T07:42:40.475Z"
+  },
+  "hSD02-001": {
+    "name": "百鬼あやめ",
+    "number": "hSD02-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD02",
+        "name": "スタートデッキ 赤 百鬼あやめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドマイク[ターンに1回]このターンの間、自分の赤センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]さあ！もう一度！[ゲームに1回]自分のアーカイブの赤ホロメン1枚を手札に戻す。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "松尾 省吾",
+    "officialId": "225",
+    "fetchedAt": "2026-12-08T07:45:52.699Z"
+  },
+  "hSD02-003": {
+    "name": "百鬼あやめ",
+    "number": "hSD02-003",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hSD02",
+        "name": "スタートデッキ 赤 百鬼あやめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト業　\n相手のコラボホロメンに特殊ダメージ10を与える。\nアーツ：◇不知火　30",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "illustrator": "うさの",
+    "officialId": "227",
+    "fetchedAt": "2026-12-08T07:45:55.008Z"
+  },
+  "hSD02-005": {
+    "name": "百鬼あやめ",
+    "number": "hSD02-005",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hSD02",
+        "name": "スタートデッキ 赤 百鬼あやめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇寝る余～　20\nアーツ：赤◇おつなきりー　60",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "ななかぐら",
+    "officialId": "229",
+    "fetchedAt": "2026-12-08T07:45:57.312Z"
+  },
+  "hSD02-008": {
+    "name": "百鬼あやめ",
+    "number": "hSD02-008",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hSD02",
+        "name": "スタートデッキ 赤 百鬼あやめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：赤◇ファンシーバースデー　40\nアーツ：赤赤◇プレゼント何かな？　50\n自分の手札1枚をアーカイブできる:相手のセンターホロメンかコラボホロメンに特殊ダメージ50を与える。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 230,
+    "bloom": "1st",
+    "illustrator": "和錆",
+    "officialId": "232",
+    "fetchedAt": "2026-12-08T07:45:59.868Z"
+  },
+  "hSD02-010": {
+    "name": "白上フブキ",
+    "number": "hSD02-010",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hSD02",
+        "name": "スタートデッキ 赤 百鬼あやめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト帰ってきなさーい　\n自分のアーカイブのマスコット1枚を手札に戻せる。\nアーツ：◇あやふぶみの「ふぶ」担当　20\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 80,
+    "bloom": "Spot",
+    "officialId": "234",
+    "fetchedAt": "2026-12-08T07:46:02.300Z"
+  },
+  "hSD02-011": {
+    "name": "大神ミオ",
+    "number": "hSD02-011",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hSD02",
+        "name": "スタートデッキ 赤 百鬼あやめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトおにけもの会　\n自分の手札のホロメン1枚をアーカイブできる:自分のエールデッキの上から1枚を自分のDebutホロメンに送る。\nアーツ：◇あやふぶみの「み」担当　10\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 50,
+    "bloom": "Spot",
+    "officialId": "235",
+    "fetchedAt": "2026-12-08T07:46:04.723Z"
+  },
+  "hSD02-013": {
+    "name": "阿修羅＆羅刹",
+    "number": "hSD02-013",
+    "rarity": "C",
+    "typeRaw": "サポート・ツール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD02",
+        "name": "スタートデッキ 赤 百鬼あやめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このツールが付いているホロメンのアーツ+10。\n\n◆1st以上の〈百鬼あやめ〉に付いていたら能力追加\n\nこのツールが付いているホロメンのアーツ+10。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "百鬼あやめ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "237",
+    "fetchedAt": "2026-12-08T07:46:07.257Z"
+  }
+}

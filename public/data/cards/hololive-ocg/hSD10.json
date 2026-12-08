@@ -4,11 +4,306 @@
   "setName": "スタートデッキ FLOW GLOW 推し 輪堂千速",
   "cards": [
     {
+      "number": "hSD10-001",
+      "name": {
+        "ja": "輪堂千速"
+      },
+      "variants": [
+        {
+          "id": "hSD10-001:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "1456",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-001_OSR.png",
+          "products": [
+            "hSD10"
+          ],
+          "illustrator": "株式会社スタジオヴィガ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]エンジン全開！レッツゴー！[ターンに1回]このターンに自分のホロメンがBloomしていたなら、このターンの間、自分のステージの#FLOW GLOWを持つホロメン1人のアーツ+30。\nSP推しスキル：[ホロパワー:-2]向こう側の景色を見に行かない？[ゲームに1回]自分のエールデッキの上から1枚を自分のホロメンに送る。その後、自分の#FLOW GLOWを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのエール1枚につき、選んだホロメンのアーツ+20。",
+      "mentions": [],
+      "artist": "輪堂千速"
+    },
+    {
+      "number": "hSD10-002",
+      "name": {
+        "ja": "輪堂千速"
+      },
+      "variants": [
+        {
+          "id": "hSD10-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1457",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-002_C.png",
+          "products": [
+            "hSD10"
+          ]
+        },
+        {
+          "id": "hSD10-002:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1722",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD10-002_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "おげげ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 110,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "アーツ：◇はじまりんど～～～！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "輪堂千速"
+    },
+    {
+      "number": "hSD10-002_02",
+      "name": {
+        "ja": "輪堂千速"
+      },
+      "variants": [
+        {
+          "id": "hSD10-002_02:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1900",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hSD10-002_02_C.png",
+          "products": [
+            "hBP07"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 110,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "アーツ：◇はじまりんど～～～！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "輪堂千速"
+    },
+    {
+      "number": "hSD10-003",
+      "name": {
+        "ja": "輪堂千速"
+      },
+      "variants": [
+        {
+          "id": "hSD10-003:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1458",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-003_C.png",
+          "products": [
+            "hSD10"
+          ],
+          "illustrator": "Whoami"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "アーツ：◇エンジン全開 演じない自然体　30\nアーツ：緑◇◇全身全霊 越えてく限界　80",
+      "mentions": [],
+      "artist": "輪堂千速"
+    },
+    {
+      "number": "hSD10-004",
+      "name": {
+        "ja": "輪堂千速"
+      },
+      "variants": [
+        {
+          "id": "hSD10-004:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3069",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD10-004_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "猫山 桜梨"
+        },
+        {
+          "id": "hSD10-004:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1459",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-004_U.png",
+          "products": [
+            "hSD10"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：ギフト300馬力だよ！　\n自分の推しホロメンが〈輪堂千速〉で、相手のステージに1stホロメンがいるなら、このターンにBloomしたこのホロメンは、自分の手札の2ndホロメンを使ってもう1回Bloomできる。\nアーツ：緑◇パワフルな運転手だよ！　50\n自分のステージに#FLOW GLOWを持つホロメンが3人以上いるなら、自分のエールデッキの上から1枚を自分のバックホロメンに送れる。",
+      "mentions": [
+        "輪堂千速"
+      ],
+      "artist": "輪堂千速"
+    },
+    {
+      "number": "hSD10-005",
+      "name": {
+        "ja": "輪堂千速"
+      },
+      "variants": [
+        {
+          "id": "hSD10-005:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1460",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-005_U.png",
+          "products": [
+            "hSD10"
+          ],
+          "illustrator": "トリダモノ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：コラボエフェクトFLOW GLOWのDJ兼運転手担当　\n自分のアーカイブの#FLOW GLOWを持つホロメン1～3枚を好きな順でデッキの下に戻せる。ホロメン3枚をデッキに戻したなら、自分のエールデッキの上から1枚を自分のホロメンに送れる。\nアーツ：緑行きます！！！！　20+\nこのターンに自分のホロメンがBloomしていたなら、このターンの間、自分のステージの〈輪堂千速〉1人のアーツ+20。",
+      "mentions": [
+        "輪堂千速"
+      ],
+      "artist": "輪堂千速"
+    },
+    {
+      "number": "hSD10-006",
+      "name": {
+        "ja": "輪堂千速"
+      },
+      "variants": [
+        {
+          "id": "hSD10-006:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2144",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD10-006_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "株式会社スタジオヴィガ"
+        },
+        {
+          "id": "hSD10-006:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "1461",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-006_RR.png",
+          "products": [
+            "hSD10"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "アーツ：緑◇鼓動の操縦者　80+白+50\nこのターンに自分のホロメンがBloomしていたなら、このアーツ+50。\nアーツ：緑◇◇アクセラビートブレイズ　140白+50\nこのアーツで相手のセンターホロメンをダウンさせた時、与えたダメージが残りHPをオーバーしていたなら、オーバーしたダメージ30につき、自分のエールデッキの上から1枚を自分のバックホロメン1人に送る。",
+      "mentions": [],
+      "artist": "輪堂千速"
+    },
+    {
       "number": "hSD10-007",
       "name": {
         "ja": "綺々羅々ヴィヴィ"
       },
       "variants": [
+        {
+          "id": "hSD10-007:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1462",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-007_C.png",
+          "products": [
+            "hSD10"
+          ]
+        },
         {
           "id": "hSD10-007:C:02",
           "label": "C パラレル02",
@@ -19,7 +314,295 @@
           "products": [
             "hBP09"
           ]
+        },
+        {
+          "id": "hSD10-007:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1725",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD10-007_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "おげげ"
         }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "アーツ：◇ん〜〜〜〜〜ッヴィヴィ〜！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "綺々羅々ヴィヴィ"
+    },
+    {
+      "number": "hSD10-008",
+      "name": {
+        "ja": "綺々羅々ヴィヴィ"
+      },
+      "variants": [
+        {
+          "id": "hSD10-008:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1463",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-008_C.png",
+          "products": [
+            "hSD10"
+          ],
+          "illustrator": "nonco"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：コラボエフェクトFLOW GLOWのメイク担当　\n相手の手札すべてを見る。その中にサポートカードがあるなら、自分のデッキを1枚引く。\nアーツ：◇そこに愛はあるんや！　30",
+      "mentions": [],
+      "artist": "綺々羅々ヴィヴィ"
+    },
+    {
+      "number": "hSD10-009",
+      "name": {
+        "ja": "綺々羅々ヴィヴィ"
+      },
+      "variants": [
+        {
+          "id": "hSD10-009:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2145",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD10-009_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "株式会社スタジオヴィガ"
+        },
+        {
+          "id": "hSD10-009:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "1464",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-009_RR.png",
+          "products": [
+            "hSD10"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：コラボエフェクト美の求道者　\n自分のデッキの上から、相手の手札と同じ枚数を見る。その中から、カード1枚を手札に加える。そして残ったカードをデッキに戻してシャッフルする。\nアーツ：紫◇ヴィジランスヴィーナス　80+青+50\n相手の手札1枚につき、このアーツ+10。",
+      "mentions": [],
+      "artist": "綺々羅々ヴィヴィ"
+    },
+    {
+      "number": "hSD10-010",
+      "name": {
+        "ja": "響咲リオナ"
+      },
+      "variants": [
+        {
+          "id": "hSD10-010:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2146",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD10-010_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "株式会社スタジオヴィガ"
+        },
+        {
+          "id": "hSD10-010:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "1465",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-010_RR.png",
+          "products": [
+            "hSD10",
+            "hSD11"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [],
+      "bloomLevel": "Spot",
+      "hp": 170,
+      "tags": [
+        "#DEV_IS",
+        "#FLOW GLOW"
+      ],
+      "branches": [],
+      "groups": [
+        "flow-glow"
+      ],
+      "text": "キーワード：コラボエフェクト私の元においで～っ　\n自分の手札1枚をアーカイブできる:自分のデッキから、[コラボエフェクトと#FLOW GLOWを持つホロメン]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇◇RIONA IN DA HOUSE～!　50+\n自分のステージに#FLOW GLOWを持つ2nd以上のホロメンがいるなら、このアーツ+30。\nエクストラ：このホロメンはBloomできない",
+      "mentions": [],
+      "artist": "響咲リオナ"
+    },
+    {
+      "number": "hSD10-011",
+      "name": {
+        "ja": "WHAT'S UP!!!!! KEEEEEP GROWING!!!!!"
+      },
+      "variants": [
+        {
+          "id": "hSD10-011:P:01",
+          "label": "P パラレル01",
+          "rarity": "P",
+          "suffix": "01",
+          "officialId": "2694",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD10-011_P_01.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hSD10-011:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1466",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-011_U.png",
+          "products": [
+            "hSD10",
+            "hSD11"
+          ],
+          "illustrator": "おぐち"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分のステージのホロメン全員が#FLOW GLOWを持つホロメンでなければ使えない。\n\n自分のアーカイブのエール3枚を選び、自分のセンターホロメンとコラボホロメンに割り振って送る。ただし、ホロメン1人に送る枚数は2枚まで。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hSD10-012",
+      "name": {
+        "ja": "FLOW GLOW"
+      },
+      "variants": [
+        {
+          "id": "hSD10-012:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1467",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-012_U.png",
+          "products": [
+            "hSD10",
+            "hSD11"
+          ],
+          "illustrator": "𝘧𝘳𝘦𝘯𝘨"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#FLOW GLOWを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hSD10-012_02",
+      "name": {
+        "ja": "FLOW GLOW"
+      },
+      "variants": [
+        {
+          "id": "hSD10-012_02:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1749",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD10-012_02_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "りく"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#FLOW GLOWを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hSD10-013_02",
+      "name": {
+        "ja": "ふぐ太郎"
+      },
+      "variants": [
+        {
+          "id": "hSD10-013_02:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1468",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hSD10-013_02_C.png",
+          "products": [
+            "hBP07",
+            "hSD10",
+            "hSD11"
+          ],
+          "illustrator": "さかなへん"
+        }
+      ],
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このツールが付いている#FLOW GLOWを持つホロメンのアーツ+10。\n\n◆#FLOW GLOWを持つホロメンに付いていたら能力追加\n\n自分のエンドステップが開始する時、このターンにこのホロメンがアーツを使っていたなら使える:自分のデッキから、#FLOW GLOWを持つ[DebutホロメンかSpotホロメン]1枚を公開し、ステージに出す。そしてデッキをシャッフルする。その後、このホロメンに付いている〈ふぐ太郎〉1枚をデッキの下に戻す。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "ふぐ太郎"
       ]
     }
   ]

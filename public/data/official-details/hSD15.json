@@ -1,0 +1,282 @@
+{
+  "hSD15-004": {
+    "name": "儒烏風亭らでん",
+    "number": "hSD15-004",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト一服朝っぱらでん　\n自分が後攻で最初のターンなら、自分のエールデッキの上から1枚を自分のバックホロメンに送る。\nアーツ：◇散歩でもいかがですかな？　20",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "illustrator": "ぶし",
+    "officialId": "2988",
+    "fetchedAt": "2026-12-08T07:44:25.255Z"
+  },
+  "hSD15-001": {
+    "name": "儒烏風亭らでん",
+    "number": "hSD15-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD15",
+        "name": "ライブスタートデッキ 儒烏風亭らでん",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ちょっとまつたけ～♪[ターンに1回]自分のデッキから#きのこを持つイベント1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nSP推しスキル：[ホロパワー:-2]あなたの世界を広げに行こう[ゲームに1回]自分のエールデッキの上から1枚を自分の〈儒烏風亭らでん〉に送る。その後、自分のアーカイブの#きのこを持つイベント1枚を手札に戻す。",
+    "mentions": [
+      "儒烏風亭らでん"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "古弥月",
+    "officialId": "2077",
+    "fetchedAt": "2026-12-08T07:50:15.647Z"
+  },
+  "hSD15-002": {
+    "name": "儒烏風亭らでん",
+    "number": "hSD15-002",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hSD15",
+        "name": "ライブスタートデッキ 儒烏風亭らでん",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇寄ってらっしゃい見てらっしゃい　20",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "七海喜つゆり",
+    "officialId": "2078",
+    "fetchedAt": "2026-12-08T07:50:17.958Z"
+  },
+  "hSD15-003": {
+    "name": "儒烏風亭らでん",
+    "number": "hSD15-003",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hSD15",
+        "name": "ライブスタートデッキ 儒烏風亭らでん",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：緑今日もあなたのそばに -らでん-　30",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "officialId": "2079",
+    "fetchedAt": "2026-12-08T07:50:20.495Z"
+  },
+  "hSD15-005": {
+    "name": "儒烏風亭らでん",
+    "number": "hSD15-005",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hSD15",
+        "name": "ライブスタートデッキ 儒烏風亭らでん",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：ギフト体力作り頑張るぞー！！！！！　\n相手のターンで、このホロメンがダウンした時、このホロメンのエール1枚を自分の他のホロメンに付け替えられる。\nアーツ：◇そろそろ始めちゃいますか　20",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "ぱとり",
+    "officialId": "2081",
+    "fetchedAt": "2026-12-08T07:50:22.921Z"
+  },
+  "hSD15-006": {
+    "name": "儒烏風亭らでん",
+    "number": "hSD15-006",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hSD15",
+        "name": "ライブスタートデッキ 儒烏風亭らでん",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：緑◇世界を彩る -らでん-　40\nアーツ：緑◇◇ちょいと一席付き合ってみませんか？　60",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "狛乃",
+    "officialId": "2082",
+    "fetchedAt": "2026-12-08T07:50:25.410Z"
+  },
+  "hSD15-007": {
+    "name": "儒烏風亭らでん",
+    "number": "hSD15-007",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hSD15",
+        "name": "ライブスタートデッキ 儒烏風亭らでん",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト旅の前日　\n自分のデッキの上から1枚をアーカイブする。その後、自分のアーカイブのDebutホロメン1枚をステージに出せる。\nアーツ：◇この博物館おもしろそう！　30",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "ゆっ子",
+    "officialId": "2083",
+    "fetchedAt": "2026-12-08T07:50:27.835Z"
+  },
+  "hSD15-008": {
+    "name": "儒烏風亭らでん",
+    "number": "hSD15-008",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hSD15",
+        "name": "ライブスタートデッキ 儒烏風亭らでん",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：ギフト薄明　\nこのホロメンが相手のホロメンをダウンさせた時、このホロメンのHPを20回復する。\nアーツ：緑◇きのこ狩り　40+\nこのターンに自分が#きのこを持つイベントを使っていたなら、このアーツ+10。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "GIN",
+    "officialId": "2084",
+    "fetchedAt": "2026-12-08T07:50:30.313Z"
+  },
+  "hSD15-009": {
+    "name": "儒烏風亭らでん",
+    "number": "hSD15-009",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hSD15",
+        "name": "ライブスタートデッキ 儒烏風亭らでん",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトザ・破天荒　\n[センターポジション限定]このターンの間、このホロメンのアーツ+20。\nアーツ：緑◇◇伝統と革新をあなたに　90青+30",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 170,
+    "bloom": "2nd",
+    "illustrator": "Lunar",
+    "officialId": "2085",
+    "fetchedAt": "2026-12-08T07:50:32.781Z"
+  },
+  "hSD15-010": {
+    "name": "まつたけダンス",
+    "number": "hSD15-010",
+    "rarity": "C",
+    "typeRaw": "サポート・イベント",
+    "tags": [
+      "#きのこ"
+    ],
+    "products": [
+      {
+        "code": "hSD15",
+        "name": "ライブスタートデッキ 儒烏風亭らでん",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "自分のステージの〈儒烏風亭らでん〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+10。そのホロメンに、エールが3枚以上付いているなら、かわりに、そのホロメンのアーツ+20。",
+    "mentions": [
+      "儒烏風亭らでん"
+    ],
+    "colorsRaw": [],
+    "illustrator": "ばかくん３世",
+    "officialId": "2086",
+    "fetchedAt": "2026-12-08T07:50:35.175Z"
+  }
+}

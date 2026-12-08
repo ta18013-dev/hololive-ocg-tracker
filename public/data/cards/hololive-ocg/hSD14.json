@@ -1,0 +1,521 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD14",
+  "setName": "ライブスタートデッキ 白上フブキ",
+  "cards": [
+    {
+      "number": "hSD14-001",
+      "name": {
+        "ja": "白上フブキ"
+      },
+      "variants": [
+        {
+          "id": "hSD14-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "2065",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-001_OC.png",
+          "products": [
+            "hSD14"
+          ],
+          "illustrator": "もも寝子"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]みんな一緒にいくぞぉおっ[ターンに1回]自分のマスコットが付いている〈白上フブキ〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-2]マスコッツ、アッセンブル!![ゲームに1回]自分のデッキから、マスコット1～2枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [
+        "白上フブキ"
+      ],
+      "artist": "白上フブキ"
+    },
+    {
+      "number": "hSD14-002",
+      "name": {
+        "ja": "白上フブキ"
+      },
+      "variants": [
+        {
+          "id": "hSD14-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2066",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-002_C.png",
+          "products": [
+            "hSD14"
+          ],
+          "illustrator": "七海喜つゆり"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#ゲーマーズ",
+        "#ケモミミ",
+        "#絵"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1",
+        "gamers"
+      ],
+      "text": "アーツ：◇はじまんぼう！　20",
+      "mentions": [],
+      "artist": "白上フブキ"
+    },
+    {
+      "number": "hSD14-003",
+      "name": {
+        "ja": "白上フブキ"
+      },
+      "variants": [
+        {
+          "id": "hSD14-003:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2067",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-003_C.png",
+          "products": [
+            "hSD14"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 70,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#ゲーマーズ",
+        "#ケモミミ",
+        "#絵"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1",
+        "gamers"
+      ],
+      "text": "アーツ：白今日もあなたのそばに -フブキ-　30",
+      "mentions": [],
+      "artist": "白上フブキ"
+    },
+    {
+      "number": "hSD14-004",
+      "name": {
+        "ja": "白上フブキ"
+      },
+      "variants": [
+        {
+          "id": "hSD14-004:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2068",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-004_C.png",
+          "products": [
+            "hSD14"
+          ]
+        },
+        {
+          "id": "hSD14-004:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2987",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD14-004_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "もも寝子"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#ゲーマーズ",
+        "#ケモミミ",
+        "#絵"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1",
+        "gamers"
+      ],
+      "text": "キーワード：コラボエフェクト白上のとこにおいでー　\n自分が後攻で最初のターンなら、自分のデッキからマスコット1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇ハイ　フレンズ！　20",
+      "mentions": [],
+      "artist": "白上フブキ"
+    },
+    {
+      "number": "hSD14-005",
+      "name": {
+        "ja": "白上フブキ"
+      },
+      "variants": [
+        {
+          "id": "hSD14-005:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2069",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-005_U.png",
+          "products": [
+            "hSD14"
+          ],
+          "illustrator": "イマフク"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#ゲーマーズ",
+        "#ケモミミ",
+        "#絵"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1",
+        "gamers"
+      ],
+      "text": "キーワード：コラボエフェクトいっちにー、さんしー　\n自分のセンターホロメンを選ぶ。このターンの間、選んだホロメンのアーツ+10。\nアーツ：◇いつでもいけるよ！　20",
+      "mentions": [],
+      "artist": "白上フブキ"
+    },
+    {
+      "number": "hSD14-006",
+      "name": {
+        "ja": "白上フブキ"
+      },
+      "variants": [
+        {
+          "id": "hSD14-006:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2070",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-006_C.png",
+          "products": [
+            "hSD14"
+          ],
+          "illustrator": "まるえり"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#ゲーマーズ",
+        "#ケモミミ",
+        "#絵"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1",
+        "gamers"
+      ],
+      "text": "アーツ：◇ようやくキミに会えた！！！　30\nアーツ：白◇キラキラなきーつね！　50",
+      "mentions": [],
+      "artist": "白上フブキ"
+    },
+    {
+      "number": "hSD14-007",
+      "name": {
+        "ja": "白上フブキ"
+      },
+      "variants": [
+        {
+          "id": "hSD14-007:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2071",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-007_U.png",
+          "products": [
+            "hSD14"
+          ],
+          "illustrator": "のずみ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#ゲーマーズ",
+        "#ケモミミ",
+        "#絵"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1",
+        "gamers"
+      ],
+      "text": "キーワード：ブルームエフェクトMessage for You -フブキ-　\n自分のセンターホロメンを選ぶ。このターンの間、選んだホロメンのアーツ+10。\nアーツ：◇あーまいーこのきーもちー　20",
+      "mentions": [],
+      "artist": "白上フブキ"
+    },
+    {
+      "number": "hSD14-008",
+      "name": {
+        "ja": "白上フブキ"
+      },
+      "variants": [
+        {
+          "id": "hSD14-008:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2072",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-008_R.png",
+          "products": [
+            "hSD14"
+          ],
+          "illustrator": "もも寝子"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#ゲーマーズ",
+        "#ケモミミ",
+        "#絵"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1",
+        "gamers"
+      ],
+      "text": "キーワード：コラボエフェクト大丈夫ですよ！　\n自分のアーカイブのマスコット1枚をこのホロメンに付ける。\nアーツ：◇一緒に行こう(๑•̀ㅂ•́)و✧　20+\n[コラボポジション限定]このホロメンにマスコットが付いているなら、このアーツ+20。",
+      "mentions": [],
+      "artist": "白上フブキ"
+    },
+    {
+      "number": "hSD14-009",
+      "name": {
+        "ja": "白上フブキ"
+      },
+      "variants": [
+        {
+          "id": "hSD14-009:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2073",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-009_RR.png",
+          "products": [
+            "hSD14"
+          ],
+          "illustrator": "株式会社ジーアングル"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 170,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#ゲーマーズ",
+        "#ケモミミ",
+        "#絵"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1",
+        "gamers"
+      ],
+      "text": "キーワード：ギフト私は倒れちゃいけないな　\n相手のターンで、このホロメンがダウンした時、このホロメンにマスコットが付いているなら、自分のデッキを1枚引く。\nアーツ：白◇胸を張って歌い続けるよ　90赤+30",
+      "mentions": [],
+      "artist": "白上フブキ"
+    },
+    {
+      "number": "hSD14-010",
+      "name": {
+        "ja": "holoAN"
+      },
+      "variants": [
+        {
+          "id": "hSD14-010:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2074",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-010_C.png",
+          "products": [
+            "hSD14",
+            "hSD15",
+            "hSD16",
+            "hSD17",
+            "hSD18",
+            "hSD19"
+          ]
+        },
+        {
+          "id": "hSD14-010:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2324",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hSD14-010_C_02.png",
+          "products": [
+            "hBP08"
+          ]
+        },
+        {
+          "id": "hSD14-010:C:03",
+          "label": "C パラレル03",
+          "rarity": "C",
+          "suffix": "03",
+          "officialId": "3042",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD14-010_C_03.png",
+          "products": [
+            "hSD20",
+            "hSD21"
+          ]
+        },
+        {
+          "id": "hSD14-010:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2202",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD14-010_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ミュシャ"
+        },
+        {
+          "id": "hSD14-010:P:02",
+          "label": "P パラレル02",
+          "rarity": "P",
+          "suffix": "02",
+          "officialId": "2470",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD14-010_P_02.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hSD14-010:P:03",
+          "label": "P パラレル03",
+          "rarity": "P",
+          "suffix": "03",
+          "officialId": "2683",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD14-010_P_03.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hSD14-010:P:04",
+          "label": "P パラレル04",
+          "rarity": "P",
+          "suffix": "04",
+          "officialId": "3079",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD14-010_P_04.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "staff",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "自分のデッキを３枚引く。\n\nLIMITED：ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hSD14-011",
+      "name": {
+        "ja": "ありよりのアリゲーター"
+      },
+      "variants": [
+        {
+          "id": "hSD14-011:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2075",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-011_C.png",
+          "products": [
+            "hSD14"
+          ],
+          "illustrator": "イマフク"
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [
+        "#白上'sキャラクター"
+      ],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのHP+10。\n\n◆〈白上フブキ〉に付いていたら能力追加\n\nこのホロメンが相手のホロメンをダウンさせた時、自分のエールデッキの上から1枚を自分のホロメンに送る。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "白上フブキ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "expansion": "hCS02",
+  "name": "2nd Anniversary Celebration Set",
+  "total": 7,
+  "fetchedAt": "2026-12-08T06:45:09.618Z",
+  "items": [
+    {
+      "id": "3056",
+      "number": "hBP05-016",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "兎田ぺこら",
+      "imageFile": "hBP05-016_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS02/hBP05-016_SR.png"
+    },
+    {
+      "id": "3057",
+      "number": "hBP06-027",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "風真いろは",
+      "imageFile": "hBP06-027_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS02/hBP06-027_SR.png"
+    },
+    {
+      "id": "3058",
+      "number": "hBP06-039",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "百鬼あやめ",
+      "imageFile": "hBP06-039_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS02/hBP06-039_SR.png"
+    },
+    {
+      "id": "3059",
+      "number": "hBP07-014",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "角巻わため",
+      "imageFile": "hBP07-014_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS02/hBP07-014_SR.png"
+    },
+    {
+      "id": "3060",
+      "number": "hBP07-069",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "AZKi",
+      "imageFile": "hBP07-069_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS02/hBP07-069_SR.png"
+    },
+    {
+      "id": "3061",
+      "number": "hBP08-039",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "モココ・アビスガード",
+      "imageFile": "hBP08-039_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS02/hBP08-039_SR.png"
+    },
+    {
+      "id": "3062",
+      "number": "hBP08-059",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "フワワ・アビスガード",
+      "imageFile": "hBP08-059_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS02/hBP08-059_SR.png"
+    }
+  ]
+}

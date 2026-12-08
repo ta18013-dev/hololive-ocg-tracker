@@ -1,0 +1,317 @@
+{
+  "hY02-001": {
+    "name": "緑エール",
+    "number": "hY02-001",
+    "rarity": "C",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP01",
+        "name": "ブースターパック「ブルーミングレディアンス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-09-20"
+      },
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      },
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      },
+      {
+        "code": "hSD06",
+        "name": "スタートデッキ 緑 風真いろは",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      },
+      {
+        "code": "hSD10",
+        "name": "スタートデッキ FLOW GLOW 推し 輪堂千速",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-11-21"
+      },
+      {
+        "code": "hSD15",
+        "name": "ライブスタートデッキ 儒烏風亭らでん",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      },
+      {
+        "code": "hYS01",
+        "name": "スタートエールセット",
+        "officialCategory": "Accessories",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "はずき",
+    "officialId": "169",
+    "fetchedAt": "2026-12-08T06:58:55.622Z"
+  },
+  "hY02-002": {
+    "name": "緑エール",
+    "number": "hY02-002",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "リズ",
+    "officialId": "478",
+    "fetchedAt": "2026-12-08T07:03:17.979Z"
+  },
+  "hY02-003": {
+    "name": "緑エール",
+    "number": "hY02-003",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "リズ",
+    "officialId": "798",
+    "fetchedAt": "2026-12-08T07:08:16.798Z"
+  },
+  "hY02-005": {
+    "name": "緑エール",
+    "number": "hY02-005",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "リズ",
+    "officialId": "1083",
+    "fetchedAt": "2026-12-08T07:12:44.122Z"
+  },
+  "hY02-006": {
+    "name": "緑エール",
+    "number": "hY02-006",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP05",
+        "name": "ブースターパック「エンチャントレガリア」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-09-19"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "リズ",
+    "officialId": "1391",
+    "fetchedAt": "2026-12-08T07:17:03.258Z"
+  },
+  "hY02-008": {
+    "name": "緑エール",
+    "number": "hY02-008",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "株式会社スタジオヴィガ",
+    "officialId": "1713",
+    "fetchedAt": "2026-12-08T07:22:07.491Z"
+  },
+  "hY02-010": {
+    "name": "緑エール",
+    "number": "hY02-010",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "ごとー",
+    "officialId": "2027",
+    "fetchedAt": "2026-12-08T07:27:25.226Z"
+  },
+  "hY02-011": {
+    "name": "緑エール",
+    "number": "hY02-011",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "ごとー",
+    "officialId": "2451",
+    "fetchedAt": "2026-12-08T07:32:14.321Z"
+  },
+  "hY02-013": {
+    "name": "緑エール",
+    "number": "hY02-013",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP09",
+        "name": "ブースターパック「ボリュームヴォルテックス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-09-19"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "くるみつ",
+    "officialId": "2972",
+    "fetchedAt": "2026-12-08T07:36:40.147Z"
+  },
+  "hY02-012": {
+    "name": "緑エール",
+    "number": "hY02-012",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hEB01",
+        "name": "エクストラブースター サマー・ホログラム",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-08-21"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "ごとー",
+    "officialId": "2677",
+    "fetchedAt": "2026-12-08T07:38:56.585Z"
+  },
+  "hY02-004": {
+    "name": "緑エール",
+    "number": "hY02-004",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "しろみにみ",
+    "officialId": "806",
+    "fetchedAt": "2026-12-08T07:44:54.402Z"
+  },
+  "hY02-007": {
+    "name": "緑エール",
+    "number": "hY02-007",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "officialId": "1129",
+    "fetchedAt": "2026-12-08T07:44:56.824Z"
+  }
+}

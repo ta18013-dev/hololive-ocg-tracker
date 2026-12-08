@@ -111,5 +111,3188 @@
     "illustrator": "カロクチトセ",
     "officialId": "2969",
     "fetchedAt": "2026-12-08T06:38:37.390Z"
+  },
+  "hBP04-001": {
+    "name": "博衣こより",
+    "number": "hBP04-001",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]こより実験中[ターンに1回]このターンの間、自分の#こよラボを持つサポートカードが付いている〈博衣こより〉1人のアーツ+30。\nSP推しスキル：[ホロパワー:-2]助手くん、んーまっ！[ゲームに1回]相手のターンで、自分の〈こよりの助手くん〉が付いている〈博衣こより〉が相手からダメージを受ける時に使える:そのホロメン1人が受けるダメージ-100。",
+    "mentions": [
+      "博衣こより",
+      "こよりの助手くん"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "砂利さや(か)",
+    "officialId": "861",
+    "fetchedAt": "2026-12-08T07:08:28.568Z"
+  },
+  "hBP04-002": {
+    "name": "儒烏風亭らでん",
+    "number": "hBP04-002",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ReGLOSSの風流人[ターンに1回]自分のアーカイブのエール1枚を、自分の#ReGLOSSを持つホロメンに送る。\nSP推しスキル：[ホロパワー:-2]余った時間でぐるぐる[ゲームに1回]自分のアーカイブの#きのこを持つイベント1～4枚を手札に戻す。そして手札に戻したカード2枚につき、自分のデッキを1枚引く。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "yuki",
+    "officialId": "862",
+    "fetchedAt": "2026-12-08T07:08:30.879Z"
+  },
+  "hBP04-003": {
+    "name": "一条莉々華",
+    "number": "hBP04-003",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-3]Reach the top！[ターンに1回]自分のセンターホロメンが#ReGLOSSを持つ時、相手のコラボホロメンに特殊ダメージ50を与える。\nSP推しスキル：[ホロパワー:-1]かわいい！ ポジティブ！ ジーニアス！[ゲームに1回]相手のターンで、自分の〈一条莉々華〉がダウンした時に使える:自分のデッキから、[〈一条莉々華〉と〈限界飯〉]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [
+      "一条莉々華",
+      "限界飯"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "ゆぅ",
+    "officialId": "863",
+    "fetchedAt": "2026-12-08T07:08:33.196Z"
+  },
+  "hBP04-004": {
+    "name": "雪花ラミィ",
+    "number": "hBP04-004",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-1]愛してる[ターンに1回]相手のターンで、自分のホロメンがダウンした時に使える:そのホロメンに付いているファン1枚を手札に戻す。\nSP推しスキル：[ホロパワー:-3]ぶーん、バリバリバリバリ[ゲームに1回]自分の〈雪花ラミィ〉1人を選ぶ。このターンの間、選んだホロメンが、相手のホロメン1人に与える特殊ダメージ+100し、選んだホロメンが相手のホロメンをダウンさせた時、自分のデッキを2枚引く。",
+    "mentions": [
+      "雪花ラミィ"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "がり",
+    "officialId": "864",
+    "fetchedAt": "2026-12-08T07:08:35.738Z"
+  },
+  "hBP04-005": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBP04-005",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]総帥のお仕事[ターンに1回]このターンの間、自分のホロメンの能力でサイコロを1度に3回振る時、そのサイコロの目の数すべてを5として扱う。\nSP推しスキル：[ホロパワー:-3]我ら秘密結社holoX！[ゲームに1回]自分の#秘密結社holoXを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツは、エールを必要とせずに使える。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "茶ちえ",
+    "officialId": "865",
+    "fetchedAt": "2026-12-08T07:08:38.057Z"
+  },
+  "hBP04-006": {
+    "name": "大空スバル",
+    "number": "hBP04-006",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]メンタル！ フィジカル！ パッション！[ターンに1回]相手のターンで、自分の〈大空スバル〉が相手からダメージを受ける時に使える:自分の〈大空スバル〉全員が受けるダメージ-30。\nSP推しスキル：[ホロパワー:-2]リアクション芸[ゲームに1回]自分のライフが3以下の時に使える:このターンの間、自分のセンターホロメンの〈大空スバル〉のアーツ+100。",
+    "mentions": [
+      "大空スバル"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "ふじさわ犬一",
+    "officialId": "866",
+    "fetchedAt": "2026-12-08T07:08:40.375Z"
+  },
+  "hBP04-007": {
+    "name": "アーニャ・メルフィッサ",
+    "number": "hBP04-007",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]神秘の儀式[ターンに1回]自分のデッキから、〈古代武器〉1枚を公開し、自分のホロメンに付ける。そしてデッキをシャッフルする。\nSP推しスキル：[ホロパワー:-2]人生のこと考えていた方が勝てる[ゲームに1回]自分のアーカイブのエールを、自分の〈古代武器〉が付いているホロメン全員に1枚ずつ送る。",
+    "mentions": [
+      "古代武器"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "81",
+    "officialId": "867",
+    "fetchedAt": "2026-12-08T07:08:42.899Z"
+  },
+  "hBP04-008": {
+    "name": "博衣こより",
+    "number": "hBP04-008",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇こんこよ～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "870",
+    "fetchedAt": "2026-12-08T07:08:45.266Z"
+  },
+  "hBP04-009": {
+    "name": "博衣こより",
+    "number": "hBP04-009",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇終わりなき輪廻に迷いし子らよ　20\n自分のデッキの上から3枚を見る。その中から、[#秘密結社holoXを持つDebutホロメンか#こよラボを持つサポートカード]1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "TAiGA",
+    "officialId": "871",
+    "fetchedAt": "2026-12-08T07:08:47.680Z"
+  },
+  "hBP04-010": {
+    "name": "博衣こより",
+    "number": "hBP04-010",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇助手く～ん、なんかお疲れっぽい？　40\nアーツ：白◇こよに添い寝される？　60",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "ももこ",
+    "officialId": "872",
+    "fetchedAt": "2026-12-08T07:08:50.023Z"
+  },
+  "hBP04-011": {
+    "name": "博衣こより",
+    "number": "hBP04-011",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇助手くんっ見ててね！　30\n自分のアーカイブの〈こよりの助手くん〉1枚を、自分の他の〈博衣こより〉に付けられる。",
+    "mentions": [
+      "こよりの助手くん",
+      "博衣こより"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "officialId": "873",
+    "fetchedAt": "2026-12-08T07:08:52.343Z"
+  },
+  "hBP04-012": {
+    "name": "博衣こより",
+    "number": "hBP04-012",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトはい！ はい！ はい！ はい！　\n自分のデッキから、#こよラボを持つサポートカード1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：白助手くんとこよはずっと一緒だよ！　30\nこのホロメンに〈こよりの助手くん〉が付いている時、自分のデッキを1枚引く。",
+    "mentions": [
+      "こよりの助手くん"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "北田 藻",
+    "officialId": "874",
+    "fetchedAt": "2026-12-08T07:08:54.686Z"
+  },
+  "hBP04-013": {
+    "name": "博衣こより",
+    "number": "hBP04-013",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ギフト絶対諦めない！　\nこのホロメンが相手のホロメンをダウンさせた時、自分のデッキの上から1枚をホロパワーにする。その後、自分のホロパワーを見る。その中から1枚を公開し、手札に加える。そしてホロパワーをシャッフルする。\nアーツ：白◇◇かくせいのこより　160緑+50\nこのホロメンに#こよラボを持つサポートカードが付いている時、自分のデッキから、#こよラボを持つサポートカード1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "望田とうり",
+    "officialId": "875",
+    "fetchedAt": "2026-12-08T07:08:57.222Z"
+  },
+  "hBP04-014": {
+    "name": "白上フブキ",
+    "number": "hBP04-014",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト戻っておいで　\n自分のアーカイブの#白上'sキャラクターを持つカード1～2枚を手札に戻せる。\nアーツ：白◇◇私の大切な人　100+緑+50\n自分のステージに〈白上フブキ〉以外の#ゲーマーズを持つホロメンがいる時、このアーツ+50。",
+    "mentions": [
+      "白上フブキ"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "藤ちょこ",
+    "officialId": "876",
+    "fetchedAt": "2026-12-08T07:08:59.552Z"
+  },
+  "hBP04-015": {
+    "name": "IRyS",
+    "number": "hBP04-015",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#EN",
+      "#Promise",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：白◇The Race Queen　30+\n自分のステージの#Promiseを持つホロメン1人につき、このアーツ+10。ただし、数える人数は4人まで。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 230,
+    "bloom": "1st",
+    "illustrator": "ぴ助",
+    "officialId": "877",
+    "fetchedAt": "2026-12-08T07:09:02.109Z"
+  },
+  "hBP04-016": {
+    "name": "ラオーラ・パンテーラ",
+    "number": "hBP04-016",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇チアオーラ　10\n自分のステージのホロメンが5人以下の時、自分のデッキから、#Justiceを持つSpotホロメン1枚を公開し、ステージに出せる。そしてデッキをシャッフルする。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "Nekojira",
+    "officialId": "878",
+    "fetchedAt": "2026-12-08T07:09:04.560Z"
+  },
+  "hBP04-017": {
+    "name": "ラオーラ・パンテーラ",
+    "number": "hBP04-017",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇正義のピンクパンサー　40",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "chyan",
+    "officialId": "879",
+    "fetchedAt": "2026-12-08T07:09:07.034Z"
+  },
+  "hBP04-018": {
+    "name": "ラオーラ・パンテーラ",
+    "number": "hBP04-018",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト神眼の描き手　\nこのターンの間、自分のステージの#絵を持つホロメン1人のアーツ+20。\nアーツ：◇◇情報収集はお手の物　50",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "すなれ",
+    "officialId": "880",
+    "fetchedAt": "2026-12-08T07:09:09.571Z"
+  },
+  "hBP04-019": {
+    "name": "ラオーラ・パンテーラ",
+    "number": "hBP04-019",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト只今、情報収集中　\n自分のデッキの上から3枚を見る。その中から、#絵を持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：◇◇◇Art Streamer　70+赤+50\n[コラボポジション限定]自分のセンターホロメンが#絵を持つ時、このアーツ+80。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "玉子鼠",
+    "officialId": "881",
+    "fetchedAt": "2026-12-08T07:09:11.904Z"
+  },
+  "hBP04-020": {
+    "name": "儒烏風亭らでん",
+    "number": "hBP04-020",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇儒烏風亭一門は前座見習い！　20\nアーツ：緑◇儒烏風亭らでんでございます！　40\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "officialId": "882",
+    "fetchedAt": "2026-12-08T07:09:14.453Z"
+  },
+  "hBP04-021": {
+    "name": "儒烏風亭らでん",
+    "number": "hBP04-021",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトあなたに学びと面白いをお届け　\nこのターンに自分が#きのこを持つイベントを使っていた時、自分の#ReGLOSSを持つホロメン1人のHP20回復。\nアーツ：◇らでんスタンバイ　30",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "illustrator": "hitokoto",
+    "officialId": "883",
+    "fetchedAt": "2026-12-08T07:09:16.767Z"
+  },
+  "hBP04-022": {
+    "name": "儒烏風亭らでん",
+    "number": "hBP04-022",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：緑博識ツッコミ　30\nアーツ：緑◇まぁそんなとこですな　50",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "詰め木",
+    "officialId": "884",
+    "fetchedAt": "2026-12-08T07:09:19.130Z"
+  },
+  "hBP04-023": {
+    "name": "儒烏風亭らでん",
+    "number": "hBP04-023",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ギフトReGLOSSの賑やかし　\n相手のターンで、このホロメンがダウンした時、このホロメンのエール1枚を、自分の他の#ReGLOSSを持つホロメンに付け替えられる。\nアーツ：◇ネタ枠担当　40",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "885",
+    "fetchedAt": "2026-12-08T07:09:21.455Z"
+  },
+  "hBP04-024": {
+    "name": "儒烏風亭らでん",
+    "number": "hBP04-024",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ギフト冷静沈着　\n[センターポジション限定]相手のメインステップの間、このホロメンのHPは相手の能力で減らず、変動しない。\nアーツ：緑喝采反芻　30\n自分のアーカイブのエール1枚をこのホロメンに送れる。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "カオミン",
+    "officialId": "886",
+    "fetchedAt": "2026-12-08T07:09:24.014Z"
+  },
+  "hBP04-025": {
+    "name": "儒烏風亭らでん",
+    "number": "hBP04-025",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト伝統と革新　\n自分のデッキから、#きのこを持つイベント1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：緑緑◇◇御後がよろしいようで　140+白+50\n自分の推しホロメンが〈儒烏風亭らでん〉の時、このホロメンのエール2枚を、自分のバックホロメン2人に1枚ずつ付け替えられる:このアーツ+30。",
+    "mentions": [
+      "儒烏風亭らでん"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "Fajyobore",
+    "officialId": "887",
+    "fetchedAt": "2026-12-08T07:09:26.341Z"
+  },
+  "hBP04-026": {
+    "name": "大神ミオ",
+    "number": "hBP04-026",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトフブキは特別な存在　\n自分の推しホロメンが〈白上フブキ〉の時、自分のエールデッキから、白エール1枚を公開し、自分の〈白上フブキ〉に送る。そしてエールデッキをシャッフルする。\nアーツ：緑◇◇うちってフブキのものだったの？　100+白+50\n自分のステージに〈大神ミオ〉以外の#ゲーマーズを持つホロメンがいる時、このアーツ+50。",
+    "mentions": [
+      "白上フブキ",
+      "大神ミオ"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "藤ちょこ",
+    "officialId": "888",
+    "fetchedAt": "2026-12-08T07:09:28.669Z"
+  },
+  "hBP04-027": {
+    "name": "パヴォリア・レイネ",
+    "number": "hBP04-027",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#トリ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトHOLORO　\n自分のエールデッキの上から1枚を、自分の〈クレイジー・オリー〉か〈アーニャ・メルフィッサ〉に送る。\nアーツ：緑Terima Kasih　30",
+    "mentions": [
+      "クレイジー・オリー",
+      "アーニャ・メルフィッサ"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "きな",
+    "officialId": "889",
+    "fetchedAt": "2026-12-08T07:09:30.995Z"
+  },
+  "hBP04-028": {
+    "name": "セシリア・イマーグリーン",
+    "number": "hBP04-028",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇正義の調べ　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "DSマイル",
+    "officialId": "890",
+    "fetchedAt": "2026-12-08T07:09:33.557Z"
+  },
+  "hBP04-029": {
+    "name": "セシリア・イマーグリーン",
+    "number": "hBP04-029",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇◇『古代自動人形』　60",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "chyan",
+    "officialId": "891",
+    "fetchedAt": "2026-12-08T07:09:35.895Z"
+  },
+  "hBP04-030": {
+    "name": "セシリア・イマーグリーン",
+    "number": "hBP04-030",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトこんな旋律思いついたの　\n自分のステージのエール1～2枚を選び、自分のホロメンに割り振って付け替えられる。\nアーツ：緑◇聞いてくれる？　50",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "しちがつ",
+    "officialId": "892",
+    "fetchedAt": "2026-12-08T07:09:38.213Z"
+  },
+  "hBP04-031": {
+    "name": "セシリア・イマーグリーン",
+    "number": "hBP04-031",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ギフト海を越えたお茶会　\n相手のステージに[#JPか#ID]を持つホロメンがいる間、このホロメンのアーツ+30。\nアーツ：緑◇マルチリンガル　80黄+50\n自分の#語学を持つバックホロメン1人を選ぶ。自分のエールデッキから、選んだホロメンと同色のエール1枚を公開し、選んだホロメンに送る。そしてエールデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "moguta",
+    "officialId": "893",
+    "fetchedAt": "2026-12-08T07:09:40.777Z"
+  },
+  "hBP04-032": {
+    "name": "一条莉々華",
+    "number": "hBP04-032",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#料理",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇こんりり　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "894",
+    "fetchedAt": "2026-12-08T07:09:43.203Z"
+  },
+  "hBP04-033": {
+    "name": "一条莉々華",
+    "number": "hBP04-033",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#料理",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：赤莉々華スタンバイ　20\nアーツ：赤◇リミットオーバー　30\nこのターンに自分が〈限界飯〉を使っていた時、相手のコラボホロメンに特殊ダメージ20を与える。",
+    "mentions": [
+      "限界飯"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "hitokoto",
+    "officialId": "895",
+    "fetchedAt": "2026-12-08T07:09:45.653Z"
+  },
+  "hBP04-034": {
+    "name": "一条莉々華",
+    "number": "hBP04-034",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#料理",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：赤Let's Dance　40\nアーツ：赤◇Subscribe or Die!　60",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "詰め木",
+    "officialId": "896",
+    "fetchedAt": "2026-12-08T07:09:48.089Z"
+  },
+  "hBP04-035": {
+    "name": "一条莉々華",
+    "number": "hBP04-035",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#料理",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト限界飯料理人　\n自分のアーカイブの〈限界飯〉1枚を手札に戻せる。\nアーツ：赤赤社長パンチ　50\n相手のコラボホロメンに特殊ダメージ20を与える。",
+    "mentions": [
+      "限界飯"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "897",
+    "fetchedAt": "2026-12-08T07:09:50.543Z"
+  },
+  "hBP04-036": {
+    "name": "一条莉々華",
+    "number": "hBP04-036",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#料理",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトおいしいもの独り占め　\n相手のコラボホロメンに特殊ダメージ20を与える。\nアーツ：◇いひひっ　30\nこのアーツの対象が相手のコラボホロメンの時、自分のデッキを1枚引く。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "千種みのり",
+    "officialId": "898",
+    "fetchedAt": "2026-12-08T07:09:53.077Z"
+  },
+  "hBP04-037": {
+    "name": "一条莉々華",
+    "number": "hBP04-037",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#料理",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトKPG　\nサイコロを1回振れる:4以上の時、相手のコラボホロメンがいないなら、相手は、自身のバックホロメン1人をコラボポジションに移動させる（移動はコラボとしては扱わない）。\nアーツ：赤◇◇お？　喧嘩する？　80黄+50\n相手のセンターホロメンに特殊ダメージ50を与える。その後、このターンに自分が〈限界飯〉を使っていた時、相手のセンターホロメンかコラボホロメンに特殊ダメージ30を与える。",
+    "mentions": [
+      "限界飯"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "Fajyobore",
+    "officialId": "899",
+    "fetchedAt": "2026-12-08T07:09:55.397Z"
+  },
+  "hBP04-038": {
+    "name": "宝鐘マリン",
+    "number": "hBP04-038",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトどこ見ちゃってるのかな～！！♥♡　\n相手のセンターホロメンとコラボホロメンに特殊ダメージ10を与える。\nアーツ：赤◇えっち♥♥　50+緑+50\nこのホロメンに重なっているホロメン1枚につき、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "あかさあい",
+    "officialId": "900",
+    "fetchedAt": "2026-12-08T07:09:57.966Z"
+  },
+  "hBP04-040": {
+    "name": "カエラ・コヴァルスキア",
+    "number": "hBP04-040",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID3期生"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇When Life is Hard　30\nアーツ：赤◇DAHLAH　50",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "ああもんど",
+    "officialId": "902",
+    "fetchedAt": "2026-12-08T07:10:00.770Z"
+  },
+  "hBP04-041": {
+    "name": "カエラ・コヴァルスキア",
+    "number": "hBP04-041",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID3期生"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトJDON my soul　\n自分のアーカイブのツール1枚を手札に戻せる。\nアーツ：◇サイレント笑い　20",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "903",
+    "fetchedAt": "2026-12-08T07:10:03.254Z"
+  },
+  "hBP04-042": {
+    "name": "カエラ・コヴァルスキア",
+    "number": "hBP04-042",
+    "rarity": "RR",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#ID",
+      "#ID3期生"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：赤holoh3ro　30\n自分のステージにこのホロメン以外の#ID3期生を持つホロメンがいる時、自分のデッキを1枚引く。\nアーツ：赤◇◇お墨付きの一品　90\n自分の#カエラ'sアームズを持つツールが付いているホロメンがいる時、相手のコラボホロメンに特殊ダメージ30を与える。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 240,
+    "bloom": "1st",
+    "illustrator": "びび",
+    "officialId": "904",
+    "fetchedAt": "2026-12-08T07:10:05.860Z"
+  },
+  "hBP04-044": {
+    "name": "雪花ラミィ",
+    "number": "hBP04-044",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ハーフエルフ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトSnow flower　\n自分の〈雪民〉が付いている〈雪花ラミィ〉がいない時、自分のデッキから、〈雪民〉1枚を公開し、自分の〈雪花ラミィ〉に付ける。そしてデッキをシャッフルする。\nアーツ：◇うぅ…　30",
+    "mentions": [
+      "雪民",
+      "雪花ラミィ"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "リン☆ユウ",
+    "officialId": "906",
+    "fetchedAt": "2026-12-08T07:10:08.314Z"
+  },
+  "hBP04-045": {
+    "name": "雪花ラミィ",
+    "number": "hBP04-045",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ハーフエルフ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：青おつらみ　30\nアーツ：青◇ボスが攻略できな～い　50",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "リン☆ユウ",
+    "officialId": "907",
+    "fetchedAt": "2026-12-08T07:10:10.726Z"
+  },
+  "hBP04-046": {
+    "name": "雪花ラミィ",
+    "number": "hBP04-046",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ハーフエルフ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇いっぱい頑張るよ！　30\n自分のファンが付いているホロメンがいる時、相手のホロメン1人に特殊ダメージ10を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "908",
+    "fetchedAt": "2026-12-08T07:10:13.155Z"
+  },
+  "hBP04-047": {
+    "name": "雪花ラミィ",
+    "number": "hBP04-047",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ハーフエルフ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトfleur　\n自分の〈雪民〉が付いている〈雪花ラミィ〉がいる時、相手のホロメン1人に特殊ダメージ20を与える。ただし、ダウンしても相手のライフは減らない。\nアーツ：青◇雪が煌く花束　50",
+    "mentions": [
+      "雪民",
+      "雪花ラミィ"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "illustrator": "藤ちょこ",
+    "officialId": "909",
+    "fetchedAt": "2026-12-08T07:10:15.576Z"
+  },
+  "hBP04-048": {
+    "name": "雪花ラミィ",
+    "number": "hBP04-048",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ハーフエルフ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトユニーリアの令嬢　\n自分のエールデッキの上から1枚を、自分の〈雪民〉が付いている〈雪花ラミィ〉に送る。\nアーツ：青◇◇今日も祝福がありますように　130赤+50\nこのホロメンのエール1枚をアーカイブできる:相手のセンターホロメンかバックホロメン1人に特殊ダメージ30を与える。",
+    "mentions": [
+      "雪民",
+      "雪花ラミィ"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "officialId": "910",
+    "fetchedAt": "2026-12-08T07:10:18.115Z"
+  },
+  "hBP04-049": {
+    "name": "ムーナ・ホシノヴァ",
+    "number": "hBP04-049",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID1期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇月と星のステージ　50白+50\nアーツ：青◇◇Shining Moon　80+白+50\n相手のバックホロメン1人に特殊ダメージ20を与える。その後、自分のステージにこのホロメンと異なる色のホロメンがいる時、このアーツ+50。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "により",
+    "officialId": "911",
+    "fetchedAt": "2026-12-08T07:10:20.435Z"
+  },
+  "hBP04-050": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hBP04-050",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇しおり～ん！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "officialId": "912",
+    "fetchedAt": "2026-12-08T07:10:22.753Z"
+  },
+  "hBP04-051": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hBP04-051",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：青それって素敵な物語だと思わない？　30\nアーツ：◇◇尽きない知識欲　50",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "marumoru",
+    "officialId": "913",
+    "fetchedAt": "2026-12-08T07:10:25.290Z"
+  },
+  "hBP04-052": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hBP04-052",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト脱獄計画　\n相手のバックホロメン1人に特殊ダメージ20を与える。ただし、ダウンしても相手のライフは減らない。\nアーツ：◇魅力的な物語　20",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "illustrator": "久坂んむり",
+    "officialId": "914",
+    "fetchedAt": "2026-12-08T07:10:27.623Z"
+  },
+  "hBP04-053": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hBP04-053",
+    "rarity": "RR",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト禁断の知識　\n自分のエールデッキの上から1枚を、自分の#ENを持つホロメンに送る。\nアーツ：青◇◇思い出の栞　70\n自分のホロパワーの上から1枚を公開できる:公開したカードが#ENを持つホロメンの時、相手のホロメン1人に特殊ダメージ20を与える。そして公開したカードを裏向きにしてホロパワーの下に戻す。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 230,
+    "bloom": "1st",
+    "illustrator": "∀ir",
+    "officialId": "915",
+    "fetchedAt": "2026-12-08T07:10:29.936Z"
+  },
+  "hBP04-054": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBP04-054",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇貴様ら、刮目せよ！！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "916",
+    "fetchedAt": "2026-12-08T07:10:32.260Z"
+  },
+  "hBP04-055": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBP04-055",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトそこに跪け！　\nサイコロを1回振れる:3以上の時、相手のバックホロメン1人をお休みさせる。\nアーツ：紫我ら、エデンの星を統べる者！　30+\n相手のお休みしているホロメン1人につき、このアーツ+10。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "TAiGA",
+    "officialId": "917",
+    "fetchedAt": "2026-12-08T07:10:34.570Z"
+  },
+  "hBP04-056": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBP04-056",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hWF01",
+        "name": "hololive OFFICIAL CARD GAME ツインウエハース",
+        "officialCategory": "Accessories",
+        "releaseDate": "2026-05-25"
+      }
+    ],
+    "text": "アーツ：紫いちごだいすき！　40\nアーツ：紫紫ぷらすめいと諸君いつもありがとう　70",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "NaRang",
+    "officialId": "2175",
+    "fetchedAt": "2026-12-08T07:10:37.149Z"
+  },
+  "hBP04-057": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBP04-057",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトholoX集合　\nサイコロを1回振れる:奇数の時、自分のアーカイブの#秘密結社holoXを持つホロメン1枚を手札に戻す。偶数の時、自分のアーカイブの#秘密結社holoXを持つホロメン1枚をデッキの上に戻す。\nアーツ：◇最高のステージ魅せてやるからな！！　40",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "919",
+    "fetchedAt": "2026-12-08T07:10:39.462Z"
+  },
+  "hBP04-058": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBP04-058",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト貴様の運命試してみるか？　\nサイコロを3回振れる:相手のセンターホロメンに、奇数が出た回数1回につき、特殊ダメージ10を与える。\nアーツ：紫吾輩に勝つつもりか？　30",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "儀式",
+    "officialId": "920",
+    "fetchedAt": "2026-12-08T07:10:41.783Z"
+  },
+  "hBP04-059": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBP04-059",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトYes My Dark！　\n自分の手札1枚をアーカイブすることで、サイコロを3回振れる:奇数が出た回数1回につき、自分のデッキを1枚引く。自分のブルームエフェクト「Yes My Dark！」はターンに1回しか使えない。\nアーツ：紫◇◇吾輩最強伝説　120青+50\n相手のセンターホロメンに、このターンに自分が能力でサイコロを振った回数1回につき、特殊ダメージ10を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "絢芽",
+    "officialId": "921",
+    "fetchedAt": "2026-12-08T07:10:44.332Z"
+  },
+  "hBP04-060": {
+    "name": "紫咲シオン",
+    "number": "hBP04-060",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#2期生"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトエールリバース　\n相手のアーカイブのエール1枚を、相手のセンターホロメンに送れる。\nアーツ：紫◇ゲーム配信中　40\n相手のセンターホロメンとコラボホロメンに、相手のセンターホロメンのエール1枚につき、特殊ダメージ10を与える。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 240,
+    "bloom": "1st",
+    "illustrator": "Ameもち",
+    "officialId": "922",
+    "fetchedAt": "2026-12-08T07:10:46.761Z"
+  },
+  "hBP04-061": {
+    "name": "クレイジー・オリー",
+    "number": "hBP04-061",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトオリーを見てください！　\n自分のSP推しスキル「蘇るオリー」でBloomした時、自分の〈クレイジー・オリー〉1人のHPすべて回復。\nアーツ：紫◇HOLOROの魂　80+緑+50\n自分のステージのこのホロメン以外の#ID2期生を持つ2ndホロメン1人につき、このアーツ+20。",
+    "mentions": [
+      "クレイジー・オリー"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "S.M.S",
+    "officialId": "923",
+    "fetchedAt": "2026-12-08T07:10:49.266Z"
+  },
+  "hBP04-062": {
+    "name": "森カリオペ",
+    "number": "hBP04-062",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ギフト永遠の休息　\n[センターポジション・コラボポジション限定]このホロメンに〈森カリオペの鎌〉か〈Death-sensei〉が付いている間、自分の#Mythを持つセンターホロメンのアーツ+30。\nアーツ：紫◇最期の一杯　50\n自分のデッキの上から2枚を見る。その中から、1枚をアーカイブする。そして残ったカードをデッキの上に戻す。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [
+      "森カリオペの鎌",
+      "Death-sensei"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 240,
+    "bloom": "1st",
+    "illustrator": "久保田 正輝",
+    "officialId": "924",
+    "fetchedAt": "2026-12-08T07:10:51.734Z"
+  },
+  "hBP04-063": {
+    "name": "古石ビジュー",
+    "number": "hBP04-063",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ギフトキラキラ コセキ！　\n相手のターンで、このホロメンがダウンした時、自分のデッキを1枚引く。\nアーツ：◇ボンビジュー！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "officialId": "925",
+    "fetchedAt": "2026-12-08T07:10:54.164Z"
+  },
+  "hBP04-064": {
+    "name": "古石ビジュー",
+    "number": "hBP04-064",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇煌く宝石　30",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "北田 藻",
+    "officialId": "926",
+    "fetchedAt": "2026-12-08T07:10:56.747Z"
+  },
+  "hBP04-065": {
+    "name": "古石ビジュー",
+    "number": "hBP04-065",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト絶世の輝き　\n自分のホロメンの赤エール1枚をアーカイブできる:自分のデッキを2枚引く。\nアーツ：紫鉱石と採掘者　30+\n自分のアーカイブに赤エールがある時、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "久坂んむり",
+    "officialId": "927",
+    "fetchedAt": "2026-12-08T07:10:59.073Z"
+  },
+  "hBP04-066": {
+    "name": "古石ビジュー",
+    "number": "hBP04-066",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト『感情結晶体』　\n自分の手札を数えて、自分の手札すべてをアーカイブできる:アーカイブしたカード1枚につき、自分のデッキを1枚引く。自分のブルームエフェクト「『感情結晶体』」はターンに1回しか使えない。\nアーツ：紫◇この輝きが、伝わればいいな　80+緑+50\n相手のアーカイブのエール1枚につき、このアーツ+10。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "蓮深ふみ",
+    "officialId": "928",
+    "fetchedAt": "2026-12-08T07:11:01.394Z"
+  },
+  "hBP04-068": {
+    "name": "大空スバル",
+    "number": "hBP04-068",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ギフト大空スバル盛り合わせセット　\n[センターポジション・コラボポジション限定]このホロメンが相手の1stホロメンから受けるダメージ-20。\nアーツ：◇スバルからきみへ！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "しぐれうい",
+    "officialId": "930",
+    "fetchedAt": "2026-12-08T07:11:03.715Z"
+  },
+  "hBP04-069": {
+    "name": "大空スバル",
+    "number": "hBP04-069",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：黄おはようスバル　30\nアーツ：黄◇眠いんデスケド　50",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 190,
+    "bloom": "1st",
+    "illustrator": "しぐれうい",
+    "officialId": "931",
+    "fetchedAt": "2026-12-08T07:11:06.571Z"
+  },
+  "hBP04-070": {
+    "name": "大空スバル",
+    "number": "hBP04-070",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト全力で頑張るから　\n自分のホロメン1人を選ぶ。このターンの間、選んだホロメンのエール1枚につき、選んだホロメンのアーツ+10。ただし、数える枚数は3枚まで。\nアーツ：◇いっぱい応援して、楽しんでね！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "932",
+    "fetchedAt": "2026-12-08T07:11:09.232Z"
+  },
+  "hBP04-071": {
+    "name": "大空スバル",
+    "number": "hBP04-071",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：黄しゅばっ！　20\n自分のエールデッキの上から1枚を、このホロメンに送る。\nアーツ：黄◇◇最強で楽しい毎日　90",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "しぐれうい",
+    "officialId": "933",
+    "fetchedAt": "2026-12-08T07:11:11.654Z"
+  },
+  "hBP04-072": {
+    "name": "大空スバル",
+    "number": "hBP04-072",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#歌",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトサンライトステージ　\n自分のアーカイブの黄エール1枚を自分のホロメンに送れる。\nアーツ：黄黄◇太陽少女　100+白+50\nお互いのステージのエール1枚につき、このアーツ+10。ただし、数える枚数は8枚まで。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "那桜",
+    "officialId": "934",
+    "fetchedAt": "2026-12-08T07:11:13.976Z"
+  },
+  "hBP04-073": {
+    "name": "アーニャ・メルフィッサ",
+    "number": "hBP04-073",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇おはよー！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "935",
+    "fetchedAt": "2026-12-08T07:11:16.299Z"
+  },
+  "hBP04-074": {
+    "name": "アーニャ・メルフィッサ",
+    "number": "hBP04-074",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ギフトA Day at the Café　\n[センターポジション限定]このホロメンと自分のコラボホロメンが受けるダメージ-10。\nアーツ：黄隣座りますか？　20",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "野崎つばた",
+    "officialId": "936",
+    "fetchedAt": "2026-12-08T07:11:18.855Z"
+  },
+  "hBP04-075": {
+    "name": "アーニャ・メルフィッサ",
+    "number": "hBP04-075",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：黄悪魔の招待　30\nアーツ：黄◇悪魔の囁き　50",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "Lowro",
+    "officialId": "937",
+    "fetchedAt": "2026-12-08T07:11:21.377Z"
+  },
+  "hBP04-076": {
+    "name": "アーニャ・メルフィッサ",
+    "number": "hBP04-076",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト私から皆さんへの歌　\n自分のアーカイブの〈古代武器〉1枚を自分の〈アーニャ・メルフィッサ〉に付けられる。\nアーツ：◇応援、よろしくね！　30",
+    "mentions": [
+      "古代武器",
+      "アーニャ・メルフィッサ"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "officialId": "938",
+    "fetchedAt": "2026-12-08T07:11:23.698Z"
+  },
+  "hBP04-077": {
+    "name": "アーニャ・メルフィッサ",
+    "number": "hBP04-077",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ギフトガラス越しの庭園　\n相手のターンで、このホロメンがダウンした時、このホロメンを含め重なっているホロメンの中から1枚を手札に戻す。\nアーツ：黄◇黄色い薔薇　50",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "おゆゆ",
+    "officialId": "939",
+    "fetchedAt": "2026-12-08T07:11:26.227Z"
+  },
+  "hBP04-078": {
+    "name": "アーニャ・メルフィッサ",
+    "number": "hBP04-078",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ギフト宝物みつけた　\n[センターポジション・コラボポジション限定]自分の〈古代武器〉が付いているセンターホロメンの〈アーニャ・メルフィッサ〉のアーツに必要な黄-1。\nアーツ：黄黄◇◇ダンジョンアドベンチャー　160赤+50",
+    "mentions": [
+      "古代武器",
+      "アーニャ・メルフィッサ"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "gaha",
+    "officialId": "940",
+    "fetchedAt": "2026-12-08T07:11:28.559Z"
+  },
+  "hBP04-080": {
+    "name": "夏色まつり",
+    "number": "hBP04-080",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇夏色応援団　30\nアーツ：◇◇戦え！ 血を血で洗え！　50",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "沢城あやほ",
+    "officialId": "942",
+    "fetchedAt": "2026-12-08T07:11:30.856Z"
+  },
+  "hBP04-081": {
+    "name": "夏色まつり",
+    "number": "hBP04-081",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト大好きな君に届くように　\n自分のエールデッキから、黄エール1枚を公開し、このホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：黄全力で歌うよッ！！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "officialId": "943",
+    "fetchedAt": "2026-12-08T07:11:33.398Z"
+  },
+  "hBP04-082": {
+    "name": "夏色まつり",
+    "number": "hBP04-082",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトレッツ ショッピング　\n自分のステージの異なるカード名の#1期生を持つホロメン1人につき、サイコロを1回振れる:4以上が出た回数1回につき、自分のエールデッキの上から1枚をこのホロメンに送る。\nアーツ：黄お気に入りみつけた　60+白+50\nこのホロメンのエール1枚につき、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 180,
+    "bloom": "2nd",
+    "illustrator": "ふくよかなクマ",
+    "officialId": "944",
+    "fetchedAt": "2026-12-08T07:11:35.838Z"
+  },
+  "hBP04-083": {
+    "name": "桃鈴ねね",
+    "number": "hBP04-083",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#歌",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇こんねね～　10\n自分のステージのホロメンが5人以下の時、自分のデッキから、#5期生を持つDebutホロメン1枚を公開し、ステージに出せる。そしてデッキをシャッフルする。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "officialId": "945",
+    "fetchedAt": "2026-12-08T07:11:38.365Z"
+  },
+  "hBP04-084": {
+    "name": "桃鈴ねね",
+    "number": "hBP04-084",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#歌",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇はぁ～ん　30\nアーツ：黄◇またねね　50",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 190,
+    "bloom": "1st",
+    "illustrator": "西沢5㍉",
+    "officialId": "946",
+    "fetchedAt": "2026-12-08T07:11:40.817Z"
+  },
+  "hBP04-085": {
+    "name": "桃鈴ねね",
+    "number": "hBP04-085",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#歌",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト最高の気分!!!!!!!!!!!!!!　\n自分のエールデッキから、自分のステージの#5期生を持つホロメン1人と同色のエール1枚を公開し、自分の#5期生を持つホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：◇いっぱいがんばるぞい!!!!!　20",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "947",
+    "fetchedAt": "2026-12-08T07:11:43.246Z"
+  },
+  "hBP04-086": {
+    "name": "桃鈴ねね",
+    "number": "hBP04-086",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#歌",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "アーツ：◇ハズバンドいっぱい　50白+50\nアーツ：青黄ギラギラパワー　50+白+50\n自分のアーカイブのエール1枚につき、このアーツ+20。ただし、数える枚数は5枚まで。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "むっちりしいたけ",
+    "officialId": "948",
+    "fetchedAt": "2026-12-08T07:11:45.683Z"
+  },
+  "hBP04-087": {
+    "name": "エリザベス・ローズ・ブラッドフレイム",
+    "number": "hBP04-087",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ギフト『緋色の女王』　\n[コラボポジション限定]自分のDebutホロメンがセンターポジションで受けるダメージ-20。\nアーツ：◇◇ERB　20\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 140,
+    "bloom": "Spot",
+    "officialId": "949",
+    "fetchedAt": "2026-12-08T07:11:48.221Z"
+  },
+  "hBP04-088": {
+    "name": "ジジ・ムリン",
+    "number": "hBP04-088",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "キーワード：ギフトえ？ でも面白かったじゃん！　\n相手のターンで、このホロメンがダウンした時、自分のエールデッキの上から1枚を自分のホロメンに送る。\nアーツ：◇怒らないでよ！　10\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 130,
+    "bloom": "Spot",
+    "officialId": "950",
+    "fetchedAt": "2026-12-08T07:11:50.547Z"
+  },
+  "hBP04-089": {
+    "name": "ツートンカラーパソコン",
+    "number": "hBP04-089",
+    "rarity": "U",
+    "typeRaw": "サポート・アイテム・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "このカードは、自分のステージに色が1色で異なる色のホロメンが2人以上いなければ使えない。\n\n自分のステージの色が1色で異なる色のホロメン2人を選ぶ。自分のデッキから、Buzz以外のそれぞれ選んだホロメンと同色の1stホロメン1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "住咲ゆづな",
+    "officialId": "952",
+    "fetchedAt": "2026-12-08T07:11:53.125Z"
+  },
+  "hBP04-090": {
+    "name": "作業用パソコン",
+    "number": "hBP04-090",
+    "rarity": "U",
+    "typeRaw": "サポート・アイテム・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、ホロメン1枚と[ツールかマスコットかファン]1枚を公開し、公開したカードを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "六九導イツキ",
+    "officialId": "953",
+    "fetchedAt": "2026-12-08T07:11:55.461Z"
+  },
+  "hBP04-091": {
+    "name": "限界飯",
+    "number": "hBP04-091",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント",
+    "tags": [
+      "#食べ物"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "このターンの間、自分の〈一条莉々華〉1人のアーツに必要な無色エール-1。自分の〈限界飯〉はターンに1回しか使えない。",
+    "mentions": [
+      "一条莉々華",
+      "限界飯"
+    ],
+    "colorsRaw": [],
+    "illustrator": "紅緒",
+    "officialId": "954",
+    "fetchedAt": "2026-12-08T07:11:57.990Z"
+  },
+  "hBP04-092": {
+    "name": "ねぽらぼ",
+    "number": "hBP04-092",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#5期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "あやせりん",
+    "officialId": "955",
+    "fetchedAt": "2026-12-08T07:12:00.525Z"
+  },
+  "hBP04-093": {
+    "name": "ホロライブ2期生",
+    "number": "hBP04-093",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#2期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "成海七海",
+    "officialId": "956",
+    "fetchedAt": "2026-12-08T07:12:02.864Z"
+  },
+  "hBP04-094": {
+    "name": "まいたけダンス",
+    "number": "hBP04-094",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント",
+    "tags": [
+      "#きのこ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "自分の〈儒烏風亭らでん〉1人を選ぶ。自分のステージのエール1～2枚を、選んだホロメンに付け替えられる。その後、選んだホロメンにエールが3枚以上付いている時、このターンの間、選んだホロメンのアーツ+10。",
+    "mentions": [
+      "儒烏風亭らでん"
+    ],
+    "colorsRaw": [],
+    "illustrator": "ばかくん三世",
+    "officialId": "957",
+    "fetchedAt": "2026-12-08T07:12:05.409Z"
+  },
+  "hBP04-095": {
+    "name": "マスコットキャッチャー",
+    "number": "hBP04-095",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "自分のデッキから、マスコット1枚を公開し、手札に加える。そしてデッキをシャッフルする。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "さかなへん",
+    "officialId": "958",
+    "fetchedAt": "2026-12-08T07:12:07.845Z"
+  },
+  "hBP04-097": {
+    "name": "緑の試験管",
+    "number": "hBP04-097",
+    "rarity": "U",
+    "typeRaw": "サポート・ツール",
+    "tags": [
+      "#こよラボ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "このツールが付いているホロメンのアーツ+10。\n\n◆1st以上の〈博衣こより〉に付いていたら能力追加\n\n自分のメインステップで、このツールが付いているホロメンのエール1枚をアーカイブできる:自分のお休みしている#秘密結社holoXを持つホロメン1人をアクティブにする。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "博衣こより"
+    ],
+    "colorsRaw": [],
+    "illustrator": "古弥月",
+    "officialId": "961",
+    "fetchedAt": "2026-12-08T07:12:10.573Z"
+  },
+  "hBP04-098": {
+    "name": "鍛冶ハンマー",
+    "number": "hBP04-098",
+    "rarity": "U",
+    "typeRaw": "サポート・ツール",
+    "tags": [
+      "#カエラ'sアームズ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "このツールが付いているホロメンのアーツ+10。\n\n◆#ID3期生を持つ1st以上のホロメンに付いていたら能力追加\n\nこのツールが付いているホロメンのアーツ+10。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "わにたろー。",
+    "officialId": "962",
+    "fetchedAt": "2026-12-08T07:12:13.136Z"
+  },
+  "hBP04-099": {
+    "name": "古代武器",
+    "number": "hBP04-099",
+    "rarity": "U",
+    "typeRaw": "サポート・ツール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "相手のターンで、このツールが付いているホロメンがダウンした時、自分の手札1枚をアーカイブできる:このツールを手札に戻す。\n\n◆1st以上の〈アーニャ・メルフィッサ〉に付いていたら能力追加\n\n自分のステージの〈古代武器〉1枚につき、このツールが付いているホロメンのアーツ+10。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "アーニャ・メルフィッサ",
+      "古代武器"
+    ],
+    "colorsRaw": [],
+    "illustrator": "BISAI",
+    "officialId": "963",
+    "fetchedAt": "2026-12-08T07:12:15.755Z"
+  },
+  "hBP04-100": {
+    "name": "ココロ",
+    "number": "hBP04-100",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [
+      "#こよラボ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈博衣こより〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがコラボした時、このターンの間、このホロメンのアーツ+10。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "博衣こより"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "964",
+    "fetchedAt": "2026-12-08T07:12:18.198Z"
+  },
+  "hBP04-101": {
+    "name": "だいふく",
+    "number": "hBP04-101",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈雪花ラミィ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンのHP+20。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "雪花ラミィ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt いじゅういん",
+    "officialId": "965",
+    "fetchedAt": "2026-12-08T07:12:20.512Z"
+  },
+  "hBP04-102": {
+    "name": "やめなー",
+    "number": "hBP04-102",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆#5期生を持つ1st以上のホロメンに付いていたら能力追加\n\n[バックポジション限定]このマスコットが付いているホロメンは相手からダメージを受けない。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "JinArt すぎもと",
+    "officialId": "966",
+    "fetchedAt": "2026-12-08T07:12:22.828Z"
+  },
+  "hBP04-103": {
+    "name": "カラス",
+    "number": "hBP04-103",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈ラプラス・ダークネス〉に付いていたら能力追加\n\n[コラボポジション限定][ターンに1回]自分のメインステップで、サイコロを1回振れる:奇数の時、このマスコットが付いているホロメンをバックポジションに移動する。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "ラプラス・ダークネス"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "967",
+    "fetchedAt": "2026-12-08T07:12:25.152Z"
+  },
+  "hBP04-104": {
+    "name": "スバルドダック",
+    "number": "hBP04-104",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈大空スバル〉に付いていたら能力追加\n\nお互いのステージのエールが合計10枚以上ある間、このマスコットが付いているホロメンのアーツ+20。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "大空スバル"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt かばくら",
+    "officialId": "968",
+    "fetchedAt": "2026-12-08T07:12:27.471Z"
+  },
+  "hBP04-096": {
+    "name": "Advent",
+    "number": "hBP04-096",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      },
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#Adventを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "chyan",
+    "officialId": "960",
+    "fetchedAt": "2026-12-08T07:12:29.788Z"
+  },
+  "hBP04-105": {
+    "name": "こよりの助手くん",
+    "number": "hBP04-105",
+    "rarity": "U",
+    "typeRaw": "サポート・ファン",
+    "tags": [
+      "#こよラボ"
+    ],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      },
+      {
+        "code": "hEB01",
+        "name": "エクストラブースター サマー・ホログラム",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-08-21"
+      }
+    ],
+    "text": "このファンをホロメンに手札かアーカイブから付けた時、自分のステージのエール1枚を、このファンが付いているホロメンに付け替えられる。\n\nこのファンは、自分の〈博衣こより〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "博衣こより"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "969",
+    "fetchedAt": "2026-12-08T07:12:32.102Z"
+  },
+  "hBP04-106": {
+    "name": "雪民",
+    "number": "hBP04-106",
+    "rarity": "U",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      },
+      {
+        "code": "hBP09",
+        "name": "ブースターパック「ボリュームヴォルテックス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-09-19"
+      }
+    ],
+    "text": "このファンが付いているホロメンが、相手のセンターホロメンに与える特殊ダメージ+10。\n\nこのファンは、自分の〈雪花ラミィ〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "雪花ラミィ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "970",
+    "fetchedAt": "2026-12-08T07:12:34.423Z"
+  },
+  "hBP04-016_02": {
+    "name": "ラオーラ・パンテーラ",
+    "number": "hBP04-016",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "アーツ：◇チアオーラ　10\n自分のステージのホロメンが5人以下なら、自分のデッキから、#Justiceを持つSpotホロメン1枚を公開し、ステージに出せる。そしてデッキをシャッフルする。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "1582",
+    "fetchedAt": "2026-12-08T07:17:32.704Z"
+  },
+  "hBP04-043_02": {
+    "name": "雪花ラミィ",
+    "number": "hBP04-043",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ハーフエルフ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "アーツ：◇こんらみ～　20\n相手のホロメン1人に特殊ダメージ10を与える。ただし、ダウンしても相手のライフは減らない。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "officialId": "1587",
+    "fetchedAt": "2026-12-08T07:17:35.015Z"
+  },
+  "hBP04-067_02": {
+    "name": "大空スバル",
+    "number": "hBP04-067",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "アーツ：黄あじまる！ あじまる！　20\nアーツ：黄◇◇ちわーす！ ホロライブ2期生 大空スバルっス!!　60\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "officialId": "1593",
+    "fetchedAt": "2026-12-08T07:17:37.329Z"
+  },
+  "hBP04-079_02": {
+    "name": "夏色まつり",
+    "number": "hBP04-079",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "キーワード：ギフトわっしょ～い！　\n相手のターンで、このホロメンがダウンした時、このホロメンのエール1枚を、自分の他のホロメンに付け替えられる。\nアーツ：◇ホロライブの清楚担当　10\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "officialId": "1592",
+    "fetchedAt": "2026-12-08T07:17:39.855Z"
+  },
+  "hBP04-050_03": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hBP04-050",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：◇しおり～ん！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "officialId": "1903",
+    "fetchedAt": "2026-12-08T07:22:34.591Z"
+  },
+  "hBP04-054_02": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBP04-054",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：◇貴様ら、刮目せよ！！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "1904",
+    "fetchedAt": "2026-12-08T07:22:37.106Z"
+  },
+  "hBP04-083_02": {
+    "name": "桃鈴ねね",
+    "number": "hBP04-083",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#歌",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：◇こんねね～　10\n自分のステージのホロメンが5人以下の時、自分のデッキから、#5期生を持つDebutホロメン1枚を公開し、ステージに出せる。そしてデッキをシャッフルする。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "officialId": "1906",
+    "fetchedAt": "2026-12-08T07:22:39.523Z"
+  },
+  "hBP04-013_02": {
+    "name": "博衣こより",
+    "number": "hBP04-013",
+    "rarity": "SR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hCS01",
+        "name": "【hololive production OFFICIAL SHOP限定】hololive OFFICIAL CARD GAME 1st Anniversary Celebration Set",
+        "officialCategory": "Accessories",
+        "releaseDate": "2025-06-27"
+      }
+    ],
+    "text": "キーワード：ギフト絶対諦めない！　\nこのホロメンが相手のホロメンをダウンさせた時、自分のデッキの上から1枚をホロパワーにする。その後、自分のホロパワーを見る。その中から1枚を公開し、手札に加える。そしてホロパワーをシャッフルする。\nアーツ：白◇◇かくせいのこより　160緑+50\nこのホロメンに#こよラボを持つサポートカードが付いている時、自分のデッキから、#こよラボを持つサポートカード1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "mowa",
+    "officialId": "1177",
+    "fetchedAt": "2026-12-08T07:37:02.272Z"
+  },
+  "hBP04-059_02": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBP04-059",
+    "rarity": "SR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hCS01",
+        "name": "【hololive production OFFICIAL SHOP限定】hololive OFFICIAL CARD GAME 1st Anniversary Celebration Set",
+        "officialCategory": "Accessories",
+        "releaseDate": "2025-06-27"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトYes My Dark！　\n自分の手札1枚をアーカイブすることで、サイコロを3回振れる:奇数が出た回数1回につき、自分のデッキを1枚引く。自分のブルームエフェクト「Yes My Dark！」はターンに1回しか使えない。\nアーツ：紫◇◇吾輩最強伝説　120青+50\n相手のセンターホロメンに、このターンに自分が能力でサイコロを振った回数1回につき、特殊ダメージ10を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "mowa",
+    "officialId": "1178",
+    "fetchedAt": "2026-12-08T07:37:04.709Z"
+  },
+  "hBP04-050_02": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hBP04-050",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "アーツ：◇しおり～ん！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "officialId": "1766",
+    "fetchedAt": "2026-12-08T07:48:52.569Z"
+  },
+  "hBP04-063_02": {
+    "name": "古石ビジュー",
+    "number": "hBP04-063",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "キーワード：ギフトキラキラ コセキ！　\n相手のターンで、このホロメンがダウンした時、自分のデッキを1枚引く。\nアーツ：◇ボンビジュー！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "officialId": "1767",
+    "fetchedAt": "2026-12-08T07:48:55.010Z"
   }
 }

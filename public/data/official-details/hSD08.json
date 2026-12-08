@@ -1,0 +1,200 @@
+{
+  "hSD08-007": {
+    "name": "角巻わため",
+    "number": "hSD08-007",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌",
+      "#サマー"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトみんなと夏祭り　\n自分のアーカイブのエール1枚を自分の#4期生を持つ2ndホロメンに送れる。\nアーツ：◇わたあめおいしいねぇ　10",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "TAYA",
+    "officialId": "1158",
+    "fetchedAt": "2026-12-08T07:38:44.517Z"
+  },
+  "hSD08-002": {
+    "name": "天音かなた",
+    "number": "hSD08-002",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#歌",
+      "#サマー"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトホロサマー　\n自分のデッキの上から5枚を見る。その中から、#サマーを持つDebutホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：◇浴衣似合うでしょ　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "TAYA",
+    "officialId": "1155",
+    "fetchedAt": "2026-12-08T07:43:02.276Z"
+  },
+  "hSD08-004": {
+    "name": "天音かなた",
+    "number": "hSD08-004",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：ギフトエンジェルウィンド　\n[センターポジション限定]自分のコラボポジションの#4期生を持つDebutホロメンのアーツ+40。\nアーツ：白白◇きみの背中に追いつけるように　120赤+50\n[ターンに1回]このアーツで相手のセンターホロメンをダウンさせた時、相手の2ndホロメン1人に特殊ダメージ40を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 180,
+    "bloom": "2nd",
+    "illustrator": "株式会社スタジオヴィガ",
+    "officialId": "1453",
+    "fetchedAt": "2026-12-08T07:43:04.642Z"
+  },
+  "hSD08-005": {
+    "name": "姫森ルーナ",
+    "number": "hSD08-005",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ベイビー",
+      "#サマー"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：ギフトなんでも入る巾着　\n[コラボポジション限定]相手のターンで、自分のホロメンがダウンした時、自分のライフが相手以下なら、自分のアーカイブのカード名に「パソコン」を含むアイテム1枚を手札に戻せる。\nアーツ：◇お祭りなのら　30",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "illustrator": "TAYA",
+    "officialId": "1156",
+    "fetchedAt": "2026-12-08T07:43:06.964Z"
+  },
+  "hSD08-006": {
+    "name": "常闇トワ",
+    "number": "hSD08-006",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#歌",
+      "#シューター",
+      "#サマー"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト花火見ていく？　\n相手のセンターホロメンに特殊ダメージ10を与える。自分が後攻で最初のターンなら、かわりに、相手のセンターホロメンに特殊ダメージ20を与える。\nアーツ：◇トワに見惚れちゃった？　20",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "illustrator": "TAYA",
+    "officialId": "1157",
+    "fetchedAt": "2026-12-08T07:43:09.290Z"
+  },
+  "hSD08-001": {
+    "name": "天音かなた",
+    "number": "hSD08-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD08",
+        "name": "スタートデッキ 白 天音かなた",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-08-29"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトマイク[ターンに1回]このターンの間、自分の白センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]クイックガード[ゲームに1回]相手のターンで、自分の白ホロメンが相手からダメージを受ける時に使える:そのホロメン1人が受けるダメージ-20。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "松尾 省吾",
+    "officialId": "1138",
+    "fetchedAt": "2026-12-08T07:48:17.040Z"
+  },
+  "hSD08-003": {
+    "name": "天音かなた",
+    "number": "hSD08-003",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD08",
+        "name": "スタートデッキ 白 天音かなた",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-08-29"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト相談のるよ　\n自分のデッキから、#4期生を持つDebutホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：白◇◇みんなのスパダリ　100+緑+50\n自分のステージの#サマーを持つホロメン1人につき、このアーツ+10。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "株式会社スタジオヴィガ",
+    "officialId": "1140",
+    "fetchedAt": "2026-12-08T07:48:19.352Z"
+  }
+}

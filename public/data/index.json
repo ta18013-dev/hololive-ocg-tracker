@@ -6,6 +6,11 @@
       "name": "hololive OFFICIAL CARD GAME",
       "sets": [
         {
+          "id": "hBD24",
+          "name": "hBD24",
+          "file": "cards/hololive-ocg/hBD24.json"
+        },
+        {
           "id": "hBP01",
           "name": "ブースターパック「ブルーミングレディアンス」",
           "file": "cards/hololive-ocg/hBP01.json"
@@ -31,9 +36,54 @@
           "file": "cards/hololive-ocg/hBP05.json"
         },
         {
+          "id": "hBP06",
+          "name": "ブースターパック「アヤカシヴァーミリオン」",
+          "file": "cards/hololive-ocg/hBP06.json"
+        },
+        {
+          "id": "hBP07",
+          "name": "ブースターパック「ディーヴァフィーバー」",
+          "file": "cards/hololive-ocg/hBP07.json"
+        },
+        {
+          "id": "hBP08",
+          "name": "ブースターパック バウンサーバウンド",
+          "file": "cards/hololive-ocg/hBP08.json"
+        },
+        {
           "id": "hBP09",
           "name": "ブースターパック「ボリュームヴォルテックス」",
           "file": "cards/hololive-ocg/hBP09.json"
+        },
+        {
+          "id": "hEB01",
+          "name": "エクストラブースター サマー・ホログラム",
+          "file": "cards/hololive-ocg/hEB01.json"
+        },
+        {
+          "id": "hPR",
+          "name": "PRカード",
+          "file": "cards/hololive-ocg/hPR.json"
+        },
+        {
+          "id": "hSD01",
+          "name": "スタートデッキ「ときのそら＆AZKi」",
+          "file": "cards/hololive-ocg/hSD01.json"
+        },
+        {
+          "id": "hSD02",
+          "name": "スタートデッキ 赤 百鬼あやめ",
+          "file": "cards/hololive-ocg/hSD02.json"
+        },
+        {
+          "id": "hSD03",
+          "name": "スタートデッキ 青 猫又おかゆ",
+          "file": "cards/hololive-ocg/hSD03.json"
+        },
+        {
+          "id": "hSD04",
+          "name": "スタートデッキ 紫 癒月ちょこ",
+          "file": "cards/hololive-ocg/hSD04.json"
         },
         {
           "id": "hSD05",
@@ -41,9 +91,84 @@
           "file": "cards/hololive-ocg/hSD05.json"
         },
         {
+          "id": "hSD06",
+          "name": "スタートデッキ 緑 風真いろは",
+          "file": "cards/hololive-ocg/hSD06.json"
+        },
+        {
+          "id": "hSD07",
+          "name": "スタートデッキ 黄 不知火フレア",
+          "file": "cards/hololive-ocg/hSD07.json"
+        },
+        {
+          "id": "hSD08",
+          "name": "スタートデッキ 白 天音かなた",
+          "file": "cards/hololive-ocg/hSD08.json"
+        },
+        {
+          "id": "hSD09",
+          "name": "スタートデッキ 赤 宝鐘マリン",
+          "file": "cards/hololive-ocg/hSD09.json"
+        },
+        {
           "id": "hSD10",
           "name": "スタートデッキ FLOW GLOW 推し 輪堂千速",
           "file": "cards/hololive-ocg/hSD10.json"
+        },
+        {
+          "id": "hSD11",
+          "name": "スタートデッキ FLOW GLOW 推し 虎金妃笑虎",
+          "file": "cards/hololive-ocg/hSD11.json"
+        },
+        {
+          "id": "hSD12",
+          "name": "スタートデッキ 推し Advent",
+          "file": "cards/hololive-ocg/hSD12.json"
+        },
+        {
+          "id": "hSD13",
+          "name": "スタートデッキ 推し Justice",
+          "file": "cards/hololive-ocg/hSD13.json"
+        },
+        {
+          "id": "hSD14",
+          "name": "ライブスタートデッキ 白上フブキ",
+          "file": "cards/hololive-ocg/hSD14.json"
+        },
+        {
+          "id": "hSD15",
+          "name": "ライブスタートデッキ 儒烏風亭らでん",
+          "file": "cards/hololive-ocg/hSD15.json"
+        },
+        {
+          "id": "hSD16",
+          "name": "ライブスタートデッキ さくらみこ",
+          "file": "cards/hololive-ocg/hSD16.json"
+        },
+        {
+          "id": "hSD17",
+          "name": "ライブスタートデッキ 星街すいせい",
+          "file": "cards/hololive-ocg/hSD17.json"
+        },
+        {
+          "id": "hSD18",
+          "name": "ライブスタートデッキ 森カリオペ",
+          "file": "cards/hololive-ocg/hSD18.json"
+        },
+        {
+          "id": "hSD19",
+          "name": "ライブスタートデッキ 大空スバル",
+          "file": "cards/hololive-ocg/hSD19.json"
+        },
+        {
+          "id": "hSD20",
+          "name": "スタートデッキ アソビ★まわり隊！推し 百灯キョーコ",
+          "file": "cards/hololive-ocg/hSD20.json"
+        },
+        {
+          "id": "hSD21",
+          "name": "スタートデッキ アソビ★まわり隊！推し 熱千めら",
+          "file": "cards/hololive-ocg/hSD21.json"
         },
         {
           "id": "hY01",
@@ -74,6 +199,11 @@
           "id": "hY06",
           "name": "hY06",
           "file": "cards/hololive-ocg/hY06.json"
+        },
+        {
+          "id": "hYS01",
+          "name": "スタートエールセット",
+          "file": "cards/hololive-ocg/hYS01.json"
         }
       ]
     }

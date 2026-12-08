@@ -1,0 +1,1476 @@
+{
+  "hBD24-001": {
+    "name": "パヴォリア・レイネ",
+    "number": "hBD24-001",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "飯田ぽち。",
+    "officialId": "199",
+    "fetchedAt": "2026-12-08T07:39:08.868Z"
+  },
+  "hBD24-002": {
+    "name": "獅白ぼたん",
+    "number": "hBD24-002",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "大暮維人",
+    "officialId": "564",
+    "fetchedAt": "2026-12-08T07:39:11.288Z"
+  },
+  "hBD24-003": {
+    "name": "戌神ころね",
+    "number": "hBD24-003",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "Hyde",
+    "officialId": "809",
+    "fetchedAt": "2026-12-08T07:39:13.807Z"
+  },
+  "hBD24-004": {
+    "name": "白上フブキ",
+    "number": "hBD24-004",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "げぜるん。",
+    "officialId": "810",
+    "fetchedAt": "2026-12-08T07:39:16.229Z"
+  },
+  "hBD24-005": {
+    "name": "姫森ルーナ",
+    "number": "hBD24-005",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "かんざきひろ",
+    "officialId": "825",
+    "fetchedAt": "2026-12-08T07:39:18.654Z"
+  },
+  "hBD24-006": {
+    "name": "クレイジー・オリー",
+    "number": "hBD24-006",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "生ハミ",
+    "officialId": "200",
+    "fetchedAt": "2026-12-08T07:39:21.056Z"
+  },
+  "hBD24-007": {
+    "name": "ジジ・ムリン",
+    "number": "hBD24-007",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "林けゐ",
+    "officialId": "563",
+    "fetchedAt": "2026-12-08T07:39:23.634Z"
+  },
+  "hBD24-008": {
+    "name": "ベスティア・ゼータ",
+    "number": "hBD24-008",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "あるてら",
+    "officialId": "830",
+    "fetchedAt": "2026-12-08T07:39:26.065Z"
+  },
+  "hBD24-009": {
+    "name": "セシリア・イマーグリーン",
+    "number": "hBD24-009",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "ilion",
+    "officialId": "826",
+    "fetchedAt": "2026-12-08T07:39:28.900Z"
+  },
+  "hBD24-010": {
+    "name": "雪花ラミィ",
+    "number": "hBD24-010",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "リン☆ユウ",
+    "officialId": "827",
+    "fetchedAt": "2026-12-08T07:39:31.319Z"
+  },
+  "hBD24-011": {
+    "name": "ネリッサ・レイヴンクロフト",
+    "number": "hBD24-011",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "EB十",
+    "officialId": "828",
+    "fetchedAt": "2026-12-08T07:39:33.642Z"
+  },
+  "hBD24-012": {
+    "name": "白銀ノエル",
+    "number": "hBD24-012",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "MyungYi",
+    "officialId": "846",
+    "fetchedAt": "2026-12-08T07:39:36.096Z"
+  },
+  "hBD24-013": {
+    "name": "紫咲シオン",
+    "number": "hBD24-013",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "りいちゅ",
+    "officialId": "831",
+    "fetchedAt": "2026-12-08T07:39:38.415Z"
+  },
+  "hBD24-014": {
+    "name": "こぼ・かなえる",
+    "number": "hBD24-014",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "ふわり",
+    "officialId": "832",
+    "fetchedAt": "2026-12-08T07:39:40.943Z"
+  },
+  "hBD24-015": {
+    "name": "百鬼あやめ",
+    "number": "hBD24-015",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "Tiv",
+    "officialId": "847",
+    "fetchedAt": "2026-12-08T07:39:43.375Z"
+  },
+  "hBD24-016": {
+    "name": "沙花叉クロヱ",
+    "number": "hBD24-016",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Anniversary Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "パセリ",
+    "officialId": "848",
+    "fetchedAt": "2026-12-08T07:39:45.896Z"
+  },
+  "hBD24-017": {
+    "name": "兎田ぺこら",
+    "number": "hBD24-017",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "憂姫はぐれ",
+    "officialId": "1090",
+    "fetchedAt": "2026-12-08T07:39:48.404Z"
+  },
+  "hBD24-018": {
+    "name": "アユンダ・リス",
+    "number": "hBD24-018",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "Nestvirgo",
+    "officialId": "1091",
+    "fetchedAt": "2026-12-08T07:39:50.961Z"
+  },
+  "hBD24-019": {
+    "name": "尾丸ポルカ",
+    "number": "hBD24-019",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "茨木春",
+    "officialId": "1092",
+    "fetchedAt": "2026-12-08T07:39:53.394Z"
+  },
+  "hBD24-020": {
+    "name": "フワワ・アビスガード",
+    "number": "hBD24-020",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "イコモチ",
+    "officialId": "1093",
+    "fetchedAt": "2026-12-08T07:39:55.807Z"
+  },
+  "hBD24-021": {
+    "name": "モココ・アビスガード",
+    "number": "hBD24-021",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "イコモチ",
+    "officialId": "1094",
+    "fetchedAt": "2026-12-08T07:39:58.234Z"
+  },
+  "hBD24-022": {
+    "name": "儒烏風亭らでん",
+    "number": "hBD24-022",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "みつきさなぎ",
+    "officialId": "1095",
+    "fetchedAt": "2026-12-08T07:40:00.865Z"
+  },
+  "hBD24-023": {
+    "name": "癒月ちょこ",
+    "number": "hBD24-023",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "Nardack",
+    "officialId": "1121",
+    "fetchedAt": "2026-12-08T07:40:03.220Z"
+  },
+  "hBD24-024": {
+    "name": "ムーナ・ホシノヴァ",
+    "number": "hBD24-024",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "により",
+    "officialId": "1096",
+    "fetchedAt": "2026-12-08T07:40:05.535Z"
+  },
+  "hBD24-025": {
+    "name": "アキ・ローゼンタール",
+    "number": "hBD24-025",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "雪子",
+    "officialId": "1122",
+    "fetchedAt": "2026-12-08T07:40:08.067Z"
+  },
+  "hBD24-026": {
+    "name": "猫又おかゆ",
+    "number": "hBD24-026",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "神岡ちろる",
+    "officialId": "1123",
+    "fetchedAt": "2026-12-08T07:40:10.360Z"
+  },
+  "hBD24-027": {
+    "name": "火威青",
+    "number": "hBD24-027",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "むっしゅ",
+    "officialId": "1097",
+    "fetchedAt": "2026-12-08T07:40:12.782Z"
+  },
+  "hBD24-028": {
+    "name": "ハコス・ベールズ",
+    "number": "hBD24-028",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "Mika Pikazo",
+    "officialId": "1098",
+    "fetchedAt": "2026-12-08T07:40:15.194Z"
+  },
+  "hBD24-029": {
+    "name": "さくらみこ",
+    "number": "hBD24-029",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "おるだん",
+    "officialId": "1124",
+    "fetchedAt": "2026-12-08T07:40:17.760Z"
+  },
+  "hBD24-030": {
+    "name": "アーニャ・メルフィッサ",
+    "number": "hBD24-030",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "SOLANI",
+    "officialId": "1125",
+    "fetchedAt": "2026-12-08T07:40:20.191Z"
+  },
+  "hBD24-031": {
+    "name": "オーロ・クロニー",
+    "number": "hBD24-031",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "chyan",
+    "officialId": "1126",
+    "fetchedAt": "2026-12-08T07:40:22.630Z"
+  },
+  "hBD24-032": {
+    "name": "博衣こより",
+    "number": "hBD24-032",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "ももこ",
+    "officialId": "1127",
+    "fetchedAt": "2026-12-08T07:40:25.687Z"
+  },
+  "hBD24-033": {
+    "name": "IRyS",
+    "number": "hBD24-033",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "ぴ助",
+    "officialId": "1166",
+    "fetchedAt": "2026-12-08T07:40:29.892Z"
+  },
+  "hBD24-034": {
+    "name": "星街すいせい",
+    "number": "hBD24-034",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "hitokoto",
+    "officialId": "1167",
+    "fetchedAt": "2026-12-08T07:40:32.422Z"
+  },
+  "hBD24-035": {
+    "name": "桃鈴ねね",
+    "number": "hBD24-035",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "りいちゅ",
+    "officialId": "1168",
+    "fetchedAt": "2026-12-08T07:40:34.843Z"
+  },
+  "hBD24-036": {
+    "name": "不知火フレア",
+    "number": "hBD24-036",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "さえきやひろ",
+    "officialId": "1169",
+    "fetchedAt": "2026-12-08T07:40:37.373Z"
+  },
+  "hBD24-037": {
+    "name": "森カリオペ",
+    "number": "hBD24-037",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "久乃のらり",
+    "officialId": "1170",
+    "fetchedAt": "2026-12-08T07:40:39.799Z"
+  },
+  "hBD24-038": {
+    "name": "古石ビジュー",
+    "number": "hBD24-038",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "北田 藻",
+    "officialId": "1171",
+    "fetchedAt": "2026-12-08T07:40:42.120Z"
+  },
+  "hBD24-039": {
+    "name": "音乃瀬奏",
+    "number": "hBD24-039",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "gomzi",
+    "officialId": "1172",
+    "fetchedAt": "2026-12-08T07:40:44.532Z"
+  },
+  "hBD24-040": {
+    "name": "天音かなた",
+    "number": "hBD24-040",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "猫屋敷ぷしお",
+    "officialId": "1173",
+    "fetchedAt": "2026-12-08T07:40:46.958Z"
+  },
+  "hBD24-041": {
+    "name": "エリザベス・ローズ・ブラッドフレイム",
+    "number": "hBD24-041",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "ye_jji",
+    "officialId": "1413",
+    "fetchedAt": "2026-12-08T07:40:49.375Z"
+  },
+  "hBD24-042": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hBD24-042",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "Nebradisk",
+    "officialId": "1414",
+    "fetchedAt": "2026-12-08T07:40:51.918Z"
+  },
+  "hBD24-043": {
+    "name": "ラオーラ・パンテーラ",
+    "number": "hBD24-043",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "ラオーラ・パンテーラ",
+    "officialId": "1415",
+    "fetchedAt": "2026-12-08T07:40:54.344Z"
+  },
+  "hBD24-044": {
+    "name": "一条莉々華",
+    "number": "hBD24-044",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "トマリ",
+    "officialId": "1416",
+    "fetchedAt": "2026-12-08T07:40:56.892Z"
+  },
+  "hBD24-045": {
+    "name": "ときのそら",
+    "number": "hBD24-045",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "おるだん",
+    "officialId": "1417",
+    "fetchedAt": "2026-12-08T07:40:59.311Z"
+  },
+  "hBD24-046": {
+    "name": "一伊那尓栖",
+    "number": "hBD24-046",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "chibi",
+    "officialId": "1418",
+    "fetchedAt": "2026-12-08T07:41:01.881Z"
+  },
+  "hBD24-047": {
+    "name": "ロボ子さん",
+    "number": "hBD24-047",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "SYAGAMU",
+    "officialId": "1419",
+    "fetchedAt": "2026-12-08T07:41:04.334Z"
+  },
+  "hBD24-048": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBD24-048",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "ちょぼらうにょぽみ",
+    "officialId": "1420",
+    "fetchedAt": "2026-12-08T07:41:06.652Z"
+  },
+  "hBD24-049": {
+    "name": "響咲リオナ",
+    "number": "hBD24-049",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "TTOSOM",
+    "officialId": "1421",
+    "fetchedAt": "2026-12-08T07:41:08.974Z"
+  },
+  "hBD24-050": {
+    "name": "角巻わため",
+    "number": "hBD24-050",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "ふーみ",
+    "officialId": "1422",
+    "fetchedAt": "2026-12-08T07:41:11.266Z"
+  },
+  "hBD24-051": {
+    "name": "轟はじめ",
+    "number": "hBD24-051",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "Aちき",
+    "officialId": "1423",
+    "fetchedAt": "2026-12-08T07:41:13.587Z"
+  },
+  "hBD24-052": {
+    "name": "鷹嶺ルイ",
+    "number": "hBD24-052",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "石原竜也",
+    "officialId": "1424",
+    "fetchedAt": "2026-12-08T07:41:15.904Z"
+  },
+  "hBD24-053": {
+    "name": "水宮枢",
+    "number": "hBD24-053",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "みすみ",
+    "officialId": "1425",
+    "fetchedAt": "2026-12-08T07:41:18.250Z"
+  },
+  "hBD24-054": {
+    "name": "風真いろは",
+    "number": "hBD24-054",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "Nardack",
+    "officialId": "1426",
+    "fetchedAt": "2026-12-08T07:41:20.565Z"
+  },
+  "hBD24-055": {
+    "name": "AZKi",
+    "number": "hBD24-055",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "D福",
+    "officialId": "1427",
+    "fetchedAt": "2026-12-08T07:41:22.853Z"
+  },
+  "hBD24-056": {
+    "name": "大空スバル",
+    "number": "hBD24-056",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "しぐれうい",
+    "officialId": "1428",
+    "fetchedAt": "2026-12-08T07:41:25.417Z"
+  },
+  "hBD24-057": {
+    "name": "小鳥遊キアラ",
+    "number": "hBD24-057",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "DOTORI",
+    "officialId": "1429",
+    "fetchedAt": "2026-12-08T07:41:27.759Z"
+  },
+  "hBD24-058": {
+    "name": "輪堂千速",
+    "number": "hBD24-058",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "トリダモノ",
+    "officialId": "1430",
+    "fetchedAt": "2026-12-08T07:41:30.098Z"
+  },
+  "hBD24-059": {
+    "name": "アイラニ・イオフィフティーン",
+    "number": "hBD24-059",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "夜ノみつき",
+    "officialId": "1431",
+    "fetchedAt": "2026-12-08T07:41:32.576Z"
+  },
+  "hBD24-060": {
+    "name": "虎金妃笑虎",
+    "number": "hBD24-060",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "鉄一",
+    "officialId": "1432",
+    "fetchedAt": "2026-12-08T07:41:34.903Z"
+  },
+  "hBD24-061": {
+    "name": "宝鐘マリン",
+    "number": "hBD24-061",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "あかさあい",
+    "officialId": "1433",
+    "fetchedAt": "2026-12-08T07:41:37.230Z"
+  },
+  "hBD24-062": {
+    "name": "常闇トワ",
+    "number": "hBD24-062",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "rurudo",
+    "officialId": "1434",
+    "fetchedAt": "2026-12-08T07:41:39.541Z"
+  },
+  "hBD24-063": {
+    "name": "赤井はあと",
+    "number": "hBD24-063",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "MISSILE228",
+    "officialId": "1435",
+    "fetchedAt": "2026-12-08T07:41:41.856Z"
+  },
+  "hBD24-064": {
+    "name": "大神ミオ",
+    "number": "hBD24-064",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "泉彩",
+    "officialId": "1436",
+    "fetchedAt": "2026-12-08T07:41:44.384Z"
+  },
+  "hBD24-065": {
+    "name": "綺々羅々ヴィヴィ",
+    "number": "hBD24-065",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "nonco",
+    "officialId": "1437",
+    "fetchedAt": "2026-12-08T07:41:46.730Z"
+  },
+  "hBD24-066": {
+    "name": "カエラ・コヴァルスキア",
+    "number": "hBD24-066",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "もちみこ",
+    "officialId": "1438",
+    "fetchedAt": "2026-12-08T07:41:49.048Z"
+  },
+  "hBD24-067": {
+    "name": "夏色まつり",
+    "number": "hBD24-067",
+    "rarity": "P",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "えく",
+    "officialId": "2130",
+    "fetchedAt": "2026-12-08T07:41:51.367Z"
+  }
+}

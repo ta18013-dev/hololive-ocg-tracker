@@ -1,0 +1,257 @@
+{
+  "hSD18-004": {
+    "name": "森カリオペ",
+    "number": "hSD18-004",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトみーなさんっ　\n自分が後攻で最初のターンなら、自分のデッキの上から1枚をアーカイブする。その後、自分のデッキを1枚引く。\nアーツ：◇あたためて貰えますか…？　20",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "illustrator": "ぷらこ",
+    "officialId": "2472",
+    "fetchedAt": "2026-12-08T07:44:35.072Z"
+  },
+  "hSD18-001": {
+    "name": "森カリオペ",
+    "number": "hSD18-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD18",
+        "name": "ライブスタートデッキ 森カリオペ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ライミング[ターンに1回]自分のデッキの上から2枚をアーカイブする。その後、自分のデッキを1枚引く。\nSP推しスキル：[ホロパワー:-2]世界を繋げるラップ[ゲームに1回]自分のアーカイブにホロメンが6枚以上あるなら、このターンの間、自分のステージの〈森カリオペ〉全員のアーツ+30。",
+    "mentions": [
+      "森カリオペ"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "古弥月",
+    "officialId": "2109",
+    "fetchedAt": "2026-12-08T07:51:23.899Z"
+  },
+  "hSD18-002": {
+    "name": "森カリオペ",
+    "number": "hSD18-002",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD18",
+        "name": "ライブスタートデッキ 森カリオペ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇Nice to reap you　20",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "七海喜つゆり",
+    "officialId": "2110",
+    "fetchedAt": "2026-12-08T07:51:26.218Z"
+  },
+  "hSD18-003": {
+    "name": "森カリオペ",
+    "number": "hSD18-003",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD18",
+        "name": "ライブスタートデッキ 森カリオペ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：紫今日もあなたのそばに -カリオペ-　30",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "officialId": "2111",
+    "fetchedAt": "2026-12-08T07:51:28.555Z"
+  },
+  "hSD18-005": {
+    "name": "森カリオペ",
+    "number": "hSD18-005",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD18",
+        "name": "ライブスタートデッキ 森カリオペ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト死神式ストレッチ　\n自分のツールが付いているホロメンがいるなら、相手のセンターホロメンに特殊ダメージ10を与える。\nアーツ：◇一緒に、どう？　20",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "ぱとり",
+    "officialId": "2113",
+    "fetchedAt": "2026-12-08T07:51:31.100Z"
+  },
+  "hSD18-006": {
+    "name": "森カリオペ",
+    "number": "hSD18-006",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD18",
+        "name": "ライブスタートデッキ 森カリオペ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇これから、頑張る。　30\nアーツ：紫◇負けない。諦めない。　50",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "げぜるん。",
+    "officialId": "2114",
+    "fetchedAt": "2026-12-08T07:51:33.570Z"
+  },
+  "hSD18-007": {
+    "name": "森カリオペ",
+    "number": "hSD18-007",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD18",
+        "name": "ライブスタートデッキ 森カリオペ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：ギフトちょっとした特別なプレゼント　\n相手のターンで、このホロメンがダウンした時、自分のデッキの上から1枚をアーカイブする。\nアーツ：◇手伝ってもらって助かるよ　30+\nこのホロメンにツールが付いているなら、このアーツ+10。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "はねゆき",
+    "officialId": "2115",
+    "fetchedAt": "2026-12-08T07:51:36.001Z"
+  },
+  "hSD18-008": {
+    "name": "森カリオペ",
+    "number": "hSD18-008",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD18",
+        "name": "ライブスタートデッキ 森カリオペ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトロックンロールリッパー　\n自分のデッキの上から1枚をアーカイブする。\nアーツ：紫◇OK、もう一曲行こう！　40\n[センターポジション限定]自分のアーカイブのツール1枚を手札に戻す。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "green322",
+    "officialId": "2116",
+    "fetchedAt": "2026-12-08T07:51:38.542Z"
+  },
+  "hSD18-009": {
+    "name": "森カリオペ",
+    "number": "hSD18-009",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hSD18",
+        "name": "ライブスタートデッキ 森カリオペ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトペイルライダー　\n自分のアーカイブにホロメンが6枚以上あるなら、相手のセンターホロメンに特殊ダメージ20を与える。\nアーツ：紫紫刻むぞ冥界のビート　90緑+30",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 160,
+    "bloom": "2nd",
+    "illustrator": "green322",
+    "officialId": "2117",
+    "fetchedAt": "2026-12-08T07:51:40.984Z"
+  }
+}

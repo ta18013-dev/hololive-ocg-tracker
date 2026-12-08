@@ -1,0 +1,724 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD13",
+  "setName": "スタートデッキ 推し Justice",
+  "cards": [
+    {
+      "number": "hSD13-001",
+      "name": {
+        "ja": "エリザベス・ローズ・ブラッドフレイム"
+      },
+      "variants": [
+        {
+          "id": "hSD13-001:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "1769",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-001_OSR.png",
+          "products": [
+            "hSD13"
+          ],
+          "illustrator": "絢芽"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-3]秩序の先駆者[ターンに1回]自分のホロメン1人が相手からアーツダメージを受ける時、自分のステージの[Buzzか2nd]の赤ホロメン1人を選べる:そのダメージを、選んだホロメンがかわりに受ける。\nSP推しスキル：[ホロパワー:-3]JUST LIKE THAT[ゲームに1回]自分のアーカイブの#Justiceを持つホロメン1枚をステージに出す。その後、自分のアーカイブのエール1～5枚をそのホロメンに送る。",
+      "mentions": [],
+      "artist": "エリザベス・ローズ・ブラッドフレイム"
+    },
+    {
+      "number": "hSD13-002",
+      "name": {
+        "ja": "ジジ・ムリン"
+      },
+      "variants": [
+        {
+          "id": "hSD13-002:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "1770",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-002_OSR.png",
+          "products": [
+            "hSD13"
+          ],
+          "illustrator": "BISAI"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-1]Boat Goes Binted[ターンに1回]相手のセンターポジションとコラボポジションのホロメンを入れ替える。\nSP推しスキル：[ホロパワー:-3]自由奔放な『追跡者』[ゲームに1回]自分のデッキから、2ndホロメンの〈ジジ・ムリン〉2枚を公開し、ステージに出す。そしてデッキをシャッフルする。その後、自分のアーカイブのエールを自分のホロメン全員に1枚ずつ送る。",
+      "mentions": [
+        "ジジ・ムリン"
+      ],
+      "artist": "ジジ・ムリン"
+    },
+    {
+      "number": "hSD13-003",
+      "name": {
+        "ja": "エリザベス・ローズ・ブラッドフレイム"
+      },
+      "variants": [
+        {
+          "id": "hSD13-003:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1771",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-003_C.png",
+          "products": [
+            "hSD13"
+          ]
+        },
+        {
+          "id": "hSD13-003:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1744",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD13-003_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "めふぃすと"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 140,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "アーツ：◇オーッホッホッホッ！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "エリザベス・ローズ・ブラッドフレイム"
+    },
+    {
+      "number": "hSD13-004",
+      "name": {
+        "ja": "エリザベス・ローズ・ブラッドフレイム"
+      },
+      "variants": [
+        {
+          "id": "hSD13-004:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1772",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-004_C.png",
+          "products": [
+            "hSD13"
+          ],
+          "illustrator": "chyan"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "アーツ：◇薔薇は赤い　40\nアーツ：赤◇◇◇私の心の炎は青い　140",
+      "mentions": [],
+      "artist": "エリザベス・ローズ・ブラッドフレイム"
+    },
+    {
+      "number": "hSD13-005",
+      "name": {
+        "ja": "エリザベス・ローズ・ブラッドフレイム"
+      },
+      "variants": [
+        {
+          "id": "hSD13-005:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1773",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-005_U.png",
+          "products": [
+            "hSD13"
+          ],
+          "illustrator": "sena"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ギフトFor Justice! -ERB-　\n相手のターンで、自分の#Justiceを持つホロメンがダウンした時、自分のエールデッキの上から1枚をこのホロメンに送る。自分のギフト「For Justice! -ERB-」はターンに1回しか使えない。\nアーツ：赤◇Lovely to See You, to See You, Lovely～♡　50",
+      "mentions": [],
+      "artist": "エリザベス・ローズ・ブラッドフレイム"
+    },
+    {
+      "number": "hSD13-006",
+      "name": {
+        "ja": "エリザベス・ローズ・ブラッドフレイム"
+      },
+      "variants": [
+        {
+          "id": "hSD13-006:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1774",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-006_U.png",
+          "products": [
+            "hSD13"
+          ],
+          "illustrator": "VIGORE"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ブルームエフェクトBring It On!　\n自分のステージの#Justiceを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。\nアーツ：◇守護るべきもの　30",
+      "mentions": [],
+      "artist": "エリザベス・ローズ・ブラッドフレイム"
+    },
+    {
+      "number": "hSD13-007",
+      "name": {
+        "ja": "エリザベス・ローズ・ブラッドフレイム"
+      },
+      "variants": [
+        {
+          "id": "hSD13-007:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2151",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD13-007_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "たうた"
+        },
+        {
+          "id": "hSD13-007:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "1775",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-007_RR.png",
+          "products": [
+            "hSD13"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 180,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#歌"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ギフト猛炎のウォークライ　\nこのホロメンのエール1枚につき、このホロメンのHP+10。\nアーツ：赤◇◇悪斬りのカデンツァ　100+紫+50\nこのホロメンのエール1枚につき、このアーツ+20。このアーツで相手のホロメンをダウンさせた時、自分のエールデッキの上から1枚をこのホロメンに送る。",
+      "mentions": [],
+      "artist": "エリザベス・ローズ・ブラッドフレイム"
+    },
+    {
+      "number": "hSD13-008",
+      "name": {
+        "ja": "ジジ・ムリン"
+      },
+      "variants": [
+        {
+          "id": "hSD13-008:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1776",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-008_C.png",
+          "products": [
+            "hSD13"
+          ]
+        },
+        {
+          "id": "hSD13-008:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2055",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD13-008_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "巻羊"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#EN",
+        "#Justice"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：コラボエフェクトFor Justice! -GG-　\n自分のアーカイブのエール1枚を自分の#Justiceを持つホロメンに送る。\nアーツ：◇GI MURIN!!!!　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "ジジ・ムリン"
+    },
+    {
+      "number": "hSD13-009",
+      "name": {
+        "ja": "ジジ・ムリン"
+      },
+      "variants": [
+        {
+          "id": "hSD13-009:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1777",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-009_C.png",
+          "products": [
+            "hSD13"
+          ]
+        },
+        {
+          "id": "hSD13-009:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2194",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD13-009_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "なかゥま"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#EN",
+        "#Justice"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：コラボエフェクトイタズラ増殖！　\n自分が後攻で最初のターンなら、自分のデッキから、#Justiceを持つ1stホロメン1枚を公開し、ステージに出す。そしてデッキをシャッフルする。\nアーツ：◇YIPPEEE　20",
+      "mentions": [],
+      "artist": "ジジ・ムリン"
+    },
+    {
+      "number": "hSD13-010",
+      "name": {
+        "ja": "ジジ・ムリン"
+      },
+      "variants": [
+        {
+          "id": "hSD13-010:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1778",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-010_C.png",
+          "products": [
+            "hSD13"
+          ],
+          "illustrator": "chyan"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 180,
+      "tags": [
+        "#EN",
+        "#Justice"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "アーツ：黄周囲の頭痛の種　40\nアーツ：黄◇悪戯好きのグレムリン　60",
+      "mentions": [],
+      "artist": "ジジ・ムリン"
+    },
+    {
+      "number": "hSD13-011",
+      "name": {
+        "ja": "ジジ・ムリン"
+      },
+      "variants": [
+        {
+          "id": "hSD13-011:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3070",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD13-011_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "VIGORE"
+        },
+        {
+          "id": "hSD13-011:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1779",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-011_U.png",
+          "products": [
+            "hSD13"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#EN",
+        "#Justice"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ブルームエフェクトI am Gonathan G.　\nこのホロメンに重なっているDebutホロメン1枚をアーカイブできる:相手のコラボホロメンに特殊ダメージ20を与える。\nアーツ：黄◇すべての意味を追い求めて　40+\nこのホロメンに重なっているホロメンが0枚なら、このアーツ+20。",
+      "mentions": [],
+      "artist": "ジジ・ムリン"
+    },
+    {
+      "number": "hSD13-012",
+      "name": {
+        "ja": "ジジ・ムリン"
+      },
+      "variants": [
+        {
+          "id": "hSD13-012:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1780",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-012_U.png",
+          "products": [
+            "hSD13"
+          ],
+          "illustrator": "加川壱互"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#EN",
+        "#Justice"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ギフトご苦労さん！　\n相手のターンで、自分のバックホロメンが相手から特殊ダメージを受ける時、このホロメンに重なっているホロメン1枚をアーカイブできる:このターンの間、自分のバックホロメン全員は特殊ダメージを受けない。\nアーツ：黄◇負けるわけにはいかない　60",
+      "mentions": [],
+      "artist": "ジジ・ムリン"
+    },
+    {
+      "number": "hSD13-013",
+      "name": {
+        "ja": "ジジ・ムリン"
+      },
+      "variants": [
+        {
+          "id": "hSD13-013:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2152",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD13-013_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "たうた"
+        },
+        {
+          "id": "hSD13-013:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "1781",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-013_RR.png",
+          "products": [
+            "hSD13"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#EN",
+        "#Justice"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ギフト再起のストレングス　\n[ターンに1回]自分のメインステップで、自分の〈ジジ・ムリン〉に重なっているホロメン1枚をアーカイブできる:自分のエールデッキの上から1枚をこのホロメンに送る。\nアーツ：黄◇◇◇殻破りのライオット　90+白+50\nこのホロメンに重なっているホロメンが0枚なら、このアーツ+90。",
+      "mentions": [
+        "ジジ・ムリン"
+      ],
+      "artist": "ジジ・ムリン"
+    },
+    {
+      "number": "hSD13-014",
+      "name": {
+        "ja": "セシリア・イマーグリーン"
+      },
+      "variants": [
+        {
+          "id": "hSD13-014:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1782",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-014_C.png",
+          "products": [
+            "hSD13"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [],
+      "bloomLevel": "Spot",
+      "hp": 160,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#語学"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：ギフト正義の旋律　\n[センターポジション・コラボポジション限定][ターンに1回]自分の#Justiceを持つ[DebutホロメンかSpotホロメン]がステージに出た時、自分のデッキを1枚引く。\nアーツ：◇◇紅茶をどうぞ！　40\n自分のエールデッキの上から1枚を自分の#Justiceを持つホロメンに送る。\nエクストラ：このホロメンはBloomできない",
+      "mentions": [],
+      "artist": "セシリア・イマーグリーン"
+    },
+    {
+      "number": "hSD13-015",
+      "name": {
+        "ja": "ラオーラ・パンテーラ"
+      },
+      "variants": [
+        {
+          "id": "hSD13-015:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1783",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-015_C.png",
+          "products": [
+            "hSD13"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [],
+      "bloomLevel": "Spot",
+      "hp": 160,
+      "tags": [
+        "#EN",
+        "#Justice",
+        "#ケモミミ",
+        "#絵"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "justice"
+      ],
+      "text": "キーワード：コラボエフェクト正義の諧調　\n自分のステージのエール1枚をエールデッキの下に戻せる。戻したなら、自分のエールデッキから、エール1枚を公開し、自分のホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：◇コーヒーをどうぞ！　30+\n自分の#Justiceを持つ[センターホロメンとコラボホロメン]に異なる色のエールが付いているなら、このアーツ+20。\nエクストラ：このホロメンはBloomできない",
+      "mentions": [],
+      "artist": "ラオーラ・パンテーラ"
+    },
+    {
+      "number": "hSD13-016",
+      "name": {
+        "ja": "Justice"
+      },
+      "variants": [
+        {
+          "id": "hSD13-016:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1784",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-016_U.png",
+          "products": [
+            "hSD13"
+          ],
+          "illustrator": "PORO"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#Justiceを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hSD13-017",
+      "name": {
+        "ja": "JUSTICE, JUST LIKE THAT!!!!"
+      },
+      "variants": [
+        {
+          "id": "hSD13-017:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1785",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-017_U.png",
+          "products": [
+            "hSD13"
+          ],
+          "illustrator": "黒井ススム"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分のステージのホロメン全員が#Justiceを持つホロメンでなければ使えない。\n\n自分のステージのホロメン1人を選ぶ。選んだホロメンに重なっているホロメン1～2枚を手札に戻す。このターンの間、この能力で戻したホロメン1枚につき、選んだホロメンのアーツ+20。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hSD13-018",
+      "name": {
+        "ja": "Popo"
+      },
+      "variants": [
+        {
+          "id": "hSD13-018:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1786",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-018_C.png",
+          "products": [
+            "hSD13"
+          ],
+          "illustrator": "888BUN"
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈ジジ・ムリン〉に付いていたら能力追加\n\nこのホロメンに重なっているホロメンが0枚なら、このホロメンのアーツ+20。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "ジジ・ムリン"
+      ]
+    }
+  ]
+}

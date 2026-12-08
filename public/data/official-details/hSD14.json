@@ -1,0 +1,318 @@
+{
+  "hSD14-010": {
+    "name": "holoAN",
+    "number": "hSD14-010",
+    "rarity": "P",
+    "typeRaw": "サポート・スタッフ・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "自分のデッキを３枚引く。\n\nLIMITED：ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "ミュシャ",
+    "officialId": "2202",
+    "fetchedAt": "2026-12-08T07:32:07.195Z"
+  },
+  "hSD14-004": {
+    "name": "白上フブキ",
+    "number": "hSD14-004",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト白上のとこにおいでー　\n自分が後攻で最初のターンなら、自分のデッキからマスコット1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇ハイ　フレンズ！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "illustrator": "もも寝子",
+    "officialId": "2987",
+    "fetchedAt": "2026-12-08T07:44:22.828Z"
+  },
+  "hSD14-001": {
+    "name": "白上フブキ",
+    "number": "hSD14-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD14",
+        "name": "ライブスタートデッキ 白上フブキ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]みんな一緒にいくぞぉおっ[ターンに1回]自分のマスコットが付いている〈白上フブキ〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-2]マスコッツ、アッセンブル!![ゲームに1回]自分のデッキから、マスコット1～2枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [
+      "白上フブキ"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "もも寝子",
+    "officialId": "2065",
+    "fetchedAt": "2026-12-08T07:49:50.757Z"
+  },
+  "hSD14-002": {
+    "name": "白上フブキ",
+    "number": "hSD14-002",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hSD14",
+        "name": "ライブスタートデッキ 白上フブキ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇はじまんぼう！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "七海喜つゆり",
+    "officialId": "2066",
+    "fetchedAt": "2026-12-08T07:49:53.346Z"
+  },
+  "hSD14-003": {
+    "name": "白上フブキ",
+    "number": "hSD14-003",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hSD14",
+        "name": "ライブスタートデッキ 白上フブキ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：白今日もあなたのそばに -フブキ-　30",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "officialId": "2067",
+    "fetchedAt": "2026-12-08T07:49:55.925Z"
+  },
+  "hSD14-005": {
+    "name": "白上フブキ",
+    "number": "hSD14-005",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hSD14",
+        "name": "ライブスタートデッキ 白上フブキ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトいっちにー、さんしー　\n自分のセンターホロメンを選ぶ。このターンの間、選んだホロメンのアーツ+10。\nアーツ：◇いつでもいけるよ！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "イマフク",
+    "officialId": "2069",
+    "fetchedAt": "2026-12-08T07:49:58.366Z"
+  },
+  "hSD14-006": {
+    "name": "白上フブキ",
+    "number": "hSD14-006",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hSD14",
+        "name": "ライブスタートデッキ 白上フブキ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "アーツ：◇ようやくキミに会えた！！！　30\nアーツ：白◇キラキラなきーつね！　50",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "まるえり",
+    "officialId": "2070",
+    "fetchedAt": "2026-12-08T07:50:00.820Z"
+  },
+  "hSD14-007": {
+    "name": "白上フブキ",
+    "number": "hSD14-007",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hSD14",
+        "name": "ライブスタートデッキ 白上フブキ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトMessage for You -フブキ-　\n自分のセンターホロメンを選ぶ。このターンの間、選んだホロメンのアーツ+10。\nアーツ：◇あーまいーこのきーもちー　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "のずみ",
+    "officialId": "2071",
+    "fetchedAt": "2026-12-08T07:50:03.154Z"
+  },
+  "hSD14-008": {
+    "name": "白上フブキ",
+    "number": "hSD14-008",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hSD14",
+        "name": "ライブスタートデッキ 白上フブキ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト大丈夫ですよ！　\n自分のアーカイブのマスコット1枚をこのホロメンに付ける。\nアーツ：◇一緒に行こう(๑•̀ㅂ•́)و✧　20+\n[コラボポジション限定]このホロメンにマスコットが付いているなら、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "もも寝子",
+    "officialId": "2072",
+    "fetchedAt": "2026-12-08T07:50:05.703Z"
+  },
+  "hSD14-009": {
+    "name": "白上フブキ",
+    "number": "hSD14-009",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hSD14",
+        "name": "ライブスタートデッキ 白上フブキ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "キーワード：ギフト私は倒れちゃいけないな　\n相手のターンで、このホロメンがダウンした時、このホロメンにマスコットが付いているなら、自分のデッキを1枚引く。\nアーツ：白◇胸を張って歌い続けるよ　90赤+30",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 170,
+    "bloom": "2nd",
+    "illustrator": "株式会社ジーアングル",
+    "officialId": "2073",
+    "fetchedAt": "2026-12-08T07:50:08.143Z"
+  },
+  "hSD14-011": {
+    "name": "ありよりのアリゲーター",
+    "number": "hSD14-011",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [
+      "#白上'sキャラクター"
+    ],
+    "products": [
+      {
+        "code": "hSD14",
+        "name": "ライブスタートデッキ 白上フブキ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+10。\n\n◆〈白上フブキ〉に付いていたら能力追加\n\nこのホロメンが相手のホロメンをダウンさせた時、自分のエールデッキの上から1枚を自分のホロメンに送る。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "白上フブキ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "イマフク",
+    "officialId": "2075",
+    "fetchedAt": "2026-12-08T07:50:10.688Z"
+  }
+}

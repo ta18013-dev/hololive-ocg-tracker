@@ -4,6 +4,372 @@
   "setName": "hY04",
   "cards": [
     {
+      "number": "hY04-001",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-001:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "171",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY04-001_C.png",
+          "products": [
+            "hBP01",
+            "hBP02",
+            "hBP03",
+            "hSD03",
+            "hSD11",
+            "hSD12",
+            "hSD17",
+            "hSD20",
+            "hSD21",
+            "hYS01"
+          ],
+          "illustrator": "はずき"
+        },
+        {
+          "id": "hY04-001:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "2673",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY04-001_S.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+      "mentions": []
+    },
+    {
+      "number": "hY04-002",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-002:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "480",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hY04-002_SY.png",
+          "products": [
+            "hBP02"
+          ],
+          "illustrator": "リズ"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+      "mentions": []
+    },
+    {
+      "number": "hY04-003",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-003:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "800",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hY04-003_SY.png",
+          "products": [
+            "hBP03"
+          ],
+          "illustrator": "リズ"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+      "mentions": []
+    },
+    {
+      "number": "hY04-004",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-004:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "807",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY04-004_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "しろみにみ"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+      "mentions": []
+    },
+    {
+      "number": "hY04-005",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-005:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "1085",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hY04-005_SY.png",
+          "products": [
+            "hBP04"
+          ],
+          "illustrator": "リズ"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+      "mentions": []
+    },
+    {
+      "number": "hY04-006",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-006:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "1393",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hY04-006_SY.png",
+          "products": [
+            "hBP05"
+          ],
+          "illustrator": "リズ"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+      "mentions": []
+    },
+    {
+      "number": "hY04-007",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-007:S",
+          "label": "S",
+          "rarity": "S",
+          "officialId": "1165",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD2025summer/hY04-007_S.png",
+          "products": [
+            "hSD2025summer"
+          ],
+          "illustrator": "ソじま/株式会社アイエヌオー"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+      "mentions": []
+    },
+    {
+      "number": "hY04-009",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-009:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1132",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY04-009_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+      "mentions": []
+    },
+    {
+      "number": "hY04-010",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-010:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "1715",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hY04-010_SY.png",
+          "products": [
+            "hBP06"
+          ],
+          "illustrator": "株式会社スタジオヴィガ"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+      "mentions": []
+    },
+    {
+      "number": "hY04-011",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-011:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "2029",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hY04-011_SY.png",
+          "products": [
+            "hBP07"
+          ],
+          "illustrator": "ごとー"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+      "mentions": []
+    },
+    {
+      "number": "hY04-012",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-012:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "2453",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hY04-012_SY.png",
+          "products": [
+            "hBP08"
+          ],
+          "illustrator": "ごとー"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+      "mentions": []
+    },
+    {
+      "number": "hY04-013",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-013:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "2679",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY04-013_SY.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "ごとー"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
+    },
+    {
       "number": "hY04-014",
       "name": {
         "ja": "青エール"
@@ -17,9 +383,49 @@
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hY04-014_SY.png",
           "products": [
             "hBP09"
-          ]
+          ],
+          "illustrator": "くるみつ"
         }
-      ]
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
+    },
+    {
+      "number": "hY04-015",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-015:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2685",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY04-015_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "瀬戸"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
     }
   ]
 }

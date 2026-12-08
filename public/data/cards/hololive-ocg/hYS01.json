@@ -1,0 +1,127 @@
+{
+  "game": "hololive-ocg",
+  "set": "hYS01",
+  "setName": "スタートエールセット",
+  "cards": [
+    {
+      "number": "hYS01-001",
+      "name": {
+        "ja": "七詩ムメイ"
+      },
+      "variants": [
+        {
+          "id": "hYS01-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "172",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-001_OC.png",
+          "products": [
+            "hYS01"
+          ],
+          "illustrator": "松尾 省吾"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトバトン[ターンに1回]このターンの間、自分の白コラボホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]クイックガード[ゲームに1回]相手のターンで、自分の白ホロメンが相手からダメージを受ける時に使える:そのホロメン1人が受けるダメージ-20。",
+      "mentions": [],
+      "artist": "七詩ムメイ"
+    },
+    {
+      "number": "hYS01-002",
+      "name": {
+        "ja": "兎田ぺこら"
+      },
+      "variants": [
+        {
+          "id": "hYS01-002:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "173",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-002_OC.png",
+          "products": [
+            "hYS01"
+          ],
+          "illustrator": "松尾 省吾"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]グリーンバトン[ターンに1回]このターンの間、自分の緑コラボホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]みんな頑張ろー！[ゲームに1回]自分の緑ホロメン全員のHP20回復。",
+      "mentions": [],
+      "artist": "兎田ぺこら"
+    },
+    {
+      "number": "hYS01-003",
+      "name": {
+        "ja": "小鳥遊キアラ"
+      },
+      "variants": [
+        {
+          "id": "hYS01-003:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "174",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-003_OC.png",
+          "products": [
+            "hYS01"
+          ],
+          "illustrator": "松尾 省吾"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドバトン[ターンに1回]このターンの間、自分の赤コラボホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]さあ！もう一度！[ゲームに1回]自分のアーカイブの赤ホロメン1枚を手札に戻す。",
+      "mentions": [],
+      "artist": "小鳥遊キアラ"
+    },
+    {
+      "number": "hYS01-004",
+      "name": {
+        "ja": "星街すいせい"
+      },
+      "variants": [
+        {
+          "id": "hYS01-004:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "175",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-004_OC.png",
+          "products": [
+            "hYS01"
+          ],
+          "illustrator": "松尾 省吾"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ブルーバトン[ターンに1回]このターンの間、自分の青コラボホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]バックショット[ゲームに1回]自分のホロメンが相手のバックホロメンにダメージを与えた時に使える:その相手のバックホロメン1人に特殊ダメージ50を与える。",
+      "mentions": [],
+      "artist": "星街すいせい"
+    }
+  ]
+}

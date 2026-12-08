@@ -1,0 +1,80 @@
+{
+  "expansion": "hYS01",
+  "name": "スタートエールセット",
+  "total": 8,
+  "fetchedAt": "2026-12-08T06:52:24.800Z",
+  "items": [
+    {
+      "id": "172",
+      "number": "hYS01-001",
+      "rarity": "OC",
+      "suffix": "",
+      "name": "七詩ムメイ",
+      "imageFile": "hYS01-001_OC.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-001_OC.png"
+    },
+    {
+      "id": "173",
+      "number": "hYS01-002",
+      "rarity": "OC",
+      "suffix": "",
+      "name": "兎田ぺこら",
+      "imageFile": "hYS01-002_OC.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-002_OC.png"
+    },
+    {
+      "id": "174",
+      "number": "hYS01-003",
+      "rarity": "OC",
+      "suffix": "",
+      "name": "小鳥遊キアラ",
+      "imageFile": "hYS01-003_OC.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-003_OC.png"
+    },
+    {
+      "id": "175",
+      "number": "hYS01-004",
+      "rarity": "OC",
+      "suffix": "",
+      "name": "星街すいせい",
+      "imageFile": "hYS01-004_OC.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-004_OC.png"
+    },
+    {
+      "id": "168",
+      "number": "hY01-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白エール",
+      "imageFile": "hY01-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY01-001_C.png"
+    },
+    {
+      "id": "169",
+      "number": "hY02-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "緑エール",
+      "imageFile": "hY02-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY02-001_C.png"
+    },
+    {
+      "id": "170",
+      "number": "hY03-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "赤エール",
+      "imageFile": "hY03-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY03-001_C.png"
+    },
+    {
+      "id": "171",
+      "number": "hY04-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "青エール",
+      "imageFile": "hY04-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY04-001_C.png"
+    }
+  ]
+}

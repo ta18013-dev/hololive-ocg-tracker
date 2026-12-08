@@ -1,0 +1,276 @@
+{
+  "hY06-001": {
+    "name": "黄エール",
+    "number": "hY06-001",
+    "rarity": "C",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      },
+      {
+        "code": "hSD07",
+        "name": "スタートデッキ 黄 不知火フレア",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      },
+      {
+        "code": "hSD11",
+        "name": "スタートデッキ FLOW GLOW 推し 虎金妃笑虎",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-11-21"
+      },
+      {
+        "code": "hSD13",
+        "name": "スタートデッキ 推し Justice",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      },
+      {
+        "code": "hSD19",
+        "name": "ライブスタートデッキ 大空スバル",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "はずき",
+    "officialId": "561",
+    "fetchedAt": "2026-12-08T07:08:05.013Z"
+  },
+  "hY06-002": {
+    "name": "黄エール",
+    "number": "hY06-002",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "リズ",
+    "officialId": "802",
+    "fetchedAt": "2026-12-08T07:08:26.132Z"
+  },
+  "hY06-004": {
+    "name": "黄エール",
+    "number": "hY06-004",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "リズ",
+    "officialId": "1087",
+    "fetchedAt": "2026-12-08T07:12:53.635Z"
+  },
+  "hY06-005": {
+    "name": "黄エール",
+    "number": "hY06-005",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP05",
+        "name": "ブースターパック「エンチャントレガリア」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-09-19"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "リズ",
+    "officialId": "1395",
+    "fetchedAt": "2026-12-08T07:17:13.107Z"
+  },
+  "hY06-007": {
+    "name": "黄エール",
+    "number": "hY06-007",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "株式会社スタジオヴィガ",
+    "officialId": "1717",
+    "fetchedAt": "2026-12-08T07:22:17.453Z"
+  },
+  "hY06-009": {
+    "name": "黄エール",
+    "number": "hY06-009",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "ごとー",
+    "officialId": "2031",
+    "fetchedAt": "2026-12-08T07:27:34.954Z"
+  },
+  "hY06-010": {
+    "name": "黄エール",
+    "number": "hY06-010",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "ごとー",
+    "officialId": "2455",
+    "fetchedAt": "2026-12-08T07:32:24.578Z"
+  },
+  "hY06-012": {
+    "name": "黄エール",
+    "number": "hY06-012",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP09",
+        "name": "ブースターパック「ボリュームヴォルテックス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-09-19"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "くるみつ",
+    "officialId": "2976",
+    "fetchedAt": "2026-12-08T07:36:50.100Z"
+  },
+  "hY06-011": {
+    "name": "黄エール",
+    "number": "hY06-011",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hEB01",
+        "name": "エクストラブースター サマー・ホログラム",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-08-21"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "ごとー",
+    "officialId": "2681",
+    "fetchedAt": "2026-12-08T07:39:06.451Z"
+  },
+  "hY06-003": {
+    "name": "黄エール",
+    "number": "hY06-003",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "しろみにみ",
+    "officialId": "808",
+    "fetchedAt": "2026-12-08T07:45:25.499Z"
+  },
+  "hY06-006": {
+    "name": "黄エール",
+    "number": "hY06-006",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "officialId": "1134",
+    "fetchedAt": "2026-12-08T07:45:28.025Z"
+  }
+}

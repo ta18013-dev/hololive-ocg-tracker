@@ -85,5 +85,3096 @@
     "bloom": "Debut",
     "officialId": "2833",
     "fetchedAt": "2026-12-08T06:38:24.839Z"
+  },
+  "hBP02-001": {
+    "name": "白上フブキ",
+    "number": "hBP02-001",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]マスコット創造[ターンに1回]自分のデッキから、マスコット1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nSP推しスキル：[ホロパワー:-2]フブキングダム[ゲームに1回]自分の白ホロメンが相手のホロメンをダウンさせた時、自分のステージのマスコット2枚につき、サイコロを1回振れる:奇数が1回以上出たなら、相手のライフ-1。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "yuki",
+    "officialId": "268",
+    "fetchedAt": "2026-12-08T06:59:02.873Z"
+  },
+  "hBP02-002": {
+    "name": "パヴォリア・レイネ",
+    "number": "hBP02-002",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]HALU[ターンに1回]自分のホロメンの緑エール1枚をアーカイブすることで、自分のエールデッキから、エール1枚を公開し、自分のホロメンに送る。そしてエールデッキをシャッフルする。\nSP推しスキル：[ホロパワー:-2]極彩色の宴[ゲームに1回]このターンの間、自分のステージの#ID2期生を持つホロメン全員は、そのホロメンのエール1色につき、アーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "すなれ",
+    "officialId": "269",
+    "fetchedAt": "2026-12-08T06:59:05.223Z"
+  },
+  "hBP02-003": {
+    "name": "宝鐘マリン",
+    "number": "hBP02-003",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-3]Ahoy![ターンに1回]自分のこのターンにBloomした#3期生を持つホロメン1人を、自分の手札のホロメンを使ってもう1回Bloomさせる。\nSP推しスキル：[ホロパワー:-2]出航～！[ゲームに1回]相手のセンターホロメンかコラボホロメンどちらかに、自分のセンターホロメンの〈宝鐘マリン〉に重なっているホロメン1枚につき、特殊ダメージ50を与える。",
+    "mentions": [
+      "宝鐘マリン"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "NOMISAKI",
+    "officialId": "270",
+    "fetchedAt": "2026-12-08T06:59:07.544Z"
+  },
+  "hBP02-004": {
+    "name": "沙花叉クロヱ",
+    "number": "hBP02-004",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-1]ぽえぽえぽえ～[ターンに1回]自分のセンターホロメンが〈沙花叉クロヱ〉の時に使える:自分のデッキの上から3枚を見る。そのカードすべてを、アーカイブするか、好きな順でデッキの上に戻す。\nSP推しスキル：[ホロパワー:-3]人生リセットボタン[ゲームに1回]自分の手札を数えて、自分の[手札すべてとアーカイブのホロメンすべて]をデッキに戻してシャッフルする。そして手札からデッキに戻したカード1枚につき、自分のデッキを1枚引く。",
+    "mentions": [
+      "沙花叉クロヱ"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "江田島電気",
+    "officialId": "271",
+    "fetchedAt": "2026-12-08T06:59:10.089Z"
+  },
+  "hBP02-005": {
+    "name": "紫咲シオン",
+    "number": "hBP02-005",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-1]ねえ゛え゛え゛え゛え゛え゛え゛[ターンに1回]自分の〈紫咲シオン〉の能力でサイコロを振った時に使える:サイコロを1回振り直す。\nSP推しスキル：[ホロパワー:-2]シオンのすごい魔法[ゲームに1回]自分の紫センターホロメンがアーツを使った時に使える:相手のセンターホロメンに、相手のセンターホロメンのエール1枚につき、特殊ダメージ50を与える。",
+    "mentions": [
+      "紫咲シオン"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "雨ノ坂のの",
+    "officialId": "272",
+    "fetchedAt": "2026-12-08T06:59:12.517Z"
+  },
+  "hBP02-006": {
+    "name": "クレイジー・オリー",
+    "number": "hBP02-006",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ゾンビ戦術[ターンに1回]自分の#ID2期生を持つホロメン1人を、自分のアーカイブのホロメンを使ってBloomさせる。\nSP推しスキル：[ホロパワー:-2]蘇るオリー[ゲームに1回]自分のデッキを4枚引いた後、手札2枚をアーカイブする。その後、自分のホロメン1人を、自分のアーカイブのホロメンを使ってBloomできる。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "soriya",
+    "officialId": "273",
+    "fetchedAt": "2026-12-08T06:59:14.960Z"
+  },
+  "hBP02-007": {
+    "name": "森カリオペ",
+    "number": "hBP02-007",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]サンプリング[ターンに1回]自分の手札2枚をアーカイブすることで、アーカイブの#ENを持つホロメン2枚を手札に戻す。\nSP推しスキル：[ホロパワー:-2]死神ラップ[ゲームに1回]自分のセンターホロメンが〈森カリオペ〉の時に使える:このターンの間、自分の〈森カリオペ〉1人は、アーツを使った後、同じアーツをもう1回使う。",
+    "mentions": [
+      "森カリオペ"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "夕城",
+    "officialId": "274",
+    "fetchedAt": "2026-12-08T06:59:17.267Z"
+  },
+  "hBP02-008": {
+    "name": "白上フブキ",
+    "number": "hBP02-008",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇こんこんきーつね！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "275",
+    "fetchedAt": "2026-12-08T06:59:19.685Z"
+  },
+  "hBP02-009": {
+    "name": "白上フブキ",
+    "number": "hBP02-009",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ギフトおはこんきーつね！　\n[コラボポジション限定]自分のマスコットが付いているホロメン全員のアーツ+10。\nアーツ：白おつこーんでしたー　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "夏炉",
+    "officialId": "276",
+    "fetchedAt": "2026-12-08T06:59:22.102Z"
+  },
+  "hBP02-010": {
+    "name": "白上フブキ",
+    "number": "hBP02-010",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：白キンモクセイの花フブキ　40\nアーツ：白◇Thank You Friends♥　60",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "あさなや",
+    "officialId": "277",
+    "fetchedAt": "2026-12-08T06:59:24.566Z"
+  },
+  "hBP02-011": {
+    "name": "白上フブキ",
+    "number": "hBP02-011",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト白上から目をそらしちゃ　\n自分のデッキから、#白上'sキャラクターを持つカード1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇ダメですよっ！　40",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "officialId": "278",
+    "fetchedAt": "2026-12-08T06:59:26.989Z"
+  },
+  "hBP02-012": {
+    "name": "白上フブキ",
+    "number": "hBP02-012",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトちょっと動かしますね　\n自分のステージのマスコット1枚を、自分のホロメンに付け替えられる。\nアーツ：白◇力をかしてくださいね　50+\nこのターンの間、自分のマスコットが付いている[センターホロメンとコラボホロメン]のアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 100,
+    "bloom": "1st",
+    "illustrator": "CNO",
+    "officialId": "279",
+    "fetchedAt": "2026-12-08T06:59:29.514Z"
+  },
+  "hBP02-013": {
+    "name": "白上フブキ",
+    "number": "hBP02-013",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ギフトみんなと一緒！　\nこのホロメンは、異なるカード名のマスコットを2枚まで付けられる。\nアーツ：白白◇マスコットたちの饗宴　80+紫+50\n自分のステージのマスコット1枚につき、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 180,
+    "bloom": "2nd",
+    "illustrator": "むっちりしいたけ",
+    "officialId": "280",
+    "fetchedAt": "2026-12-08T06:59:31.928Z"
+  },
+  "hBP02-015": {
+    "name": "白銀ノエル",
+    "number": "hBP02-015",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇おはまっする～！　30\nアーツ：白◇おつまっする～　60",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "わたお",
+    "officialId": "282",
+    "fetchedAt": "2026-12-08T06:59:34.337Z"
+  },
+  "hBP02-016": {
+    "name": "白銀ノエル",
+    "number": "hBP02-016",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトノエちゃんの勇姿……　\nDebutからBloomした時、自分のデッキから、#3期生を持つ[Debutホロメンか1stホロメンかSpotホロメン]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇◇目に焼き付けるんだゾ♡　30",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "283",
+    "fetchedAt": "2026-12-08T06:59:36.884Z"
+  },
+  "hBP02-017": {
+    "name": "白銀ノエル",
+    "number": "hBP02-017",
+    "rarity": "RR",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇◇ゆるふわ脳筋女騎士　50\nアーツ：白◇◇3期生ぱわー　60+\n[コラボポジション限定]自分のステージのこのホロメン以外の#3期生を持つホロメン1人につき、このアーツ+20。ただし、数える人数は4人まで。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 260,
+    "bloom": "1st",
+    "illustrator": "しちがつ",
+    "officialId": "284",
+    "fetchedAt": "2026-12-08T06:59:39.304Z"
+  },
+  "hBP02-018": {
+    "name": "パヴォリア・レイネ",
+    "number": "hBP02-018",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#トリ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇ペルハティアン！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "285",
+    "fetchedAt": "2026-12-08T06:59:41.666Z"
+  },
+  "hBP02-019": {
+    "name": "パヴォリア・レイネ",
+    "number": "hBP02-019",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#トリ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト友達をHALUにさせる方法　\n自分のアーカイブのエール1枚を自分のホロメンに送れる。\nアーツ：◇Very Easy!　20",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 60,
+    "bloom": "Debut",
+    "illustrator": "飯田ぽち。",
+    "officialId": "286",
+    "fetchedAt": "2026-12-08T06:59:44.206Z"
+  },
+  "hBP02-020": {
+    "name": "パヴォリア・レイネ",
+    "number": "hBP02-020",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#トリ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：緑◇Royal Halu Sleepover　50",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "飯田ぽち。",
+    "officialId": "287",
+    "fetchedAt": "2026-12-08T06:59:46.517Z"
+  },
+  "hBP02-021": {
+    "name": "パヴォリア・レイネ",
+    "number": "hBP02-021",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#トリ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト心を込めて歌って、踊ります。　\n自分のステージのエール1色につき、自分のホロメン1人のHP10回復。\nアーツ：◇だから見ててね！大好き！　20\n自分のアーカイブのエール1枚を自分のホロメンに送れる。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "officialId": "288",
+    "fetchedAt": "2026-12-08T06:59:49.091Z"
+  },
+  "hBP02-022": {
+    "name": "パヴォリア・レイネ",
+    "number": "hBP02-022",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#トリ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトWhat AreYou Waiting For?　\n自分のデッキから、〈Tatang〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：緑◇Spicy Night　40+\n自分のステージにエールが2色以上ある時、このアーツ+20。",
+    "mentions": [
+      "Tatang"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "久賀フーナ",
+    "officialId": "289",
+    "fetchedAt": "2026-12-08T06:59:51.528Z"
+  },
+  "hBP02-023": {
+    "name": "パヴォリア・レイネ",
+    "number": "hBP02-023",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#トリ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトKanjeng　\n自分のエールデッキから、エール1枚を公開し、自分のホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：緑◇◇◇孔雀の舞　100+白+50\n自分のステージのエール1色につき、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "pbj",
+    "officialId": "290",
+    "fetchedAt": "2026-12-08T06:59:53.931Z"
+  },
+  "hBP02-025": {
+    "name": "大神ミオ",
+    "number": "hBP02-025",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇おはみぉーん　30\nアーツ：緑◇おつみぉーん　50",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "泉彩",
+    "officialId": "292",
+    "fetchedAt": "2026-12-08T06:59:56.233Z"
+  },
+  "hBP02-026": {
+    "name": "大神ミオ",
+    "number": "hBP02-026",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトアイドルとして成長した姿　\n自分のエールデッキから、自分のステージの#ゲーマーズを持つホロメン1人と同色のエール1枚を公開し、自分のホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：◇今年も見守っててね！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 100,
+    "bloom": "1st",
+    "officialId": "293",
+    "fetchedAt": "2026-12-08T06:59:58.547Z"
+  },
+  "hBP02-027": {
+    "name": "大神ミオ",
+    "number": "hBP02-027",
+    "rarity": "RR",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：緑◇タロットの導き　60+\n自分のデッキの上から1枚をアーカイブできる:アーカイブしたカードが、ホロメンの時、このアーツ+20。サポートカードの時、このアーツ+50。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 240,
+    "bloom": "1st",
+    "illustrator": "81",
+    "officialId": "294",
+    "fetchedAt": "2026-12-08T07:00:02.791Z"
+  },
+  "hBP02-029": {
+    "name": "宝鐘マリン",
+    "number": "hBP02-029",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#絵",
+      "#海",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトマリンと宅飲み　\n相手のコラボホロメンに特殊ダメージ20を与える。\nアーツ：赤◇マリン“船長”だろぉぉん！？　30",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "illustrator": "あかさあい",
+    "officialId": "296",
+    "fetchedAt": "2026-12-08T07:00:05.165Z"
+  },
+  "hBP02-031": {
+    "name": "宝鐘マリン",
+    "number": "hBP02-031",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトキミたちの声が船長の支えです！　\n相手のコラボホロメンに特殊ダメージ20を与える。\nアーツ：◇いっしょに出航しましょう！（健全）　30",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "298",
+    "fetchedAt": "2026-12-08T07:00:07.491Z"
+  },
+  "hBP02-033": {
+    "name": "宝鐘マリン",
+    "number": "hBP02-033",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトゴシッククィーン　\n自分のアーカイブのホロメン1枚を手札に戻せる。その後、このホロメンに重なっているホロメンが3枚以上の時、相手のセンターホロメンかコラボホロメンに特殊ダメージ50を与える。\nアーツ：赤◇◇キミたち～？　船長、かわいい？　80+紫+50\nこのホロメンに重なっているホロメン1枚につき、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "ぐらしおん",
+    "officialId": "300",
+    "fetchedAt": "2026-12-08T07:00:09.805Z"
+  },
+  "hBP02-034": {
+    "name": "百鬼あやめ",
+    "number": "hBP02-034",
+    "rarity": "RR",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：赤◇余は草　50\nアーツ：赤◇◇オーガニックショット　80\nこのホロメンにツールかマスコットが付いている時、相手のセンターホロメンかコラボホロメンに特殊ダメージ30を与える。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 250,
+    "bloom": "1st",
+    "illustrator": "gaha",
+    "officialId": "301",
+    "fetchedAt": "2026-12-08T07:00:12.342Z"
+  },
+  "hBP02-035": {
+    "name": "沙花叉クロヱ",
+    "number": "hBP02-035",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇ばっくばっくばく～ん　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "officialId": "302",
+    "fetchedAt": "2026-12-08T07:00:14.698Z"
+  },
+  "hBP02-036": {
+    "name": "沙花叉クロヱ",
+    "number": "hBP02-036",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト掃除屋でインターン　\n自分のデッキの上から3枚を見る。その中から、#秘密結社holoxを持つ2ndホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：◇吐いて捨てるような現実を！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 60,
+    "bloom": "Debut",
+    "illustrator": "TAiGA",
+    "officialId": "303",
+    "fetchedAt": "2026-12-08T07:00:17.138Z"
+  },
+  "hBP02-037": {
+    "name": "沙花叉クロヱ",
+    "number": "hBP02-037",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：青◇ふたりじめビーチ　60",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "パセリ",
+    "officialId": "304",
+    "fetchedAt": "2026-12-08T07:00:19.574Z"
+  },
+  "hBP02-038": {
+    "name": "沙花叉クロヱ",
+    "number": "hBP02-038",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト君の心をばっくばっくばく～んしちゃうぞ♡　\n自分のエールデッキの上から3枚を見る。その中から、エール1枚を公開し、自分のホロメンに送る。そして残ったエールを好きな順でエールデッキの下に戻す。\nアーツ：◇（ここ喜ぶ所です）　30",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 110,
+    "bloom": "1st",
+    "officialId": "305",
+    "fetchedAt": "2026-12-08T07:00:22.013Z"
+  },
+  "hBP02-039": {
+    "name": "沙花叉クロヱ",
+    "number": "hBP02-039",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ギフトぷいぷいぷい～　\n[ターンに1回]このホロメンのアーツ「ホロックスロット」でカードを公開した時、公開したサポートカード1枚を、アーカイブするかわりに手札に加えられる。\nアーツ：青◇ホロックスロット　20+\n自分のデッキの上から3枚を公開できる:公開したホロメン1枚につき、このアーツ+20。そして公開したカードをアーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "パセリ",
+    "officialId": "306",
+    "fetchedAt": "2026-12-08T07:00:24.353Z"
+  },
+  "hBP02-040": {
+    "name": "沙花叉クロヱ",
+    "number": "hBP02-040",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ギフト最高に激アツ～　\n[ターンに1回]このホロメンのアーツ「ホロックスロット」でカードを公開した時、公開したカード3枚が同じBloomレベルのホロメンなら、相手のライフ-1。\nアーツ：青青◇ホロックスロット　100+白+50\n自分のデッキの上から3枚を公開できる:公開したホロメン1枚につき、このアーツ+20。そして公開したカードをアーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "パセリ",
+    "officialId": "307",
+    "fetchedAt": "2026-12-08T07:00:26.682Z"
+  },
+  "hBP02-041": {
+    "name": "猫又おかゆ",
+    "number": "hBP02-041",
+    "rarity": "RR",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ギフト毒の愛　\n[センターポジション限定]自分のステージの〈猫又おかゆ〉全員が相手のセンターホロメンに与える特殊ダメージ+20。\nアーツ：青◇◇ぽいずん猫　50\nこのホロメンの青エール1枚をアーカイブできる:相手のセンターホロメンとバックホロメン1人に特殊ダメージ20を与える。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [
+      "猫又おかゆ"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 230,
+    "bloom": "1st",
+    "illustrator": "つなかわ",
+    "officialId": "308",
+    "fetchedAt": "2026-12-08T07:00:29.105Z"
+  },
+  "hBP02-042": {
+    "name": "紫咲シオン",
+    "number": "hBP02-042",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇どうも～　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "officialId": "309",
+    "fetchedAt": "2026-12-08T07:00:31.426Z"
+  },
+  "hBP02-043": {
+    "name": "紫咲シオン",
+    "number": "hBP02-043",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト魔法見せてあげる　\nサイコロを1回振れる:4以上の時、自分のデッキから、#魔法を持つカード1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：紫一緒に行こう　30",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 50,
+    "bloom": "Debut",
+    "illustrator": "ほし",
+    "officialId": "310",
+    "fetchedAt": "2026-12-08T07:00:33.847Z"
+  },
+  "hBP02-044": {
+    "name": "紫咲シオン",
+    "number": "hBP02-044",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇照れくさ　30\nアーツ：紫◇やだ、もー　60",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "Tam-U",
+    "officialId": "311",
+    "fetchedAt": "2026-12-08T07:00:36.162Z"
+  },
+  "hBP02-045": {
+    "name": "紫咲シオン",
+    "number": "hBP02-045",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト久しぶりの全体ライブーっ！！　\n自分のデッキの上から3枚を見る。その中から、[青ホロメンか紫ホロメン]1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：◇最高にハッピーです！！　40",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "312",
+    "fetchedAt": "2026-12-08T07:00:38.653Z"
+  },
+  "hBP02-046": {
+    "name": "紫咲シオン",
+    "number": "hBP02-046",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト入れ替えの魔法　\n自分の手札1枚をアーカイブできる:自分のアーカイブの#魔法を持つカード1枚を手札に戻す。\nアーツ：紫紫チェンジ・ザ・エール　30\nサイコロを1回振れる:5以上の時、相手のステージのエール1枚を、相手のホロメンに付け替える。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "TSCR",
+    "officialId": "313",
+    "fetchedAt": "2026-12-08T07:00:40.974Z"
+  },
+  "hBP02-047": {
+    "name": "紫咲シオン",
+    "number": "hBP02-047",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトいたずらの魔法　\nサイコロを1回振れる:4以上の時、相手のステージのエール1枚を、相手のホロメンに付け替える。\nアーツ：紫紫◇ヴァイオレットマジック　80緑+50\n相手のセンターホロメンとコラボホロメンに、相手のセンターホロメンのエール1枚につき、特殊ダメージ20を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "夕城",
+    "officialId": "314",
+    "fetchedAt": "2026-12-08T07:00:43.291Z"
+  },
+  "hBP02-048": {
+    "name": "クレイジー・オリー",
+    "number": "hBP02-048",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇ゾンばんは！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "officialId": "315",
+    "fetchedAt": "2026-12-08T07:00:45.839Z"
+  },
+  "hBP02-049": {
+    "name": "クレイジー・オリー",
+    "number": "hBP02-049",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトオリーがいつも見てるよ　\n自分のデッキを1枚引いた後、手札1枚をアーカイブする。\nアーツ：◇おつクレイジー！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 60,
+    "bloom": "Debut",
+    "illustrator": "さいね",
+    "officialId": "316",
+    "fetchedAt": "2026-12-08T07:00:48.425Z"
+  },
+  "hBP02-050": {
+    "name": "クレイジー・オリー",
+    "number": "hBP02-050",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇君を大好きな後輩　20\nアーツ：紫◇きゃ～！先輩ごめ～ん！　60",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "おむたつ",
+    "officialId": "317",
+    "fetchedAt": "2026-12-08T07:00:50.853Z"
+  },
+  "hBP02-051": {
+    "name": "クレイジー・オリー",
+    "number": "hBP02-051",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト限界化！！　\n自分の#ID2期生を持つDebutホロメン1人を、自分のアーカイブのホロメンを使ってBloomできる。自分のブルームエフェクト「限界化！！」はターンに1回しか使えない。\nアーツ：◇推しを見て叫びまくるぞ！！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "318",
+    "fetchedAt": "2026-12-08T07:00:53.384Z"
+  },
+  "hBP02-052": {
+    "name": "クレイジー・オリー",
+    "number": "hBP02-052",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト真実一路　\n自分のデッキを1枚引く。\nアーツ：◇◇正義の名の下に、儂は　40+\nこのホロメンに紫以外のエールが付いている時、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "illustrator": "LAM",
+    "officialId": "319",
+    "fetchedAt": "2026-12-08T07:00:55.706Z"
+  },
+  "hBP02-053": {
+    "name": "クレイジー・オリー",
+    "number": "hBP02-053",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト蘇りしゾンビ　\n自分の手札2枚をアーカイブできる:このターンの間、このホロメンのアーツ+40。\nアーツ：紫◇◇計算された戦術　100+黄+50\n自分のステージに#ID2期生を持つ2ndホロメンが2人以上いる時、このアーツ+40。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "okojo",
+    "officialId": "320",
+    "fetchedAt": "2026-12-08T07:00:58.237Z"
+  },
+  "hBP02-054": {
+    "name": "森カリオペ",
+    "number": "hBP02-054",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇グリム・リーパーの第一弟子　30+\n自分のアーカイブにホロメンがある時、このアーツ+10。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "officialId": "321",
+    "fetchedAt": "2026-12-08T07:01:00.738Z"
+  },
+  "hBP02-055": {
+    "name": "森カリオペ",
+    "number": "hBP02-055",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトショータイム　\n自分の手札のホロメン1枚をアーカイブできる:このターンの間、自分のステージの#Mythを持つホロメン1人のアーツ+20。\nアーツ：紫紫マイステージ　20",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "DSマイル",
+    "officialId": "322",
+    "fetchedAt": "2026-12-08T07:01:03.196Z"
+  },
+  "hBP02-056": {
+    "name": "森カリオペ",
+    "number": "hBP02-056",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：紫\"Cash-Money\"　50",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 110,
+    "bloom": "1st",
+    "illustrator": "SARUEI",
+    "officialId": "323",
+    "fetchedAt": "2026-12-08T07:01:05.633Z"
+  },
+  "hBP02-057": {
+    "name": "森カリオペ",
+    "number": "hBP02-057",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトみんなで作る最高のfes　\n自分の手札の同じタグを持つホロメン2枚をアーカイブできる:自分のデッキを2枚引く。\nアーツ：紫◇一緒にブチアガろうぜ！　50",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "officialId": "324",
+    "fetchedAt": "2026-12-08T07:01:08.081Z"
+  },
+  "hBP02-058": {
+    "name": "森カリオペ",
+    "number": "hBP02-058",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトWhat's up?　\n自分のアーカイブの[〈森カリオペの鎌〉か〈Death-sensei〉]1枚を手札に戻せる。\nアーツ：紫◇Dead Beat　30+\nこのホロメンにツールかマスコットが付いている時、このアーツ+30。",
+    "mentions": [
+      "森カリオペの鎌",
+      "Death-sensei"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "ぶるー太",
+    "officialId": "325",
+    "fetchedAt": "2026-12-08T07:01:10.549Z"
+  },
+  "hBP02-059": {
+    "name": "森カリオペ",
+    "number": "hBP02-059",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトSoul Voice　\n自分のデッキから、カード1枚を公開し、アーカイブする。そしてデッキをシャッフルする。\nアーツ：紫紫◇Featuring Myth　80+青+50\n自分のアーカイブに#Mythを持つホロメンが、4枚以上ある時、このアーツ+40。8枚以上ある時、さらに、このアーツ+40。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "たむ",
+    "officialId": "326",
+    "fetchedAt": "2026-12-08T07:01:13.135Z"
+  },
+  "hBP02-060": {
+    "name": "癒月ちょこ",
+    "number": "hBP02-060",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト誘惑の視線　\n自分のバックホロメン1人のHP50回復できる:相手のセンターホロメンに、回復したダメージ10につき、特殊ダメージ10を与える。\nアーツ：紫◇◇隠しきれない魅力　80\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 240,
+    "bloom": "1st",
+    "illustrator": "江田藤",
+    "officialId": "327",
+    "fetchedAt": "2026-12-08T07:01:15.568Z"
+  },
+  "hBP02-061": {
+    "name": "一伊那尓栖",
+    "number": "hBP02-061",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇WAH!　10\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 140,
+    "bloom": "Debut",
+    "officialId": "328",
+    "fetchedAt": "2026-12-08T07:01:18.005Z"
+  },
+  "hBP02-062": {
+    "name": "一伊那尓栖",
+    "number": "hBP02-062",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：紫紫君とタコグラム　60",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "一伊那尓栖",
+    "officialId": "329",
+    "fetchedAt": "2026-12-08T07:01:20.429Z"
+  },
+  "hBP02-063": {
+    "name": "一伊那尓栖",
+    "number": "hBP02-063",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトみんな「WAH」の準備はいいかー！　\n自分の#Mythを持つホロメン1人のHP20回復。\nアーツ：◇楽しんでいこう！！！　30",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "officialId": "330",
+    "fetchedAt": "2026-12-08T07:01:22.750Z"
+  },
+  "hBP02-064": {
+    "name": "一伊那尓栖",
+    "number": "hBP02-064",
+    "rarity": "RR",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：紫◇アルカイックスマイル　60+\n自分のアーカイブに#Mythを持つホロメンが、5枚以上ある時、このホロメンのエール1枚を、自分の他のホロメンに付け替えられる。10枚以上ある時、さらに、このアーツ+50。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 250,
+    "bloom": "1st",
+    "illustrator": "虎んと",
+    "officialId": "331",
+    "fetchedAt": "2026-12-08T07:01:25.174Z"
+  },
+  "hBP02-066": {
+    "name": "ネリッサ・レイヴンクロフト",
+    "number": "hBP02-066",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#歌",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "アーツ：◇良い響きですね　30\nアーツ：紫◇アイドルソングというものは　60",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "つなかわ",
+    "officialId": "333",
+    "fetchedAt": "2026-12-08T07:01:27.793Z"
+  },
+  "hBP02-067": {
+    "name": "ネリッサ・レイヴンクロフト",
+    "number": "hBP02-067",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#歌",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトネリッサとお茶会　\n自分のデッキの上から3枚を見る。その中から、#歌を持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：◇コーヒーよりも紅茶です　20",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "illustrator": "EB十",
+    "officialId": "334",
+    "fetchedAt": "2026-12-08T07:01:30.230Z"
+  },
+  "hBP02-068": {
+    "name": "ネリッサ・レイヴンクロフト",
+    "number": "hBP02-068",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#歌",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト音の魔人　\nこのターンの間、自分の#歌を持つ[センターホロメンとコラボホロメン]のアーツ+30。\nアーツ：紫◇◇歌に宿りし愛情　80黄+50",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "スコッティ",
+    "officialId": "335",
+    "fetchedAt": "2026-12-08T07:01:32.658Z"
+  },
+  "hBP02-069": {
+    "name": "魔法少女みこ",
+    "number": "hBP02-069",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ホロウィッチ",
+      "#0期生",
+      "#魔法"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトみんなの願いを咲かせる祈り！　\nサイコロを1回振れる:奇数の時、自分のエールデッキから、[赤エールか青エール]1枚を公開し、自分のバックホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：◇『巫女』の『ホロ』！　20\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 60,
+    "bloom": "Spot",
+    "illustrator": "なな",
+    "officialId": "336",
+    "fetchedAt": "2026-12-08T07:01:34.979Z"
+  },
+  "hBP02-070": {
+    "name": "魔法少女かなた",
+    "number": "hBP02-070",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ホロウィッチ",
+      "#4期生",
+      "#魔法"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトこの手を差し伸べ、つかんで握る！　\nサイコロを1回振れる:奇数の時、自分のエールデッキから、[白エールか緑エール]1枚を公開し、自分のバックホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：◇『天使』の『ホロ』！　20\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 60,
+    "bloom": "Spot",
+    "illustrator": "なな",
+    "officialId": "337",
+    "fetchedAt": "2026-12-08T07:01:37.518Z"
+  },
+  "hBP02-071": {
+    "name": "魔法少女ルーナ",
+    "number": "hBP02-071",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ホロウィッチ",
+      "#4期生",
+      "#魔法"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト甘～い幸せ、おすそわけ！　\nサイコロを1回振れる:奇数の時、自分のエールデッキから、[紫エールか黄エール]1枚を公開し、自分のバックホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：◇『姫』の『ホロ』！　20\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 60,
+    "bloom": "Spot",
+    "illustrator": "なな",
+    "officialId": "338",
+    "fetchedAt": "2026-12-08T07:01:39.898Z"
+  },
+  "hBP02-072": {
+    "name": "魔法少女シオン",
+    "number": "hBP02-072",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ホロウィッチ",
+      "#2期生",
+      "#魔法"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト眠れる神秘を我が物に！　\nサイコロを1回振れる:偶数の時、自分のデッキから、イベント1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇『魔女』の『ホロ』！　20\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 70,
+    "bloom": "Spot",
+    "illustrator": "なな",
+    "officialId": "339",
+    "fetchedAt": "2026-12-08T07:01:42.229Z"
+  },
+  "hBP02-073": {
+    "name": "魔法少女マリン",
+    "number": "hBP02-073",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ホロウィッチ",
+      "#3期生",
+      "#魔法"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトきらめくお宝、ロックオン！　\nサイコロを1回振れる:偶数の時、自分のデッキから、ファン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇『海賊』の『ホロ』！　20\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 70,
+    "bloom": "Spot",
+    "illustrator": "なな",
+    "officialId": "340",
+    "fetchedAt": "2026-12-08T07:01:44.543Z"
+  },
+  "hBP02-074": {
+    "name": "魔法少女クロヱ",
+    "number": "hBP02-074",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ホロウィッチ",
+      "#秘密結社holoX",
+      "#魔法"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト荒波をゆく奔放の牙！　\nサイコロを1回振れる:偶数の時、自分のデッキから、ツール1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇『シャチ』の『ホロ』！　20\nエクストラ：このホロメンはBloomできない",
+    "mentions": [],
+    "colorsRaw": [
+      "◇"
+    ],
+    "hp": 70,
+    "bloom": "Spot",
+    "illustrator": "なな",
+    "officialId": "341",
+    "fetchedAt": "2026-12-08T07:01:46.851Z"
+  },
+  "hBP02-075": {
+    "name": "アイドルサインペン",
+    "number": "hBP02-075",
+    "rarity": "U",
+    "typeRaw": "サポート・アイテム・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#絵を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "342",
+    "fetchedAt": "2026-12-08T07:01:49.385Z"
+  },
+  "hBP02-078": {
+    "name": "かなた建設",
+    "number": "hBP02-078",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、〈天音かなた〉と〈AZKi〉と〈沙花叉クロヱ〉を好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [
+      "天音かなた",
+      "AZKi",
+      "沙花叉クロヱ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "いちかわはる",
+    "officialId": "345",
+    "fetchedAt": "2026-12-08T07:01:51.707Z"
+  },
+  "hBP02-081": {
+    "name": "ホロライブ インドネシア2期生",
+    "number": "hBP02-081",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#ID2期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "SAKON",
+    "officialId": "348",
+    "fetchedAt": "2026-12-08T07:01:54.266Z"
+  },
+  "hBP02-082": {
+    "name": "ホロライブゲーマーズ",
+    "number": "hBP02-082",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#ゲーマーズを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "さいね",
+    "officialId": "349",
+    "fetchedAt": "2026-12-08T07:01:56.610Z"
+  },
+  "hBP02-083": {
+    "name": "魔法のタンス",
+    "number": "hBP02-083",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント",
+    "tags": [
+      "#魔法"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このカードは、自分のホロパワー1枚をアーカイブしなければ使えない。\n\n自分のアーカイブの紫エール1枚を、自分の〈紫咲シオン〉に送る。自分の#魔法を持つイベントはターンに1回しか使えない。",
+    "mentions": [
+      "紫咲シオン"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "350",
+    "fetchedAt": "2026-12-08T07:01:59.178Z"
+  },
+  "hBP02-085": {
+    "name": "HOLOLIVE FANTASY",
+    "number": "hBP02-085",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#3期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "mono",
+    "officialId": "352",
+    "fetchedAt": "2026-12-08T07:02:01.705Z"
+  },
+  "hBP02-086": {
+    "name": "ホロスパークリング",
+    "number": "hBP02-086",
+    "rarity": "C",
+    "typeRaw": "サポート・ツール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "■このツールが付いているホロメンのアーツ+20。\n\n■このツールが付いている#お酒を持たないホロメンが受けるダメージ+10。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "353",
+    "fetchedAt": "2026-12-08T07:02:04.554Z"
+  },
+  "hBP02-087": {
+    "name": "紫咲シオンの魔法のステッキ",
+    "number": "hBP02-087",
+    "rarity": "C",
+    "typeRaw": "サポート・ツール",
+    "tags": [
+      "#魔法"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このツールが付いているホロメンのアーツ+10。\n\n◆1st以上の〈紫咲シオン〉に付いていたら能力追加\n\nこのツールが付いているホロメンがセンターホロメンの時、自分の推しスキル「ねえ゛え゛え゛え゛え゛え゛え゛」の[ターンに1回]を[ターンに2回]に変更する。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "紫咲シオン"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "354",
+    "fetchedAt": "2026-12-08T07:02:07.004Z"
+  },
+  "hBP02-089": {
+    "name": "おるやんけ",
+    "number": "hBP02-089",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [
+      "#白上'sキャラクター"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈白上フブキ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがコラボした時、自分のデッキを1枚引く。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "白上フブキ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "356",
+    "fetchedAt": "2026-12-08T07:02:09.417Z"
+  },
+  "hBP02-090": {
+    "name": "ネジマキツネ",
+    "number": "hBP02-090",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [
+      "#白上'sキャラクター"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈白上フブキ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがダウンした時、このホロメンのエール1枚を、自分の他のホロメンに付け替える。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "白上フブキ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "357",
+    "fetchedAt": "2026-12-08T07:02:11.849Z"
+  },
+  "hBP02-091": {
+    "name": "フブチュン",
+    "number": "hBP02-091",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [
+      "#白上'sキャラクター"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈白上フブキ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがコラボした時、自分のアーカイブのマスコット1枚を手札に戻せる。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "白上フブキ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "358",
+    "fetchedAt": "2026-12-08T07:02:14.270Z"
+  },
+  "hBP02-092": {
+    "name": "フブラ",
+    "number": "hBP02-092",
+    "rarity": "U",
+    "typeRaw": "サポート・マスコット",
+    "tags": [
+      "#白上'sキャラクター"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈白上フブキ〉に付いていたら能力追加\n\n[ターンに1回]自分のメインステップで、自分のホロメンのエール2枚をアーカイブできる:このターンの間、このホロメンのアーツ+50。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "白上フブキ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "359",
+    "fetchedAt": "2026-12-08T07:02:16.817Z"
+  },
+  "hBP02-093": {
+    "name": "ミテイル",
+    "number": "hBP02-093",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [
+      "#白上'sキャラクター"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈白上フブキ〉に付いていたら能力追加\n\n[バックポジション限定]このマスコットが付いているホロメンは相手からダメージを受けない。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "白上フブキ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "360",
+    "fetchedAt": "2026-12-08T07:02:19.246Z"
+  },
+  "hBP02-094": {
+    "name": "Tatang",
+    "number": "hBP02-094",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈パヴォリア・レイネ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンのHP+30。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "パヴォリア・レイネ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "361",
+    "fetchedAt": "2026-12-08T07:02:21.560Z"
+  },
+  "hBP02-096": {
+    "name": "イヌ",
+    "number": "hBP02-096",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈沙花叉クロヱ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンが相手のホロメンをダウンさせた時、自分のアーカイブのエール1枚を、自分の#秘密結社holoxを持つホロメンに送れる。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "沙花叉クロヱ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "363",
+    "fetchedAt": "2026-12-08T07:02:23.935Z"
+  },
+  "hBP02-097": {
+    "name": "UDIN",
+    "number": "hBP02-097",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈クレイジー・オリー〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがBloomした時、自分のデッキを1枚引いた後、手札1枚をアーカイブする。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "クレイジー・オリー"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "364",
+    "fetchedAt": "2026-12-08T07:02:26.261Z"
+  },
+  "hBP02-098": {
+    "name": "Death-sensei",
+    "number": "hBP02-098",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈森カリオペ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンのアーツに必要なエールの色すべてを無色にする。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "森カリオペ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "365",
+    "fetchedAt": "2026-12-08T07:02:28.846Z"
+  },
+  "hBP02-099": {
+    "name": "すこん部",
+    "number": "hBP02-099",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [
+      "#白上'sキャラクター"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このファンが付いているホロメンのHP+10。\n\nこのファンは、自分の〈白上フブキ〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "白上フブキ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "366",
+    "fetchedAt": "2026-12-08T07:02:31.310Z"
+  },
+  "hBP02-100": {
+    "name": "白銀聖騎士団",
+    "number": "hBP02-100",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "このファンが付いているホロメンが受けるダメージ-10。\n\nこのファンは、自分の〈白銀ノエル〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "白銀ノエル"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "367",
+    "fetchedAt": "2026-12-08T07:02:33.770Z"
+  },
+  "hBP02-102": {
+    "name": "塩っ子",
+    "number": "hBP02-102",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "■このファンが付いているホロメンのアーツ+10。\n\n■このファンが付いているホロメンがダメージを受ける時、このファンをアーカイブする。\n\nこのファンは、自分の〈紫咲シオン〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "紫咲シオン"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "369",
+    "fetchedAt": "2026-12-08T07:02:36.103Z"
+  },
+  "hBP02-028": {
+    "name": "宝鐘マリン",
+    "number": "hBP02-028",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hSD09",
+        "name": "スタートデッキ 赤 宝鐘マリン",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-08-29"
+      }
+    ],
+    "text": "アーツ：◇宝鐘海賊団船長の宝鐘マリンですぅー！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "295",
+    "fetchedAt": "2026-12-08T07:02:38.429Z"
+  },
+  "hBP02-030": {
+    "name": "宝鐘マリン",
+    "number": "hBP02-030",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hSD09",
+        "name": "スタートデッキ 赤 宝鐘マリン",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-08-29"
+      }
+    ],
+    "text": "アーツ：赤船長、何されちゃうのかな？　40\nアーツ：赤◇もう、どスケベ♥　60",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "あかさあい",
+    "officialId": "297",
+    "fetchedAt": "2026-12-08T07:02:40.987Z"
+  },
+  "hBP02-032": {
+    "name": "宝鐘マリン",
+    "number": "hBP02-032",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hSD09",
+        "name": "スタートデッキ 赤 宝鐘マリン",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-08-29"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト宝鐘の海賊団　\n自分のデッキから、〈宝鐘マリン〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。自分のブルームエフェクト「宝鐘の海賊団」はターンに1回しか使えない。\nアーツ：◇◇ヨーソロー　50",
+    "mentions": [
+      "宝鐘マリン"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "あかさあい",
+    "officialId": "299",
+    "fetchedAt": "2026-12-08T07:02:43.408Z"
+  },
+  "hBP02-076": {
+    "name": "カスタムパソコン",
+    "number": "hBP02-076",
+    "rarity": "C",
+    "typeRaw": "サポート・アイテム",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hSD06",
+        "name": "スタートデッキ 緑 風真いろは",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "自分の手札のDebutホロメン1枚を公開し、デッキの下に戻す。自分のデッキから、戻したホロメンと同じカード名のBuzz以外の1stホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "343",
+    "fetchedAt": "2026-12-08T07:02:45.950Z"
+  },
+  "hBP02-077": {
+    "name": "レトロパソコン",
+    "number": "hBP02-077",
+    "rarity": "C",
+    "typeRaw": "サポート・アイテム・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hSD10",
+        "name": "スタートデッキ FLOW GLOW 推し 輪堂千速",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-11-21"
+      },
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      },
+      {
+        "code": "hSD14",
+        "name": "ライブスタートデッキ 白上フブキ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      },
+      {
+        "code": "hSD15",
+        "name": "ライブスタートデッキ 儒烏風亭らでん",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      },
+      {
+        "code": "hSD16",
+        "name": "ライブスタートデッキ さくらみこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      },
+      {
+        "code": "hSD17",
+        "name": "ライブスタートデッキ 星街すいせい",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      },
+      {
+        "code": "hSD18",
+        "name": "ライブスタートデッキ 森カリオペ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      },
+      {
+        "code": "hSD19",
+        "name": "ライブスタートデッキ 大空スバル",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "このカードは、自分のライフが3以下でなければ使えない。\n\n自分のアーカイブのホロメン1枚を手札に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "344",
+    "fetchedAt": "2026-12-08T07:02:48.266Z"
+  },
+  "hBP02-079": {
+    "name": "爆発の魔法",
+    "number": "hBP02-079",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント",
+    "tags": [
+      "#魔法"
+    ],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hEB01",
+        "name": "エクストラブースター サマー・ホログラム",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-08-21"
+      }
+    ],
+    "text": "相手のセンターホロメンかコラボホロメンに特殊ダメージ20を与える。ただし、ダウンしても相手のライフは減らない。自分の#魔法を持つイベントはターンに1回しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "346",
+    "fetchedAt": "2026-12-08T07:02:50.817Z"
+  },
+  "hBP02-080": {
+    "name": "秘密結社holoX",
+    "number": "hBP02-080",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hSD06",
+        "name": "スタートデッキ 緑 風真いろは",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#秘密結社holoxを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "久坂んむり",
+    "officialId": "347",
+    "fetchedAt": "2026-12-08T07:02:53.241Z"
+  },
+  "hBP02-084": {
+    "name": "みっころね24",
+    "number": "hBP02-084",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hSD08",
+        "name": "スタートデッキ 白 天音かなた",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-08-29"
+      },
+      {
+        "code": "hSD09",
+        "name": "スタートデッキ 赤 宝鐘マリン",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-08-29"
+      },
+      {
+        "code": "hSD14",
+        "name": "ライブスタートデッキ 白上フブキ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      },
+      {
+        "code": "hSD15",
+        "name": "ライブスタートデッキ 儒烏風亭らでん",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      },
+      {
+        "code": "hSD16",
+        "name": "ライブスタートデッキ さくらみこ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      },
+      {
+        "code": "hSD17",
+        "name": "ライブスタートデッキ 星街すいせい",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      },
+      {
+        "code": "hSD18",
+        "name": "ライブスタートデッキ 森カリオペ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      },
+      {
+        "code": "hSD19",
+        "name": "ライブスタートデッキ 大空スバル",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "自分のデッキを2枚引き、サイコロを1回振る:3か5か6の時、自分のデッキから、Debutホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。2か4の時、自分のデッキを1枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "さまてる",
+    "officialId": "351",
+    "fetchedAt": "2026-12-08T07:02:55.693Z"
+  },
+  "hBP02-088": {
+    "name": "森カリオペの鎌",
+    "number": "hBP02-088",
+    "rarity": "U",
+    "typeRaw": "サポート・ツール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hSD18",
+        "name": "ライブスタートデッキ 森カリオペ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      }
+    ],
+    "text": "このツールが付いているホロメンのアーツ+10。\n\n◆1st以上の〈森カリオペ〉に付いていたら能力追加\n\nこのツールをホロメンに手札から付けた時、自分のデッキの上から1枚をアーカイブする。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "森カリオペ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "355",
+    "fetchedAt": "2026-12-08T07:02:58.129Z"
+  },
+  "hBP02-095": {
+    "name": "ドクロくん",
+    "number": "hBP02-095",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hEB01",
+        "name": "エクストラブースター サマー・ホログラム",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-08-21"
+      },
+      {
+        "code": "hSD09",
+        "name": "スタートデッキ 赤 宝鐘マリン",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-08-29"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈宝鐘マリン〉に付いていたら能力追加\n\n[センターポジション限定]このマスコットが付いているホロメンがBloomした時、自分のデッキを1枚引く。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "宝鐘マリン"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はずき",
+    "officialId": "362",
+    "fetchedAt": "2026-12-08T07:03:00.640Z"
+  },
+  "hBP02-101": {
+    "name": "ミオファ",
+    "number": "hBP02-101",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "相手のターンで、このファンが付いているホロメンがダウンした時、自分のデッキを1枚引く。\n\nこのファンは、自分の〈大神ミオ〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "大神ミオ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "368",
+    "fetchedAt": "2026-12-08T07:03:02.962Z"
+  },
+  "hBP02-084_02": {
+    "name": "みっころね24",
+    "number": "hBP02-084",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "自分のデッキを2枚引き、サイコロを1回振る:3か5か6の時、自分のデッキから、Debutホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。2か4の時、自分のデッキを1枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "成田タメゾウ",
+    "officialId": "959",
+    "fetchedAt": "2026-12-08T07:12:36.940Z"
+  },
+  "hBP02-008_02": {
+    "name": "白上フブキ",
+    "number": "hBP02-008",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP05",
+        "name": "ブースターパック「エンチャントレガリア」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-09-19"
+      }
+    ],
+    "text": "アーツ：◇こんこんきーつね！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "officialId": "1252",
+    "fetchedAt": "2026-12-08T07:13:10.193Z"
+  },
+  "hBP02-014_02": {
+    "name": "白銀ノエル",
+    "number": "hBP02-014",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP05",
+        "name": "ブースターパック「エンチャントレガリア」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-09-19"
+      }
+    ],
+    "text": "アーツ：◇こんまっする～！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "officialId": "1253",
+    "fetchedAt": "2026-12-08T07:13:12.510Z"
+  },
+  "hBP02-065_02": {
+    "name": "ネリッサ・レイヴンクロフト",
+    "number": "hBP02-065",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#歌",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP05",
+        "name": "ブースターパック「エンチャントレガリア」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-09-19"
+      }
+    ],
+    "text": "アーツ：◇Hiya darlings!　30+\nこのホロメンに赤エールが付いている時、このアーツ+10。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "officialId": "1262",
+    "fetchedAt": "2026-12-08T07:13:15.034Z"
+  },
+  "hBP02-054_02": {
+    "name": "森カリオペ",
+    "number": "hBP02-054",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "アーツ：◇グリム・リーパーの第一弟子　30+\n自分のアーカイブにホロメンがあるなら、このアーツ+10。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "officialId": "1589",
+    "fetchedAt": "2026-12-08T07:17:22.907Z"
+  },
+  "hBP02-024_02": {
+    "name": "大神ミオ",
+    "number": "hBP02-024",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：◇うちうち、うちだよ～大神ミオだよ～　10\n自分のステージのエール1枚を、自分の#JPを持つホロメンに付け替えられる。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "officialId": "1899",
+    "fetchedAt": "2026-12-08T07:22:27.318Z"
+  },
+  "hBP02-013_02": {
+    "name": "白上フブキ",
+    "number": "hBP02-013",
+    "rarity": "SR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hCS01",
+        "name": "【hololive production OFFICIAL SHOP限定】hololive OFFICIAL CARD GAME 1st Anniversary Celebration Set",
+        "officialCategory": "Accessories",
+        "releaseDate": "2025-06-27"
+      }
+    ],
+    "text": "キーワード：ギフトみんなと一緒！　\nこのホロメンは、異なるカード名のマスコットを2枚まで付けられる。\nアーツ：白白◇マスコットたちの饗宴　80+紫+50\n自分のステージのマスコット1枚につき、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 180,
+    "bloom": "2nd",
+    "illustrator": "雪子",
+    "officialId": "1175",
+    "fetchedAt": "2026-12-08T07:36:57.271Z"
+  },
+  "hBP02-054_03": {
+    "name": "森カリオペ",
+    "number": "hBP02-054",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "アーツ：◇グリム・リーパーの第一弟子　30+\n自分のアーカイブにホロメンがある時、このアーツ+10。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 90,
+    "bloom": "Debut",
+    "illustrator": "MON",
+    "officialId": "1737",
+    "fetchedAt": "2026-12-08T07:41:56.218Z"
+  },
+  "hBP02-085_02": {
+    "name": "HOLOLIVE FANTASY",
+    "number": "hBP02-085",
+    "rarity": "P",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#3期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "スライム",
+    "officialId": "1164",
+    "fetchedAt": "2026-12-08T07:41:58.554Z"
   }
 }

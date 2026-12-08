@@ -1,0 +1,215 @@
+{
+  "expansion": "hSD01",
+  "name": "スタートデッキ「ときのそら＆AZKi」",
+  "total": 23,
+  "fetchedAt": "2026-12-08T06:52:21.759Z",
+  "items": [
+    {
+      "id": "1",
+      "number": "hSD01-001",
+      "rarity": "OSR",
+      "suffix": "",
+      "name": "ときのそら",
+      "imageFile": "hSD01-001_OSR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-001_OSR.png"
+    },
+    {
+      "id": "2",
+      "number": "hSD01-002",
+      "rarity": "OSR",
+      "suffix": "",
+      "name": "AZKi",
+      "imageFile": "hSD01-002_OSR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-002_OSR.png"
+    },
+    {
+      "id": "3",
+      "number": "hSD01-003",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ときのそら",
+      "imageFile": "hSD01-003_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-003_C.png"
+    },
+    {
+      "id": "4",
+      "number": "hSD01-004",
+      "rarity": "R",
+      "suffix": "",
+      "name": "ときのそら",
+      "imageFile": "hSD01-004_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-004_R.png"
+    },
+    {
+      "id": "5",
+      "number": "hSD01-005",
+      "rarity": "U",
+      "suffix": "",
+      "name": "ときのそら",
+      "imageFile": "hSD01-005_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-005_U.png"
+    },
+    {
+      "id": "6",
+      "number": "hSD01-006",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "ときのそら",
+      "imageFile": "hSD01-006_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-006_RR.png"
+    },
+    {
+      "id": "7",
+      "number": "hSD01-007",
+      "rarity": "C",
+      "suffix": "",
+      "name": "IRyS",
+      "imageFile": "hSD01-007_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-007_C.png"
+    },
+    {
+      "id": "8",
+      "number": "hSD01-008",
+      "rarity": "C",
+      "suffix": "",
+      "name": "AZKi",
+      "imageFile": "hSD01-008_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-008_C.png"
+    },
+    {
+      "id": "9",
+      "number": "hSD01-009",
+      "rarity": "R",
+      "suffix": "",
+      "name": "AZKi",
+      "imageFile": "hSD01-009_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-009_R.png"
+    },
+    {
+      "id": "10",
+      "number": "hSD01-010",
+      "rarity": "U",
+      "suffix": "",
+      "name": "AZKi",
+      "imageFile": "hSD01-010_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-010_U.png"
+    },
+    {
+      "id": "11",
+      "number": "hSD01-011",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "AZKi",
+      "imageFile": "hSD01-011_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-011_RR.png"
+    },
+    {
+      "id": "12",
+      "number": "hSD01-012",
+      "rarity": "C",
+      "suffix": "",
+      "name": "アイラニ・イオフィフティーン",
+      "imageFile": "hSD01-012_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-012_C.png"
+    },
+    {
+      "id": "13",
+      "number": "hSD01-013",
+      "rarity": "R",
+      "suffix": "",
+      "name": "SorAZ",
+      "imageFile": "hSD01-013_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-013_R.png"
+    },
+    {
+      "id": "14",
+      "number": "hSD01-014",
+      "rarity": "U",
+      "suffix": "",
+      "name": "天音かなた",
+      "imageFile": "hSD01-014_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-014_U.png"
+    },
+    {
+      "id": "15",
+      "number": "hSD01-015",
+      "rarity": "U",
+      "suffix": "",
+      "name": "博衣こより",
+      "imageFile": "hSD01-015_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-015_U.png"
+    },
+    {
+      "id": "21",
+      "number": "hSD01-021",
+      "rarity": "C",
+      "suffix": "",
+      "name": "First Gravity",
+      "imageFile": "hSD01-021_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-021_C.png"
+    },
+    {
+      "id": "16",
+      "number": "hSD01-016",
+      "rarity": "C",
+      "suffix": "",
+      "name": "春先のどか",
+      "imageFile": "hSD01-016_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-016_C.png"
+    },
+    {
+      "id": "17",
+      "number": "hSD01-017",
+      "rarity": "C",
+      "suffix": "",
+      "name": "マネちゃん",
+      "imageFile": "hSD01-017_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-017_C.png"
+    },
+    {
+      "id": "18",
+      "number": "hSD01-018",
+      "rarity": "C",
+      "suffix": "",
+      "name": "サブパソコン",
+      "imageFile": "hSD01-018_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-018_C.png"
+    },
+    {
+      "id": "19",
+      "number": "hSD01-019",
+      "rarity": "C",
+      "suffix": "02",
+      "name": "スゴイパソコン",
+      "imageFile": "hSD01-019_C_02.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-019_C_02.png"
+    },
+    {
+      "id": "20",
+      "number": "hSD01-020",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ホロリスの輪",
+      "imageFile": "hSD01-020_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-020_C.png"
+    },
+    {
+      "id": "168",
+      "number": "hY01-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白エール",
+      "imageFile": "hY01-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY01-001_C.png"
+    },
+    {
+      "id": "169",
+      "number": "hY02-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "緑エール",
+      "imageFile": "hY02-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY02-001_C.png"
+    }
+  ]
+}

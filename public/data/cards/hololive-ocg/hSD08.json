@@ -1,0 +1,355 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD08",
+  "setName": "スタートデッキ 白 天音かなた",
+  "cards": [
+    {
+      "number": "hSD08-001",
+      "name": {
+        "ja": "天音かなた"
+      },
+      "variants": [
+        {
+          "id": "hSD08-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "1138",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD08/hSD08-001_OC.png",
+          "products": [
+            "hSD08"
+          ],
+          "illustrator": "松尾 省吾"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトマイク[ターンに1回]このターンの間、自分の白センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]クイックガード[ゲームに1回]相手のターンで、自分の白ホロメンが相手からダメージを受ける時に使える:そのホロメン1人が受けるダメージ-20。",
+      "mentions": [],
+      "artist": "天音かなた"
+    },
+    {
+      "number": "hSD08-002",
+      "name": {
+        "ja": "天音かなた"
+      },
+      "variants": [
+        {
+          "id": "hSD08-002:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1155",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD08-002_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "TAYA"
+        },
+        {
+          "id": "hSD08-002:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1139",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD08/hSD08-002_U.png",
+          "products": [
+            "hSD08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#歌",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：コラボエフェクトホロサマー　\n自分のデッキの上から5枚を見る。その中から、#サマーを持つDebutホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：◇浴衣似合うでしょ　20",
+      "mentions": [],
+      "artist": "天音かなた"
+    },
+    {
+      "number": "hSD08-003",
+      "name": {
+        "ja": "天音かなた"
+      },
+      "variants": [
+        {
+          "id": "hSD08-003:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "1140",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD08/hSD08-003_R.png",
+          "products": [
+            "hSD08"
+          ],
+          "illustrator": "株式会社スタジオヴィガ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：ブルームエフェクト相談のるよ　\n自分のデッキから、#4期生を持つDebutホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：白◇◇みんなのスパダリ　100+緑+50\n自分のステージの#サマーを持つホロメン1人につき、このアーツ+10。",
+      "mentions": [],
+      "artist": "天音かなた"
+    },
+    {
+      "number": "hSD08-004",
+      "name": {
+        "ja": "天音かなた"
+      },
+      "variants": [
+        {
+          "id": "hSD08-004:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1453",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD08-004_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "株式会社スタジオヴィガ"
+        },
+        {
+          "id": "hSD08-004:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "1141",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD08/hSD08-004_RR.png",
+          "products": [
+            "hSD08"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 180,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：ギフトエンジェルウィンド　\n[センターポジション限定]自分のコラボポジションの#4期生を持つDebutホロメンのアーツ+40。\nアーツ：白白◇きみの背中に追いつけるように　120赤+50\n[ターンに1回]このアーツで相手のセンターホロメンをダウンさせた時、相手の2ndホロメン1人に特殊ダメージ40を与える。",
+      "mentions": [],
+      "artist": "天音かなた"
+    },
+    {
+      "number": "hSD08-005",
+      "name": {
+        "ja": "姫森ルーナ"
+      },
+      "variants": [
+        {
+          "id": "hSD08-005:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1142",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD08/hSD08-005_C.png",
+          "products": [
+            "hSD08"
+          ]
+        },
+        {
+          "id": "hSD08-005:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1156",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD08-005_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "TAYA"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ベイビー",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：ギフトなんでも入る巾着　\n[コラボポジション限定]相手のターンで、自分のホロメンがダウンした時、自分のライフが相手以下なら、自分のアーカイブのカード名に「パソコン」を含むアイテム1枚を手札に戻せる。\nアーツ：◇お祭りなのら　30",
+      "mentions": [],
+      "artist": "姫森ルーナ"
+    },
+    {
+      "number": "hSD08-006",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hSD08-006:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1143",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD08/hSD08-006_C.png",
+          "products": [
+            "hSD08"
+          ]
+        },
+        {
+          "id": "hSD08-006:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1157",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD08-006_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "TAYA"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#歌",
+        "#シューター",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：コラボエフェクト花火見ていく？　\n相手のセンターホロメンに特殊ダメージ10を与える。自分が後攻で最初のターンなら、かわりに、相手のセンターホロメンに特殊ダメージ20を与える。\nアーツ：◇トワに見惚れちゃった？　20",
+      "mentions": [],
+      "artist": "常闇トワ"
+    },
+    {
+      "number": "hSD08-007",
+      "name": {
+        "ja": "角巻わため"
+      },
+      "variants": [
+        {
+          "id": "hSD08-007:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1144",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD08/hSD08-007_C.png",
+          "products": [
+            "hSD08"
+          ]
+        },
+        {
+          "id": "hSD08-007:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2565",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD08-007_C_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hSD08-007:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1158",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD08-007_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "TAYA"
+        },
+        {
+          "id": "hSD08-007:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2664",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD08-007_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#4期生",
+        "#ケモミミ",
+        "#歌",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-4"
+      ],
+      "text": "キーワード：コラボエフェクトみんなと夏祭り　\n自分のアーカイブのエール1枚を自分の#4期生を持つ2ndホロメンに送れる。\nアーツ：◇わたあめおいしいねぇ　10",
+      "mentions": [],
+      "artist": "角巻わため"
+    }
+  ]
+}

@@ -1,0 +1,1700 @@
+{
+  "game": "hololive-ocg",
+  "set": "hEB01",
+  "setName": "エクストラブースター サマー・ホログラム",
+  "cards": [
+    {
+      "number": "hEB01-001",
+      "name": {
+        "ja": "ときのそら"
+      },
+      "variants": [
+        {
+          "id": "hEB01-001:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2476",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-001_OSR.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "むっちりしいたけ"
+        },
+        {
+          "id": "hEB01-001:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2573",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-001_OUR.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-001:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "2570",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-001_SEC.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：浜辺のヴィーナス自分のターンが終了する時、自分のセンターホロメンとコラボホロメンが〈ときのそら〉なら、自分のデッキの上から1枚をホロパワーにする。さらに、自分のステージに2ndホロメンがいるなら、自分のデッキを1枚引く。\n推しスキル：[ホロパワー:-4]ロマンスは突然に[ターンに1回]自分のステージの〈ときのそら〉1人を選ぶ。選んだホロメンを、自分のデッキの〈ときのそら〉を使ってBloomさせる。そしてデッキをシャッフルする。このターンの間、選んだホロメンのアーツに必要な無色-1。",
+      "mentions": [
+        "ときのそら"
+      ],
+      "artist": "ときのそら"
+    },
+    {
+      "number": "hEB01-002",
+      "name": {
+        "ja": "宝鐘マリン"
+      },
+      "variants": [
+        {
+          "id": "hEB01-002:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2477",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-002_OSR.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "砂利さや(か)"
+        },
+        {
+          "id": "hEB01-002:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2574",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-002_OUR.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-002:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "2571",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-002_SEC.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：魔性の再演自分のパフォーマンスステップが開始する時、自分のコラボホロメンがいるなら、自分のこのターンにBloomしたセンターの〈宝鐘マリン〉を、自分の手札の青ホロメンを使ってもう1回Bloomできる。\n推しスキル：[ホロパワー:-2]Uh～ 刺激的すぎたかナ～？[ターンに1回]相手のDebut以外のバックホロメン1人に特殊ダメージ50を与える。その後、自分のセンターホロメンに重なっているホロメンが3枚以上あるなら、相手のDebut以外のバックホロメン1人に特殊ダメージ50を与える。",
+      "mentions": [
+        "宝鐘マリン"
+      ],
+      "artist": "宝鐘マリン"
+    },
+    {
+      "number": "hEB01-003",
+      "name": {
+        "ja": "博衣こより"
+      },
+      "variants": [
+        {
+          "id": "hEB01-003:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "2478",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-003_OSR.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "望田とうり"
+        },
+        {
+          "id": "hEB01-003:OUR",
+          "label": "OUR",
+          "rarity": "OUR",
+          "officialId": "2575",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-003_OUR.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-003:SEC",
+          "label": "SEC",
+          "rarity": "SEC",
+          "officialId": "2572",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-003_SEC.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しステージスキル：助手くん限定の『こよ色観測』自分のステージの〈こよりの助手くん〉1枚につき、自分の推しスキルと自分の黄の〈博衣こより〉の能力で、デッキの上から公開する枚数+1。\n推しスキル：[ホロパワー:-2]解析完了！ 二人だけの独占海域[ターンに1回]自分のデッキの上から、自分のステージのエールと同じ枚数を公開する。その中にホロメンが3枚以上あるなら、このターンの間、自分のステージの〈博衣こより〉全員のアーツ+30。そして公開したDebut以外のホロメンすべてを手札に加え、残ったカードをアーカイブする。",
+      "mentions": [
+        "こよりの助手くん",
+        "博衣こより"
+      ],
+      "artist": "博衣こより"
+    },
+    {
+      "number": "hEB01-004",
+      "name": {
+        "ja": "ときのそら"
+      },
+      "variants": [
+        {
+          "id": "hEB01-004:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2479",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-004_C.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-004:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2579",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-004_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：赤心地よい距離感　20\n自分のデッキを1枚引く。",
+      "mentions": [],
+      "artist": "ときのそら"
+    },
+    {
+      "number": "hEB01-005",
+      "name": {
+        "ja": "ときのそら"
+      },
+      "variants": [
+        {
+          "id": "hEB01-005:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2580",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-005_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-005:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2480",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-005_U.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "徹田"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：コラボエフェクトうんうん、今度海に行かないって？　\n自分が後攻で最初のターンなら、自分のデッキから、エクストラを持つDebut〈ときのそら〉1～3枚をステージに出す。そしてデッキをシャッフルする。3枚出したなら、自分の手札1枚をデッキの下に戻す。\nアーツ：◇いいよー！ 誘ってくれてうれしい！　30",
+      "mentions": [
+        "ときのそら"
+      ],
+      "artist": "ときのそら"
+    },
+    {
+      "number": "hEB01-006",
+      "name": {
+        "ja": "ときのそら"
+      },
+      "variants": [
+        {
+          "id": "hEB01-006:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2481",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-006_C.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "ZUA"
+        },
+        {
+          "id": "hEB01-006:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2581",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-006_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ギフト私、浴衣……どうかな？　\n相手のターンで、このホロメンがダウンした時、このホロメンに付いているサポートカード1枚を手札に戻せる。\nアーツ：赤◇はぐれないように、ね？　50+\nこのアーツの対象が1st以上のホロメンなら、このアーツ+30。",
+      "mentions": [],
+      "artist": "ときのそら"
+    },
+    {
+      "number": "hEB01-007",
+      "name": {
+        "ja": "ときのそら"
+      },
+      "variants": [
+        {
+          "id": "hEB01-007:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2582",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-007_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-007:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2482",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-007_U.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ブルームエフェクトふたりだけの特別ツアー！　\n自分のデッキを1枚引き、手札1枚をデッキの下に戻す。\nアーツ：◇よそ見しちゃダメだよ？　30",
+      "mentions": [],
+      "artist": "ときのそら"
+    },
+    {
+      "number": "hEB01-008",
+      "name": {
+        "ja": "ときのそら"
+      },
+      "variants": [
+        {
+          "id": "hEB01-008:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2483",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-008_R.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "SioN"
+        },
+        {
+          "id": "hEB01-008:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2583",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-008_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 150,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ブルームエフェクト私の自信作、食べてみる？　\n自分のデッキから、〈STAR STAR☆T〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：赤赤夏の熱気のせいにさせて　70",
+      "mentions": [
+        "STAR STAR☆T"
+      ],
+      "artist": "ときのそら"
+    },
+    {
+      "number": "hEB01-009",
+      "name": {
+        "ja": "ときのそら"
+      },
+      "variants": [
+        {
+          "id": "hEB01-009:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2484",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-009_R.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "兎未枝"
+        },
+        {
+          "id": "hEB01-009:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2584",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-009_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：コラボエフェクトこの歌は、あなたのために。　\n自分のデッキから、2nd〈ときのそら〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：赤◇誰より、特別だって気づいてる？　50紫+50\n自分のアーカイブのホロメン1～3枚をデッキに戻してシャッフルする。その後、自分のデッキを1枚引く。",
+      "mentions": [
+        "ときのそら"
+      ],
+      "artist": "ときのそら"
+    },
+    {
+      "number": "hEB01-010",
+      "name": {
+        "ja": "ときのそら"
+      },
+      "variants": [
+        {
+          "id": "hEB01-010:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2485",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-010_RR.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "びび"
+        },
+        {
+          "id": "hEB01-010:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2585",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-010_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-010:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2576",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-010_UR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 210,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#歌",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ブルームエフェクト今日は、いつもの道も特別だね　\n[センターポジション限定]サイコロを1回振れる。奇数なら、相手のバックホロメン1人を選ぶ。相手のセンターホロメンと選んだホロメンを交代させる。\nアーツ：赤◇◇振り返れば、いつもあなたが。　100緑+50\n自分のバックのアクティブな2nd〈ときのそら〉1人をお休みさせることができる：このホロメンはアーツを使った後、同じアーツをもう1回使う。",
+      "mentions": [
+        "ときのそら"
+      ],
+      "artist": "ときのそら"
+    },
+    {
+      "number": "hEB01-011",
+      "name": {
+        "ja": "宝鐘マリン"
+      },
+      "variants": [
+        {
+          "id": "hEB01-011:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2486",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-011_C.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-011:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2586",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-011_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#絵",
+        "#海",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "アーツ：青夏祭りってテンションあがるよナぁ～　20\nこのホロメンのエール1枚をアーカイブできる：自分のデッキから、#サマーを持つ〈宝鐘マリン〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [
+        "宝鐘マリン"
+      ],
+      "artist": "宝鐘マリン"
+    },
+    {
+      "number": "hEB01-012",
+      "name": {
+        "ja": "宝鐘マリン"
+      },
+      "variants": [
+        {
+          "id": "hEB01-012:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2569",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-012_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hEB01-012:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2587",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-012_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-012:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2487",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-012_U.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "イマフク"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#絵",
+        "#海",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：コラボエフェクト船長と海に行きたいって～？　\n自分が後攻で最初のターンなら、自分のデッキから、ブルームエフェクトを持つ〈宝鐘マリン〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇船長の水着見せつけちゃうゾ♡　30",
+      "mentions": [
+        "宝鐘マリン"
+      ],
+      "artist": "宝鐘マリン"
+    },
+    {
+      "number": "hEB01-013",
+      "name": {
+        "ja": "宝鐘マリン"
+      },
+      "variants": [
+        {
+          "id": "hEB01-013:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2488",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-013_C.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "イマフク"
+        },
+        {
+          "id": "hEB01-013:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2717",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-013_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hEB01-013:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2588",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-013_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#絵",
+        "#海",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：コラボエフェクトわざと隙、見せてるんだゾ？　\nこのホロメンに重なっているホロメン1枚をアーカイブできる：自分のエールデッキの上から1枚を自分のホロメンに送る。\nアーツ：◇◇人混み抜けて……二人きりになっちゃう？　50",
+      "mentions": [],
+      "artist": "宝鐘マリン"
+    },
+    {
+      "number": "hEB01-014",
+      "name": {
+        "ja": "宝鐘マリン"
+      },
+      "variants": [
+        {
+          "id": "hEB01-014:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2589",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-014_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-014:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2489",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-014_U.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#絵",
+        "#海",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：ブルームエフェクト眩しいのは太陽？ それとも……マリン？　\n相手のバックホロメン1人に特殊ダメージ10を与える。\nアーツ：青遠慮しないで、マリンにぜーんぶ委ねちゃいな？　30",
+      "mentions": [],
+      "artist": "宝鐘マリン"
+    },
+    {
+      "number": "hEB01-015",
+      "name": {
+        "ja": "宝鐘マリン"
+      },
+      "variants": [
+        {
+          "id": "hEB01-015:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2490",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-015_R.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "たうた"
+        },
+        {
+          "id": "hEB01-015:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2590",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-015_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 250,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#絵",
+        "#海",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "アーツ：青◇隣、空けて待ってるんだけど...　60\nこのホロメンに重なっているホロメンが2枚以上あるなら、自分のステージのエール1枚をアーカイブできる：自分のエールデッキの上から1枚を自分のホロメンに送る。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [],
+      "artist": "宝鐘マリン"
+    },
+    {
+      "number": "hEB01-016",
+      "name": {
+        "ja": "宝鐘マリン"
+      },
+      "variants": [
+        {
+          "id": "hEB01-016:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2491",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-016_R.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "もも寝子"
+        },
+        {
+          "id": "hEB01-016:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2591",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-016_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#絵",
+        "#海",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "アーツ：◇一生、マリンのトリコでしょ？　40+白+50\nこのホロメンに重なっているホロメンが3枚以上あるなら、このアーツ+50。",
+      "mentions": [],
+      "artist": "宝鐘マリン"
+    },
+    {
+      "number": "hEB01-017",
+      "name": {
+        "ja": "宝鐘マリン"
+      },
+      "variants": [
+        {
+          "id": "hEB01-017:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2492",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-017_RR.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "キングノラ"
+        },
+        {
+          "id": "hEB01-017:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2592",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-017_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-017:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2577",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-017_UR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#絵",
+        "#海",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：ブルームエフェクトキミにも一口、あげるゾ♡　\n自分のアーカイブのエール1枚をこのホロメンに送る。\nアーツ：青青◇◇ねぇ、口元のチョコ……とって？♡　100+赤+50\n自分の推しホロメンが〈宝鐘マリン〉なら、このホロメンに重なっているホロメンすべてをアーカイブできる：1枚以上アーカイブしたなら、このアーツ+100。5枚以上アーカイブしたなら、さらに、相手のDebut以外のバックホロメン1人に特殊ダメージ100を与える。",
+      "mentions": [
+        "宝鐘マリン"
+      ],
+      "artist": "宝鐘マリン"
+    },
+    {
+      "number": "hEB01-018",
+      "name": {
+        "ja": "博衣こより"
+      },
+      "variants": [
+        {
+          "id": "hEB01-018:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2493",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-018_C.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-018:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2593",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-018_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#ケモミミ",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：ギフトこよを夏祭りに連れて行って？　\n相手のターンで、このホロメンがダウンした時、このホロメンに付いている#こよラボを持つサポートカード1枚を手札に戻せる。\nアーツ：◇ドキドキしちゃうね♡　20+\nこのホロメンに#こよラボを持つサポートカードが付いているなら、このアーツ+20。",
+      "mentions": [],
+      "artist": "博衣こより"
+    },
+    {
+      "number": "hEB01-019",
+      "name": {
+        "ja": "博衣こより"
+      },
+      "variants": [
+        {
+          "id": "hEB01-019:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2594",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-019_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-019:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2494",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-019_U.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "徹田"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#ケモミミ",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：コラボエフェクトえ、今度のお休みの日に海に行こうって？　\n自分が後攻で最初のターンなら、自分のデッキから、[Debutホロメンと#こよラボを持つサポートカード]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇こよの水着、期待しててねっ♡　10",
+      "mentions": [],
+      "artist": "博衣こより"
+    },
+    {
+      "number": "hEB01-020",
+      "name": {
+        "ja": "博衣こより"
+      },
+      "variants": [
+        {
+          "id": "hEB01-020:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2495",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-020_C.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "ZUA"
+        },
+        {
+          "id": "hEB01-020:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2595",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-020_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 190,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#ケモミミ",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "アーツ：◇助手くんの好みを研究して、選んだ浴衣だよっ♡　30\nアーツ：黄◇ドキッとさせる実験開始～！　50+\n自分のデッキの上から、自分のステージのエールと同じ枚数を公開する。公開したホロメン1枚につき、このアーツ+10。そして公開したカードをデッキに戻してシャッフルする。",
+      "mentions": [],
+      "artist": "博衣こより"
+    },
+    {
+      "number": "hEB01-021",
+      "name": {
+        "ja": "博衣こより"
+      },
+      "variants": [
+        {
+          "id": "hEB01-021:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2596",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-021_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-021:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2496",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-021_U.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#ケモミミ",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：コラボエフェクト助手くんの夏は、こよが独り占め♡　\n自分のステージの〈こよりの助手くん〉1枚につき、自分のホロメン1人のHP20回復。\nアーツ：◇捕まえちゃった！わおーん！　30",
+      "mentions": [
+        "こよりの助手くん"
+      ],
+      "artist": "博衣こより"
+    },
+    {
+      "number": "hEB01-022",
+      "name": {
+        "ja": "博衣こより"
+      },
+      "variants": [
+        {
+          "id": "hEB01-022:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2497",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-022_R.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "SioN"
+        },
+        {
+          "id": "hEB01-022:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2597",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-022_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#ケモミミ",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：ブルームエフェクトこよが掃除しに来たよ～！　\n自分のアーカイブの〈こよりの助手くん〉1～2枚を手札に戻せる。\nアーツ：黄助手くん、これ、なぁに？　30+\n自分のステージに2ndホロメンがいるなら、このアーツ+20。",
+      "mentions": [
+        "こよりの助手くん"
+      ],
+      "artist": "博衣こより"
+    },
+    {
+      "number": "hEB01-023",
+      "name": {
+        "ja": "博衣こより"
+      },
+      "variants": [
+        {
+          "id": "hEB01-023:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2498",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-023_R.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "くへん"
+        },
+        {
+          "id": "hEB01-023:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2598",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-023_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#ケモミミ",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：ブルームエフェクト助手くんお待ちかね、こよの水着姿だよ！　\n自分のアーカイブの〈博衣こより〉1～4枚を好きな順でデッキの下に戻せる。4枚戻したなら、自分のアーカイブの#こよラボを持つサポートカード1枚を自分の〈博衣こより〉に付けられる。\nアーツ：◇◇こよ以外見えなくしちゃった！♡　50白+50\n自分の手札が自分のステージの〈こよりの助手くん〉の枚数と同じになるまで、自分のデッキを引く。",
+      "mentions": [
+        "博衣こより",
+        "こよりの助手くん"
+      ],
+      "artist": "博衣こより"
+    },
+    {
+      "number": "hEB01-024",
+      "name": {
+        "ja": "博衣こより"
+      },
+      "variants": [
+        {
+          "id": "hEB01-024:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2499",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-024_RR.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "今咲ケイ"
+        },
+        {
+          "id": "hEB01-024:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "2599",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-024_SR.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hEB01-024:UR",
+          "label": "UR",
+          "rarity": "UR",
+          "officialId": "2578",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-024_UR.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#ケモミミ",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "キーワード：ギフトこよに溺れちゃえ～っ！　\nこのホロメンに付いている〈こよりの助手くん〉1枚につき、このホロメンのHP+10し、このホロメンのアーツに必要な無色-1。\nアーツ：黄◇◇皆にはナイショの、特別な時間…♡　120+白+50\n自分のデッキの上から、自分のステージのエールと同じ枚数を公開する。公開したホロメン1枚につき、このアーツ+20し、自分のホロメン1人のHP20回復。そして公開したカードをデッキに戻してシャッフルする。",
+      "mentions": [
+        "こよりの助手くん"
+      ],
+      "artist": "博衣こより"
+    },
+    {
+      "number": "hEB01-025",
+      "name": {
+        "ja": "サマーパソコン"
+      },
+      "variants": [
+        {
+          "id": "hEB01-025:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2500",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-025_C.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "ソンシル"
+        },
+        {
+          "id": "hEB01-025:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3018",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-025_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "item",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "自分のライフが2以上なら、自分のデッキから、#サマーを持つDebutホロメン1枚をステージに出す。そしてデッキをシャッフルする。自分のライフが1なら、自分のデッキから、#サマーを持つホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": []
+    },
+    {
+      "number": "hEB01-026",
+      "name": {
+        "ja": "クマリン"
+      },
+      "variants": [
+        {
+          "id": "hEB01-026:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3019",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-026_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hEB01-026:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2501",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-026_U.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "はたほまめ"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の推しホロメンが〈宝鐘マリン〉でなければ使えない。\n\n自分のデッキを2枚引く。その後、自分の手札の〈宝鐘マリン〉1枚を公開し、デッキの下に戻せる。戻したなら、自分のデッキを2枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": [
+        "宝鐘マリン"
+      ]
+    },
+    {
+      "number": "hEB01-027",
+      "name": {
+        "ja": "サマーライブ"
+      },
+      "variants": [
+        {
+          "id": "hEB01-027:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2502",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-027_C.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "みゃーこ"
+        },
+        {
+          "id": "hEB01-027:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3020",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-027_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このターンの間、自分のステージの#サマーを持つホロメン全員のアーツ+30。その後、自分のアーカイブのエール1枚を自分のホロメンに送る。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hEB01-028",
+      "name": {
+        "ja": "スイカ割り"
+      },
+      "variants": [
+        {
+          "id": "hEB01-028:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2503",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-028_C.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "Haる"
+        },
+        {
+          "id": "hEB01-028:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3021",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-028_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "自分のステージの2ndホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+30し、そのホロメンがアーツダメージでホロメンをダウンさせた時、自分のデッキを2枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hEB01-029",
+      "name": {
+        "ja": "スプラッシュシュート"
+      },
+      "variants": [
+        {
+          "id": "hEB01-029:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2504",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-029_C.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "しわ"
+        },
+        {
+          "id": "hEB01-029:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3022",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-029_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分のセンターホロメンとコラボホロメンが#サマーを持つホロメンでなければ使えない。\n\n相手のセンターホロメンかコラボホロメンに特殊ダメージ30を与える。\n\n自分の〈スプラッシュシュート〉はターンに1回しか使えない。",
+      "mentions": [
+        "スプラッシュシュート"
+      ]
+    },
+    {
+      "number": "hEB01-030",
+      "name": {
+        "ja": "ホロライブ・サマー"
+      },
+      "variants": [
+        {
+          "id": "hEB01-030:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3023",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-030_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hEB01-030:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2505",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-030_U.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "汐張神奈"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "自分のデッキを2枚引く。その後、自分のステージに#サマーを持つホロメンが3人以上いるなら、自分のデッキの上から2枚を見る。その中から1枚を手札に加える。そして残ったカードをアーカイブする。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": []
+    },
+    {
+      "number": "hEB01-031",
+      "name": {
+        "ja": "水遊び"
+      },
+      "variants": [
+        {
+          "id": "hEB01-031:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2506",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-031_C.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "いかり"
+        },
+        {
+          "id": "hEB01-031:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3024",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-031_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "自分のアーカイブのエール1枚を自分の#サマーを持つホロメンに送る。",
+      "mentions": []
+    },
+    {
+      "number": "hEB01-032",
+      "name": {
+        "ja": "STAR STAR☆T"
+      },
+      "variants": [
+        {
+          "id": "hEB01-032:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3025",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-032_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hEB01-032:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2507",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-032_U.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "おるだん"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の推しホロメンが〈ときのそら〉なら、自分が先攻で最初のターンでも使える。\n\n自分のデッキを3枚引き、手札1枚をデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": [
+        "ときのそら"
+      ]
+    },
+    {
+      "number": "hEB01-033",
+      "name": {
+        "ja": "ビーチボール"
+      },
+      "variants": [
+        {
+          "id": "hEB01-033:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2508",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-033_C.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "汐張神奈"
+        },
+        {
+          "id": "hEB01-033:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3026",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-033_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このツールが付いている#サマーを持つホロメンのアーツ+10。\n\nこのツールが付いているホロメンがアーツを使った時、このツールを自分の#サマーを持つ[センターホロメンかコラボホロメン]に付け替えられる。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": []
+    },
+    {
+      "number": "hEB01-034",
+      "name": {
+        "ja": "なんでも爆解！"
+      },
+      "variants": [
+        {
+          "id": "hEB01-034:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3027",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-034_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hEB01-034:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2509",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hEB01-034_U.png",
+          "products": [
+            "hEB01"
+          ],
+          "illustrator": "BISAI"
+        }
+      ],
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [
+        "#こよラボ"
+      ],
+      "branches": [],
+      "groups": [],
+      "text": "このツールが付いているホロメンのアーツ+10。\n\n◆2nd〈博衣こより〉に付いていたら能力追加\n\n[センターポジション・コラボポジション限定]自分のパフォーマンスステップが終了する時、このホロメンに付いている〈なんでも爆解！〉1枚をアーカイブできる：相手のセンターホロメンに特殊ダメージ30を与える。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "博衣こより",
+        "なんでも爆解！"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "expansion": "hCO01",
+  "name": "オフィシャルホロカコレクション-2025ライブセット-",
+  "total": 8,
+  "fetchedAt": "2026-12-08T06:46:02.941Z",
+  "items": [
+    {
+      "id": "2136",
+      "number": "hBP02-026",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "大神ミオ",
+      "imageFile": "hBP02-026_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP02-026_SR.png"
+    },
+    {
+      "id": "2138",
+      "number": "hBP03-044",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "星街すいせい",
+      "imageFile": "hBP03-044_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP03-044_SR.png"
+    },
+    {
+      "id": "2139",
+      "number": "hBP03-055",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "常闇トワ",
+      "imageFile": "hBP03-055_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP03-055_SR.png"
+    },
+    {
+      "id": "2137",
+      "number": "hBP05-043",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "猫又おかゆ",
+      "imageFile": "hBP05-043_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP05-043_SR.png"
+    },
+    {
+      "id": "2134",
+      "number": "hBP05-069",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP05-069_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP05-069_SR.png"
+    },
+    {
+      "id": "2140",
+      "number": "hBP06-058",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP06-058_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP06-058_SR.png"
+    },
+    {
+      "id": "2133",
+      "number": "hBP06-090",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "ブルームステージ",
+      "imageFile": "hBP06-090_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP06-090_SR.png"
+    },
+    {
+      "id": "2135",
+      "number": "hBP07-066",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "AZKi",
+      "imageFile": "hBP07-066_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP07-066_SR.png"
+    }
+  ]
+}

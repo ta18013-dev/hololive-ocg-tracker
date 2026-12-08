@@ -1,0 +1,3115 @@
+{
+  "hBP07-001": {
+    "name": "角巻わため",
+    "number": "hBP07-001",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "推しステージスキル：ドドドライブ自分の〈角巻わため〉がアーツを使った時、自分のデッキの上から1枚をホロパワーにする。\n推しスキル：[ホロパワー:-6]角ドリルしたろか？[ターンに1回]このターンの間、自分のステージの〈角巻わため〉全員のアーツ+100。",
+    "mentions": [
+      "角巻わため"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "桶乃かもく",
+    "officialId": "1787",
+    "fetchedAt": "2026-12-08T07:22:42.000Z"
+  },
+  "hBP07-002": {
+    "name": "ベスティア・ゼータ",
+    "number": "hBP07-002",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-3]Good Luck, holoh3ro![ターンに1回]自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+50。そのホロメンが#ID3期生を持つBuzzホロメンなら、かわりに、そのホロメンのアーツ+80。\nSP推しスキル：[ホロパワー:-2]不可能なんてないんだから！[ゲームに1回]自分のアーカイブの[マスコットとファン]を好きな枚数選び、自分の#ID3期生を持つホロメン1人に付ける。3枚以上付けたなら、このターンの間、そのホロメンのアーツ+100。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "楠ハルイ",
+    "officialId": "1788",
+    "fetchedAt": "2026-12-08T07:22:44.427Z"
+  },
+  "hBP07-003": {
+    "name": "大神ミオ",
+    "number": "hBP07-003",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-1]神札の導き[ターンに1回]自分のデッキの上から2枚を見る。その中から、カード1枚を手札に加える。そして残ったカードをデッキの上に戻す。\nSP推しスキル：[ホロパワー:-2]みんなのママ[ゲームに1回]自分のデッキの上から6枚を見る。その中から、カード3枚を手札に加える。そして残ったカードを好きな順でデッキの上に戻す。その後、自分のホロメン全員のHP50回復。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "灯子",
+    "officialId": "1789",
+    "fetchedAt": "2026-12-08T07:22:46.964Z"
+  },
+  "hBP07-004": {
+    "name": "赤井はあと",
+    "number": "hBP07-004",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "推しステージスキル：はあちゃまなう[ターンに1回]自分のターンで、自分の〈赤井はあと〉が自分の能力でステージからデッキに戻った時、自分のデッキを2枚引く。\n推しスキル：[ホロパワー:-2]ワールドワイドな最強アイドル！[ターンに1回]自分のバックポジションのDebutホロメンの〈赤井はあと〉1人をデッキの下に戻す。その後、自分のステージの〈赤井はあと〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+50。",
+    "mentions": [
+      "赤井はあと"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "茶ちえ",
+    "officialId": "1790",
+    "fetchedAt": "2026-12-08T07:22:49.393Z"
+  },
+  "hBP07-005": {
+    "name": "オーロ・クロニー",
+    "number": "hBP07-005",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]忘却の輪の上で[ターンに1回]自分のデッキを下から2枚引いた後、手札1枚をアーカイブする。\nSP推しスキル：[ホロパワー:-4]時間の典獄[ゲームに1回]自分のセンターホロメンが2ndの〈オーロ・クロニー〉なら、このターンの後に、もう1回自分のターンを開始する。",
+    "mentions": [
+      "オーロ・クロニー"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "ニジハヤシ",
+    "officialId": "1791",
+    "fetchedAt": "2026-12-08T07:22:51.788Z"
+  },
+  "hBP07-006": {
+    "name": "AZKi",
+    "number": "hBP07-006",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "推しステージスキル：ETERNiTY FRONTiER自分のホロパワー1枚につき、自分のセンターホロメンの〈AZKi〉のアーツ+20。\n推しスキル：[ホロパワー:-1]行くよ、開拓者。[ターンに1回]直前の相手のターンに自分のホロメンがダウンしていたなら、自分のデッキから、イベント1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [
+      "AZKi"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "竹花ノート",
+    "officialId": "1792",
+    "fetchedAt": "2026-12-08T07:22:54.281Z"
+  },
+  "hBP07-007": {
+    "name": "桃鈴ねね",
+    "number": "hBP07-007",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]スーパーねぽらぼエナジー[ターンに1回]自分のアーカイブのエールを自分の#5期生を持つ2ndホロメン全員に1枚ずつ送る。\nSP推しスキル：[ホロパワー:-1]ねねちの大・暴・走！[ゲームに1回]自分のデッキから、Debutホロメンの〈桃鈴ねね〉1～4枚を公開し、ステージに出す。そしてデッキをシャッフルする。",
+    "mentions": [
+      "桃鈴ねね"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "イルディ",
+    "officialId": "1793",
+    "fetchedAt": "2026-12-08T07:22:56.844Z"
+  },
+  "hBP07-008": {
+    "name": "角巻わため",
+    "number": "hBP07-008",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトもういっぺぇ　\n自分が後攻で最初のターンなら、自分の〈角巻わため〉1人を選ぶ。このターンの間、選んだホロメンはアーツを使った後、同じアーツをもう1回使える。\nアーツ：◇スプリングシープ　20",
+    "mentions": [
+      "角巻わため"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "ちょん＊",
+    "officialId": "1794",
+    "fetchedAt": "2026-12-08T07:22:59.264Z"
+  },
+  "hBP07-009": {
+    "name": "角巻わため",
+    "number": "hBP07-009",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：白ガブガブ！　20+\n[センターポジション限定]このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "もとから",
+    "officialId": "1795",
+    "fetchedAt": "2026-12-08T07:23:01.600Z"
+  },
+  "hBP07-010": {
+    "name": "角巻わため",
+    "number": "hBP07-010",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトみんなー！ 楽しむぞおおー！！！！！　\n自分のデッキの上から1枚をホロパワーにする。その後、自分のホロパワーを見る。その中から1枚を手札に加える。そしてホロパワーをシャッフルする。\nアーツ：白みんなの声聞けるかなー？？？？？？？　40",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "松浦健人",
+    "officialId": "1796",
+    "fetchedAt": "2026-12-08T07:23:03.937Z"
+  },
+  "hBP07-011": {
+    "name": "角巻わため",
+    "number": "hBP07-011",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトグルグルシープ　\n自分のデッキから、1stホロメンの〈角巻わため〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。自分のブルームエフェクト「グルグルシープ」はターンに1回しか使えない。\nアーツ：◇◇◇これボタン弾けちゃうよぉ　70\nこのホロメンに白エールが2枚以上付いているなら、このアーツに必要な無色-1。",
+    "mentions": [
+      "角巻わため"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "ふじさわ犬一",
+    "officialId": "1797",
+    "fetchedAt": "2026-12-08T07:23:06.325Z"
+  },
+  "hBP07-012": {
+    "name": "角巻わため",
+    "number": "hBP07-012",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトわたビーーーーーーーム！！！！！！　\n相手のセンターホロメンかコラボホロメンに特殊ダメージ30を与える。その後、相手は、自身のデッキを1枚引く。\nアーツ：◇わたキャノンもだ！　20\n自分のデッキを1枚引く。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 190,
+    "bloom": "1st",
+    "illustrator": "saihate",
+    "officialId": "1798",
+    "fetchedAt": "2026-12-08T07:23:08.860Z"
+  },
+  "hBP07-013": {
+    "name": "角巻わため",
+    "number": "hBP07-013",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトはばないすでーい！！！　\nこのターンの間、自分のステージの〈角巻わため〉全員のアーツ+20。その後、自分のセンターホロメンにエールが6枚以上付いているなら、自分のデッキを2枚引く。\nアーツ：◇◇センキューオーバーシープ！　90+紫+50\nこのホロメンに付いている〈わためいと〉1枚につき、このアーツ+50。",
+    "mentions": [
+      "角巻わため",
+      "わためいと"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "佐倉おりこ",
+    "officialId": "1799",
+    "fetchedAt": "2026-12-08T07:23:11.294Z"
+  },
+  "hBP07-014": {
+    "name": "角巻わため",
+    "number": "hBP07-014",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#4期生",
+      "#ケモミミ",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフトキュートセクシー　\nこのホロメンに重なっているホロメン1枚につき、このホロメンのHP+10。\nアーツ：白白◇脳天直撃わためハンマー！　160赤+50\n[センターポジション限定]このアーツで相手のホロメンをダウンさせた時、与えたダメージが残りHPをオーバーしていたなら、相手の2ndホロメン1人に、オーバーしたダメージと同じ数値の特殊ダメージを与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "砂利さや(か)",
+    "officialId": "1800",
+    "fetchedAt": "2026-12-08T07:23:13.832Z"
+  },
+  "hBP07-015": {
+    "name": "ベスティア・ゼータ",
+    "number": "hBP07-015",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID3期生"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトAdopt Me？　\n自分が後攻で最初のターンなら、自分のデッキから、#ID3期生を持つBuzzホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇ノラネコ見つけた~　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "あるてら",
+    "officialId": "1801",
+    "fetchedAt": "2026-12-08T07:23:16.257Z"
+  },
+  "hBP07-016": {
+    "name": "ベスティア・ゼータ",
+    "number": "hBP07-016",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID3期生"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフトPat the BAZO　\nこのホロメンにマスコットが付いているなら、このホロメンのHP+30。\nアーツ：白So, Tell Me Your Secrets?　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "すなれ",
+    "officialId": "1802",
+    "fetchedAt": "2026-12-08T07:23:18.791Z"
+  },
+  "hBP07-017": {
+    "name": "ベスティア・ゼータ",
+    "number": "hBP07-017",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID3期生"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフトholoh3ro Shopping　\n[センターポジション限定]自分の#ID3期生を持つBuzzホロメンがコラボした時、自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+30。\nアーツ：◇◇みんなと一緒にいる時間が好き　50",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "のり恋",
+    "officialId": "1803",
+    "fetchedAt": "2026-12-08T07:23:21.243Z"
+  },
+  "hBP07-018": {
+    "name": "ベスティア・ゼータ",
+    "number": "hBP07-018",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID3期生"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトHorse Doko?　\n自分のデッキの上から1枚を公開する。公開したカードがサポートカードなら、そのカードを手札に加える。サポートカード以外なら、そのカードをデッキの上に戻す。\nアーツ：白うまみ～うまみ～♪　30+\nこのターンに自分がイベントを使っていたなら、このアーツ+30。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "順弐",
+    "officialId": "1804",
+    "fetchedAt": "2026-12-08T07:23:23.769Z"
+  },
+  "hBP07-019": {
+    "name": "ベスティア・ゼータ",
+    "number": "hBP07-019",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#ID",
+      "#ID3期生"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト準備万端！　\n自分のデッキから、[〈BAZO〉か〈Zecretary〉]1枚を公開し、自分の〈ベスティア・ゼータ〉に付ける。そしてデッキをシャッフルする。\nアーツ：白◇ホロライブID初代ダンスクイーン　50\nこのホロメンにマスコットかファンが付いているなら、自分のデッキを1枚引く。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [
+      "BAZO",
+      "Zecretary",
+      "ベスティア・ゼータ"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 230,
+    "bloom": "1st",
+    "illustrator": "有芳",
+    "officialId": "1805",
+    "fetchedAt": "2026-12-08T07:23:26.184Z"
+  },
+  "hBP07-020": {
+    "name": "ベスティア・ゼータ",
+    "number": "hBP07-020",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID3期生"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトYa ya ya ya ya～!　\nサイコロを1回振る。奇数なら、相手のセンターポジションの2ndホロメンの残りHPを100にする。\nアーツ：白白もっとパフォーマンスしたい！　100赤+50",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "mint-tan",
+    "officialId": "1806",
+    "fetchedAt": "2026-12-08T07:23:28.630Z"
+  },
+  "hBP07-021": {
+    "name": "ベスティア・ゼータ",
+    "number": "hBP07-021",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID3期生"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト任務手伝ってくれる？　\n自分のアーカイブの[〈BAZO〉か〈Zecretary〉]1枚を自分のホロメンに付ける。\nアーツ：白白◇◇最高のシークレットエージェント　160+紫+50\n自分のステージに#ID3期生を持つBuzzホロメンがいるなら、このアーツ+40。",
+    "mentions": [
+      "BAZO",
+      "Zecretary"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "しちがつ",
+    "officialId": "1807",
+    "fetchedAt": "2026-12-08T07:23:31.067Z"
+  },
+  "hBP07-022": {
+    "name": "白銀ノエル",
+    "number": "hBP07-022",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフト筋肉は裏切らない！　\n[コラボポジション限定]相手のターンで、自分の#3期生を持つセンターホロメンがダウンした時、そのホロメンを含め重なっているホロメンすべてを手札に戻す。\nアーツ：白元気もりもりさんでーまっする　50紫+50\n自分の#3期生を持つホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツに必要な無色-1。そのホロメンが2ndホロメンの〈白銀ノエル〉なら、かわりに、そのアーツに必要な無色-2。",
+    "mentions": [
+      "白銀ノエル"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 220,
+    "bloom": "2nd",
+    "illustrator": "宮谷里沙",
+    "officialId": "1808",
+    "fetchedAt": "2026-12-08T07:23:33.521Z"
+  },
+  "hBP07-023": {
+    "name": "大神ミオ",
+    "number": "hBP07-023",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト占いパワー注入！　\n自分が後攻で最初のターンなら、自分のデッキの上から3枚を見る。その中から、カード1枚を手札に加える。そして残ったカードを好きな順でデッキの上に戻す。\nアーツ：◇MIOON!　30",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "泉彩",
+    "officialId": "1809",
+    "fetchedAt": "2026-12-08T07:23:36.053Z"
+  },
+  "hBP07-024": {
+    "name": "大神ミオ",
+    "number": "hBP07-024",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフトウチの大切な家族　\n[ターンに1回]このホロメンに〈ミオファ〉が付いた時、自分のデッキを1枚引く。\nアーツ：緑今日もいっぱい笑っていこう　10+\n自分のデッキの上から1枚をアーカイブできる。アーカイブしたカードがサポートカードなら、このアーツ+30。",
+    "mentions": [
+      "ミオファ"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "イマフク",
+    "officialId": "1810",
+    "fetchedAt": "2026-12-08T07:23:38.487Z"
+  },
+  "hBP07-025": {
+    "name": "大神ミオ",
+    "number": "hBP07-025",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト抹茶パフェ～！きゅんです　\n自分のサポートカードが付いている#ゲーマーズを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。\nアーツ：◇ゲーマーズカフェへようこそ　20\n自分のアーカイブのエール1枚を自分の#ゲーマーズを持つホロメンに送る。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "ERIMO",
+    "officialId": "1811",
+    "fetchedAt": "2026-12-08T07:23:41.017Z"
+  },
+  "hBP07-026": {
+    "name": "大神ミオ",
+    "number": "hBP07-026",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト早く来ないかな…　\n自分のデッキから、[〈ハトタウロス〉か〈ミオファ〉]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇ちょっとお洒落な感じでしょ？　40",
+    "mentions": [
+      "ハトタウロス",
+      "ミオファ"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "イマフク",
+    "officialId": "1812",
+    "fetchedAt": "2026-12-08T07:23:43.686Z"
+  },
+  "hBP07-027": {
+    "name": "大神ミオ",
+    "number": "hBP07-027",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトハートの女王の采配　\nこのホロメン以外の自分のバックホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+30。\nアーツ：緑緑女王陛下と呼びなさい　70\n[センターポジション限定]このアーツで相手のホロメンをダウンさせた時、自分のデッキを1枚引く。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "イマフク",
+    "officialId": "1813",
+    "fetchedAt": "2026-12-08T07:23:46.561Z"
+  },
+  "hBP07-028": {
+    "name": "大神ミオ",
+    "number": "hBP07-028",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト金瞳の綺羅星　\n自分のデッキの上から2枚を見る。その中から、カード1枚を手札に加える。そして残ったカードをデッキの上に戻す。\nアーツ：緑◇天まで届け、みんなの願い　90+青+50\n自分のデッキの上から1枚をアーカイブできる。アーカイブしたカードがサポートカードなら、このアーツ+50。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "泉彩",
+    "officialId": "1814",
+    "fetchedAt": "2026-12-08T07:23:49.030Z"
+  },
+  "hBP07-029": {
+    "name": "大神ミオ",
+    "number": "hBP07-029",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフト緑の地母神　\n[ターンに1回]相手のターンで、このホロメンがダメージを受けた時、このホロメンにサポートカードが付いているなら、このホロメンのHP50回復。\nアーツ：◇◇◇Upright Leading　130+黄+50\n自分のデッキの上から1枚をアーカイブできる。アーカイブしたカードがホロメンなら、自分のエールデッキの上から1枚を自分のホロメンに送る。サポートカードなら、このアーツ+50。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "もも寝子",
+    "officialId": "1815",
+    "fetchedAt": "2026-12-08T07:23:51.468Z"
+  },
+  "hBP07-030": {
+    "name": "風真いろは",
+    "number": "hBP07-030",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトholoRêve -いろは-　\nBuzzホロメンからBloomした時、自分のホロメン1人のHP100回復。\nアーツ：緑緑たくさんの宝物　100黄+50\nこのホロメンのエール2枚をアーカイブできる:自分のデッキを2枚引く。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "うごんば",
+    "officialId": "1816",
+    "fetchedAt": "2026-12-08T07:23:54.018Z"
+  },
+  "hBP07-031": {
+    "name": "アイラニ・イオフィフティーン",
+    "number": "hBP07-031",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#ID",
+      "#ID1期生",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトこの輝きが私達！　\n自分のホロパワーの上から2枚をアーカイブできる:自分のデッキを2枚引く。\nアーツ：緑◇ひとつになる声　50\n自分の推しホロメンの色が緑か青か黄なら、自分のデッキの上から1枚をホロパワーにする。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 240,
+    "bloom": "1st",
+    "illustrator": "よもさか",
+    "officialId": "1817",
+    "fetchedAt": "2026-12-08T07:23:56.346Z"
+  },
+  "hBP07-032": {
+    "name": "輪堂千速",
+    "number": "hBP07-032",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトドライブ行こうよ　\n自分が後攻で最初のターンなら、自分のデッキから、[1stホロメンの〈輪堂千速〉と〈ふぐ太郎〉]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇一陣の夜風　10",
+    "mentions": [
+      "輪堂千速",
+      "ふぐ太郎"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "春夏",
+    "officialId": "1818",
+    "fetchedAt": "2026-12-08T07:23:58.661Z"
+  },
+  "hBP07-033": {
+    "name": "輪堂千速",
+    "number": "hBP07-033",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトティールマーメイド　\n自分のこのターンにBloomした#FLOW GLOWを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+30。\nアーツ：緑◇～Something blue～ 千速　50",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "あやせりん",
+    "officialId": "1819",
+    "fetchedAt": "2026-12-08T07:24:01.192Z"
+  },
+  "hBP07-034": {
+    "name": "輪堂千速",
+    "number": "hBP07-034",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトぶいぶい走らせるぞ！！！　\n自分のステージのエール1枚をアーカイブできる:自分のデッキから、#FLOW GLOWを持つ[Debutホロメンか1stホロメンかSpotホロメン]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇どっちが速いｶﾅ？！？！？！　20+\nこのホロメンに〈ふぐ太郎〉が付いているなら、このアーツ+10。",
+    "mentions": [
+      "ふぐ太郎"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 190,
+    "bloom": "1st",
+    "illustrator": "Honshin",
+    "officialId": "1820",
+    "fetchedAt": "2026-12-08T07:24:03.573Z"
+  },
+  "hBP07-035": {
+    "name": "輪堂千速",
+    "number": "hBP07-035",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトGive Me Hype!!　\nこのターンに自分の#FLOW GLOWを持つホロメンがBloomした回数1回につき、自分のエールデッキの上から1枚をこのホロメンに送る。\nアーツ：緑緑◇◇サージングエキゾースト　160青+50\nこのホロメンのエールを数えて、そのすべてを好きな順でエールデッキの下に戻す。その後、自分の手札がこの能力で戻したエールの枚数と同じになるまで、自分のデッキを引く。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "むっちりしいたけ",
+    "officialId": "1821",
+    "fetchedAt": "2026-12-08T07:24:05.886Z"
+  },
+  "hBP07-036": {
+    "name": "赤井はあと",
+    "number": "hBP07-036",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトAKAI HAATO VS HAACHAMA　\n自分が後攻で最初のターンなら、自分のデッキから、Debutホロメンの〈赤井はあと〉2枚を公開し、ステージに出す。そしてデッキをシャッフルする。\nアーツ：◇どちらがお好き？♡　30",
+    "mentions": [
+      "赤井はあと"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "illustrator": "時坂まこと",
+    "officialId": "1822",
+    "fetchedAt": "2026-12-08T07:24:09.183Z"
+  },
+  "hBP07-037": {
+    "name": "赤井はあと",
+    "number": "hBP07-037",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトちゃまと旅する！　\n自分のセンターホロメンが〈赤井はあと〉なら、自分のデッキを1枚引く。\nアーツ：◇旅はまだ、始まったばかり。　20",
+    "mentions": [
+      "赤井はあと"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "ミーたろう",
+    "officialId": "1823",
+    "fetchedAt": "2026-12-08T07:24:11.500Z"
+  },
+  "hBP07-038": {
+    "name": "赤井はあと",
+    "number": "hBP07-038",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト幻獣グルメハンター　\nサイコロを1回振る。奇数なら、相手のセンターホロメンに特殊ダメージ20を与える。偶数なら、自分のデッキを1枚引く。\nアーツ：◇hololiveEN0　30\nこのターンの間、自分のステージの#ENを持つホロメン全員のアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "時坂まこと",
+    "officialId": "1824",
+    "fetchedAt": "2026-12-08T07:24:13.856Z"
+  },
+  "hBP07-039": {
+    "name": "赤井はあと",
+    "number": "hBP07-039",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフト血ゃ舞ってる奴いる！？　\n[ターンに1回]自分のターンで、自分の〈赤井はあと〉がステージからデッキに戻った時、自分のアーカイブのエール1枚をこのホロメンに送れる。\nアーツ：赤◇俺の名は〝ちゃまお〟漢の中の漢だ！　50\n相手のセンターホロメンに特殊ダメージ20を与える。",
+    "mentions": [
+      "赤井はあと"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "miho",
+    "officialId": "1825",
+    "fetchedAt": "2026-12-08T07:24:16.398Z"
+  },
+  "hBP07-040": {
+    "name": "赤井はあと",
+    "number": "hBP07-040",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトHaachama ♥ Restaurant　\n自分のバックポジションのDebutホロメンの〈赤井はあと〉1人をデッキの下に戻せる:自分のデッキから、Buzz以外の[1stホロメンか2ndホロメン]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：赤当店自慢のはあとんバーガー！　40",
+    "mentions": [
+      "赤井はあと"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "すすもく",
+    "officialId": "1826",
+    "fetchedAt": "2026-12-08T07:24:18.831Z"
+  },
+  "hBP07-041": {
+    "name": "赤井はあと",
+    "number": "hBP07-041",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトEVERYBODY SAY HENTAI　\n相手のコラボホロメンに特殊ダメージ50を与える。\nアーツ：赤◇万物に愛されちゃま計画　80+緑+50\n自分のステージのエールすべてが赤エールなら、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "みかん。",
+    "officialId": "1827",
+    "fetchedAt": "2026-12-08T07:24:21.145Z"
+  },
+  "hBP07-042": {
+    "name": "赤井はあと",
+    "number": "hBP07-042",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：赤赤純心タランテラ　80紫+50\n相手のセンターホロメンとコラボホロメンに特殊ダメージ40を与える。\nアーツ：赤◇◇幸せへの旅路　140+紫+50\nこのターンに自分のホロメンがステージからデッキに戻っていたなら、このアーツ+50。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "夕城",
+    "officialId": "1828",
+    "fetchedAt": "2026-12-08T07:24:23.462Z"
+  },
+  "hBP07-043": {
+    "name": "さくらみこ",
+    "number": "hBP07-043",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトholoRêve -みこ-　\n3か5を選ぶ。このターンの間、自分の推しホロメンの〈さくらみこ〉と自分のステージの〈さくらみこ〉の能力でサイコロを振る時、そのサイコロの目の数すべてを選んだ数として扱う。\nアーツ：赤赤赤◇桜は花に顕る　70+紫+50\nこのホロメンに付いている〈35P〉1枚につき、このアーツ+70し、自分のデッキを1枚引く。",
+    "mentions": [
+      "さくらみこ",
+      "35P"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "うごんば",
+    "officialId": "1829",
+    "fetchedAt": "2026-12-08T07:24:25.820Z"
+  },
+  "hBP07-044": {
+    "name": "尾丸ポルカ",
+    "number": "hBP07-044",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフトThe Show Must Go On　\n[センターポジション・コラボポジション限定]相手のターンで、自分のファンが付いているBuzzホロメンがダウンした時、自分の推しホロメンが〈尾丸ポルカ〉なら、自分の減るライフ-1。\nアーツ：赤赤スタッフファーストです！　120紫+50\n自分のデッキの上から2枚をアーカイブする。その後、自分のアーカイブのスタッフ1枚を手札に戻せる。",
+    "mentions": [
+      "尾丸ポルカ"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "nima",
+    "officialId": "1830",
+    "fetchedAt": "2026-12-08T07:24:28.346Z"
+  },
+  "hBP07-045": {
+    "name": "ハコス・ベールズ",
+    "number": "hBP07-045",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#EN",
+      "#Promise",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフトテンション上がってきた！　\n[センターポジション・コラボポジション限定]自分のSP推しスキルを使った時、自分のデッキの上から1枚をホロパワーにする。\nアーツ：赤◇キミがいないと楽しくないもん　20+\n自分の手札1枚につき、このアーツ+20。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 230,
+    "bloom": "1st",
+    "illustrator": "ムロマキ",
+    "officialId": "1831",
+    "fetchedAt": "2026-12-08T07:24:30.662Z"
+  },
+  "hBP07-046": {
+    "name": "エリザベス・ローズ・ブラッドフレイム",
+    "number": "hBP07-046",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト後の先を取る！　\n自分が後攻で最初のターンなら、自分のデッキから、[1stホロメンの〈エリザベス・ローズ・ブラッドフレイム〉と〈Thorn〉]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇Onwards and Upwards!　30",
+    "mentions": [
+      "エリザベス・ローズ・ブラッドフレイム",
+      "Thorn"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "加川壱互",
+    "officialId": "1832",
+    "fetchedAt": "2026-12-08T07:24:32.971Z"
+  },
+  "hBP07-047": {
+    "name": "エリザベス・ローズ・ブラッドフレイム",
+    "number": "hBP07-047",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト…Very well.　\n自分の推しホロメンが〈エリザベス・ローズ・ブラッドフレイム〉なら、自分のデッキの上から1枚をホロパワーにする。\nアーツ：赤さあ、かかってくるといい　50",
+    "mentions": [
+      "エリザベス・ローズ・ブラッドフレイム"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "illustrator": "やも",
+    "officialId": "1833",
+    "fetchedAt": "2026-12-08T07:24:35.290Z"
+  },
+  "hBP07-048": {
+    "name": "エリザベス・ローズ・ブラッドフレイム",
+    "number": "hBP07-048",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフトQueen of Impersonation　\nこのホロメンは、自分のステージの#ENを持つホロメン全員のアーツを、すべて使える（アーツを使うためのエールは必要）。\nアーツ：赤◇Because I love people's voices　60\n自分のアーカイブの#ENを持つホロメン1枚を手札に戻す。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 260,
+    "bloom": "1st",
+    "illustrator": "はまなし",
+    "officialId": "1834",
+    "fetchedAt": "2026-12-08T07:24:37.601Z"
+  },
+  "hBP07-049": {
+    "name": "エリザベス・ローズ・ブラッドフレイム",
+    "number": "hBP07-049",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフト絢爛のアインザッツ　\n[センターポジション・コラボポジション限定]自分のホロメンが相手のホロメンをダウンさせた時、自分のホロメン1人を選ぶ。このターンの間、選んだホロメン1人のアーツに必要な無色-2。\nアーツ：赤◇◇不撓のコンチェルタート　130+黄+50\n自分のライフが4以下なら、このアーツ+30。自分のライフが2以下なら、かわりに、このアーツ+60。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "TOH.",
+    "officialId": "1835",
+    "fetchedAt": "2026-12-08T07:24:39.913Z"
+  },
+  "hBP07-050": {
+    "name": "オーロ・クロニー",
+    "number": "hBP07-050",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトこの日が来た！　\n自分が後攻で最初のターンなら、自分のセンターホロメンの〈オーロ・クロニー〉を、自分の手札の1stホロメンを使ってBloomできる。この能力では最初のターンでもBloomできる。\nアーツ：◇金色のルアー　10",
+    "mentions": [
+      "オーロ・クロニー"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "Ria",
+    "officialId": "1836",
+    "fetchedAt": "2026-12-08T07:24:42.303Z"
+  },
+  "hBP07-051": {
+    "name": "オーロ・クロニー",
+    "number": "hBP07-051",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトTAKE YOUR TIME　\n自分のステージのエール1枚をこのホロメン以外の自分の#Promiseを持つホロメンに付け替えられる。\nアーツ：◇Check This Out Yo 🕶️　30",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "洋歩",
+    "officialId": "1837",
+    "fetchedAt": "2026-12-08T07:24:45.050Z"
+  },
+  "hBP07-052": {
+    "name": "オーロ・クロニー",
+    "number": "hBP07-052",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトお時間ですわ！　\n自分のアーカイブのマスコット1枚をこのホロメンに付けられる。\nアーツ：◇私の新キャッチフレーズ。どうだい？　30+\n自分のステージに〈オーロ・クロニー〉以外の#Promiseを持つホロメンがいるなら、このアーツ+10。",
+    "mentions": [
+      "オーロ・クロニー"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "ムロマキ",
+    "officialId": "1838",
+    "fetchedAt": "2026-12-08T07:24:48.182Z"
+  },
+  "hBP07-053": {
+    "name": "オーロ・クロニー",
+    "number": "hBP07-053",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト時を超えた約束　\n自分のステージの#Promiseを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。\nアーツ：青◇Everlasting Flower　50\n自分のエールデッキの上から1枚を自分の#Promiseを持つホロメンに送る。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "saihate",
+    "officialId": "1839",
+    "fetchedAt": "2026-12-08T07:24:50.987Z"
+  },
+  "hBP07-054": {
+    "name": "オーロ・クロニー",
+    "number": "hBP07-054",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#EN",
+      "#Promise"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：青I'm pretty shy…uwu　50\n自分のエールデッキの上から1枚を自分の#Promiseを持つBuzzホロメンに送る。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 250,
+    "bloom": "1st",
+    "illustrator": "GULI",
+    "officialId": "1840",
+    "fetchedAt": "2026-12-08T07:24:53.310Z"
+  },
+  "hBP07-055": {
+    "name": "オーロ・クロニー",
+    "number": "hBP07-055",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト約束の未来へ　\n自分のステージの#Promiseを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+50。\nアーツ：青◇Life Goes On　90白+50",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "玲汰",
+    "officialId": "1841",
+    "fetchedAt": "2026-12-08T07:24:55.905Z"
+  },
+  "hBP07-056": {
+    "name": "オーロ・クロニー",
+    "number": "hBP07-056",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフト時界を統べし者　\n[センターポジション限定]自分のパフォーマンスステップが開始する時、このホロメン以外の自分の〈オーロ・クロニー〉1人を、このホロメンに重なっているホロメンを使ってBloomできる。\nアーツ：青青◇◇You're not ready for me.　80+赤+50\nこのホロメンのエール1枚を自分の他の#Promiseを持つホロメンに付け替えられる。その後、自分の推しホロメンが〈オーロ・クロニー〉なら、このアーツ+100。",
+    "mentions": [
+      "オーロ・クロニー"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "Wan1",
+    "officialId": "1842",
+    "fetchedAt": "2026-12-08T07:24:58.444Z"
+  },
+  "hBP07-057": {
+    "name": "猫又おかゆ",
+    "number": "hBP07-057",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#ゲーマーズ",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト君と遊ぶとドキドキしちゃう…　\n相手のホロメン1人に特殊ダメージ30を与える。\nアーツ：青青◇おりゃー！！油断したでしょ～　100赤+50\n自分の推しホロメンが〈猫又おかゆ〉で、相手のHPが100以上減っているバックホロメンがいるなら、相手のホロメン1人に特殊ダメージ50を与える。",
+    "mentions": [
+      "猫又おかゆ"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "バシコウ",
+    "officialId": "1843",
+    "fetchedAt": "2026-12-08T07:25:00.951Z"
+  },
+  "hBP07-058": {
+    "name": "こぼ・かなえる",
+    "number": "hBP07-058",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID3期生"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトHappy For You　\n自分のエールデッキから、自分のステージの#ID3期生を持つホロメン1人と同色のエール1枚を公開し、自分のホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：青◇◇MANTAP LEE!!　60\n相手のHPが減っているバックホロメンが3人以上いるなら、自分のデッキを2枚引く。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "のり恋",
+    "officialId": "1844",
+    "fetchedAt": "2026-12-08T07:25:03.429Z"
+  },
+  "hBP07-059": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hBP07-059",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトIt's Time to Play Dress-up!　\n自分が後攻で最初のターンなら、自分のアーカイブのサポートカード1枚を手札に戻す。\nアーツ：◇A Cozy, Spooky Night Together　10\n相手のホロメン1人に特殊ダメージ10を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "やも",
+    "officialId": "1845",
+    "fetchedAt": "2026-12-08T07:25:05.978Z"
+  },
+  "hBP07-060": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hBP07-060",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：◇食料解剖　10\nアーツ：青Don't Let Her Cook!　50\nこのアーツは、自分のアーカイブにサポートカードが4枚以上なければ使えない。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 190,
+    "bloom": "1st",
+    "illustrator": "ちひろ綺華",
+    "officialId": "1846",
+    "fetchedAt": "2026-12-08T07:25:08.440Z"
+  },
+  "hBP07-061": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hBP07-061",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトA New Chapter Begins!　\n自分の推しホロメンが〈シオリ・ノヴェラ〉なら、自分のデッキの上から4枚を見る。その中から、サポートカード1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：青逃がす訳がないでしょう？　20\n相手のバックホロメン1人に特殊ダメージ20を与える。",
+    "mentions": [
+      "シオリ・ノヴェラ"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "EEJU",
+    "officialId": "1847",
+    "fetchedAt": "2026-12-08T07:25:10.986Z"
+  },
+  "hBP07-062": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hBP07-062",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトA New Crime & A New Me　\n自分の手札のサポートカード2枚をアーカイブできる:自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+50。\nアーツ：青解き放たれた禁断の知識　60+赤+50\n自分のアーカイブのエール1枚を自分の#Adventを持つホロメンに送る。その後、自分の推しホロメンが〈シオリ・ノヴェラ〉で、このホロメンにエールが4枚以上付いているなら、このアーツ+100。",
+    "mentions": [
+      "シオリ・ノヴェラ"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "那桜",
+    "officialId": "1848",
+    "fetchedAt": "2026-12-08T07:25:13.420Z"
+  },
+  "hBP07-063": {
+    "name": "AZKi",
+    "number": "hBP07-063",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトドキドキ夜キャンプ…　\n自分が後攻で最初のターンで、自分の推しホロメンが〈AZKi〉なら、相手のステージのエール1枚をエールデッキの下に戻す。\nアーツ：◇君とぴったり密着空間　30",
+    "mentions": [
+      "AZKi"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "LINO",
+    "officialId": "1849",
+    "fetchedAt": "2026-12-08T07:25:15.925Z"
+  },
+  "hBP07-064": {
+    "name": "AZKi",
+    "number": "hBP07-064",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：◇ゆっくりしにおいで♡　20\n自分のデッキから、〈開拓者〉1枚を公開し、自分の〈AZKi〉に付ける。そしてデッキをシャッフルする。",
+    "mentions": [
+      "開拓者",
+      "AZKi"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "ぱとり",
+    "officialId": "1850",
+    "fetchedAt": "2026-12-08T07:25:18.352Z"
+  },
+  "hBP07-065": {
+    "name": "AZKi",
+    "number": "hBP07-065",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：◇盛り上がっていこう！　30\n自分のデッキを1枚引いた後、手札1枚をアーカイブする。\nアーツ：紫◇◇◇みんなの声聞かせてええええええ！！！　120",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 190,
+    "bloom": "1st",
+    "illustrator": "ekao",
+    "officialId": "1851",
+    "fetchedAt": "2026-12-08T07:25:20.783Z"
+  },
+  "hBP07-066": {
+    "name": "AZKi",
+    "number": "hBP07-066",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト仮想世界の伴走する歌姫　\n自分のホロメン1人のHP30回復。その後、自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+10。\nアーツ：◇音楽と歌うことが大好き！　40",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "古弥月",
+    "officialId": "1852",
+    "fetchedAt": "2026-12-08T07:25:23.324Z"
+  },
+  "hBP07-067": {
+    "name": "AZKi",
+    "number": "hBP07-067",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトROMANTiC NiGHT　\n自分のデッキの上から4枚を見る。その中から、〈AZKi〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：紫◇君と二人きりの夜　40\n自分の手札1枚をアーカイブできる:相手のセンターホロメンかコラボホロメンに特殊ダメージ20を与える。",
+    "mentions": [
+      "AZKi"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "絢芽",
+    "officialId": "1853",
+    "fetchedAt": "2026-12-08T07:25:25.748Z"
+  },
+  "hBP07-068": {
+    "name": "AZKi",
+    "number": "hBP07-068",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト共に歩んできた軌跡　\nこのターンの間、自分のステージの異なるカード名の#0期生を持つホロメン1人につき、このホロメンのアーツ+20。\nアーツ：◇◇ホワイトデーのお返し、待ってるね　100黄+50",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "のずみ",
+    "officialId": "1854",
+    "fetchedAt": "2026-12-08T07:25:28.177Z"
+  },
+  "hBP07-069": {
+    "name": "AZKi",
+    "number": "hBP07-069",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "アーツ：紫◇◇君と新たな開拓の地へ　140緑+50\n自分のデッキを2枚引く。\nアーツ：紫紫紫◇紡いだ軌跡 すべてに捧ぐ歌　200緑+50\n自分の推しホロメンが〈AZKi〉なら、自分のホロパワーの上から4枚をアーカイブできる:自分のアーカイブに〈フロンティアスピリット〉が4枚あるなら、相手のライフ-1。",
+    "mentions": [
+      "AZKi",
+      "フロンティアスピリット"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 220,
+    "bloom": "2nd",
+    "illustrator": "竹花ノート",
+    "officialId": "1855",
+    "fetchedAt": "2026-12-08T07:25:30.708Z"
+  },
+  "hBP07-070": {
+    "name": "癒月ちょこ",
+    "number": "hBP07-070",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト今日のご飯、何がいーい？　\n自分のデッキの上から3枚を見る。その中から、#料理を持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：紫がんばって美味しいの作るね♡　30\n自分の#料理を持つホロメンを1人選ぶ。このターンに自分が使っていた#食べ物を持つイベント1枚につき、このターンの間、選んだホロメンのアーツに必要な無色-1。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "Nardack",
+    "officialId": "1856",
+    "fetchedAt": "2026-12-08T07:25:33.108Z"
+  },
+  "hBP07-071": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBP07-071",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトおい、お前　\n自分のデッキの上から5枚を見る。その中から、Debutの紫ホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：紫手作りの朝ごはんを要求する　30",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "ひとみゃん",
+    "officialId": "1857",
+    "fetchedAt": "2026-12-08T07:25:35.530Z"
+  },
+  "hBP07-072": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBP07-072",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトSecret Love -La+-　\n自分のステージの#秘密結社holoXを持つホロメン1人を選び、サイコロを3回振る。このターンの間、この能力で奇数が出た回数1回につき、選んだホロメンのアーツ+10。\nアーツ：紫◇吾輩との秘密だぞ　60",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "墓無",
+    "officialId": "1858",
+    "fetchedAt": "2026-12-08T07:25:38.063Z"
+  },
+  "hBP07-073": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBP07-073",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトライブだー！！！！！！！！！　\nこのターンの間、このホロメンのアーツに必要な無色-2。\nアーツ：◇◇吾輩の歌聴いてくれる奴いるううう！？！？　30\n自分のデッキから、〈ラプラス・ダークネス〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+    "mentions": [
+      "ラプラス・ダークネス"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "ミュシャ",
+    "officialId": "1859",
+    "fetchedAt": "2026-12-08T07:25:40.376Z"
+  },
+  "hBP07-074": {
+    "name": "ラプラス・ダークネス",
+    "number": "hBP07-074",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトラッシュ行きます　\n自分のデッキの上から3枚を見る。その中から、ホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：紫◇◇吾輩の歌を聴けえええええええ！！！！　110+緑+50\n自分のセンターホロメンの色が紫なら、このアーツ+40。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "green322",
+    "officialId": "1860",
+    "fetchedAt": "2026-12-08T07:25:42.677Z"
+  },
+  "hBP07-075": {
+    "name": "古石ビジュー",
+    "number": "hBP07-075",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフト闇夜のハンター　\nこのホロメンのアーツの対象が自分のアーカイブのエールと同色の相手のホロメンなら、このホロメンのアーツダメージは軽減されない。\nアーツ：紫CODE:81800　70+青+50\nこのホロメンにエールが3枚以上付いているなら、お互いのアーカイブのエール1枚につき、このアーツ+10。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "北田 藻",
+    "officialId": "1861",
+    "fetchedAt": "2026-12-08T07:25:44.992Z"
+  },
+  "hBP07-076": {
+    "name": "ネリッサ・レイヴンクロフト",
+    "number": "hBP07-076",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#歌",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトSUGOISUGOIDEKAI　\n自分の推しホロメンが〈ネリッサ・レイヴンクロフト〉なら、自分のデッキを1枚引き、自分の手札1枚をホロパワーにする。\nアーツ：紫◇あら、捕まえられちゃった！　50+\n自分のホロパワー1枚をアーカイブできる:このアーツ+30。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [
+      "ネリッサ・レイヴンクロフト"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 260,
+    "bloom": "1st",
+    "illustrator": "Nardack",
+    "officialId": "1862",
+    "fetchedAt": "2026-12-08T07:25:47.533Z"
+  },
+  "hBP07-077": {
+    "name": "桃鈴ねね",
+    "number": "hBP07-077",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#歌",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトあぱぱ　\n自分が後攻で最初のターンなら、自分のデッキから、#5期生を持つ2ndホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇ねね、酔っちゃった～　10",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "西沢5㍉",
+    "officialId": "1863",
+    "fetchedAt": "2026-12-08T07:25:49.854Z"
+  },
+  "hBP07-078": {
+    "name": "桃鈴ねね",
+    "number": "hBP07-078",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#歌",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト君もこっちにおいで～！　\n自分のデッキの上から5枚を見る。その中から、〈ねっ子〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：◇ねねと一緒に楽しもう！！　20",
+    "mentions": [
+      "ねっ子"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "illustrator": "朝日川日和",
+    "officialId": "1864",
+    "fetchedAt": "2026-12-08T07:25:52.384Z"
+  },
+  "hBP07-079": {
+    "name": "桃鈴ねね",
+    "number": "hBP07-079",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#歌",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトねねちライブスタート！　\n自分のアーカイブのエール1枚をこのホロメンに送れる。\nアーツ：◇ご自由にお使いください！　30\n自分のデッキから、〈やめなー〉1枚を公開し、自分のホロメンに付ける。そしてデッキをシャッフルする。",
+    "mentions": [
+      "やめなー"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "西沢5㍉",
+    "officialId": "1865",
+    "fetchedAt": "2026-12-08T07:25:54.718Z"
+  },
+  "hBP07-080": {
+    "name": "桃鈴ねね",
+    "number": "hBP07-080",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#歌",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフトオレンジアイドル！　\n[ターンに1回]自分の推しホロメンが〈桃鈴ねね〉なら、自分のメインステップに使える:自分のアーカイブの〈ねっ子〉1枚をこのホロメンに付ける。\nアーツ：黄さいくーにくぅわいい　40",
+    "mentions": [
+      "桃鈴ねね",
+      "ねっ子"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "成田タメゾウ",
+    "officialId": "1866",
+    "fetchedAt": "2026-12-08T07:25:57.039Z"
+  },
+  "hBP07-081": {
+    "name": "桃鈴ねね",
+    "number": "hBP07-081",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#歌",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト桃鈴ねねは昆虫博士になる！　\n自分のホロパワーが4枚以上で、相手のコラボホロメンがいないなら、相手は、自身のバックホロメン1人をコラボポジションに移動させる（移動はコラボとしては扱わない）。\nアーツ：黄黄君のハートをブルロック！　30\nこのホロメンに〈ギラファノコギリクワガタ〉が付いているなら、このアーツダメージは、アーツの対象のホロメンのかわりに、相手のセンターホロメンとコラボホロメンに与える。",
+    "mentions": [
+      "ギラファノコギリクワガタ"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "兎未枝",
+    "officialId": "1867",
+    "fetchedAt": "2026-12-08T07:25:59.578Z"
+  },
+  "hBP07-082": {
+    "name": "桃鈴ねね",
+    "number": "hBP07-082",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#歌",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトねぽらぼが最強です！！！！！！！！！！！！！　\n自分のデッキから、#5期生を持つ2ndホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇アチョ～～～！　50青+50",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "すなれ",
+    "officialId": "1868",
+    "fetchedAt": "2026-12-08T07:26:02.052Z"
+  },
+  "hBP07-083": {
+    "name": "桃鈴ねね",
+    "number": "hBP07-083",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#5期生",
+      "#歌",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトみんなのエナジードリンク　\n[センターポジション限定]次の相手のターン終了時まで、お互いのステージのホロメン全員のアーツ+40。さらに、自分のステージの2ndホロメンの〈桃鈴ねね〉全員のアーツ+60。\nアーツ：黄◇◇オーバーチアリーディング　100赤+50\n相手の[センターホロメンかコラボホロメン]のエール1枚をエールデッキの下に戻す。",
+    "mentions": [
+      "桃鈴ねね"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "May.L",
+    "officialId": "1869",
+    "fetchedAt": "2026-12-08T07:26:04.519Z"
+  },
+  "hBP07-084": {
+    "name": "夏色まつり",
+    "number": "hBP07-084",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフト一緒にゲームしよ　\n相手のターンで、このホロメンがダウンした時、自分のアーカイブのLIMITEDのサポートカード1枚をデッキの下に戻せる。戻したなら、このホロメンをアーカイブするかわりに手札に戻す。\nアーツ：黄◇やっぱり、FPSとか？　90青+50\n自分のアーカイブのエール1枚を自分のホロメンに送る。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "なな",
+    "officialId": "1870",
+    "fetchedAt": "2026-12-08T07:26:07.046Z"
+  },
+  "hBP07-085": {
+    "name": "不知火フレア",
+    "number": "hBP07-085",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフト私のとっておき！　\n自分のターンで、このホロメンがコラボポジションに移動した時、自分のデッキの上から3枚を見る。その中から、〈不知火フレア〉1枚を公開し、手札に加える。そして残ったカードをアーカイブする。\nアーツ：黄元気いっぱいカラフルパフェ　20+\n自分の推しホロメンが〈不知火フレア〉なら、自分の〈不知火フレア〉1人を選ぶ。このターンの間、選んだホロメンのエール1枚につき、選んだホロメンのアーツ+20。",
+    "mentions": [
+      "不知火フレア"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "宮谷里沙",
+    "officialId": "1871",
+    "fetchedAt": "2026-12-08T07:26:09.580Z"
+  },
+  "hBP07-086": {
+    "name": "ジジ・ムリン",
+    "number": "hBP07-086",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト執念のチェイサー　\n自分の〈ジジ・ムリン〉1人を選ぶ。このターンの間、選んだホロメンのアーツは、相手のHPが減っているバックホロメンも対象にできる。\nアーツ：黄黄◇追撃のライオット　160+青+50\nこのアーツの対象が、相手のHPが減っているホロメンなら、このアーツ+30。",
+    "mentions": [
+      "ジジ・ムリン"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "ふじさわ犬一",
+    "officialId": "1872",
+    "fetchedAt": "2026-12-08T07:26:12.009Z"
+  },
+  "hBP07-087": {
+    "name": "虎金妃笑虎",
+    "number": "hBP07-087",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトニコたん出動！　\n自分が後攻で最初のターンなら、自分のエールデッキの上から2枚をアーカイブできる:自分のステージの#FLOW GLOWを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。\nアーツ：◇現行犯逮捕だ　20",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "やも",
+    "officialId": "1873",
+    "fetchedAt": "2026-12-08T07:26:14.440Z"
+  },
+  "hBP07-088": {
+    "name": "虎金妃笑虎",
+    "number": "hBP07-088",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ギフト虎の威　\n自分のバックポジションの#FLOW GLOWを持つ1stホロメン全員は相手から特殊ダメージを受けない。\nアーツ：黄◇みんなが居るから幸せだ！　50+\nこのターンに自分のステージのエールがアーカイブされていたなら、このアーツ+30。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "藤巳",
+    "officialId": "1874",
+    "fetchedAt": "2026-12-08T07:26:16.845Z"
+  },
+  "hBP07-089": {
+    "name": "虎金妃笑虎",
+    "number": "hBP07-089",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトっしゃ反撃抜刀　\n直前の相手のターンに自分の#FLOW GLOWを持つホロメンがダウンしていたなら、自分のデッキを2枚引く。自分のブルームエフェクト「っしゃ反撃抜刀」はターンに1回しか使えない。\nアーツ：黄スッゲーワクワクするしょ！！　50",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "蓮深ふみ",
+    "officialId": "1875",
+    "fetchedAt": "2026-12-08T07:26:19.269Z"
+  },
+  "hBP07-090": {
+    "name": "虎金妃笑虎",
+    "number": "hBP07-090",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトここで終わっちゃう虎じゃないんだ！　\n自分のアーカイブのエール2枚を#FLOW GLOWを持つ自分のホロメン1人に送れる。\nアーツ：黄黄ぶち上げる気合いだ！　80+白+50\nこのホロメンのエール1枚につき、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "pbj",
+    "officialId": "1876",
+    "fetchedAt": "2026-12-08T07:26:21.597Z"
+  },
+  "hBP07-091": {
+    "name": "ライブスタッフ",
+    "number": "hBP07-091",
+    "rarity": "C",
+    "typeRaw": "サポート・スタッフ",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "このカードは、自分のステージのエール1枚をアーカイブしなければ使えない。\n\n自分のアーカイブのファン1枚を自分のホロメンに付ける。付けたなら、自分のアーカイブのホロメン1枚を手札に戻す。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "海原カイロ",
+    "officialId": "1877",
+    "fetchedAt": "2026-12-08T07:26:24.137Z"
+  },
+  "hBP07-092": {
+    "name": "アーカイブパソコン",
+    "number": "hBP07-092",
+    "rarity": "U",
+    "typeRaw": "サポート・アイテム・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "自分のアーカイブのホロメン1～3枚をデッキに戻してシャッフルする。その後、自分のデッキを2枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "こぶりな とま",
+    "officialId": "1878",
+    "fetchedAt": "2026-12-08T07:26:26.452Z"
+  },
+  "hBP07-093": {
+    "name": "うまみー！",
+    "number": "hBP07-093",
+    "rarity": "C",
+    "typeRaw": "サポート・イベント",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "自分のコラボポジションの〈ベスティア・ゼータ〉を選ぶ。このターンの間、選んだホロメンのアーツ+40。その後、サイコロを1回振る。6以外なら、このカードをデッキに戻してシャッフルする。\n\n自分の〈うまみー！〉はターンに1回しか使えない。",
+    "mentions": [
+      "ベスティア・ゼータ",
+      "うまみー！"
+    ],
+    "colorsRaw": [],
+    "illustrator": "みゃーこ",
+    "officialId": "1879",
+    "fetchedAt": "2026-12-08T07:26:28.996Z"
+  },
+  "hBP07-094": {
+    "name": "ギリわるロボ",
+    "number": "hBP07-094",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "自分の手札すべてをデッキに戻してシャッフルする。そして自分のデッキを4枚引く。自分のライフが3以下なら、かわりに、お互いの手札すべてをデッキに戻してシャッフルする。そしてそれぞれのデッキを4枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "津田次郎",
+    "officialId": "1880",
+    "fetchedAt": "2026-12-08T07:26:31.418Z"
+  },
+  "hBP07-095": {
+    "name": "クロスインパクト",
+    "number": "hBP07-095",
+    "rarity": "C",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "このカードは、お互いのセンターホロメンが2ndホロメンでなければ使えない。\n\nお互いにサイコロを1回振る。自分の出た目の数が相手以上なら、このターンの間、自分のセンターホロメンのアーツ+100。自分の出た目の数が相手より小さいなら、自分のエールデッキの上から1枚を自分のホロメンに送る。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "green322",
+    "officialId": "1881",
+    "fetchedAt": "2026-12-08T07:26:33.953Z"
+  },
+  "hBP07-096": {
+    "name": "ちゃま旅",
+    "number": "hBP07-096",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "自分のバックポジションの〈赤井はあと〉1人を選ぶ。選んだホロメンを含め重なっているホロメンすべてを好きな順でデッキの下に戻す。このターンの間、自分の〈赤井はあと〉全員のアーツに必要な無色-1。",
+    "mentions": [
+      "赤井はあと"
+    ],
+    "colorsRaw": [],
+    "illustrator": "ミュシャ",
+    "officialId": "1882",
+    "fetchedAt": "2026-12-08T07:26:36.394Z"
+  },
+  "hBP07-097": {
+    "name": "時の支配者 -Promise-",
+    "number": "hBP07-097",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "このカードは、自分のステージのホロメン全員が#Promiseを持つホロメンでなければ使えない。\n\n自分のデッキから、#Promiseを持つホロメン2枚を公開し、手札に加える。そしてデッキをシャッフルする。その後、自分のライフが相手より少ないなら、自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "GIN",
+    "officialId": "1883",
+    "fetchedAt": "2026-12-08T07:26:38.828Z"
+  },
+  "hBP07-098": {
+    "name": "ビッグゴッドミオーンの占い",
+    "number": "hBP07-098",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "このカードは、自分の推しホロメンが〈大神ミオ〉でなければ使えない。\n\n自分のデッキの上から3枚を公開する。このターンの間、この能力で公開したサポートカード1枚につき、自分のステージのホロメン全員のアーツ+20。そして公開したカードを好きな順でデッキの上に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [
+      "大神ミオ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "samo*cha",
+    "officialId": "1884",
+    "fetchedAt": "2026-12-08T07:26:41.304Z"
+  },
+  "hBP07-099": {
+    "name": "ブヒー！",
+    "number": "hBP07-099",
+    "rarity": "C",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "自分のデッキを2枚引く。その後、直前の相手のターンに自分のホロメンがダウンしていたなら、自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。さらに、直前の相手のターンにダウンしていた自分のホロメンが〈ラプラス・ダークネス〉なら、自分のデッキを2枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [
+      "ラプラス・ダークネス"
+    ],
+    "colorsRaw": [],
+    "illustrator": "さかなへん",
+    "officialId": "1885",
+    "fetchedAt": "2026-12-08T07:26:43.699Z"
+  },
+  "hBP07-100": {
+    "name": "フロンティアスピリット",
+    "number": "hBP07-100",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "自分のアーカイブの〈AZKi〉1枚を手札に戻す。その後、自分のアーカイブの〈フロンティアスピリット〉1枚につき、自分のアーカイブのエール1枚を自分の〈AZKi〉1人に送る。\n\n自分の〈フロンティアスピリット〉はターンに1回しか使えない。",
+    "mentions": [
+      "AZKi",
+      "フロンティアスピリット"
+    ],
+    "colorsRaw": [],
+    "illustrator": "古弥月",
+    "officialId": "1886",
+    "fetchedAt": "2026-12-08T07:26:46.248Z"
+  },
+  "hBP07-101": {
+    "name": "ASMRマイク",
+    "number": "hBP07-101",
+    "rarity": "C",
+    "typeRaw": "サポート・ツール",
+    "tags": [
+      "#Buzzグッズ"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "◆Buzzホロメンに付いていたら能力追加\n\nこのホロメンのアーツに必要な無色-1。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "ミュシャ",
+    "officialId": "1887",
+    "fetchedAt": "2026-12-08T07:26:48.668Z"
+  },
+  "hBP07-102": {
+    "name": "角巻わためのハンマー",
+    "number": "hBP07-102",
+    "rarity": "U",
+    "typeRaw": "サポート・ツール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "このツールが付いている〈角巻わため〉のアーツ+20。\n\n◆2ndの〈角巻わため〉に付いていたら能力追加\n\n■[センターポジション限定]このホロメンのアーツ+30。\n\n■[センターポジション限定]このホロメンがアーツを使った時、サイコロを1回振る。3か5なら、このホロメン以外の自分のホロメン1人に特殊ダメージ50を与える。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "角巻わため"
+    ],
+    "colorsRaw": [],
+    "illustrator": "みゃーこ",
+    "officialId": "1888",
+    "fetchedAt": "2026-12-08T07:26:51.092Z"
+  },
+  "hBP07-103": {
+    "name": "ギラファノコギリクワガタ",
+    "number": "hBP07-103",
+    "rarity": "U",
+    "typeRaw": "サポート・ツール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "このツールが付いている〈桃鈴ねね〉のアーツ+20。\n\n◆1st以上の〈桃鈴ねね〉に付いていたら能力追加\n\nこのホロメンのアーツダメージは軽減されない。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "桃鈴ねね"
+    ],
+    "colorsRaw": [],
+    "illustrator": "あす",
+    "officialId": "1889",
+    "fetchedAt": "2026-12-08T07:26:53.408Z"
+  },
+  "hBP07-104": {
+    "name": "Thorn",
+    "number": "hBP07-104",
+    "rarity": "U",
+    "typeRaw": "サポート・ツール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "このツールが付いている〈エリザベス・ローズ・ブラッドフレイム〉のアーツ+20。\n\n◆2ndの〈エリザベス・ローズ・ブラッドフレイム〉に付いていたら能力追加\n\nこのホロメンのHPが減っているなら、このホロメンのアーツ+20。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "エリザベス・ローズ・ブラッドフレイム"
+    ],
+    "colorsRaw": [],
+    "illustrator": "GIN",
+    "officialId": "1890",
+    "fetchedAt": "2026-12-08T07:26:55.739Z"
+  },
+  "hBP07-105": {
+    "name": "BAZO",
+    "number": "hBP07-105",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのアーツ+10。\n\n◆〈ベスティア・ゼータ〉に付いていたら能力追加\n\nこのホロメンがアーツを使った時、自分のアーカイブのファン1枚を手札に戻す。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "ベスティア・ゼータ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はたほまめ",
+    "officialId": "1891",
+    "fetchedAt": "2026-12-08T07:26:58.040Z"
+  },
+  "hBP07-106": {
+    "name": "ハトタウロス",
+    "number": "hBP07-106",
+    "rarity": "U",
+    "typeRaw": "サポート・マスコット",
+    "tags": [
+      "#白上'sキャラクター"
+    ],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈大神ミオ〉に付いていたら能力追加\n\nこのホロメンがコラボした時、このホロメンに付いている〈ハトタウロス〉1枚をデッキの上に戻せる:自分のアーカイブのホロメン1枚を手札に戻す。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "大神ミオ",
+      "ハトタウロス"
+    ],
+    "colorsRaw": [],
+    "illustrator": "津田次郎",
+    "officialId": "1892",
+    "fetchedAt": "2026-12-08T07:27:00.649Z"
+  },
+  "hBP07-107": {
+    "name": "Boros",
+    "number": "hBP07-107",
+    "rarity": "U",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈オーロ・クロニー〉に付いていたら能力追加\n\nこのゲーム中に、自分の〈オーロ・クロニー〉のSP推しスキル「時間の典獄」を使っていたなら、このホロメンのアーツ+20。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "オーロ・クロニー"
+    ],
+    "colorsRaw": [],
+    "illustrator": "しまりすゆきち",
+    "officialId": "1893",
+    "fetchedAt": "2026-12-08T07:27:02.998Z"
+  },
+  "hBP07-108": {
+    "name": "Zecretary",
+    "number": "hBP07-108",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "■このファンが付いているホロメンがアーツを使う時、自分の推しホロメンが〈ベスティア・ゼータ〉なら、このファンを白エールとしても扱う。\n\n■相手のターンで、このファンが付いているホロメンがダメージを受けた時、このファンをアーカイブする。\n\nこのファンは、自分の〈ベスティア・ゼータ〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "ベスティア・ゼータ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "888BUN",
+    "officialId": "1894",
+    "fetchedAt": "2026-12-08T07:27:05.414Z"
+  },
+  "hBP07-109": {
+    "name": "Kronies",
+    "number": "hBP07-109",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "このファンが付いているホロメンのアーツ+10。\n\nこのファンは、自分の〈オーロ・クロニー〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "オーロ・クロニー"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はたほまめ",
+    "officialId": "1895",
+    "fetchedAt": "2026-12-08T07:27:07.953Z"
+  },
+  "hBP07-110": {
+    "name": "ねっ子",
+    "number": "hBP07-110",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "[ターンに1回]このファンが付いているホロメンのBloomレベルが上がった時、自分のデッキを1枚引く。\n\nこのファンは、自分の〈桃鈴ねね〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "桃鈴ねね"
+    ],
+    "colorsRaw": [],
+    "illustrator": "あす",
+    "officialId": "1896",
+    "fetchedAt": "2026-12-08T07:27:10.459Z"
+  }
+}

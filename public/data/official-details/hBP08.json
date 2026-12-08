@@ -1,0 +1,3120 @@
+{
+  "hBP08-001": {
+    "name": "IRyS",
+    "number": "hBP08-001",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ネフィリムの祝福[ターンに1回]自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。選んだホロメンに紫エールが付いているなら、かわりに、そのホロメンのアーツ+50。\nSP推しスキル：[ホロパワー:-2]HOPE and DESPAIR[ゲームに1回]自分の〈IRyS〉全員のエール1枚につき、自分のデッキを1枚引く。その後、自分の〈IRyS〉全員の紫エール1枚につき、自分のデッキの上から1枚をホロパワーにする。",
+    "mentions": [
+      "IRyS"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "砂利さや(か)",
+    "officialId": "2204",
+    "fetchedAt": "2026-12-08T07:27:37.497Z"
+  },
+  "hBP08-002": {
+    "name": "セシリア・イマーグリーン",
+    "number": "hBP08-002",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "推しステージスキル：Justiceの古代自動人形自分の〈セシリア・イマーグリーン〉全員は、リセットステップでアクティブにならない。\n推しスキル：[ホロパワー:-2]SPIN TO WIN![ターンに1回]自分のエールデッキの上から2枚を自分のお休みしている〈セシリア・イマーグリーン〉に割り振って送る。その後、この能力でエールを送られたホロメン全員をアクティブにする。",
+    "mentions": [
+      "セシリア・イマーグリーン"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "むっちりしいたけ",
+    "officialId": "2205",
+    "fetchedAt": "2026-12-08T07:27:39.808Z"
+  },
+  "hBP08-003": {
+    "name": "FUWAMOCO",
+    "number": "hBP08-003",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "推しステージスキル：準備は出来てるよね!自分の[〈フワワ・アビスガード〉と〈モココ・アビスガード〉]に付いている赤エールすべては、青エールとしても扱う。\n推しスキル：[ホロパワー:-2]みんなの笑顔はモココが守る![ターンに1回]自分のステージに赤エールがあるなら、自分のアーカイブの#Adventを持つホロメン1枚を手札に戻す。青エールがあるなら、自分のアーカイブのエール1枚を自分の#Adventを持つホロメンに送る。",
+    "mentions": [
+      "フワワ・アビスガード",
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "望田とうり",
+    "officialId": "2206",
+    "fetchedAt": "2026-12-08T07:27:42.156Z"
+  },
+  "hBP08-004": {
+    "name": "水宮枢",
+    "number": "hBP08-004",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-1]すうだけ見てたらいいのにね[ターンに1回]相手のセンターホロメンを選ぶ。次の相手のターンが終了するまで、選んだホロメンのバトンタッチに必要な無色+3。\nSP推しスキル：[ホロパワー:-2]いけいけどんどん！[ゲームに1回]相手のバックホロメン1人に、相手のセンターホロメンが受けているダメージと同じ数値の特殊ダメージを与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "おにねこ",
+    "officialId": "2207",
+    "fetchedAt": "2026-12-08T07:27:44.485Z"
+  },
+  "hBP08-005": {
+    "name": "鷹嶺ルイ",
+    "number": "hBP08-005",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "推しステージスキル：もう金曜だねルイ姉自分のターンが終了する時、自分のセンターホロメンが〈鷹嶺ルイ〉で、自分のコラボホロメンがいるなら、手札が4枚になるまで、自分のデッキを引く。\n推しスキル：[ホロパワー:-2]ホイサホイサ[ターンに1回]自分の手札2枚をアーカイブする。この能力で2枚アーカイブしたなら、相手のDebut以外の[センターホロメンとコラボホロメン]に特殊ダメージ50を与える。",
+    "mentions": [
+      "鷹嶺ルイ"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "GULI",
+    "officialId": "2208",
+    "fetchedAt": "2026-12-08T07:27:46.807Z"
+  },
+  "hBP08-006": {
+    "name": "一伊那尓栖",
+    "number": "hBP08-006",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "推しステージスキル：WORLD DOMINATION相手のステージのホロメン全員が、相手の推しホロメンと異なる色を持つなら、自分の〈一伊那尓栖〉全員のアーツは、エールを必要とせずに使える。\n推しスキル：[ホロパワー:-X]Ina'nisの色彩[ターンに1回]この能力でアーカイブしたホロパワー1枚につき、相手のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンは、すべての色を持つホロメンとして扱う。",
+    "mentions": [
+      "一伊那尓栖"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "ツバメノ",
+    "officialId": "2209",
+    "fetchedAt": "2026-12-08T07:27:49.124Z"
+  },
+  "hBP08-007": {
+    "name": "音乃瀬奏",
+    "number": "hBP08-007",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]奏でるメロディー[ターンに1回]自分のターンが終了する時、このターンに自分の〈音乃瀬奏〉がセンターポジションでアーツを使っていたなら使える:自分のセンターホロメンと自分の#ReGLOSSを持つバックホロメン1人を交代させる。\nSP推しスキル：[ホロパワー:-1]ぱちぱちありがとう！[ゲームに1回]自分のエールデッキの上から3枚を自分のセンターホロメンの〈音乃瀬奏〉に送る。このターンが終了する時、自分のステージのエール3枚をアーカイブする。",
+    "mentions": [
+      "音乃瀬奏"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "81",
+    "officialId": "2210",
+    "fetchedAt": "2026-12-08T07:27:51.656Z"
+  },
+  "hBP08-008": {
+    "name": "IRyS",
+    "number": "hBP08-008",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトPromise of Spring　\n自分が後攻で最初のターンなら、自分のステージの#Promiseを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+30。さらに、自分のステージに紫エールがあるなら、自分のデッキを1枚引く。\nアーツ：◇芽吹く春　30",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "なかゥま",
+    "officialId": "2211",
+    "fetchedAt": "2026-12-08T07:27:53.963Z"
+  },
+  "hBP08-009": {
+    "name": "IRyS",
+    "number": "hBP08-009",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト分かり合える日が来るかもね　\n自分のホロパワーを見る。その中からサポートカード1枚を公開し、手札に加える。そしてホロパワーをシャッフルする。手札に加えたなら、自分のデッキの上から1枚をホロパワーにする。\nアーツ：◇あたしはもっと深いところを見てるの　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "illustrator": "ムロマキ",
+    "officialId": "2212",
+    "fetchedAt": "2026-12-08T07:27:56.496Z"
+  },
+  "hBP08-010": {
+    "name": "IRyS",
+    "number": "hBP08-010",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトRace with Me!!　\n自分のデッキから、[〈Bloom＆Gloom〉か〈GuyRyS〉]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇I am Lightning Speed　40",
+    "mentions": [
+      "Bloom＆Gloom",
+      "GuyRyS"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "せき",
+    "officialId": "2213",
+    "fetchedAt": "2026-12-08T07:27:59.119Z"
+  },
+  "hBP08-011": {
+    "name": "IRyS",
+    "number": "hBP08-011",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトThe Hot Pink One　\nこのホロメンに白エールが付いているなら、自分のデッキを1枚引く。\nアーツ：◇Hot Ending　30\nこのホロメンに紫エールが付いているなら、自分のデッキを1枚引く。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "VIGORE",
+    "officialId": "2214",
+    "fetchedAt": "2026-12-08T07:28:01.584Z"
+  },
+  "hBP08-012": {
+    "name": "IRyS",
+    "number": "hBP08-012",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト希望が照らす轍　\n自分のステージのエール1枚をエールデッキの下に戻せる:自分のエールデッキの上から1枚を自分の〈IRyS〉に送る。\nアーツ：白◇片や天使 片や悪魔　50\nこのホロメンに紫エールが付いているなら、相手のセンターホロメンに特殊ダメージ20を与える。",
+    "mentions": [
+      "IRyS"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "せき",
+    "officialId": "2215",
+    "fetchedAt": "2026-12-08T07:28:04.065Z"
+  },
+  "hBP08-013": {
+    "name": "IRyS",
+    "number": "hBP08-013",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフト勝利のティータイム　\nこのホロメンが相手のホロメンをダウンさせた時、自分のデッキの上から1枚をホロパワーにする。\nアーツ：白◇萌え萌えキュンしちゃった？　70+紫+50\nこのホロメンに紫エールが付いているなら、このアーツ+50。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "xu chan",
+    "officialId": "2216",
+    "fetchedAt": "2026-12-08T07:28:07.080Z"
+  },
+  "hBP08-014": {
+    "name": "IRyS",
+    "number": "hBP08-014",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト絶望に残った光　\n相手のセンターホロメンに特殊ダメージ30を与える。さらに、このホロメンに紫エールが付いているなら、相手のコラボホロメンに特殊ダメージ30を与える。\nアーツ：白◇◇プリズマティック・アンセム　130+赤+50\nこのターンの間、このホロメンの紫エール1枚につき、自分のステージのホロメン全員のアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "EEJU",
+    "officialId": "2217",
+    "fetchedAt": "2026-12-08T07:28:09.934Z"
+  },
+  "hBP08-015": {
+    "name": "ときのそら",
+    "number": "hBP08-015",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフト私に勝てるかな？　\nこのホロメンが相手のホロメンから受けるアーツダメージ-10。\nアーツ：◇ナインダーツ　20",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "Amone",
+    "officialId": "2218",
+    "fetchedAt": "2026-12-08T07:28:12.400Z"
+  },
+  "hBP08-016": {
+    "name": "ときのそら",
+    "number": "hBP08-016",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "アーツ：◇Stairway to the Stars　30\n自分のステージに〈ときのそら〉が3人以上いるなら、自分のデッキを1枚引く。\nアーツ：白◇◇あの時の空へ…　90",
+    "mentions": [
+      "ときのそら"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "Wan1",
+    "officialId": "2219",
+    "fetchedAt": "2026-12-08T07:28:14.828Z"
+  },
+  "hBP08-017": {
+    "name": "ときのそら",
+    "number": "hBP08-017",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト「ヴァ！」　\n自分のデッキから、〈あん肝〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：白◇みんな、ぬんぬん進んでいこーう　40+\n自分のステージに#0期生を持つ2ndホロメンがいるなら、このアーツ+20。",
+    "mentions": [
+      "あん肝"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "おるだん",
+    "officialId": "2220",
+    "fetchedAt": "2026-12-08T07:28:17.306Z"
+  },
+  "hBP08-018": {
+    "name": "ときのそら",
+    "number": "hBP08-018",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトアイドルになりたいわたし　\n[センターポジション・コラボポジション限定]自分のデッキを2枚引く。\nアーツ：白◇◇◇盛り上がってくれたらうれしいな！　150赤+50\n自分の推しホロメンが〈ときのそら〉なら、自分のステージの他の〈ときのそら〉1人を選ぶ。このターンの間、選んだホロメンのアーツは、相手の2ndのバックホロメンも対象にできる。",
+    "mentions": [
+      "ときのそら"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "つなかわ",
+    "officialId": "2221",
+    "fetchedAt": "2026-12-08T07:28:19.729Z"
+  },
+  "hBP08-019": {
+    "name": "ラオーラ・パンテーラ",
+    "number": "hBP08-019",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#ケモミミ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフトボナペティート -楽しい食事-　\n■このホロメンに〈Chattino〉が付いていないなら、このホロメンのアーツに必要な白-1。\n\n■このホロメンに〈Chattino〉が付いているなら、このホロメンのHP+30。\nアーツ：白この幸せをシェアしよう　10\nこのホロメンに〈Chattino〉が付いていないなら、自分のデッキから、〈Chattino〉1枚をこのホロメンに付ける。そしてデッキをシャッフルする。",
+    "mentions": [
+      "Chattino"
+    ],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "にゃまそ",
+    "officialId": "2222",
+    "fetchedAt": "2026-12-08T07:28:22.267Z"
+  },
+  "hBP08-020": {
+    "name": "響咲リオナ",
+    "number": "hBP08-020",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトセクシーダンスクィーン　\n自分のデッキの上から1～2枚をアーカイブできる:アーカイブしたカード1枚につき、自分のデッキを1枚引く。\nアーツ：白◇挑戦のまなざし　110+赤+50\nこのターンに自分のデッキからカードを3枚以上アーカイブしていたなら、このアーツ+40。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 180,
+    "bloom": "2nd",
+    "illustrator": "耳ン",
+    "officialId": "2223",
+    "fetchedAt": "2026-12-08T07:28:24.709Z"
+  },
+  "hBP08-021": {
+    "name": "セシリア・イマーグリーン",
+    "number": "hBP08-021",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトAutomaton，Roll Out!　\n自分が後攻で最初のターンなら、自分のデッキから、〈Otomo〉2枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇祝祭を響かせよう　30",
+    "mentions": [
+      "Otomo"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "misyune",
+    "officialId": "2224",
+    "fetchedAt": "2026-12-08T07:28:27.127Z"
+  },
+  "hBP08-022": {
+    "name": "セシリア・イマーグリーン",
+    "number": "hBP08-022",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフトエスケープメント　\nこのホロメンがバトンタッチしてバックポジションに移動した時、このホロメンをお休みさせる。\nアーツ：◇エレガントに行くのです　20",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "おとうふ",
+    "officialId": "2225",
+    "fetchedAt": "2026-12-08T07:28:29.660Z"
+  },
+  "hBP08-023": {
+    "name": "セシリア・イマーグリーン",
+    "number": "hBP08-023",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト一緒に居てくれる時間　\nこのホロメンをお休みさせることができる。その後、自分のお休みしている#Justiceを持つホロメンが2人以上いるなら、自分のホロメン1人のHP50回復。\nアーツ：緑とってもとっても特別！　40",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "加川壱互",
+    "officialId": "2226",
+    "fetchedAt": "2026-12-08T07:28:31.975Z"
+  },
+  "hBP08-024": {
+    "name": "セシリア・イマーグリーン",
+    "number": "hBP08-024",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフトグーテ・ライゼ -良き旅を-　\n[センターポジション・コラボポジション限定]相手のメインステップの間、自分のお休みしている〈セシリア・イマーグリーン〉全員のHPは相手の能力で減らず、変動しない。\nアーツ：緑風の赴くままに　60\nこのホロメンをお休みさせる。",
+    "mentions": [
+      "セシリア・イマーグリーン"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "雨ノ坂のの",
+    "officialId": "2227",
+    "fetchedAt": "2026-12-08T07:28:34.294Z"
+  },
+  "hBP08-025": {
+    "name": "セシリア・イマーグリーン",
+    "number": "hBP08-025",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト喫茶の時間　\n自分のお休みしている#Justiceを持つホロメンが2人以上いるなら、このターンの間、自分のステージのホロメン全員のアーツ+20。\nアーツ：◇休憩も大事でしょ？　30",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "宮波",
+    "officialId": "2228",
+    "fetchedAt": "2026-12-08T07:28:36.831Z"
+  },
+  "hBP08-026": {
+    "name": "セシリア・イマーグリーン",
+    "number": "hBP08-026",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト機巧のシュトライヒ　\n自分のお休みしている#Justiceを持つホロメンが2人以上いるなら、このターンの間、このホロメンのアーツ+50。\nアーツ：緑◇奏楽のヴィンデ　90青+50",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "moguta",
+    "officialId": "2229",
+    "fetchedAt": "2026-12-08T07:28:39.259Z"
+  },
+  "hBP08-027": {
+    "name": "セシリア・イマーグリーン",
+    "number": "hBP08-027",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#語学"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト絡繰のラプソディー　\n自分のお休みしている#Justiceを持つホロメン1人につき、自分のアーカイブのエール1枚をこのホロメンに送る。\nアーツ：緑◇◇◇翠嵐のシュトルム　200黄+50\n自分のお休みしている#Justiceを持つホロメン1人につき、自分のデッキを1枚引く。その後、このホロメンをお休みさせる。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "たゆたれお",
+    "officialId": "2230",
+    "fetchedAt": "2026-12-08T07:28:41.807Z"
+  },
+  "hBP08-028": {
+    "name": "アキ・ローゼンタール",
+    "number": "hBP08-028",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#ハーフエルフ",
+      "#お酒",
+      "#サマー"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトホロナツ大盛りパフェ　\n自分のツールが付いている〈アキ・ローゼンタール〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。選んだホロメンがBuzzホロメンか2ndホロメンなら、かわりに、そのホロメンのアーツ+50。\nアーツ：緑◇一口食べる？　50\n自分のツールが付いているホロメン1人のHP30回復。",
+    "mentions": [
+      "アキ・ローゼンタール"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "宮間知佳慕",
+    "officialId": "2231",
+    "fetchedAt": "2026-12-08T07:28:44.229Z"
+  },
+  "hBP08-029": {
+    "name": "風真いろは",
+    "number": "hBP08-029",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフトSecret Love -Iroha-　\n[コラボポジション限定][ターンに1回]相手のターンで、自分の#秘密結社holoXを持つセンターホロメンがアーツダメージを受けた時、自分のデッキの上から1枚をホロパワーにする。\nアーツ：緑極秘任務遂行中でござる　20",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "墓無",
+    "officialId": "2232",
+    "fetchedAt": "2026-12-08T07:28:46.538Z"
+  },
+  "hBP08-030": {
+    "name": "パヴォリア・レイネ",
+    "number": "hBP08-030",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#トリ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト一歩ずつ　\n自分の手札の#ID2期生を持つホロメン1枚をアーカイブできる:自分のエールデッキの上から1枚を自分のバックホロメンに送る。\nアーツ：◇以後　お見知りおきを…　10",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "WOODDAK",
+    "officialId": "2233",
+    "fetchedAt": "2026-12-08T07:28:48.863Z"
+  },
+  "hBP08-031": {
+    "name": "パヴォリア・レイネ",
+    "number": "hBP08-031",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#トリ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフトSPY-C1000　\n[センターポジション・コラボポジション限定][ターンに1回]自分のターンで、自分のエールがアーカイブに置かれた時、自分のデッキを1枚引く。\nアーツ：緑◇GWS+　60\n自分のエールデッキの上から1枚をアーカイブする。その後、自分のステージのエール1色につき、自分のホロメン1人のHP10回復。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 250,
+    "bloom": "1st",
+    "illustrator": "飯田ぽち。",
+    "officialId": "2234",
+    "fetchedAt": "2026-12-08T07:28:51.238Z"
+  },
+  "hBP08-032": {
+    "name": "パヴォリア・レイネ",
+    "number": "hBP08-032",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#トリ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト新しい旅へ　\n自分のステージの2ndホロメンの[〈クレイジー・オリー〉か〈アーニャ・メルフィッサ〉]1人を選ぶ。このターンの間、選んだホロメンのアーツ+70。\nアーツ：◇◇ストラクチュラル・カラー　80+青+50\n自分の〈パヴォリア・レイネ〉以外の#ID2期生を持つホロメンに紫エールか黄エールが付いているなら、このアーツ+70。",
+    "mentions": [
+      "クレイジー・オリー",
+      "アーニャ・メルフィッサ",
+      "パヴォリア・レイネ"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 180,
+    "bloom": "2nd",
+    "illustrator": "chida",
+    "officialId": "2235",
+    "fetchedAt": "2026-12-08T07:28:53.560Z"
+  },
+  "hBP08-033": {
+    "name": "パヴォリア・レイネ",
+    "number": "hBP08-033",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID2期生",
+      "#トリ",
+      "#絵"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト監視者の眼差し　\n自分のエールデッキから、エール1枚を自分の#IDを持つホロメンに送る。そしてエールデッキをシャッフルする。\nアーツ：緑◇◇ノックアウト・ツイスト　140青+50\n自分のアーカイブのエール1～2枚を自分の〈パヴォリア・レイネ〉1人に送る。",
+    "mentions": [
+      "パヴォリア・レイネ"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "Ritae",
+    "officialId": "2236",
+    "fetchedAt": "2026-12-08T07:28:56.099Z"
+  },
+  "hBP08-034": {
+    "name": "モココ・アビスガード",
+    "number": "hBP08-034",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトFUWAMOCOを信じて！　\n自分が後攻で最初のターンなら、自分のデッキから、Debutホロメンの[〈フワワ・アビスガード〉と〈モココ・アビスガード〉]1枚ずつをステージに出す。そしてデッキをシャッフルする。\nアーツ：◇あなたのもこもこなモココ　30",
+    "mentions": [
+      "フワワ・アビスガード",
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "marumoru",
+    "officialId": "2237",
+    "fetchedAt": "2026-12-08T07:28:58.417Z"
+  },
+  "hBP08-035": {
+    "name": "モココ・アビスガード",
+    "number": "hBP08-035",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "アーツ：赤やったぁ大勝ちだ！！　10+\nこのホロメンに青エールが付いているなら、このアーツ+30。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "VIGORE",
+    "officialId": "2238",
+    "fetchedAt": "2026-12-08T07:29:00.756Z"
+  },
+  "hBP08-036": {
+    "name": "モココ・アビスガード",
+    "number": "hBP08-036",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトドキドキDoggy -Mococo-　\n自分のデッキから、[〈ペロ〉か〈Ruffians〉か〈いたずらなRuffians〉]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇ふたりは“BAU” DOL☆★　40",
+    "mentions": [
+      "ペロ",
+      "Ruffians",
+      "いたずらなRuffians"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "松浦健人",
+    "officialId": "2239",
+    "fetchedAt": "2026-12-08T07:29:03.080Z"
+  },
+  "hBP08-037": {
+    "name": "モココ・アビスガード",
+    "number": "hBP08-037",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトトゥインクル・アイドル　\n自分のステージに〈フワワ・アビスガード〉がいるなら、相手のセンターホロメンかコラボホロメンに特殊ダメージ20を与える。\nアーツ：赤赤がんBAUるねー！　30\nこのホロメンに青エールが2枚以上付いているなら、自分のエールデッキの上から1枚を自分の〈フワワ・アビスガード〉に送る。",
+    "mentions": [
+      "フワワ・アビスガード"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "株式会社スタジオヴィガ",
+    "officialId": "2240",
+    "fetchedAt": "2026-12-08T07:29:05.627Z"
+  },
+  "hBP08-038": {
+    "name": "モココ・アビスガード",
+    "number": "hBP08-038",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト魔法の武器だもん！　\n自分の推しホロメンが青の〈FUWAMOCO〉なら、自分のアーカイブの#Adventを持つホロメン1枚を手札に戻す。\nアーツ：◇◇勝つのはモココだよ！　100緑+50",
+    "mentions": [
+      "FUWAMOCO"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "Honshin",
+    "officialId": "2241",
+    "fetchedAt": "2026-12-08T07:29:08.054Z"
+  },
+  "hBP08-039": {
+    "name": "モココ・アビスガード",
+    "number": "hBP08-039",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト深淵からの信頼　\n自分のステージに青エールが6枚以上あるなら、自分のお休みしている〈フワワ・アビスガード〉1人をアクティブにする。\nアーツ：赤赤赤もこもこバウンティハンター　90+紫+50\nこのホロメンの青エール1枚につき、このアーツ+20。その後、このホロメンの青エールを好きな枚数選び、自分の〈フワワ・アビスガード〉1人に付け替える。",
+    "mentions": [
+      "フワワ・アビスガード"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "茶ちえ",
+    "officialId": "2242",
+    "fetchedAt": "2026-12-08T07:29:10.592Z"
+  },
+  "hBP08-040": {
+    "name": "百鬼あやめ",
+    "number": "hBP08-040",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト桜の気配に誘われて　\nこのホロメンに〈鬼神刀「阿修羅」〉が付いていて、相手のコラボホロメンがいないなら、相手は、自身のバックホロメン1人をコラボポジションに移動させる（移動はコラボとしては扱わない）。\nアーツ：赤◇お花見デート　30+\n自分のアーカイブの赤エール1枚につき、このアーツ+10。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [
+      "鬼神刀「阿修羅」"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 220,
+    "bloom": "1st",
+    "illustrator": "氷菜",
+    "officialId": "2243",
+    "fetchedAt": "2026-12-08T07:29:13.021Z"
+  },
+  "hBP08-041": {
+    "name": "小鳥遊キアラ",
+    "number": "hBP08-041",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフト不死鳥式エアロビ　\n相手のターンで、このホロメンがダウンした時、このホロメンをアーカイブするかわりに手札に戻せる。\nアーツ：◇\"熱狂的な夜\"は実在する!!!　20\n自分のデッキの上から1枚をアーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "chida",
+    "officialId": "2244",
+    "fetchedAt": "2026-12-08T07:29:15.555Z"
+  },
+  "hBP08-042": {
+    "name": "小鳥遊キアラ",
+    "number": "hBP08-042",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトグーテンモルゲン -穏やかな朝-　\n自分の手札1～3枚をアーカイブできる:自分のステージのホロメン1人を選ぶ。この能力でアーカイブしたカード1枚につき、このターンの間、選んだホロメンのアーツ+10。\nアーツ：赤キワワとチョンカーズ＆スムージー　40",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "Amone",
+    "officialId": "2245",
+    "fetchedAt": "2026-12-08T07:29:17.875Z"
+  },
+  "hBP08-043": {
+    "name": "小鳥遊キアラ",
+    "number": "hBP08-043",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト火ノ鳥剣舞　\n自分のアーカイブにホロメンが10枚以上あるなら、このターンの間、このホロメンのアーツに必要な赤-2。\nアーツ：赤赤生き抜く覚悟　50\n自分のステージのホロメン全員が#Mythを持つホロメンなら、自分のデッキの上から1枚をホロパワーにする。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 240,
+    "bloom": "1st",
+    "illustrator": "huke",
+    "officialId": "2246",
+    "fetchedAt": "2026-12-08T07:29:20.416Z"
+  },
+  "hBP08-044": {
+    "name": "小鳥遊キアラ",
+    "number": "hBP08-044",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフト光、再び灯りて　\n自分のメインステップで、自分のアーカイブにホロメンが10枚以上あるなら、自分のホロメンを、アーカイブのこのホロメンを使ってBloomできる（この能力は、アーカイブにある時のみ使える）。\nアーツ：赤赤不敵なるファイヤーフォーゲル　100紫+50\n自分のデッキの上から1～3枚をアーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 170,
+    "bloom": "2nd",
+    "illustrator": "びび",
+    "officialId": "2247",
+    "fetchedAt": "2026-12-08T07:29:22.731Z"
+  },
+  "hBP08-045": {
+    "name": "ハコス・ベールズ",
+    "number": "hBP08-045",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Promise",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト今年は豊作になりそうやねん！　\nこのターンの間、自分の推しホロメンの〈ハコス・ベールズ〉と自分のステージの〈ハコス・ベールズ〉の能力でサイコロを振る時、そのサイコロの目の数すべてを倍の数として扱う。\nアーツ：赤ボクはボクらしく生きたい。　50+緑+50\n自分のステージのホロメン1人を選び、サイコロを1回振る。出た目の数1につき、このターンの間、選んだホロメンのアーツ+10。",
+    "mentions": [
+      "ハコス・ベールズ"
+    ],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "Buri",
+    "officialId": "2248",
+    "fetchedAt": "2026-12-08T07:29:25.062Z"
+  },
+  "hBP08-046": {
+    "name": "エリザベス・ローズ・ブラッドフレイム",
+    "number": "hBP08-046",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフトマジェスティック・デヴォーション　\n[コラボポジション限定]相手のターンで、このホロメン以外の自分の#Justiceを持つホロメンがダウンした時、自分のデッキから、2ndホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：赤スイートトゥース　30",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "WOODDAK",
+    "officialId": "2249",
+    "fetchedAt": "2026-12-08T07:29:27.608Z"
+  },
+  "hBP08-047": {
+    "name": "水宮枢",
+    "number": "hBP08-047",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトはい、天才！　\n自分が後攻で最初のターンなら、自分のデッキを1枚引き、相手のセンターホロメンのバトンタッチに必要な無色1つにつき、自分のデッキを1枚引く。\nアーツ：青すうの充電たりてる？　30",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "ZETTO",
+    "officialId": "2250",
+    "fetchedAt": "2026-12-08T07:29:30.030Z"
+  },
+  "hBP08-048": {
+    "name": "水宮枢",
+    "number": "hBP08-048",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトけはいあり183cm　\n自分のステージのエール1枚をアーカイブできる:自分のデッキから、〈けはい〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇つよい。でかい。大きい。　30",
+    "mentions": [
+      "けはい"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "illustrator": "柚杞ゆぎな",
+    "officialId": "2251",
+    "fetchedAt": "2026-12-08T07:29:32.578Z"
+  },
+  "hBP08-049": {
+    "name": "水宮枢",
+    "number": "hBP08-049",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフト君との電話ひとりじめ　\n[コラボポジション限定]自分の#FLOW GLOWを持つセンターホロメンがいるなら、相手のホロメンのアーツは、自分のコラボホロメンしか対象にできない。ただし、特殊ダメージは除く。\nアーツ：青◇君さえよかったらもっとはなそ　50",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 140,
+    "bloom": "1st",
+    "illustrator": "赤木渉",
+    "officialId": "2252",
+    "fetchedAt": "2026-12-08T07:29:34.923Z"
+  },
+  "hBP08-050": {
+    "name": "水宮枢",
+    "number": "hBP08-050",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフト君に任せちゃおうかな？　\n相手のターンで、このホロメンがダウンした時、自分のエールデッキの上から1枚を自分のバックホロメンに送る。\nアーツ：青雪だるまつくろっ　20\n自分のアーカイブのエール1枚を自分のホロメンに送る。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "Cranee",
+    "officialId": "2253",
+    "fetchedAt": "2026-12-08T07:29:37.465Z"
+  },
+  "hBP08-051": {
+    "name": "水宮枢",
+    "number": "hBP08-051",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフト愛のエゴサ　\n[センターポジション限定]自分の〈水宮枢〉がコラボした時、相手のセンターホロメンを選ぶ。次の相手のターンが終了するまで、選んだホロメンのバトンタッチに必要な無色+1。\nアーツ：青◇8時間35分　40\n自分のエールデッキの上から1枚を自分の〈水宮枢〉に送る。",
+    "mentions": [
+      "水宮枢"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "れーかるる",
+    "officialId": "2254",
+    "fetchedAt": "2026-12-08T07:29:39.784Z"
+  },
+  "hBP08-052": {
+    "name": "水宮枢",
+    "number": "hBP08-052",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "アーツ：青元気の出るグミ　70赤+50\n相手のセンターホロメンのバトンタッチに必要な無色が5つ以上なら、自分のエールデッキの上から1枚を自分の〈水宮枢〉に送る。\nアーツ：青◇◇◇グミうまい　180赤+50",
+    "mentions": [
+      "水宮枢"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "ごろー＊",
+    "officialId": "2255",
+    "fetchedAt": "2026-12-08T07:29:42.119Z"
+  },
+  "hBP08-053": {
+    "name": "水宮枢",
+    "number": "hBP08-053",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#FLOW GLOW"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフトしゅぴしゅわ～～っ！！！！　\n[センターポジション限定]相手のセンターホロメンのバトンタッチに必要な無色が5つ以上なら、相手のセンターホロメンのアーツに必要な無色+2。\nアーツ：青青◇届け、この愛　50白+50\n相手のセンターホロメンのバトンタッチに必要な無色が5つ以上なら、相手のDebut以外のホロメン1人に特殊ダメージ100を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 160,
+    "bloom": "2nd",
+    "illustrator": "green322",
+    "officialId": "2256",
+    "fetchedAt": "2026-12-08T07:29:44.433Z"
+  },
+  "hBP08-054": {
+    "name": "ムーナ・ホシノヴァ",
+    "number": "hBP08-054",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#ID",
+      "#ID1期生",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトこの絆が私達！　\n自分の推しホロメンの色が緑か青か黄なら、自分のアーカイブの青エールを自分の#ID1期生を持つホロメン1～3人に1枚ずつ送る。\nアーツ：◇◇◇ひとりじゃない、今は共に　130赤+50\nこのホロメンに付いているエール3枚をアーカイブできる:自分のデッキを3枚引く。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "よもさか",
+    "officialId": "2257",
+    "fetchedAt": "2026-12-08T07:29:46.943Z"
+  },
+  "hBP08-055": {
+    "name": "フワワ・アビスガード",
+    "number": "hBP08-055",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトFUWAMOCOとなら大丈夫　\n自分のアーカイブのエール1枚を自分の#Adventを持つホロメンに送る。\nアーツ：青あなたのふわふわなフワワ　20\nこのホロメンに赤エールが付いているなら、自分のデッキを1枚引く。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "illustrator": "marumoru",
+    "officialId": "2258",
+    "fetchedAt": "2026-12-08T07:29:49.301Z"
+  },
+  "hBP08-056": {
+    "name": "フワワ・アビスガード",
+    "number": "hBP08-056",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトドキドキDoggy -Fuwawa-　\n自分のデッキから、1stホロメンの〈モココ・アビスガード〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇思いっきりやってくるよ！　40",
+    "mentions": [
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "松浦健人",
+    "officialId": "2259",
+    "fetchedAt": "2026-12-08T07:29:51.658Z"
+  },
+  "hBP08-057": {
+    "name": "フワワ・アビスガード",
+    "number": "hBP08-057",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト木漏れ日のブランコ　\n自分のステージのエールを好きな枚数選び、自分の〈モココ・アビスガード〉1人に付け替えられる。その後、自分のステージにエールが8枚以上あるなら、このターンの間、このホロメンのアーツ+40。\nアーツ：青寄り添うふたり　30+\nこのホロメンに赤エールが付いているなら、このアーツ+20。",
+    "mentions": [
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "カロクチトセ",
+    "officialId": "2260",
+    "fetchedAt": "2026-12-08T07:29:54.179Z"
+  },
+  "hBP08-058": {
+    "name": "フワワ・アビスガード",
+    "number": "hBP08-058",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "アーツ：青◇勝てるわけないでしょ！　100白+50\n自分のアーカイブの青エール1～2枚を選び、自分の#Adventを持つホロメンに割り振って送る。\nアーツ：青青◇◇今度はこっちの番だよ！　160白+50\n自分の推しホロメンが青の〈FUWAMOCO〉なら、このホロメンのエール2枚をアーカイブできる:相手のDebut以外のホロメン1人に特殊ダメージ50を与える。",
+    "mentions": [
+      "FUWAMOCO"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "Honshin",
+    "officialId": "2261",
+    "fetchedAt": "2026-12-08T07:29:56.513Z"
+  },
+  "hBP08-059": {
+    "name": "フワワ・アビスガード",
+    "number": "hBP08-059",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフト深淵からの愛情　\n自分のステージに赤エールが6枚以上あるなら、このホロメンのアーツは、相手のDebut以外のバックホロメンも対象にできる。\nアーツ：青青青ふわふわバウンダリースパナー　80+白+50\nこのターンに自分の〈モココ・アビスガード〉がアーツを使っていたなら、このアーツ+50。その後、このホロメンの赤エールを好きな枚数選び、自分の〈モココ・アビスガード〉1人に付け替える。",
+    "mentions": [
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "しちがつ",
+    "officialId": "2262",
+    "fetchedAt": "2026-12-08T07:29:58.828Z"
+  },
+  "hBP08-060": {
+    "name": "FUWAMOCO",
+    "number": "hBP08-060",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフト“BAU” DOL♡　\n[コラボポジション限定]自分の推しスキル「モコちゃん！」の[ホロパワー:-3]を[ホロパワー:-2]に変更する。\nアーツ：◇◇いっしょういっしょ♡　50\n自分の推しホロメンが青の〈FUWAMOCO〉なら、自分のデッキの上から1枚をホロパワーにする。\nエクストラ：このホロメンは〈フワワ・アビスガード〉〈モココ・アビスガード〉としても扱う",
+    "mentions": [
+      "FUWAMOCO",
+      "フワワ・アビスガード",
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [
+      "青赤"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "兎未枝",
+    "officialId": "2263",
+    "fetchedAt": "2026-12-08T07:30:01.526Z"
+  },
+  "hBP08-061": {
+    "name": "鷹嶺ルイ",
+    "number": "hBP08-061",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#トリ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト秘密結社のおもてなし　\n自分が後攻で最初のターンで、自分の推しホロメンが〈鷹嶺ルイ〉なら、相手は、自身のホロパワーの上から1枚を手札に加える。\nアーツ：◇holoX Coffeeをどうぞ　30",
+    "mentions": [
+      "鷹嶺ルイ"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "いずみけい",
+    "officialId": "2264",
+    "fetchedAt": "2026-12-08T07:30:03.871Z"
+  },
+  "hBP08-062": {
+    "name": "鷹嶺ルイ",
+    "number": "hBP08-062",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#トリ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトダウンさせられる覚悟　\n自分の手札1枚をアーカイブできる:自分のデッキから、エクストラ「このホロメンはデッキに何枚でも入れられる」を持つDebutホロメン1枚をステージに出す。そしてデッキをシャッフルする。\nアーツ：◇ダウンさせる意志　20",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "TAINO江511",
+    "officialId": "2265",
+    "fetchedAt": "2026-12-08T07:30:06.191Z"
+  },
+  "hBP08-063": {
+    "name": "鷹嶺ルイ",
+    "number": "hBP08-063",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#トリ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトホロックス・ディール　\n自分のデッキの上から3枚を見る。その中から、#秘密結社holoXを持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：紫どう似合ってる？？？　40",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "ekao",
+    "officialId": "2266",
+    "fetchedAt": "2026-12-08T07:30:08.546Z"
+  },
+  "hBP08-064": {
+    "name": "鷹嶺ルイ",
+    "number": "hBP08-064",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#トリ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト荒事上等　\n自分の手札1枚をアーカイブできる:相手のセンターホロメンかコラボホロメンに特殊ダメージ30を与える。\nアーツ：◇眠らない街の仕事屋　20\n自分のデッキから、〈ルイ友〉1枚を自分のホロメンに付ける。そしてデッキをシャッフルする。",
+    "mentions": [
+      "ルイ友"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "有芳",
+    "officialId": "2267",
+    "fetchedAt": "2026-12-08T07:30:11.096Z"
+  },
+  "hBP08-065": {
+    "name": "鷹嶺ルイ",
+    "number": "hBP08-065",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#トリ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト大穴きちゃーーー！　\n[センターポジション限定]自分の手札1枚をアーカイブできる:サイコロを1回振る。1なら、自分のデッキを3枚引く。1以外なら、自分のデッキを1枚引く。\nアーツ：紫紫差していくよ！　50+\n自分の手札が2枚以下なら、このアーツ+30。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "yuki",
+    "officialId": "2268",
+    "fetchedAt": "2026-12-08T07:30:13.421Z"
+  },
+  "hBP08-066": {
+    "name": "鷹嶺ルイ",
+    "number": "hBP08-066",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#トリ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトそんなに顔赤い？　\n自分のアーカイブのサポートカード1枚をデッキの上に戻せる。\nアーツ：◇酔い、覚ましていこ？　60+黄+50\n自分の手札1～2枚をアーカイブできる:アーカイブしたカード1枚につき、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "かかげ",
+    "officialId": "2269",
+    "fetchedAt": "2026-12-08T07:30:16.015Z"
+  },
+  "hBP08-067": {
+    "name": "鷹嶺ルイ",
+    "number": "hBP08-067",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#トリ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトヴァイオレットドミネーション　\n[センターポジション限定]自分の手札2枚をアーカイブできる:相手のステージのエール1枚を、相手のホロメンに付け替える。\nアーツ：紫紫紫逆転の一手　130+緑+50\n自分の手札が2枚以下なら、このアーツ+50。自分の手札が0枚なら、かわりに、このアーツ+70。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "pbj",
+    "officialId": "2270",
+    "fetchedAt": "2026-12-08T07:30:18.474Z"
+  },
+  "hBP08-068": {
+    "name": "一伊那尓栖",
+    "number": "hBP08-068",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトきタコれ！　\n自分が後攻で最初のターンなら、このターンの間、相手のステージのホロメン全員は、すべての色を持つホロメンとして扱う。\nアーツ：紫引きこもり娘は外出の夢を見た　10\n相手の推しホロメンと異なる色を持つ相手のセンターホロメンとコラボホロメンに特殊ダメージ20を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 140,
+    "bloom": "Debut",
+    "illustrator": "黒星紅白",
+    "officialId": "2271",
+    "fetchedAt": "2026-12-08T07:30:20.898Z"
+  },
+  "hBP08-069": {
+    "name": "一伊那尓栖",
+    "number": "hBP08-069",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト夏の訪れ　\n自分のステージに#絵を持つホロメンが3人以上いるなら、自分のデッキを1枚引く。\nアーツ：◇うまくいったでしょ、もっといけるよ　30",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "古澤あつし",
+    "officialId": "2272",
+    "fetchedAt": "2026-12-08T07:30:23.483Z"
+  },
+  "hBP08-070": {
+    "name": "一伊那尓栖",
+    "number": "hBP08-070",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトイナ・イマジネーション　\n自分のデッキから、〈Takodachi〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：紫私の生涯の友人　30\n相手の推しホロメンと異なる色を持つ相手のステージのホロメン1人につき、自分の#Mythを持つホロメン1人のHP10回復。",
+    "mentions": [
+      "Takodachi"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 180,
+    "bloom": "1st",
+    "illustrator": "こぶりな とま",
+    "officialId": "2273",
+    "fetchedAt": "2026-12-08T07:30:25.956Z"
+  },
+  "hBP08-071": {
+    "name": "一伊那尓栖",
+    "number": "hBP08-071",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトTOMORROW!?　\n相手の推しホロメンと異なる色を持つ相手のホロメン1人に特殊ダメージ20を与える。\nアーツ：◇◇Bonk!　50",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "deru",
+    "officialId": "2274",
+    "fetchedAt": "2026-12-08T07:30:28.365Z"
+  },
+  "hBP08-072": {
+    "name": "一伊那尓栖",
+    "number": "hBP08-072",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#絵",
+      "#海",
+      "#サマー"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトNatsu Ina!!　\n自分のアーカイブに#Mythを持つホロメンが8枚以上あるなら、自分のアーカイブの#Mythを持つホロメン1枚を手札に戻す。自分のブルームエフェクト「Natsu Ina!!」はターンに1回しか使えない。\nアーツ：紫マルチカラー・スケッチ　30+\n相手の推しホロメンと異なる色を持つ相手のステージのホロメン1人につき、このアーツ+10。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "Loisning",
+    "officialId": "2275",
+    "fetchedAt": "2026-12-08T07:30:30.803Z"
+  },
+  "hBP08-073": {
+    "name": "一伊那尓栖",
+    "number": "hBP08-073",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトお行儀よくしてね？　\n相手のステージのホロメン2人を選ぶ。このターンの間、選んだホロメンは、すべての色を持つホロメンとして扱う。\nアーツ：◇◇おやつのクッキー抜きだよ！　90青+50",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "しえりあ",
+    "officialId": "2276",
+    "fetchedAt": "2026-12-08T07:30:33.244Z"
+  },
+  "hBP08-074": {
+    "name": "一伊那尓栖",
+    "number": "hBP08-074",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Myth",
+      "#絵",
+      "#海"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト目覚めよ、赤き眼の黒龍　\n[センターポジション限定]相手の推しホロメンと異なる色を持つ相手のステージのホロメン1人につき、自分のデッキを1枚引く。\nアーツ：◇◇◇ネクロ・エリミネーション!!　110黄+50\n自分の手札1～3枚をアーカイブできる:この能力でアーカイブしたカード1枚につき、相手のホロメン1人を選ぶ。このターンの間、選んだホロメンは、すべての色を持つホロメンとして扱う。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "しえりあ",
+    "officialId": "2277",
+    "fetchedAt": "2026-12-08T07:30:35.682Z"
+  },
+  "hBP08-075": {
+    "name": "ロボ子さん",
+    "number": "hBP08-075",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#0期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトロボ子さん↔ろぼさー　\n自分のデッキから、〈ろぼさー〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：紫紫一緒に外に行こうよ　110+黄+50\nこのホロメンに付いている〈ろぼさー〉1枚につき、このアーツ+20。",
+    "mentions": [
+      "ろぼさー"
+    ],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 210,
+    "bloom": "2nd",
+    "illustrator": "ももしき",
+    "officialId": "2278",
+    "fetchedAt": "2026-12-08T07:30:38.002Z"
+  },
+  "hBP08-076": {
+    "name": "癒月ちょこ",
+    "number": "hBP08-076",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#2期生",
+      "#料理"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトおいしいごはんの夢　\n自分のデッキの上から3枚を見る。その中から、[#料理を持つホロメンと#食べ物を持つイベント]1枚ずつを公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：紫◇◇ごはんをいっぱい食べたあとには……　120青+50\n自分のアーカイブに#食べ物を持つイベントが3枚以上あるなら、このホロメンのHP100回復。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "ryota",
+    "officialId": "2279",
+    "fetchedAt": "2026-12-08T07:30:40.539Z"
+  },
+  "hBP08-077": {
+    "name": "音乃瀬奏",
+    "number": "hBP08-077",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト歌ってみた、聴いてください　\n自分が後攻で最初のターンなら、自分のデッキから、[1stホロメンの〈音乃瀬奏〉と〈リコーダー〉]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇奏スタンバイ　20",
+    "mentions": [
+      "音乃瀬奏",
+      "リコーダー"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "hitokoto",
+    "officialId": "2280",
+    "fetchedAt": "2026-12-08T07:30:42.893Z"
+  },
+  "hBP08-078": {
+    "name": "音乃瀬奏",
+    "number": "hBP08-078",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト楽しい月曜日だよー！！！！！！！！　\n自分のステージの#歌を持つ2ndホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。\nアーツ：◇れろれろれろれろ　20",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "xu chan",
+    "officialId": "2281",
+    "fetchedAt": "2026-12-08T07:30:45.279Z"
+  },
+  "hBP08-079": {
+    "name": "音乃瀬奏",
+    "number": "hBP08-079",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフト黎明の歌姫　\n自分のステージに#ReGLOSSを持つ2ndホロメンがいるなら、このホロメンのHP+50。\nアーツ：◇清廉なる歌声　10\n自分のアーカイブのエール1枚を自分の#ReGLOSSを持つセンターホロメンに送れる。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "紺屋",
+    "officialId": "2282",
+    "fetchedAt": "2026-12-08T07:30:47.607Z"
+  },
+  "hBP08-080": {
+    "name": "音乃瀬奏",
+    "number": "hBP08-080",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトファイティングエール　\n自分のステージのエールの枚数が相手より多いなら、自分のデッキから、#ReGLOSSを持つDebutホロメン1枚をステージに出せる。そしてデッキをシャッフルする。\nアーツ：◇奏ストラクション　20",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "謝謝いぬ",
+    "officialId": "2283",
+    "fetchedAt": "2026-12-08T07:30:49.933Z"
+  },
+  "hBP08-081": {
+    "name": "音乃瀬奏",
+    "number": "hBP08-081",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト音の饗宴　\n自分のアーカイブのエール1枚を自分のセンターホロメンの〈音乃瀬奏〉に送る。\nアーツ：黄◇今年も伸び盛り　40+\n[センターポジション限定]自分のステージのエールの枚数が相手より1枚多いなら、このアーツ+20。エールが2枚以上多いなら、かわりに、このアーツ+40。",
+    "mentions": [
+      "音乃瀬奏"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 150,
+    "bloom": "1st",
+    "illustrator": "すすもく",
+    "officialId": "2284",
+    "fetchedAt": "2026-12-08T07:30:52.263Z"
+  },
+  "hBP08-082": {
+    "name": "音乃瀬奏",
+    "number": "hBP08-082",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトめでたい日なのに……　\n自分のステージのエールの枚数が相手より多いなら、このターンの間、このホロメンのアーツ+40。\nアーツ：黄◇涙が止まらないよ～　100白+50",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "gomzi",
+    "officialId": "2285",
+    "fetchedAt": "2026-12-08T07:30:54.587Z"
+  },
+  "hBP08-083": {
+    "name": "音乃瀬奏",
+    "number": "hBP08-083",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#DEV_IS",
+      "#ReGLOSS",
+      "#歌"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトテンション超アップ！　\n自分のステージのエールの枚数が相手以下なら、自分のアーカイブのエール1～2枚をこのホロメンに送る。\nアーツ：黄黄◇奏オンステージ　120+青+50\n自分のステージのエールの枚数が相手より多いなら、多い枚数1枚につき、このアーツ+20。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 190,
+    "bloom": "2nd",
+    "illustrator": "ZETTO",
+    "officialId": "2286",
+    "fetchedAt": "2026-12-08T07:30:56.906Z"
+  },
+  "hBP08-084": {
+    "name": "夏色まつり",
+    "number": "hBP08-084",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#1期生",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト優雅なてぃーたいむ！　\n自分のライフが3以下なら、このターンの間、自分のステージの#1期生を持つホロメン全員のアーツ+20。\nアーツ：◇まちゅだってお姫さま♡　30+\n自分のステージに#1期生を持つ2ndホロメンがいるなら、このアーツ+30。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 190,
+    "bloom": "1st",
+    "illustrator": "おもちもなか",
+    "officialId": "2287",
+    "fetchedAt": "2026-12-08T07:30:59.238Z"
+  },
+  "hBP08-085": {
+    "name": "不知火フレア",
+    "number": "hBP08-085",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト手、繋いでいると温かいね　\n自分の手札1枚をアーカイブできる:自分のアーカイブの[Debutホロメンか1stホロメンかSpotホロメン]1枚を手札に戻す。\nアーツ：◇テレ隠しが下手ですな～　10",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 120,
+    "bloom": "Debut",
+    "illustrator": "サクミチ",
+    "officialId": "2288",
+    "fetchedAt": "2026-12-08T07:31:01.579Z"
+  },
+  "hBP08-086": {
+    "name": "不知火フレア",
+    "number": "hBP08-086",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト俺のイナー！　\n自分のエールデッキの上から1枚を自分の[〈不知火フレア〉か#ENを持つホロメン]に送れる。\nアーツ：◇最高のともだち　20+\n自分のセンターホロメンが2ndホロメンなら、このアーツ+30。",
+    "mentions": [
+      "不知火フレア"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "おとうふ",
+    "officialId": "2289",
+    "fetchedAt": "2026-12-08T07:31:04.135Z"
+  },
+  "hBP08-087": {
+    "name": "不知火フレア",
+    "number": "hBP08-087",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトドリーミングエール　\n自分のアーカイブのエール1～2枚を自分のセンターホロメンの[〈不知火フレア〉か#ENを持つホロメン]に送れる。\nアーツ：◇◇夢から醒めたら　90青+50",
+    "mentions": [
+      "不知火フレア"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "ひょん",
+    "officialId": "2290",
+    "fetchedAt": "2026-12-08T07:31:06.575Z"
+  },
+  "hBP08-088": {
+    "name": "不知火フレア",
+    "number": "hBP08-088",
+    "rarity": "RR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#3期生",
+      "#ハーフエルフ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ギフトメロゥ・フラワリー　\n[ターンに1回]自分のターンで、このホロメンがコラボポジションに移動した時、相手のセンターホロメンとコラボホロメンに特殊ダメージ20を与える。\nアーツ：黄黄◇リレーションファンタジー　140+白+50\n[コラボポジション限定]自分のセンターホロメンが#3期生を持つホロメンなら、このアーツ+30。",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "那桜",
+    "officialId": "2291",
+    "fetchedAt": "2026-12-08T07:31:09.008Z"
+  },
+  "hBP08-089": {
+    "name": "ジジ・ムリン",
+    "number": "hBP08-089",
+    "rarity": "R",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Justice"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトラピッドファイア・ウィット　\nこのホロメンに重なっているホロメン1枚をアーカイブできる:自分のデッキから、〈Popo〉1枚を自分のホロメンに付ける。そしてデッキをシャッフルする。\nアーツ：黄アイアムアゲーマー　30\n自分のアーカイブのエール1枚を自分の#Justiceを持つホロメンに送る。",
+    "mentions": [
+      "Popo"
+    ],
+    "colorsRaw": [
+      "黄"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "スライム",
+    "officialId": "2292",
+    "fetchedAt": "2026-12-08T07:31:11.336Z"
+  },
+  "hBP08-090": {
+    "name": "エレガントパソコン",
+    "number": "hBP08-090",
+    "rarity": "C",
+    "typeRaw": "サポート・アイテム・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "自分のアーカイブの[マスコットとファン]合計1～3枚をデッキに戻してシャッフルする。その後、自分のデッキを2枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "かがちさく",
+    "officialId": "2293",
+    "fetchedAt": "2026-12-08T07:31:13.887Z"
+  },
+  "hBP08-091": {
+    "name": "クリエイターパソコン",
+    "number": "hBP08-091",
+    "rarity": "U",
+    "typeRaw": "サポート・アイテム",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "自分のデッキから、エクストラ「このホロメンはデッキに何枚でも入れられる」を持つDebutホロメン1枚をステージに出す。そしてデッキをシャッフルする。その後、自分のアーカイブのDebutホロメン1枚をステージに出す。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "kaerunrun",
+    "officialId": "2294",
+    "fetchedAt": "2026-12-08T07:31:16.200Z"
+  },
+  "hBP08-092": {
+    "name": "思い出のドーナツショップ",
+    "number": "hBP08-092",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "自分のデッキから、[〈フワワ・アビスガード〉と〈モココ・アビスガード〉]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。その後、自分のライフが相手より少ないなら、相手のホロメン1人に特殊ダメージ20を与える。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [
+      "フワワ・アビスガード",
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [],
+    "illustrator": "ナナテトラ",
+    "officialId": "2295",
+    "fetchedAt": "2026-12-08T07:31:18.519Z"
+  },
+  "hBP08-093": {
+    "name": "ちょこのなすユッケ",
+    "number": "hBP08-093",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント",
+    "tags": [
+      "#食べ物"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "このカードは、自分のステージのホロメン全員が〈癒月ちょこ〉で、自分のライフが3以下でなければ使えない。\n\nこのターンの間、自分のステージの[Debutホロメンと1stホロメン]全員のアーツ+20。その後、自分のステージの2ndホロメン全員のアーツ+60。\n\n自分の〈ちょこのなすユッケ〉はターンに1回しか使えない。",
+    "mentions": [
+      "癒月ちょこ",
+      "ちょこのなすユッケ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "ノーマル：紅木春\nパラレル：Photo by 癒月ちょこ",
+    "officialId": "2296",
+    "fetchedAt": "2026-12-08T07:31:20.832Z"
+  },
+  "hBP08-094": {
+    "name": "パパは仕事を辞める",
+    "number": "hBP08-094",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "このカードは、自分のコラボホロメンがいる時にしか使えない。\n\n自分のセンターホロメンを選ぶ。次の相手のターンの間、選んだホロメンがセンターポジションで最初に受けるアーツダメージ-300。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "楪",
+    "officialId": "2297",
+    "fetchedAt": "2026-12-08T07:31:23.382Z"
+  },
+  "hBP08-095": {
+    "name": "破滅の呪文",
+    "number": "hBP08-095",
+    "rarity": "C",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "このカードは、自分のステージのホロメン全員が#ENを持つホロメンで、自分のライフが3以下でなければ使えない。\n\nお互いのセンターホロメンとコラボホロメンに特殊ダメージ50を与える。ただし、この能力でダウンしてもライフは減らない。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "ごろー＊",
+    "officialId": "2298",
+    "fetchedAt": "2026-12-08T07:31:25.696Z"
+  },
+  "hBP08-096": {
+    "name": "優しいモンスター",
+    "number": "hBP08-096",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "このカードは、自分の推しホロメンが〈一条莉々華〉でなければ使えない。\n\n自分のデッキから、[〈一条莉々華〉と〈限界飯〉]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。その後、自分のアーカイブに〈限界飯〉が3枚以上あるなら、このターンの間、自分のステージの〈一条莉々華〉全員のアーツ+50。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [
+      "一条莉々華",
+      "限界飯"
+    ],
+    "colorsRaw": [],
+    "illustrator": "GIN",
+    "officialId": "2299",
+    "fetchedAt": "2026-12-08T07:31:28.233Z"
+  },
+  "hBP08-097": {
+    "name": "りっちしょこらのハンバーグ",
+    "number": "hBP08-097",
+    "rarity": "C",
+    "typeRaw": "サポート・イベント",
+    "tags": [
+      "#食べ物"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "自分のステージのホロメン1人を選ぶ。選んだホロメンのHP20回復。その後、自分のアーカイブに#食べ物を持つイベントが2枚以上あるなら、自分のアーカイブのエール1枚をそのホロメンに送る。\n\n自分の〈りっちしょこらのハンバーグ〉はターンに1回しか使えない。",
+    "mentions": [
+      "りっちしょこらのハンバーグ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "かがちさく",
+    "officialId": "2300",
+    "fetchedAt": "2026-12-08T07:31:30.551Z"
+  },
+  "hBP08-098": {
+    "name": "hololive Mythology",
+    "number": "hBP08-098",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "このカードは、自分のステージのホロメン全員が#Mythを持つホロメンでなければ使えない。\n\n自分のデッキの上から4枚を公開する。その中から2枚を手札に加える。そして残ったカードをアーカイブする。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "鏑木康隆",
+    "officialId": "2301",
+    "fetchedAt": "2026-12-08T07:31:33.095Z"
+  },
+  "hBP08-099": {
+    "name": "HOLOTORI",
+    "number": "hBP08-099",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "以下の能力から1つを選んで使う。\n\n■自分の#トリを持つホロメンのエール1枚をアーカイブする。アーカイブしたなら、自分のデッキを2枚引いた後、手札1枚をデッキの下に戻す。\n\n■自分のアーカイブのエール1枚を自分の#トリを持つホロメンに送る。\n\n自分の〈HOLOTORI〉はターンに1回しか使えない。",
+    "mentions": [
+      "HOLOTORI"
+    ],
+    "colorsRaw": [],
+    "illustrator": "絢芽",
+    "officialId": "2302",
+    "fetchedAt": "2026-12-08T07:31:35.412Z"
+  },
+  "hBP08-100": {
+    "name": "Myth",
+    "number": "hBP08-100",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#Mythを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "kaerunrun",
+    "officialId": "2303",
+    "fetchedAt": "2026-12-08T07:31:37.751Z"
+  },
+  "hBP08-101": {
+    "name": "We are ReGLOSS",
+    "number": "hBP08-101",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント・LIMITED",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "このカードは、自分のステージのホロメン全員が#ReGLOSSを持つホロメンでなければ使えない。\n\n自分のデッキから、#ReGLOSSを持つホロメン2枚を公開し、手札に加える。そしてデッキをシャッフルする。その後、自分のステージのホロメンが相手より少ないなら、自分のデッキを1枚引いた後、手札1枚をアーカイブする。\n\nLIMITED:ターンに1枚しか使えない。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "さかなへん",
+    "officialId": "2304",
+    "fetchedAt": "2026-12-08T07:31:40.368Z"
+  },
+  "hBP08-102": {
+    "name": "クールなパーカー",
+    "number": "hBP08-102",
+    "rarity": "C",
+    "typeRaw": "サポート・ツール",
+    "tags": [
+      "#Buzzグッズ"
+    ],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "このツールが付いているホロメンのアーツ+10。\n\n◆Buzzホロメンに付いていたら能力追加\n\n[ターンに1回]このホロメンが相手のホロメンをダウンさせた時、自分のデッキを2枚引く。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "GIN",
+    "officialId": "2305",
+    "fetchedAt": "2026-12-08T07:31:42.689Z"
+  },
+  "hBP08-103": {
+    "name": "ホロマント",
+    "number": "hBP08-103",
+    "rarity": "U",
+    "typeRaw": "サポート・ツール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "■このツールが付いているホロメンのHP+50。\n\n■このツールが付いているホロメンがダウンした時、自分のライフ-1。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [],
+    "colorsRaw": [],
+    "illustrator": "BISAI",
+    "officialId": "2306",
+    "fetchedAt": "2026-12-08T07:31:45.025Z"
+  },
+  "hBP08-104": {
+    "name": "けはい",
+    "number": "hBP08-104",
+    "rarity": "C",
+    "typeRaw": "サポート・ツール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "◆〈水宮枢〉に付いていたら能力追加\n\n■[センターポジション・コラボポジション限定]相手のセンターホロメンのバトンタッチに必要な無色+1。\n\n■このホロメンのBloomレベルが上がった時、自分のデッキを1枚引く。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "水宮枢"
+    ],
+    "colorsRaw": [],
+    "illustrator": "Haる",
+    "officialId": "2307",
+    "fetchedAt": "2026-12-08T07:31:47.389Z"
+  },
+  "hBP08-105": {
+    "name": "Bloom＆Gloom",
+    "number": "hBP08-105",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈IRyS〉に付いていたら能力追加\n\nこのホロメンに白エールと紫エールが付いているなら、このホロメンのアーツ+20。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "IRyS"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はたほまめ",
+    "officialId": "2308",
+    "fetchedAt": "2026-12-08T07:31:49.716Z"
+  },
+  "hBP08-106": {
+    "name": "GuyRyS",
+    "number": "hBP08-106",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "相手のターンで、このファンが付いているホロメンがダウンした時、このファンが付いているホロメンのエール1枚を、自分の他のホロメンに付け替える。\n\nこのファンは、自分の〈IRyS〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "IRyS"
+    ],
+    "colorsRaw": [],
+    "illustrator": "あす",
+    "officialId": "2309",
+    "fetchedAt": "2026-12-08T07:31:52.037Z"
+  },
+  "hBP08-107": {
+    "name": "Otomo",
+    "number": "hBP08-107",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "このファンが付いているホロメンのアーツ+10。\n\nこのファンをホロメンに手札かアーカイブから付けた時、このファンが付いているホロメンをアクティブにするかお休みさせる。\n\nこのファンは、自分の〈セシリア・イマーグリーン〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "セシリア・イマーグリーン"
+    ],
+    "colorsRaw": [],
+    "illustrator": "888BUN",
+    "officialId": "2310",
+    "fetchedAt": "2026-12-08T07:31:54.361Z"
+  },
+  "hBP08-108": {
+    "name": "いたずらなRuffians",
+    "number": "hBP08-108",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "このファンが付いているホロメンのHP+10。\n\n相手のターンで、このファンが付いているホロメンがダウンした時、このファンが付いているホロメンに赤エールが付いているなら、自分のデッキを1枚引く。\n\nこのファンは、自分の〈フワワ・アビスガード〉か〈モココ・アビスガード〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "フワワ・アビスガード",
+      "モココ・アビスガード"
+    ],
+    "colorsRaw": [],
+    "illustrator": "狛乃",
+    "officialId": "2311",
+    "fetchedAt": "2026-12-08T07:31:56.691Z"
+  },
+  "hBP08-109": {
+    "name": "ルイ友",
+    "number": "hBP08-109",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "このファンが付いているホロメンのアーツ+10。\n\n相手のターンで、このファンが付いているホロメンがダウンした時、このファンが付いているホロメンの[赤エールか紫エール]1枚を自分の他のホロメンに付け替える。\n\nこのファンは、自分の〈鷹嶺ルイ〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "鷹嶺ルイ"
+    ],
+    "colorsRaw": [],
+    "illustrator": "しまりすゆきち",
+    "officialId": "2312",
+    "fetchedAt": "2026-12-08T07:31:59.000Z"
+  },
+  "hBP08-110": {
+    "name": "Takodachi",
+    "number": "hBP08-110",
+    "rarity": "C",
+    "typeRaw": "サポート・ファン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "このファンが付いているホロメンのアーツ+10。\n\n[センターポジション限定]相手のセンターホロメンとコラボホロメンは、すべての色を持つホロメンとして扱う。\n\nこのファンは、自分の〈一伊那尓栖〉だけに付けられ、1人につき何枚でも付けられる。",
+    "mentions": [
+      "一伊那尓栖"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はたほまめ",
+    "officialId": "2313",
+    "fetchedAt": "2026-12-08T07:32:01.552Z"
+  }
+}

@@ -1,0 +1,682 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD12",
+  "setName": "スタートデッキ 推し Advent",
+  "cards": [
+    {
+      "number": "hSD12-001",
+      "name": {
+        "ja": "シオリ・ノヴェラ"
+      },
+      "variants": [
+        {
+          "id": "hSD12-001:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "1750",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-001_OSR.png",
+          "products": [
+            "hSD12"
+          ],
+          "illustrator": "村カルキ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-1]収集家[ターンに1回]自分のデッキの上から3枚を見る。その中から、サポートカード1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nSP推しスキル：[ホロパワー:-3]リベリオン[ゲームに1回]相手のDebut以外のバックホロメン1人に、自分のアーカイブのサポートカード1枚につき、特殊ダメージ10を与える。",
+      "mentions": [],
+      "artist": "シオリ・ノヴェラ"
+    },
+    {
+      "number": "hSD12-002",
+      "name": {
+        "ja": "古石ビジュー"
+      },
+      "variants": [
+        {
+          "id": "hSD12-002:OSR",
+          "label": "OSR",
+          "rarity": "OSR",
+          "officialId": "1751",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-002_OSR.png",
+          "products": [
+            "hSD12"
+          ],
+          "illustrator": "茶椿"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]Biboo Tax[ターンに1回]お互いのエールデッキの上から1枚をアーカイブする。アーカイブしたエール1色につき、自分のデッキを1枚引く。\nSP推しスキル：[ホロパワー:-2]古代魔石の輝き[ゲームに1回]相手のセンターホロメンに、自分のアーカイブの[#Adventを持つホロメンとエール]1枚につき、特殊ダメージ10を与える。",
+      "mentions": [],
+      "artist": "古石ビジュー"
+    },
+    {
+      "number": "hSD12-003",
+      "name": {
+        "ja": "シオリ・ノヴェラ"
+      },
+      "variants": [
+        {
+          "id": "hSD12-003:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1752",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-003_C.png",
+          "products": [
+            "hSD12"
+          ]
+        },
+        {
+          "id": "hSD12-003:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1743",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD12-003_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "よもさか"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#EN",
+        "#Advent"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：コラボエフェクトパレ・モンローズのお話をお聞きになったことは？　\n相手のバックホロメン1人に特殊ダメージ10を与える。\nアーツ：◇アデュー、親愛なる聞き手様　20",
+      "mentions": [],
+      "artist": "シオリ・ノヴェラ"
+    },
+    {
+      "number": "hSD12-004",
+      "name": {
+        "ja": "シオリ・ノヴェラ"
+      },
+      "variants": [
+        {
+          "id": "hSD12-004:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1753",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-004_C.png",
+          "products": [
+            "hSD12"
+          ],
+          "illustrator": "VIGORE"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#EN",
+        "#Advent"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "アーツ：◇不穏な忠告　20\nこのアーツは、相手のバックホロメンも対象にできる。\nアーツ：青Just a Humble, Kind Witch　30\n自分のアーカイブにサポートカードが4枚以上あるなら、自分のエールデッキの上から1枚を自分の#Adventを持つホロメンに送る。",
+      "mentions": [],
+      "artist": "シオリ・ノヴェラ"
+    },
+    {
+      "number": "hSD12-005",
+      "name": {
+        "ja": "シオリ・ノヴェラ"
+      },
+      "variants": [
+        {
+          "id": "hSD12-005:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1754",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-005_U.png",
+          "products": [
+            "hSD12"
+          ],
+          "illustrator": "時坂まこと"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 160,
+      "tags": [
+        "#EN",
+        "#Advent"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：コラボエフェクト『異世界への旅立ちと幸せ』　\n自分のアーカイブのエール1枚を自分の#Adventを持つホロメンに送る。\nアーツ：◇車窓から見える星がとてもきれいよ　40",
+      "mentions": [],
+      "artist": "シオリ・ノヴェラ"
+    },
+    {
+      "number": "hSD12-006",
+      "name": {
+        "ja": "シオリ・ノヴェラ"
+      },
+      "variants": [
+        {
+          "id": "hSD12-006:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "1755",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-006_R.png",
+          "products": [
+            "hSD12"
+          ],
+          "illustrator": "Rosuuri"
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 250,
+      "tags": [
+        "#EN",
+        "#Advent"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：ブルームエフェクトA Study in Advent　\n自分の手札のサポートカード1枚をアーカイブできる:自分のデッキから、#Adventを持つ[Debutホロメンか1stホロメン]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：青◇初歩的なことよ　40\n相手のホロメン1人に特殊ダメージ20を与える。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [],
+      "artist": "シオリ・ノヴェラ"
+    },
+    {
+      "number": "hSD12-007",
+      "name": {
+        "ja": "シオリ・ノヴェラ"
+      },
+      "variants": [
+        {
+          "id": "hSD12-007:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2149",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD12-007_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "株式会社ジーアングル"
+        },
+        {
+          "id": "hSD12-007:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "1756",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-007_RR.png",
+          "products": [
+            "hSD12"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#EN",
+        "#Advent"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：ギフトどんな知識が得られるかしら　\n[ターンに1回]このホロメンが相手のホロメンをダウンさせた時、自分のアーカイブのLIMITED以外のサポートカード1枚を手札に戻す。\nアーツ：青◇◇私達を見くびらないで貰える？　110白+50\n相手のDebut以外のホロメン1人に、自分のステージの#Adventを持つホロメン1人につき、特殊ダメージ10を与える。",
+      "mentions": [],
+      "artist": "シオリ・ノヴェラ"
+    },
+    {
+      "number": "hSD12-008",
+      "name": {
+        "ja": "古石ビジュー"
+      },
+      "variants": [
+        {
+          "id": "hSD12-008:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1757",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-008_C.png",
+          "products": [
+            "hSD12"
+          ]
+        },
+        {
+          "id": "hSD12-008:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2054",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD12-008_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "よもさか"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 110,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ベイビー"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：コラボエフェクト花売りの少女　\n自分が後攻で最初のターンなら、お互いのステージのエール1枚につき、自分のデッキを1枚引く。\nアーツ：◇私……この頃よく夢を見るの。　30",
+      "mentions": [],
+      "artist": "古石ビジュー"
+    },
+    {
+      "number": "hSD12-009",
+      "name": {
+        "ja": "古石ビジュー"
+      },
+      "variants": [
+        {
+          "id": "hSD12-009:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1758",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-009_C.png",
+          "products": [
+            "hSD12"
+          ]
+        },
+        {
+          "id": "hSD12-009:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "3003",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO02/hSD12-009_SR.png",
+          "products": [
+            "hCO02"
+          ],
+          "illustrator": "Hellarts"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ベイビー"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：ブルームエフェクト賑やかな家族　\n自分のデッキの上から3枚を見る。その中から、#Adventを持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：◇とっても感謝してるの　30",
+      "mentions": [],
+      "artist": "古石ビジュー"
+    },
+    {
+      "number": "hSD12-010",
+      "name": {
+        "ja": "古石ビジュー"
+      },
+      "variants": [
+        {
+          "id": "hSD12-010:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1759",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-010_U.png",
+          "products": [
+            "hSD12"
+          ],
+          "illustrator": "VIGORE"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ベイビー"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "アーツ：◇滲んでいく輝き　30\nアーツ：紫◇Your Princess AWAKENS!　50\nこのホロメンの紫以外のエール1枚をアーカイブできる:自分のアーカイブのホロメン1枚を手札に戻す。",
+      "mentions": [],
+      "artist": "古石ビジュー"
+    },
+    {
+      "number": "hSD12-011",
+      "name": {
+        "ja": "古石ビジュー"
+      },
+      "variants": [
+        {
+          "id": "hSD12-011:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2150",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD12-011_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "株式会社ジーアングル"
+        },
+        {
+          "id": "hSD12-011:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "1760",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-011_RR.png",
+          "products": [
+            "hSD12"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ベイビー"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：ブルームエフェクトビブーと遊んでいかない？　\n自分のデッキを1枚引く。その後、自分のステージのエール1枚をアーカイブできる。アーカイブしたなら、自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+40。\nアーツ：紫◇◇◇キラキラぜーんぶ受け止めて！　110黄+50\nお互いのアーカイブのエール1色につき、このアーツに必要な無色-1。",
+      "mentions": [],
+      "artist": "古石ビジュー"
+    },
+    {
+      "number": "hSD12-012",
+      "name": {
+        "ja": "ネリッサ・レイヴンクロフト"
+      },
+      "variants": [
+        {
+          "id": "hSD12-012:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1761",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-012_C.png",
+          "products": [
+            "hSD12"
+          ],
+          "illustrator": "Ria"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 140,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#歌",
+        "#トリ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "アーツ：紫◇◇◇綾なす想いは、儚きブルー　80\n自分のライフが3以下なら、このアーツに必要な無色-2。",
+      "mentions": [],
+      "artist": "ネリッサ・レイヴンクロフト"
+    },
+    {
+      "number": "hSD12-013",
+      "name": {
+        "ja": "モココ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hSD12-013:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1762",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-013_C.png",
+          "products": [
+            "hSD12"
+          ]
+        },
+        {
+          "id": "hSD12-013:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2197",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD12-013_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ゆがー"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 130,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：コラボエフェクトハッピー☆パピー -MOCOCO-　\n自分のステージのホロメン全員が#Adventを持つホロメンなら、自分のバックポジションのDebutホロメン1人をデッキの下に戻せる:自分のデッキを2枚引く。\nアーツ：◇ほんまにほんま～！！　30",
+      "mentions": [],
+      "artist": "モココ・アビスガード"
+    },
+    {
+      "number": "hSD12-014",
+      "name": {
+        "ja": "フワワ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hSD12-014:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1763",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-014_C.png",
+          "products": [
+            "hSD12"
+          ]
+        },
+        {
+          "id": "hSD12-014:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2198",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD12-014_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ゆがー"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#EN",
+        "#Advent",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "en"
+      ],
+      "groups": [
+        "advent"
+      ],
+      "text": "キーワード：コラボエフェクトハッピー☆パピー -FUWAWA-　\n自分のステージのホロメン全員が#Adventを持つホロメンなら、自分のバックポジションのDebutホロメン1人をデッキの下に戻せる:自分のエールデッキの上から1枚を自分のホロメンに送る。\nアーツ：◇ほんまにほんまだよ！　30",
+      "mentions": [],
+      "artist": "フワワ・アビスガード"
+    },
+    {
+      "number": "hSD12-015",
+      "name": {
+        "ja": "脱獄を果たした共犯者たち"
+      },
+      "variants": [
+        {
+          "id": "hSD12-015:P:01",
+          "label": "P パラレル01",
+          "rarity": "P",
+          "suffix": "01",
+          "officialId": "2695",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD12-015_P_01.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hSD12-015:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1764",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-015_U.png",
+          "products": [
+            "hSD12"
+          ],
+          "illustrator": "黒井ススム"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分のステージのホロメン全員が#Adventを持つホロメンでなければ使えない。\n\n相手のセンターホロメンに特殊ダメージ20を与える。その後、自分のアーカイブのエール1枚を自分のホロメンに送る。\n\n自分の〈脱獄を果たした共犯者たち〉はターンに1回しか使えない。",
+      "mentions": [
+        "脱獄を果たした共犯者たち"
+      ]
+    },
+    {
+      "number": "hSD12-016",
+      "name": {
+        "ja": "GEOW"
+      },
+      "variants": [
+        {
+          "id": "hSD12-016:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1765",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hSD12-016_C.png",
+          "products": [
+            "hSD12"
+          ],
+          "illustrator": "はたほまめ"
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのHP+20。\n\nこのマスコットを手札から1st以上の〈古石ビジュー〉に付けた時、自分のステージのエール1枚をアーカイブできる:自分のエールデッキから、エール1枚を公開し、自分のホロメンに送る。そしてエールデッキをシャッフルする。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "古石ビジュー"
+      ]
+    }
+  ]
+}

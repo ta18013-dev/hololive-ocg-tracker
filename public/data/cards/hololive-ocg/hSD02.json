@@ -1,0 +1,731 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD02",
+  "setName": "スタートデッキ 赤 百鬼あやめ",
+  "cards": [
+    {
+      "number": "hSD02-001",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "225",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD02/hSD02-001_OC.png",
+          "products": [
+            "hSD02"
+          ],
+          "illustrator": "松尾 省吾"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドマイク[ターンに1回]このターンの間、自分の赤センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]さあ！もう一度！[ゲームに1回]自分のアーカイブの赤ホロメン1枚を手札に戻す。",
+      "mentions": [],
+      "artist": "百鬼あやめ"
+    },
+    {
+      "number": "hSD02-002",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "226",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD02/hSD02-002_C.png",
+          "products": [
+            "hSD02"
+          ]
+        },
+        {
+          "id": "hSD02-002:HR",
+          "label": "HR",
+          "rarity": "HR",
+          "officialId": "1708",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hSD02-002_HR.png",
+          "products": [
+            "hBP06"
+          ],
+          "illustrator": "兎未枝"
+        },
+        {
+          "id": "hSD02-002:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "817",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD02-002_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：赤こんなきり～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "百鬼あやめ"
+    },
+    {
+      "number": "hSD02-002_02",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-002_02:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1585",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hSD02-002_02_C.png",
+          "products": [
+            "hBP06"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：赤こんなきり～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "百鬼あやめ"
+    },
+    {
+      "number": "hSD02-003",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-003:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "227",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD02/hSD02-003_C.png",
+          "products": [
+            "hSD02"
+          ],
+          "illustrator": "うさの"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 70,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：コラボエフェクト業　\n相手のコラボホロメンに特殊ダメージ10を与える。\nアーツ：◇不知火　30",
+      "mentions": [],
+      "artist": "百鬼あやめ"
+    },
+    {
+      "number": "hSD02-004",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-004:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2986",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD02-004_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ななかぐら"
+        },
+        {
+          "id": "hSD02-004:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "228",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD02/hSD02-004_U.png",
+          "products": [
+            "hSD02"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 60,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：コラボエフェクトあやめのひととせ　\nこのホロメンに〈ぽよ余〉が付いている時、このターンの間、自分のセンターホロメンのアーツ+20。\nアーツ：赤おだんごおいしい余　30",
+      "mentions": [
+        "ぽよ余"
+      ],
+      "artist": "百鬼あやめ"
+    },
+    {
+      "number": "hSD02-005",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-005:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "229",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD02/hSD02-005_C.png",
+          "products": [
+            "hSD02"
+          ],
+          "illustrator": "ななかぐら"
+        },
+        {
+          "id": "hSD02-005:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2183",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hSD02-005_P.png",
+          "products": [
+            "hWF01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：◇寝る余～　20\nアーツ：赤◇おつなきりー　60",
+      "mentions": [],
+      "artist": "百鬼あやめ"
+    },
+    {
+      "number": "hSD02-006",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-006:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "230",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD02/hSD02-006_C.png",
+          "products": [
+            "hSD02"
+          ],
+          "illustrator": "ななかぐら"
+        },
+        {
+          "id": "hSD02-006:C:02",
+          "label": "C パラレル02",
+          "rarity": "C",
+          "suffix": "02",
+          "officialId": "2559",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD02-006_C_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hSD02-006:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2658",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD02-006_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：ブルームエフェクトお誕生日会　\n自分の手札1枚をアーカイブできる:相手のセンターホロメンかコラボホロメンに特殊ダメージ20を与える。\nアーツ：赤一緒にお祝い　30",
+      "mentions": [],
+      "artist": "百鬼あやめ"
+    },
+    {
+      "number": "hSD02-007",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-007:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "497",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD02-007_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hSD02-007:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2659",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD02-007_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hSD02-007:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "231",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD02/hSD02-007_U.png",
+          "products": [
+            "hSD02"
+          ]
+        },
+        {
+          "id": "hSD02-007:U:02",
+          "label": "U パラレル02",
+          "rarity": "U",
+          "suffix": "02",
+          "officialId": "2560",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD02-007_U_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：ブルームエフェクトどーっちどっち♪　\nDebutからBloomした時、自分のデッキの上から2枚を見る。その中から、1枚を公開し、手札に加える。そして残ったカードをアーカイブする。\nアーツ：◇輝いた余を見逃さないでね～～！！　30",
+      "mentions": [],
+      "artist": "百鬼あやめ"
+    },
+    {
+      "number": "hSD02-007_02",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-007_02:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2035",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD02-007_02_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 120,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "キーワード：ブルームエフェクトどーっちどっち♪　\nDebutからBloomした時、自分のデッキの上から2枚を見る。その中から、1枚を公開し、手札に加える。そして残ったカードをアーカイブする。\nアーツ：◇輝いた余を見逃さないでね～～！！　30",
+      "mentions": [],
+      "artist": "百鬼あやめ"
+    },
+    {
+      "number": "hSD02-008",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-008:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "232",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD02/hSD02-008_R.png",
+          "products": [
+            "hSD02"
+          ],
+          "illustrator": "和錆"
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 230,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：赤◇ファンシーバースデー　40\nアーツ：赤赤◇プレゼント何かな？　50\n自分の手札1枚をアーカイブできる:相手のセンターホロメンかコラボホロメンに特殊ダメージ50を与える。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [],
+      "artist": "百鬼あやめ"
+    },
+    {
+      "number": "hSD02-009",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-009:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "233",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD02/hSD02-009_RR.png",
+          "products": [
+            "hSD02"
+          ]
+        },
+        {
+          "id": "hSD02-009:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "445",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hSD02-009_SR.png",
+          "products": [
+            "hBP02"
+          ],
+          "illustrator": "soriya"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 180,
+      "tags": [
+        "#JP",
+        "#2期生",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-2"
+      ],
+      "text": "アーツ：赤あやふぶみの「あや」担当　60黄+50\nアーツ：赤赤◇余ーだ余　40黄+50\n自分の手札1～3枚をアーカイブできる:相手のセンターホロメンに、アーカイブしたカード1枚につき、特殊ダメージ40を与える。",
+      "mentions": [],
+      "artist": "百鬼あやめ"
+    },
+    {
+      "number": "hSD02-010",
+      "name": {
+        "ja": "白上フブキ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-010:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "234",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD02/hSD02-010_U.png",
+          "products": [
+            "hSD02"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [],
+      "bloomLevel": "Spot",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#1期生",
+        "#ゲーマーズ",
+        "#ケモミミ",
+        "#絵"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-1",
+        "gamers"
+      ],
+      "text": "キーワード：コラボエフェクト帰ってきなさーい　\n自分のアーカイブのマスコット1枚を手札に戻せる。\nアーツ：◇あやふぶみの「ふぶ」担当　20\nエクストラ：このホロメンはBloomできない",
+      "mentions": [],
+      "artist": "白上フブキ"
+    },
+    {
+      "number": "hSD02-011",
+      "name": {
+        "ja": "大神ミオ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-011:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "235",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD02/hSD02-011_U.png",
+          "products": [
+            "hSD02"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [],
+      "bloomLevel": "Spot",
+      "hp": 50,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ",
+        "#料理"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "キーワード：コラボエフェクトおにけもの会　\n自分の手札のホロメン1枚をアーカイブできる:自分のエールデッキの上から1枚を自分のDebutホロメンに送る。\nアーツ：◇あやふぶみの「み」担当　10\nエクストラ：このホロメンはBloomできない",
+      "mentions": [],
+      "artist": "大神ミオ"
+    },
+    {
+      "number": "hSD02-012",
+      "name": {
+        "ja": "いろはにほへっと あやふぶみ"
+      },
+      "variants": [
+        {
+          "id": "hSD02-012:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "803",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD02-012_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "林けゐ"
+        },
+        {
+          "id": "hSD02-012:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "236",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD02/hSD02-012_U.png",
+          "products": [
+            "hSD02"
+          ]
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、〈白上フブキ〉と〈大神ミオ〉と〈百鬼あやめ〉を好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": [
+        "白上フブキ",
+        "大神ミオ",
+        "百鬼あやめ"
+      ]
+    },
+    {
+      "number": "hSD02-013",
+      "name": {
+        "ja": "阿修羅＆羅刹"
+      },
+      "variants": [
+        {
+          "id": "hSD02-013:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "237",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD02/hSD02-013_C.png",
+          "products": [
+            "hSD02"
+          ],
+          "illustrator": "はずき"
+        }
+      ],
+      "type": "support",
+      "subtype": "tool",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このツールが付いているホロメンのアーツ+10。\n\n◆1st以上の〈百鬼あやめ〉に付いていたら能力追加\n\nこのツールが付いているホロメンのアーツ+10。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "百鬼あやめ"
+      ]
+    },
+    {
+      "number": "hSD02-014",
+      "name": {
+        "ja": "ぽよ余"
+      },
+      "variants": [
+        {
+          "id": "hSD02-014:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "238",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hSD02-014_C.png",
+          "products": [
+            "hBP06",
+            "hSD02"
+          ],
+          "illustrator": "はずき"
+        },
+        {
+          "id": "hSD02-014:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1727",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD02-014_P.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [
+        "#白上'sキャラクター"
+      ],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンのHP+20。\n\n◆〈百鬼あやめ〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンがBloomした時、自分のデッキを1枚引く。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "百鬼あやめ"
+      ]
+    }
+  ]
+}

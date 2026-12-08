@@ -1,0 +1,358 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD09",
+  "setName": "スタートデッキ 赤 宝鐘マリン",
+  "cards": [
+    {
+      "number": "hSD09-001",
+      "name": {
+        "ja": "宝鐘マリン"
+      },
+      "variants": [
+        {
+          "id": "hSD09-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "1147",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD09/hSD09-001_OC.png",
+          "products": [
+            "hSD09"
+          ],
+          "illustrator": "松尾 省吾"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドマイク[ターンに1回]このターンの間、自分の赤センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]さあ！もう一度！[ゲームに1回]自分のアーカイブの赤ホロメン1枚を手札に戻す。",
+      "mentions": [],
+      "artist": "宝鐘マリン"
+    },
+    {
+      "number": "hSD09-002",
+      "name": {
+        "ja": "宝鐘マリン"
+      },
+      "variants": [
+        {
+          "id": "hSD09-002:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1160",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD09-002_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "スライム"
+        },
+        {
+          "id": "hSD09-002:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2665",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD09-002_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hSD09-002:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "1148",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD09/hSD09-002_U.png",
+          "products": [
+            "hSD09"
+          ]
+        },
+        {
+          "id": "hSD09-002:U:02",
+          "label": "U パラレル02",
+          "rarity": "U",
+          "suffix": "02",
+          "officialId": "2566",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD09-002_U_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#絵",
+        "#海",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：コラボエフェクトホロサマー　\n自分のデッキの上から5枚を見る。その中から、#サマーを持つDebutホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：◇船長も一緒にい・か・が？　20",
+      "mentions": [],
+      "artist": "宝鐘マリン"
+    },
+    {
+      "number": "hSD09-003",
+      "name": {
+        "ja": "宝鐘マリン"
+      },
+      "variants": [
+        {
+          "id": "hSD09-003:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "1149",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD09/hSD09-003_R.png",
+          "products": [
+            "hSD09"
+          ],
+          "illustrator": "株式会社スタジオヴィガ"
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 240,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#絵",
+        "#海"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：コラボエフェクトみんな優勝するぞ　\n相手のセンターホロメンに、自分のステージの異なるカード名の#3期生を持つホロメン1人につき、特殊ダメージ10を与える。\nアーツ：赤◇マリンに任せろってマジで　50\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [],
+      "artist": "宝鐘マリン"
+    },
+    {
+      "number": "hSD09-004",
+      "name": {
+        "ja": "宝鐘マリン"
+      },
+      "variants": [
+        {
+          "id": "hSD09-004:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1454",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD09-004_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "株式会社スタジオヴィガ"
+        },
+        {
+          "id": "hSD09-004:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "1150",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD09/hSD09-004_RR.png",
+          "products": [
+            "hSD09"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 200,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#絵",
+        "#海"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "アーツ：赤3期生の絆　60黄+50\n自分のステージに〈宝鐘マリン〉以外の#3期生を持つホロメンがいるなら、自分のデッキを1枚引く。\nアーツ：赤赤◇キミたちと水平線の向こう側へ　120黄+50\n相手のセンターホロメンとコラボホロメンに、自分のステージの異なるカード名の#3期生を持つホロメン1人につき、特殊ダメージ10を与える。",
+      "mentions": [
+        "宝鐘マリン"
+      ],
+      "artist": "宝鐘マリン"
+    },
+    {
+      "number": "hSD09-005",
+      "name": {
+        "ja": "白銀ノエル"
+      },
+      "variants": [
+        {
+          "id": "hSD09-005:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1151",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD09/hSD09-005_C.png",
+          "products": [
+            "hSD09"
+          ]
+        },
+        {
+          "id": "hSD09-005:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1161",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD09-005_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "スライム"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#お酒",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：コラボエフェクト3期生の海の家　\nこのターンの間、自分のステージの異なるカード名の#3期生を持つホロメン1人につき、自分のセンターポジションの2ndホロメンのアーツ+10。\nアーツ：◇夏が来たぞー！　20",
+      "mentions": [],
+      "artist": "白銀ノエル"
+    },
+    {
+      "number": "hSD09-006",
+      "name": {
+        "ja": "兎田ぺこら"
+      },
+      "variants": [
+        {
+          "id": "hSD09-006:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1152",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD09/hSD09-006_C.png",
+          "products": [
+            "hSD09"
+          ]
+        },
+        {
+          "id": "hSD09-006:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1162",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD09-006_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "スライム"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#ケモミミ",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：コラボエフェクトあんたたち働くぺこー！　\n自分が後攻で最初のターンなら、自分のエールデッキの上から1枚を、自分の#3期生を持つホロメンに送る。\nアーツ：◇ご注文のかき氷ぺこ！　10",
+      "mentions": [],
+      "artist": "兎田ぺこら"
+    },
+    {
+      "number": "hSD09-007",
+      "name": {
+        "ja": "不知火フレア"
+      },
+      "variants": [
+        {
+          "id": "hSD09-007:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1153",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD09/hSD09-007_C.png",
+          "products": [
+            "hSD09"
+          ]
+        },
+        {
+          "id": "hSD09-007:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1163",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD09-007_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "スライム"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#3期生",
+        "#ハーフエルフ",
+        "#サマー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-3"
+      ],
+      "text": "キーワード：ギフトクールダウンしよ　\n[コラボポジション限定]相手のターンで、このホロメンがダウンした時、自分のライフが相手より少ないなら、自分の減るライフ-1。\nアーツ：◇◇◇冷たいものお待ちどうさま♪　80",
+      "mentions": [],
+      "artist": "不知火フレア"
+    }
+  ]
+}

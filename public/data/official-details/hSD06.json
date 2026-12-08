@@ -1,0 +1,333 @@
+{
+  "hSD06-007": {
+    "name": "風真いろは",
+    "number": "hSD06-007",
+    "rarity": "SR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX"
+    ],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト元気をお届け　\n自分の#秘密結社holoXを持つホロメン1人のHP30回復。\nアーツ：緑◇◇天才では？　70+青+50\n自分のステージにエールが5枚以上ある時、このアーツ+50。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 180,
+    "bloom": "2nd",
+    "illustrator": "しろみにみ",
+    "officialId": "765",
+    "fetchedAt": "2026-12-08T07:08:09.641Z"
+  },
+  "hSD06-005": {
+    "name": "風真いろは",
+    "number": "hSD06-005",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトかざまとおでかけ　\n自分のエールデッキの上から1枚を、自分の#秘密結社holoXを持つホロメンに送る。\nアーツ：緑かざまといっしょ！　30",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 120,
+    "bloom": "1st",
+    "illustrator": "猫屋敷ぷしお",
+    "officialId": "1721",
+    "fetchedAt": "2026-12-08T07:38:42.146Z"
+  },
+  "hSD06-011": {
+    "name": "ﾁｬｷ丸",
+    "number": "hSD06-011",
+    "rarity": "C",
+    "typeRaw": "サポート・ツール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hEB01",
+        "name": "エクストラブースター サマー・ホログラム",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-08-21"
+      },
+      {
+        "code": "hSD06",
+        "name": "スタートデッキ 緑 風真いろは",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "このツールが付いているホロメンのアーツ+10。\n\n◆1st以上の〈風真いろは〉に付いていたら能力追加\n\n[ターンに1回]相手のターンで、このツールが付いているホロメンがダメージを受けた時、相手のセンターホロメンに特殊ダメージ20を与える。ただし、ダウンしても相手のライフは減らない。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "風真いろは"
+    ],
+    "colorsRaw": [],
+    "illustrator": "なかだ絵眞",
+    "officialId": "544",
+    "fetchedAt": "2026-12-08T07:38:51.944Z"
+  },
+  "hSD06-006": {
+    "name": "風真いろは",
+    "number": "hSD06-006",
+    "rarity": "P",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトサムライ少女　\n自分のデッキから、[〈ﾁｬｷ丸〉か〈ぽこべぇ〉]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：緑◇刀の錆になるでござる！　50\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [
+      "ﾁｬｷ丸",
+      "ぽこべぇ"
+    ],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 220,
+    "bloom": "1st",
+    "illustrator": "黒井ススム",
+    "officialId": "1452",
+    "fetchedAt": "2026-12-08T07:42:55.276Z"
+  },
+  "hSD06-008": {
+    "name": "博衣こより",
+    "number": "hSD06-008",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトずのー！　\n自分のセンターホロメンが#秘密結社holoXを持つ時、自分の手札が5枚以下なら、自分のデッキを1枚引く。\nアーツ：◇どやぁ　10",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "hp": 70,
+    "bloom": "Debut",
+    "illustrator": "広江礼威",
+    "officialId": "1718",
+    "fetchedAt": "2026-12-08T07:42:57.596Z"
+  },
+  "hSD06-001": {
+    "name": "風真いろは",
+    "number": "hSD06-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD06",
+        "name": "スタートデッキ 緑 風真いろは",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]グリーンマイク[ターンに1回]このターンの間、自分の緑センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]みんな頑張ろー！[ゲームに1回]自分の緑ホロメン全員のHP20回復。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "松尾 省吾",
+    "officialId": "532",
+    "fetchedAt": "2026-12-08T07:47:33.002Z"
+  },
+  "hSD06-002": {
+    "name": "風真いろは",
+    "number": "hSD06-002",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX"
+    ],
+    "products": [
+      {
+        "code": "hSD06",
+        "name": "スタートデッキ 緑 風真いろは",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトのっと！ﾆﾝﾆﾝ！！　\n自分のホロメン1人のHP10回復。\nアーツ：◇いえす！ｼﾞｬｷﾝｼﾞｬｷﾝ！！　20",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "広江礼威",
+    "officialId": "534",
+    "fetchedAt": "2026-12-08T07:47:35.341Z"
+  },
+  "hSD06-003": {
+    "name": "風真いろは",
+    "number": "hSD06-003",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX"
+    ],
+    "products": [
+      {
+        "code": "hSD06",
+        "name": "スタートデッキ 緑 風真いろは",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "アーツ：緑一刀両断叩き斬る　30+\n自分のセンターホロメンのHPが減っている時、このアーツ+10。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "TAiGA",
+    "officialId": "535",
+    "fetchedAt": "2026-12-08T07:47:37.891Z"
+  },
+  "hSD06-004": {
+    "name": "風真いろは",
+    "number": "hSD06-004",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX"
+    ],
+    "products": [
+      {
+        "code": "hSD06",
+        "name": "スタートデッキ 緑 風真いろは",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "アーツ：緑◇照れ屋な用心棒　60",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "ぴ助",
+    "officialId": "536",
+    "fetchedAt": "2026-12-08T07:47:40.289Z"
+  },
+  "hSD06-009": {
+    "name": "鷹嶺ルイ",
+    "number": "hSD06-009",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#トリ",
+      "#お酒"
+    ],
+    "products": [
+      {
+        "code": "hSD06",
+        "name": "スタートデッキ 緑 風真いろは",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "アーツ：◇頼れる女幹部　20\n自分のアーカイブの#秘密結社holoXを持つDebutホロメン1枚を手札に戻せる。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 80,
+    "bloom": "Debut",
+    "illustrator": "広江礼威",
+    "officialId": "542",
+    "fetchedAt": "2026-12-08T07:47:42.801Z"
+  },
+  "hSD06-010": {
+    "name": "ラプラス・ダークネス",
+    "number": "hSD06-010",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#JP",
+      "#秘密結社holoX",
+      "#シューター"
+    ],
+    "products": [
+      {
+        "code": "hSD06",
+        "name": "スタートデッキ 緑 風真いろは",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "アーツ：◇狂気の宴　30+\n[コラボポジション限定]このターンの自分のメインステップに自分のSP推しスキルを使っていた時、このアーツ+50。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 60,
+    "bloom": "Debut",
+    "illustrator": "広江礼威",
+    "officialId": "543",
+    "fetchedAt": "2026-12-08T07:47:45.420Z"
+  },
+  "hSD06-012": {
+    "name": "ぽこべぇ",
+    "number": "hSD06-012",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD06",
+        "name": "スタートデッキ 緑 風真いろは",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+10。\n\n◆〈風真いろは〉に付いていたら能力追加\n\nこのマスコットが付いているホロメンのHP+20。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "風真いろは"
+    ],
+    "colorsRaw": [],
+    "illustrator": "JinArt こばやかわやまと",
+    "officialId": "545",
+    "fetchedAt": "2026-12-08T07:47:47.833Z"
+  }
+}

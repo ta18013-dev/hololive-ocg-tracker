@@ -1,0 +1,663 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD03",
+  "setName": "スタートデッキ 青 猫又おかゆ",
+  "cards": [
+    {
+      "number": "hSD03-001",
+      "name": {
+        "ja": "猫又おかゆ"
+      },
+      "variants": [
+        {
+          "id": "hSD03-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "239",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-001_OC.png",
+          "products": [
+            "hSD03"
+          ],
+          "illustrator": "松尾 省吾"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ブルーマイク[ターンに1回]このターンの間、自分の青センターホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]バックショット[ゲームに1回]自分のステージのホロメンが相手のバックホロメンにダメージを与えた時に使える:その相手のバックホロメン1人に特殊ダメージ50を与える。",
+      "mentions": [],
+      "artist": "猫又おかゆ"
+    },
+    {
+      "number": "hSD03-002",
+      "name": {
+        "ja": "猫又おかゆ"
+      },
+      "variants": [
+        {
+          "id": "hSD03-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "240",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-002_C.png",
+          "products": [
+            "hSD03"
+          ]
+        },
+        {
+          "id": "hSD03-002:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "818",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD03-002_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hSD03-002:P:2",
+          "label": "P パラレル2",
+          "rarity": "P",
+          "suffix": "2",
+          "officialId": "811",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD03-002_P_2.png",
+          "products": [
+            "hPR"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "アーツ：◇もぐもぐ～おかゆ～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "猫又おかゆ"
+    },
+    {
+      "number": "hSD03-002_02",
+      "name": {
+        "ja": "猫又おかゆ"
+      },
+      "variants": [
+        {
+          "id": "hSD03-002_02:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "1259",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hSD03-002_02_C.png",
+          "products": [
+            "hBP05"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "アーツ：◇もぐもぐ～おかゆ～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
+      "mentions": [],
+      "artist": "猫又おかゆ"
+    },
+    {
+      "number": "hSD03-003",
+      "name": {
+        "ja": "猫又おかゆ"
+      },
+      "variants": [
+        {
+          "id": "hSD03-003:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "241",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-003_C.png",
+          "products": [
+            "hSD03"
+          ]
+        },
+        {
+          "id": "hSD03-003:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "562",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD03-003_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "はねこと"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 70,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "キーワード：コラボエフェクトお家にお邪魔します…！　\n自分のセンターホロメンが#ゲーマーズを持つ時、相手のセンターホロメンとバックホロメン1人に特殊ダメージ10を与える。ただし、ダウンしても相手のライフは減らない。\nアーツ：青僕をお家に入れてください　10",
+      "mentions": [],
+      "artist": "猫又おかゆ"
+    },
+    {
+      "number": "hSD03-004",
+      "name": {
+        "ja": "猫又おかゆ"
+      },
+      "variants": [
+        {
+          "id": "hSD03-004:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "242",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-004_U.png",
+          "products": [
+            "hSD03"
+          ],
+          "illustrator": "神岡ちろる"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "キーワード：コラボエフェクト僕と登校しよう…？　\n自分のデッキの上から1枚を公開できる:公開したカードがDebutホロメンかSpotホロメンの時、自分のエールデッキの上から1枚をこのホロメンに送る。そして公開したカードをデッキの下に戻す。\nアーツ：◇学生猫　20",
+      "mentions": [],
+      "artist": "猫又おかゆ"
+    },
+    {
+      "number": "hSD03-005",
+      "name": {
+        "ja": "猫又おかゆ"
+      },
+      "variants": [
+        {
+          "id": "hSD03-005:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "243",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-005_C.png",
+          "products": [
+            "hSD03"
+          ],
+          "illustrator": "神岡ちろる"
+        },
+        {
+          "id": "hSD03-005:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2184",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hSD03-005_P.png",
+          "products": [
+            "hWF01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 170,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "アーツ：◇ぎゅ～ってしてよね♡　30\nアーツ：青◇えへへないたずら　50",
+      "mentions": [],
+      "artist": "猫又おかゆ"
+    },
+    {
+      "number": "hSD03-006",
+      "name": {
+        "ja": "猫又おかゆ"
+      },
+      "variants": [
+        {
+          "id": "hSD03-006:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "244",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-006_C.png",
+          "products": [
+            "hSD03"
+          ],
+          "illustrator": "相音光"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ",
+        "#歌"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "アーツ：青猫かぶり　30\nアーツ：青◇しゃー　40\nこのホロメンの青エール1枚をアーカイブできる:相手のセンターホロメンとバックホロメン1人に特殊ダメージ10を与える。",
+      "mentions": [],
+      "artist": "猫又おかゆ"
+    },
+    {
+      "number": "hSD03-007",
+      "name": {
+        "ja": "猫又おかゆ"
+      },
+      "variants": [
+        {
+          "id": "hSD03-007:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "498",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD03-007_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
+          "id": "hSD03-007:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "2660",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD03-007_SR_02.png",
+          "products": [
+            "hEB01"
+          ]
+        },
+        {
+          "id": "hSD03-007:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "245",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-007_U.png",
+          "products": [
+            "hSD03"
+          ]
+        },
+        {
+          "id": "hSD03-007:U:02",
+          "label": "U パラレル02",
+          "rarity": "U",
+          "suffix": "02",
+          "officialId": "2561",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD03-007_U_02.png",
+          "products": [
+            "hEB01"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 110,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "キーワード：ブルームエフェクトまた、たくさん笑ってよね！　\n自分のアーカイブのエール1枚を自分の#ゲーマーズを持つホロメンに送れる。\nアーツ：◇全力で僕なりの歌、お届けします！　20",
+      "mentions": [],
+      "artist": "猫又おかゆ"
+    },
+    {
+      "number": "hSD03-008",
+      "name": {
+        "ja": "猫又おかゆ"
+      },
+      "variants": [
+        {
+          "id": "hSD03-008:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "246",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-008_R.png",
+          "products": [
+            "hSD03"
+          ],
+          "illustrator": "ぴ助"
+        }
+      ],
+      "type": "buzz",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "1st",
+      "hp": 240,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "キーワード：ギフト泥棒建設代表取締役 CEO　\n[センターポジション限定]自分のステージの[〈鷹嶺ルイ〉と〈大神ミオ〉と〈白上フブキ〉と〈ラプラス・ダークネス〉と〈戌神ころね〉]全員のアーツ+20。\nアーツ：青◇いちばんえらい猫又おかゆ～　60\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+      "mentions": [
+        "鷹嶺ルイ",
+        "大神ミオ",
+        "白上フブキ",
+        "ラプラス・ダークネス",
+        "戌神ころね"
+      ],
+      "artist": "猫又おかゆ"
+    },
+    {
+      "number": "hSD03-009",
+      "name": {
+        "ja": "猫又おかゆ"
+      },
+      "variants": [
+        {
+          "id": "hSD03-009:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "247",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-009_RR.png",
+          "products": [
+            "hSD03"
+          ]
+        },
+        {
+          "id": "hSD03-009:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "446",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hSD03-009_SR.png",
+          "products": [
+            "hBP02"
+          ],
+          "illustrator": "江田藤"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 190,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "アーツ：青◇MOGMOG　60白+50\nアーツ：青青◇◇おかゆ～　100白+50\nこのホロメンの青エール2枚をアーカイブできる:相手のセンターホロメンとバックホロメン1人に特殊ダメージ30を与える。",
+      "mentions": [],
+      "artist": "猫又おかゆ"
+    },
+    {
+      "number": "hSD03-010",
+      "name": {
+        "ja": "戌神ころね"
+      },
+      "variants": [
+        {
+          "id": "hSD03-010:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "248",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-010_U.png",
+          "products": [
+            "hSD03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [],
+      "bloomLevel": "Spot",
+      "hp": 70,
+      "tags": [
+        "#JP",
+        "#ゲーマーズ",
+        "#ケモミミ"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gamers"
+      ],
+      "text": "キーワード：コラボエフェクト泥棒建設インターン　\n自分のセンターホロメンが〈猫又おかゆ〉の時、自分のデッキから、[マスコットかファン]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：◇おらよ～　30\nエクストラ：このホロメンはBloomできない",
+      "mentions": [
+        "猫又おかゆ"
+      ],
+      "artist": "戌神ころね"
+    },
+    {
+      "number": "hSD03-011",
+      "name": {
+        "ja": "ラプラス・ダークネス"
+      },
+      "variants": [
+        {
+          "id": "hSD03-011:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "249",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-011_U.png",
+          "products": [
+            "hSD03"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [],
+      "bloomLevel": "Spot",
+      "hp": 60,
+      "tags": [
+        "#JP",
+        "#秘密結社holoX",
+        "#シューター"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "holox"
+      ],
+      "text": "アーツ：◇泥棒建設農業大臣　10\nアーツ：◇◇絶対、食わせてみせるわ　20\n自分の手札が2枚以下の時、手札が3枚になるまで、自分のデッキを引く。\nエクストラ：このホロメンはBloomできない",
+      "mentions": [],
+      "artist": "ラプラス・ダークネス"
+    },
+    {
+      "number": "hSD03-012",
+      "name": {
+        "ja": "泥棒建設"
+      },
+      "variants": [
+        {
+          "id": "hSD03-012:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "250",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-012_U.png",
+          "products": [
+            "hSD03"
+          ],
+          "illustrator": "ぴ助"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": true,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、〈猫又おかゆ〉と〈鷹嶺ルイ〉と〈大神ミオ〉と〈白上フブキ〉と〈ラプラス・ダークネス〉と〈戌神ころね〉を好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
+      "mentions": [
+        "猫又おかゆ",
+        "鷹嶺ルイ",
+        "大神ミオ",
+        "白上フブキ",
+        "ラプラス・ダークネス",
+        "戌神ころね"
+      ]
+    },
+    {
+      "number": "hSD03-013",
+      "name": {
+        "ja": "おかにゃん"
+      },
+      "variants": [
+        {
+          "id": "hSD03-013:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "251",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-013_C.png",
+          "products": [
+            "hSD03"
+          ]
+        },
+        {
+          "id": "hSD03-013:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1410",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD03-013_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        }
+      ],
+      "typeRaw": "サポート・マスコット",
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このマスコットが付いているホロメンがセンターポジションかコラボポジションで受けるダメージ-10。\n\n◆〈猫又おかゆ〉に付いていたら能力追加\n\nこのマスコットが付いてるホロメンの能力でエールをアーカイブする時、アーカイブする青エール1枚のかわりに、このマスコットをアーカイブできる。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+      "mentions": [
+        "猫又おかゆ"
+      ]
+    },
+    {
+      "number": "hSD03-014",
+      "name": {
+        "ja": "おにぎりゃー"
+      },
+      "variants": [
+        {
+          "id": "hSD03-014:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "252",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD03/hSD03-014_C.png",
+          "products": [
+            "hSD03"
+          ],
+          "illustrator": "JinArt こばやかわやまと"
+        }
+      ],
+      "type": "support",
+      "subtype": "fan",
+      "limited": false,
+      "colors": [],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "このファンが付いているホロメンのHP+10。\n\nこのファンは、自分の〈猫又おかゆ〉だけに付けられ、1人につき何枚でも付けられる。",
+      "mentions": [
+        "猫又おかゆ"
+      ]
+    }
+  ]
+}

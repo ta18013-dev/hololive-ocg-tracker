@@ -1,0 +1,53 @@
+{
+  "expansion": "hPC01",
+  "name": "【イベント物販／hololive production OFFICIAL SHOP限定商品】オフィシャルホロカコレクション-PCセット-",
+  "total": 5,
+  "fetchedAt": "2026-12-08T06:49:56.793Z",
+  "items": [
+    {
+      "id": "841",
+      "number": "hBP01-104",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "ふつうのパソコン",
+      "imageFile": "hBP01-104_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-104_SR.png"
+    },
+    {
+      "id": "844",
+      "number": "hBP02-076",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "カスタムパソコン",
+      "imageFile": "hBP02-076_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP02-076_SR.png"
+    },
+    {
+      "id": "845",
+      "number": "hBP02-077",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "レトロパソコン",
+      "imageFile": "hBP02-077_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP02-077_SR.png"
+    },
+    {
+      "id": "842",
+      "number": "hSD01-018",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "サブパソコン",
+      "imageFile": "hSD01-018_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD01-018_SR.png"
+    },
+    {
+      "id": "843",
+      "number": "hSD01-019",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "スゴイパソコン",
+      "imageFile": "hSD01-019_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD01-019_SR.png"
+    }
+  ]
+}

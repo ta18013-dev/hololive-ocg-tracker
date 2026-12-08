@@ -1,0 +1,2018 @@
+{
+  "game": "hololive-ocg",
+  "set": "hBD24",
+  "setName": "hBD24",
+  "cards": [
+    {
+      "number": "hBD24-001",
+      "name": {
+        "ja": "パヴォリア・レイネ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-001:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "199",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-001_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "飯田ぽち。"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "パヴォリア・レイネ"
+    },
+    {
+      "number": "hBD24-002",
+      "name": {
+        "ja": "獅白ぼたん"
+      },
+      "variants": [
+        {
+          "id": "hBD24-002:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "564",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-002_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "大暮維人"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "獅白ぼたん"
+    },
+    {
+      "number": "hBD24-003",
+      "name": {
+        "ja": "戌神ころね"
+      },
+      "variants": [
+        {
+          "id": "hBD24-003:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "809",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-003_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "Hyde"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "戌神ころね"
+    },
+    {
+      "number": "hBD24-004",
+      "name": {
+        "ja": "白上フブキ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-004:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "810",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-004_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "げぜるん。"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "白上フブキ"
+    },
+    {
+      "number": "hBD24-005",
+      "name": {
+        "ja": "姫森ルーナ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-005:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "825",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-005_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "かんざきひろ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "姫森ルーナ"
+    },
+    {
+      "number": "hBD24-006",
+      "name": {
+        "ja": "クレイジー・オリー"
+      },
+      "variants": [
+        {
+          "id": "hBD24-006:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "200",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-006_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "生ハミ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "クレイジー・オリー"
+    },
+    {
+      "number": "hBD24-007",
+      "name": {
+        "ja": "ジジ・ムリン"
+      },
+      "variants": [
+        {
+          "id": "hBD24-007:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "563",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-007_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "林けゐ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "ジジ・ムリン"
+    },
+    {
+      "number": "hBD24-008",
+      "name": {
+        "ja": "ベスティア・ゼータ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-008:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "830",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-008_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "あるてら"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "ベスティア・ゼータ"
+    },
+    {
+      "number": "hBD24-009",
+      "name": {
+        "ja": "セシリア・イマーグリーン"
+      },
+      "variants": [
+        {
+          "id": "hBD24-009:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "826",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-009_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ilion"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "セシリア・イマーグリーン"
+    },
+    {
+      "number": "hBD24-010",
+      "name": {
+        "ja": "雪花ラミィ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-010:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "827",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-010_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "リン☆ユウ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "雪花ラミィ"
+    },
+    {
+      "number": "hBD24-011",
+      "name": {
+        "ja": "ネリッサ・レイヴンクロフト"
+      },
+      "variants": [
+        {
+          "id": "hBD24-011:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "828",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-011_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "EB十"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "ネリッサ・レイヴンクロフト"
+    },
+    {
+      "number": "hBD24-012",
+      "name": {
+        "ja": "白銀ノエル"
+      },
+      "variants": [
+        {
+          "id": "hBD24-012:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "846",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-012_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "MyungYi"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "白銀ノエル"
+    },
+    {
+      "number": "hBD24-013",
+      "name": {
+        "ja": "紫咲シオン"
+      },
+      "variants": [
+        {
+          "id": "hBD24-013:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "831",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-013_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "りいちゅ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "紫咲シオン"
+    },
+    {
+      "number": "hBD24-014",
+      "name": {
+        "ja": "こぼ・かなえる"
+      },
+      "variants": [
+        {
+          "id": "hBD24-014:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "832",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-014_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ふわり"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "こぼ・かなえる"
+    },
+    {
+      "number": "hBD24-015",
+      "name": {
+        "ja": "百鬼あやめ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-015:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "847",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-015_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "Tiv"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "百鬼あやめ"
+    },
+    {
+      "number": "hBD24-016",
+      "name": {
+        "ja": "沙花叉クロヱ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-016:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "848",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-016_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "パセリ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Anniversary Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "沙花叉クロヱ"
+    },
+    {
+      "number": "hBD24-017",
+      "name": {
+        "ja": "兎田ぺこら"
+      },
+      "variants": [
+        {
+          "id": "hBD24-017:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1090",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-017_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "憂姫はぐれ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "兎田ぺこら"
+    },
+    {
+      "number": "hBD24-018",
+      "name": {
+        "ja": "アユンダ・リス"
+      },
+      "variants": [
+        {
+          "id": "hBD24-018:P:02",
+          "label": "P パラレル02",
+          "rarity": "P",
+          "suffix": "02",
+          "officialId": "1091",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-018_P_02.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "Nestvirgo"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "アユンダ・リス"
+    },
+    {
+      "number": "hBD24-019",
+      "name": {
+        "ja": "尾丸ポルカ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-019:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1092",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-019_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "茨木春"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "尾丸ポルカ"
+    },
+    {
+      "number": "hBD24-020",
+      "name": {
+        "ja": "フワワ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBD24-020:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1093",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-020_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "イコモチ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "フワワ・アビスガード"
+    },
+    {
+      "number": "hBD24-021",
+      "name": {
+        "ja": "モココ・アビスガード"
+      },
+      "variants": [
+        {
+          "id": "hBD24-021:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1094",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-021_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "イコモチ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "モココ・アビスガード"
+    },
+    {
+      "number": "hBD24-022",
+      "name": {
+        "ja": "儒烏風亭らでん"
+      },
+      "variants": [
+        {
+          "id": "hBD24-022:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1095",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-022_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "みつきさなぎ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "儒烏風亭らでん"
+    },
+    {
+      "number": "hBD24-023",
+      "name": {
+        "ja": "癒月ちょこ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-023:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1121",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-023_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "Nardack"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "癒月ちょこ"
+    },
+    {
+      "number": "hBD24-024",
+      "name": {
+        "ja": "ムーナ・ホシノヴァ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-024:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1096",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-024_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "により"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "ムーナ・ホシノヴァ"
+    },
+    {
+      "number": "hBD24-025",
+      "name": {
+        "ja": "アキ・ローゼンタール"
+      },
+      "variants": [
+        {
+          "id": "hBD24-025:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1122",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-025_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "雪子"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "アキ・ローゼンタール"
+    },
+    {
+      "number": "hBD24-026",
+      "name": {
+        "ja": "猫又おかゆ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-026:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1123",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-026_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "神岡ちろる"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "猫又おかゆ"
+    },
+    {
+      "number": "hBD24-027",
+      "name": {
+        "ja": "火威青"
+      },
+      "variants": [
+        {
+          "id": "hBD24-027:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1097",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-027_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "むっしゅ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "火威青"
+    },
+    {
+      "number": "hBD24-028",
+      "name": {
+        "ja": "ハコス・ベールズ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-028:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1098",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-028_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "Mika Pikazo"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "ハコス・ベールズ"
+    },
+    {
+      "number": "hBD24-029",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-029:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1124",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-029_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "おるだん"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hBD24-030",
+      "name": {
+        "ja": "アーニャ・メルフィッサ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-030:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1125",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-030_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "SOLANI"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "アーニャ・メルフィッサ"
+    },
+    {
+      "number": "hBD24-031",
+      "name": {
+        "ja": "オーロ・クロニー"
+      },
+      "variants": [
+        {
+          "id": "hBD24-031:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1126",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-031_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "chyan"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "オーロ・クロニー"
+    },
+    {
+      "number": "hBD24-032",
+      "name": {
+        "ja": "博衣こより"
+      },
+      "variants": [
+        {
+          "id": "hBD24-032:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1127",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-032_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ももこ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "博衣こより"
+    },
+    {
+      "number": "hBD24-033",
+      "name": {
+        "ja": "IRyS"
+      },
+      "variants": [
+        {
+          "id": "hBD24-033:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1166",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-033_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ぴ助"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "IRyS"
+    },
+    {
+      "number": "hBD24-034",
+      "name": {
+        "ja": "星街すいせい"
+      },
+      "variants": [
+        {
+          "id": "hBD24-034:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1167",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-034_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "hitokoto"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "星街すいせい"
+    },
+    {
+      "number": "hBD24-035",
+      "name": {
+        "ja": "桃鈴ねね"
+      },
+      "variants": [
+        {
+          "id": "hBD24-035:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1168",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-035_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "りいちゅ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "桃鈴ねね"
+    },
+    {
+      "number": "hBD24-036",
+      "name": {
+        "ja": "不知火フレア"
+      },
+      "variants": [
+        {
+          "id": "hBD24-036:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1169",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-036_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "さえきやひろ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "不知火フレア"
+    },
+    {
+      "number": "hBD24-037",
+      "name": {
+        "ja": "森カリオペ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-037:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1170",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-037_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "久乃のらり"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "森カリオペ"
+    },
+    {
+      "number": "hBD24-038",
+      "name": {
+        "ja": "古石ビジュー"
+      },
+      "variants": [
+        {
+          "id": "hBD24-038:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1171",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-038_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "北田 藻"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "古石ビジュー"
+    },
+    {
+      "number": "hBD24-039",
+      "name": {
+        "ja": "音乃瀬奏"
+      },
+      "variants": [
+        {
+          "id": "hBD24-039:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1172",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-039_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "gomzi"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "音乃瀬奏"
+    },
+    {
+      "number": "hBD24-040",
+      "name": {
+        "ja": "天音かなた"
+      },
+      "variants": [
+        {
+          "id": "hBD24-040:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1173",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-040_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "猫屋敷ぷしお"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "天音かなた"
+    },
+    {
+      "number": "hBD24-041",
+      "name": {
+        "ja": "エリザベス・ローズ・ブラッドフレイム"
+      },
+      "variants": [
+        {
+          "id": "hBD24-041:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1413",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-041_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ye_jji"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "エリザベス・ローズ・ブラッドフレイム"
+    },
+    {
+      "number": "hBD24-042",
+      "name": {
+        "ja": "シオリ・ノヴェラ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-042:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1414",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-042_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "Nebradisk"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "シオリ・ノヴェラ"
+    },
+    {
+      "number": "hBD24-043",
+      "name": {
+        "ja": "ラオーラ・パンテーラ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-043:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1415",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-043_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ラオーラ・パンテーラ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "ラオーラ・パンテーラ"
+    },
+    {
+      "number": "hBD24-044",
+      "name": {
+        "ja": "一条莉々華"
+      },
+      "variants": [
+        {
+          "id": "hBD24-044:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1416",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-044_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "トマリ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "一条莉々華"
+    },
+    {
+      "number": "hBD24-045",
+      "name": {
+        "ja": "ときのそら"
+      },
+      "variants": [
+        {
+          "id": "hBD24-045:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1417",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-045_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "おるだん"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "ときのそら"
+    },
+    {
+      "number": "hBD24-046",
+      "name": {
+        "ja": "一伊那尓栖"
+      },
+      "variants": [
+        {
+          "id": "hBD24-046:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1418",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-046_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "chibi"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "一伊那尓栖"
+    },
+    {
+      "number": "hBD24-047",
+      "name": {
+        "ja": "ロボ子さん"
+      },
+      "variants": [
+        {
+          "id": "hBD24-047:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1419",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-047_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "SYAGAMU"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "ロボ子さん"
+    },
+    {
+      "number": "hBD24-048",
+      "name": {
+        "ja": "ラプラス・ダークネス"
+      },
+      "variants": [
+        {
+          "id": "hBD24-048:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1420",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-048_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ちょぼらうにょぽみ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "ラプラス・ダークネス"
+    },
+    {
+      "number": "hBD24-049",
+      "name": {
+        "ja": "響咲リオナ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-049:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1421",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-049_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "TTOSOM"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "響咲リオナ"
+    },
+    {
+      "number": "hBD24-050",
+      "name": {
+        "ja": "角巻わため"
+      },
+      "variants": [
+        {
+          "id": "hBD24-050:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1422",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-050_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ふーみ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "角巻わため"
+    },
+    {
+      "number": "hBD24-051",
+      "name": {
+        "ja": "轟はじめ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-051:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1423",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-051_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "Aちき"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "轟はじめ"
+    },
+    {
+      "number": "hBD24-052",
+      "name": {
+        "ja": "鷹嶺ルイ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-052:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1424",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-052_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "石原竜也"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "鷹嶺ルイ"
+    },
+    {
+      "number": "hBD24-053",
+      "name": {
+        "ja": "水宮枢"
+      },
+      "variants": [
+        {
+          "id": "hBD24-053:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1425",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-053_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "みすみ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "水宮枢"
+    },
+    {
+      "number": "hBD24-054",
+      "name": {
+        "ja": "風真いろは"
+      },
+      "variants": [
+        {
+          "id": "hBD24-054:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1426",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-054_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "Nardack"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "風真いろは"
+    },
+    {
+      "number": "hBD24-055",
+      "name": {
+        "ja": "AZKi"
+      },
+      "variants": [
+        {
+          "id": "hBD24-055:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1427",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-055_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "D福"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "AZKi"
+    },
+    {
+      "number": "hBD24-056",
+      "name": {
+        "ja": "大空スバル"
+      },
+      "variants": [
+        {
+          "id": "hBD24-056:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1428",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-056_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "しぐれうい"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "大空スバル"
+    },
+    {
+      "number": "hBD24-057",
+      "name": {
+        "ja": "小鳥遊キアラ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-057:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1429",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-057_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "DOTORI"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "小鳥遊キアラ"
+    },
+    {
+      "number": "hBD24-058",
+      "name": {
+        "ja": "輪堂千速"
+      },
+      "variants": [
+        {
+          "id": "hBD24-058:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1430",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-058_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "トリダモノ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "輪堂千速"
+    },
+    {
+      "number": "hBD24-059",
+      "name": {
+        "ja": "アイラニ・イオフィフティーン"
+      },
+      "variants": [
+        {
+          "id": "hBD24-059:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1431",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-059_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "夜ノみつき"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "アイラニ・イオフィフティーン"
+    },
+    {
+      "number": "hBD24-060",
+      "name": {
+        "ja": "虎金妃笑虎"
+      },
+      "variants": [
+        {
+          "id": "hBD24-060:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1432",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-060_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "鉄一"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "虎金妃笑虎"
+    },
+    {
+      "number": "hBD24-061",
+      "name": {
+        "ja": "宝鐘マリン"
+      },
+      "variants": [
+        {
+          "id": "hBD24-061:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1433",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-061_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "あかさあい"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "宝鐘マリン"
+    },
+    {
+      "number": "hBD24-062",
+      "name": {
+        "ja": "常闇トワ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-062:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1434",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-062_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "rurudo"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "常闇トワ"
+    },
+    {
+      "number": "hBD24-063",
+      "name": {
+        "ja": "赤井はあと"
+      },
+      "variants": [
+        {
+          "id": "hBD24-063:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1435",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-063_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "MISSILE228"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "赤井はあと"
+    },
+    {
+      "number": "hBD24-064",
+      "name": {
+        "ja": "大神ミオ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-064:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1436",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-064_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "泉彩"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "大神ミオ"
+    },
+    {
+      "number": "hBD24-065",
+      "name": {
+        "ja": "綺々羅々ヴィヴィ"
+      },
+      "variants": [
+        {
+          "id": "hBD24-065:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1437",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-065_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "nonco"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "綺々羅々ヴィヴィ"
+    },
+    {
+      "number": "hBD24-066",
+      "name": {
+        "ja": "カエラ・コヴァルスキア"
+      },
+      "variants": [
+        {
+          "id": "hBD24-066:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "1438",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-066_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "もちみこ"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "カエラ・コヴァルスキア"
+    },
+    {
+      "number": "hBD24-067",
+      "name": {
+        "ja": "夏色まつり"
+      },
+      "variants": [
+        {
+          "id": "hBD24-067:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2130",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBD24-067_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "えく"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "yellow"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。\nSP推しスキル：[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。",
+      "mentions": [],
+      "artist": "夏色まつり"
+    }
+  ]
+}

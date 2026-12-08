@@ -1,0 +1,384 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD15",
+  "setName": "ライブスタートデッキ 儒烏風亭らでん",
+  "cards": [
+    {
+      "number": "hSD15-001",
+      "name": {
+        "ja": "儒烏風亭らでん"
+      },
+      "variants": [
+        {
+          "id": "hSD15-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "2077",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD15/hSD15-001_OC.png",
+          "products": [
+            "hSD15"
+          ],
+          "illustrator": "古弥月"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]ちょっとまつたけ～♪[ターンに1回]自分のデッキから#きのこを持つイベント1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nSP推しスキル：[ホロパワー:-2]あなたの世界を広げに行こう[ゲームに1回]自分のエールデッキの上から1枚を自分の〈儒烏風亭らでん〉に送る。その後、自分のアーカイブの#きのこを持つイベント1枚を手札に戻す。",
+      "mentions": [
+        "儒烏風亭らでん"
+      ],
+      "artist": "儒烏風亭らでん"
+    },
+    {
+      "number": "hSD15-002",
+      "name": {
+        "ja": "儒烏風亭らでん"
+      },
+      "variants": [
+        {
+          "id": "hSD15-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2078",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD15/hSD15-002_C.png",
+          "products": [
+            "hSD15"
+          ],
+          "illustrator": "七海喜つゆり"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#お酒"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：◇寄ってらっしゃい見てらっしゃい　20",
+      "mentions": [],
+      "artist": "儒烏風亭らでん"
+    },
+    {
+      "number": "hSD15-003",
+      "name": {
+        "ja": "儒烏風亭らでん"
+      },
+      "variants": [
+        {
+          "id": "hSD15-003:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2079",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD15/hSD15-003_C.png",
+          "products": [
+            "hSD15"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 70,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#お酒"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：緑今日もあなたのそばに -らでん-　30",
+      "mentions": [],
+      "artist": "儒烏風亭らでん"
+    },
+    {
+      "number": "hSD15-004",
+      "name": {
+        "ja": "儒烏風亭らでん"
+      },
+      "variants": [
+        {
+          "id": "hSD15-004:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2080",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD15/hSD15-004_C.png",
+          "products": [
+            "hSD15"
+          ]
+        },
+        {
+          "id": "hSD15-004:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2988",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD15-004_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ぶし"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 90,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#お酒"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：コラボエフェクト一服朝っぱらでん　\n自分が後攻で最初のターンなら、自分のエールデッキの上から1枚を自分のバックホロメンに送る。\nアーツ：◇散歩でもいかがですかな？　20",
+      "mentions": [],
+      "artist": "儒烏風亭らでん"
+    },
+    {
+      "number": "hSD15-005",
+      "name": {
+        "ja": "儒烏風亭らでん"
+      },
+      "variants": [
+        {
+          "id": "hSD15-005:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2081",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD15/hSD15-005_U.png",
+          "products": [
+            "hSD15"
+          ],
+          "illustrator": "ぱとり"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#お酒"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：ギフト体力作り頑張るぞー！！！！！　\n相手のターンで、このホロメンがダウンした時、このホロメンのエール1枚を自分の他のホロメンに付け替えられる。\nアーツ：◇そろそろ始めちゃいますか　20",
+      "mentions": [],
+      "artist": "儒烏風亭らでん"
+    },
+    {
+      "number": "hSD15-006",
+      "name": {
+        "ja": "儒烏風亭らでん"
+      },
+      "variants": [
+        {
+          "id": "hSD15-006:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2082",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD15/hSD15-006_C.png",
+          "products": [
+            "hSD15"
+          ],
+          "illustrator": "狛乃"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#お酒"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "アーツ：緑◇世界を彩る -らでん-　40\nアーツ：緑◇◇ちょいと一席付き合ってみませんか？　60",
+      "mentions": [],
+      "artist": "儒烏風亭らでん"
+    },
+    {
+      "number": "hSD15-007",
+      "name": {
+        "ja": "儒烏風亭らでん"
+      },
+      "variants": [
+        {
+          "id": "hSD15-007:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2083",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD15/hSD15-007_U.png",
+          "products": [
+            "hSD15"
+          ],
+          "illustrator": "ゆっ子"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#お酒"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：コラボエフェクト旅の前日　\n自分のデッキの上から1枚をアーカイブする。その後、自分のアーカイブのDebutホロメン1枚をステージに出せる。\nアーツ：◇この博物館おもしろそう！　30",
+      "mentions": [],
+      "artist": "儒烏風亭らでん"
+    },
+    {
+      "number": "hSD15-008",
+      "name": {
+        "ja": "儒烏風亭らでん"
+      },
+      "variants": [
+        {
+          "id": "hSD15-008:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2084",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD15/hSD15-008_R.png",
+          "products": [
+            "hSD15"
+          ],
+          "illustrator": "GIN"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#お酒"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：ギフト薄明　\nこのホロメンが相手のホロメンをダウンさせた時、このホロメンのHPを20回復する。\nアーツ：緑◇きのこ狩り　40+\nこのターンに自分が#きのこを持つイベントを使っていたなら、このアーツ+10。",
+      "mentions": [],
+      "artist": "儒烏風亭らでん"
+    },
+    {
+      "number": "hSD15-009",
+      "name": {
+        "ja": "儒烏風亭らでん"
+      },
+      "variants": [
+        {
+          "id": "hSD15-009:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2085",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD15/hSD15-009_RR.png",
+          "products": [
+            "hSD15"
+          ],
+          "illustrator": "Lunar"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 170,
+      "tags": [
+        "#DEV_IS",
+        "#ReGLOSS",
+        "#お酒"
+      ],
+      "branches": [],
+      "groups": [
+        "regloss"
+      ],
+      "text": "キーワード：ブルームエフェクトザ・破天荒　\n[センターポジション限定]このターンの間、このホロメンのアーツ+20。\nアーツ：緑◇◇伝統と革新をあなたに　90青+30",
+      "mentions": [],
+      "artist": "儒烏風亭らでん"
+    },
+    {
+      "number": "hSD15-010",
+      "name": {
+        "ja": "まつたけダンス"
+      },
+      "variants": [
+        {
+          "id": "hSD15-010:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2086",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD15/hSD15-010_C.png",
+          "products": [
+            "hSD15"
+          ],
+          "illustrator": "ばかくん３世"
+        }
+      ],
+      "type": "support",
+      "subtype": "event",
+      "limited": false,
+      "colors": [],
+      "tags": [
+        "#きのこ"
+      ],
+      "branches": [],
+      "groups": [],
+      "text": "自分のステージの〈儒烏風亭らでん〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+10。そのホロメンに、エールが3枚以上付いているなら、かわりに、そのホロメンのアーツ+20。",
+      "mentions": [
+        "儒烏風亭らでん"
+      ]
+    }
+  ]
+}

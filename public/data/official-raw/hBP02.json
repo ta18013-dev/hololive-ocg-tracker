@@ -1,0 +1,1979 @@
+{
+  "expansion": "hBP02",
+  "name": "ブースターパック「クインテットスペクトラム」",
+  "total": 219,
+  "fetchedAt": "2026-12-08T06:51:32.279Z",
+  "items": [
+    {
+      "id": "268",
+      "number": "hBP02-001",
+      "rarity": "OSR",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-001_OSR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-001_OSR.png"
+    },
+    {
+      "id": "269",
+      "number": "hBP02-002",
+      "rarity": "OSR",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-002_OSR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-002_OSR.png"
+    },
+    {
+      "id": "270",
+      "number": "hBP02-003",
+      "rarity": "OSR",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-003_OSR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-003_OSR.png"
+    },
+    {
+      "id": "271",
+      "number": "hBP02-004",
+      "rarity": "OSR",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-004_OSR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-004_OSR.png"
+    },
+    {
+      "id": "272",
+      "number": "hBP02-005",
+      "rarity": "OSR",
+      "suffix": "",
+      "name": "紫咲シオン",
+      "imageFile": "hBP02-005_OSR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-005_OSR.png"
+    },
+    {
+      "id": "273",
+      "number": "hBP02-006",
+      "rarity": "OSR",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-006_OSR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-006_OSR.png"
+    },
+    {
+      "id": "274",
+      "number": "hBP02-007",
+      "rarity": "OSR",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-007_OSR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-007_OSR.png"
+    },
+    {
+      "id": "275",
+      "number": "hBP02-008",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-008_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-008_C.png"
+    },
+    {
+      "id": "276",
+      "number": "hBP02-009",
+      "rarity": "U",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-009_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-009_U.png"
+    },
+    {
+      "id": "277",
+      "number": "hBP02-010",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-010_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-010_C.png"
+    },
+    {
+      "id": "278",
+      "number": "hBP02-011",
+      "rarity": "U",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-011_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-011_U.png"
+    },
+    {
+      "id": "279",
+      "number": "hBP02-012",
+      "rarity": "R",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-012_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-012_R.png"
+    },
+    {
+      "id": "280",
+      "number": "hBP02-013",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-013_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-013_RR.png"
+    },
+    {
+      "id": "281",
+      "number": "hBP02-014",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白銀ノエル",
+      "imageFile": "hBP02-014_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-014_C.png"
+    },
+    {
+      "id": "282",
+      "number": "hBP02-015",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白銀ノエル",
+      "imageFile": "hBP02-015_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-015_C.png"
+    },
+    {
+      "id": "283",
+      "number": "hBP02-016",
+      "rarity": "U",
+      "suffix": "",
+      "name": "白銀ノエル",
+      "imageFile": "hBP02-016_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-016_U.png"
+    },
+    {
+      "id": "284",
+      "number": "hBP02-017",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "白銀ノエル",
+      "imageFile": "hBP02-017_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-017_RR.png"
+    },
+    {
+      "id": "285",
+      "number": "hBP02-018",
+      "rarity": "C",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-018_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-018_C.png"
+    },
+    {
+      "id": "286",
+      "number": "hBP02-019",
+      "rarity": "U",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-019_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-019_U.png"
+    },
+    {
+      "id": "287",
+      "number": "hBP02-020",
+      "rarity": "C",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-020_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-020_C.png"
+    },
+    {
+      "id": "288",
+      "number": "hBP02-021",
+      "rarity": "U",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-021_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-021_U.png"
+    },
+    {
+      "id": "289",
+      "number": "hBP02-022",
+      "rarity": "R",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-022_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-022_R.png"
+    },
+    {
+      "id": "290",
+      "number": "hBP02-023",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-023_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-023_RR.png"
+    },
+    {
+      "id": "291",
+      "number": "hBP02-024",
+      "rarity": "C",
+      "suffix": "",
+      "name": "大神ミオ",
+      "imageFile": "hBP02-024_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-024_C.png"
+    },
+    {
+      "id": "292",
+      "number": "hBP02-025",
+      "rarity": "C",
+      "suffix": "",
+      "name": "大神ミオ",
+      "imageFile": "hBP02-025_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-025_C.png"
+    },
+    {
+      "id": "293",
+      "number": "hBP02-026",
+      "rarity": "U",
+      "suffix": "",
+      "name": "大神ミオ",
+      "imageFile": "hBP02-026_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-026_U.png"
+    },
+    {
+      "id": "294",
+      "number": "hBP02-027",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "大神ミオ",
+      "imageFile": "hBP02-027_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-027_RR.png"
+    },
+    {
+      "id": "296",
+      "number": "hBP02-029",
+      "rarity": "U",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-029_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-029_U.png"
+    },
+    {
+      "id": "298",
+      "number": "hBP02-031",
+      "rarity": "U",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-031_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-031_U.png"
+    },
+    {
+      "id": "300",
+      "number": "hBP02-033",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-033_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-033_RR.png"
+    },
+    {
+      "id": "301",
+      "number": "hBP02-034",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "百鬼あやめ",
+      "imageFile": "hBP02-034_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-034_RR.png"
+    },
+    {
+      "id": "302",
+      "number": "hBP02-035",
+      "rarity": "C",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-035_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-035_C.png"
+    },
+    {
+      "id": "303",
+      "number": "hBP02-036",
+      "rarity": "U",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-036_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-036_U.png"
+    },
+    {
+      "id": "304",
+      "number": "hBP02-037",
+      "rarity": "C",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-037_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-037_C.png"
+    },
+    {
+      "id": "305",
+      "number": "hBP02-038",
+      "rarity": "U",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-038_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-038_U.png"
+    },
+    {
+      "id": "306",
+      "number": "hBP02-039",
+      "rarity": "R",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-039_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-039_R.png"
+    },
+    {
+      "id": "307",
+      "number": "hBP02-040",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-040_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-040_RR.png"
+    },
+    {
+      "id": "308",
+      "number": "hBP02-041",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "猫又おかゆ",
+      "imageFile": "hBP02-041_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-041_RR.png"
+    },
+    {
+      "id": "309",
+      "number": "hBP02-042",
+      "rarity": "C",
+      "suffix": "",
+      "name": "紫咲シオン",
+      "imageFile": "hBP02-042_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-042_C.png"
+    },
+    {
+      "id": "310",
+      "number": "hBP02-043",
+      "rarity": "U",
+      "suffix": "",
+      "name": "紫咲シオン",
+      "imageFile": "hBP02-043_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-043_U.png"
+    },
+    {
+      "id": "311",
+      "number": "hBP02-044",
+      "rarity": "C",
+      "suffix": "",
+      "name": "紫咲シオン",
+      "imageFile": "hBP02-044_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-044_C.png"
+    },
+    {
+      "id": "312",
+      "number": "hBP02-045",
+      "rarity": "U",
+      "suffix": "",
+      "name": "紫咲シオン",
+      "imageFile": "hBP02-045_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-045_U.png"
+    },
+    {
+      "id": "313",
+      "number": "hBP02-046",
+      "rarity": "R",
+      "suffix": "",
+      "name": "紫咲シオン",
+      "imageFile": "hBP02-046_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-046_R.png"
+    },
+    {
+      "id": "314",
+      "number": "hBP02-047",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "紫咲シオン",
+      "imageFile": "hBP02-047_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-047_RR.png"
+    },
+    {
+      "id": "315",
+      "number": "hBP02-048",
+      "rarity": "C",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-048_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-048_C.png"
+    },
+    {
+      "id": "316",
+      "number": "hBP02-049",
+      "rarity": "U",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-049_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-049_U.png"
+    },
+    {
+      "id": "317",
+      "number": "hBP02-050",
+      "rarity": "C",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-050_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-050_C.png"
+    },
+    {
+      "id": "318",
+      "number": "hBP02-051",
+      "rarity": "U",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-051_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-051_U.png"
+    },
+    {
+      "id": "319",
+      "number": "hBP02-052",
+      "rarity": "R",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-052_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-052_R.png"
+    },
+    {
+      "id": "320",
+      "number": "hBP02-053",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-053_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-053_RR.png"
+    },
+    {
+      "id": "321",
+      "number": "hBP02-054",
+      "rarity": "C",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-054_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-054_C.png"
+    },
+    {
+      "id": "322",
+      "number": "hBP02-055",
+      "rarity": "U",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-055_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-055_U.png"
+    },
+    {
+      "id": "323",
+      "number": "hBP02-056",
+      "rarity": "C",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-056_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-056_C.png"
+    },
+    {
+      "id": "324",
+      "number": "hBP02-057",
+      "rarity": "U",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-057_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-057_U.png"
+    },
+    {
+      "id": "325",
+      "number": "hBP02-058",
+      "rarity": "R",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-058_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-058_R.png"
+    },
+    {
+      "id": "326",
+      "number": "hBP02-059",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-059_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-059_RR.png"
+    },
+    {
+      "id": "327",
+      "number": "hBP02-060",
+      "rarity": "R",
+      "suffix": "",
+      "name": "癒月ちょこ",
+      "imageFile": "hBP02-060_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-060_R.png"
+    },
+    {
+      "id": "328",
+      "number": "hBP02-061",
+      "rarity": "C",
+      "suffix": "",
+      "name": "一伊那尓栖",
+      "imageFile": "hBP02-061_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-061_C.png"
+    },
+    {
+      "id": "329",
+      "number": "hBP02-062",
+      "rarity": "C",
+      "suffix": "",
+      "name": "一伊那尓栖",
+      "imageFile": "hBP02-062_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-062_C.png"
+    },
+    {
+      "id": "330",
+      "number": "hBP02-063",
+      "rarity": "U",
+      "suffix": "",
+      "name": "一伊那尓栖",
+      "imageFile": "hBP02-063_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-063_U.png"
+    },
+    {
+      "id": "331",
+      "number": "hBP02-064",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "一伊那尓栖",
+      "imageFile": "hBP02-064_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-064_RR.png"
+    },
+    {
+      "id": "332",
+      "number": "hBP02-065",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ネリッサ・レイヴンクロフト",
+      "imageFile": "hBP02-065_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-065_C.png"
+    },
+    {
+      "id": "333",
+      "number": "hBP02-066",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ネリッサ・レイヴンクロフト",
+      "imageFile": "hBP02-066_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-066_C.png"
+    },
+    {
+      "id": "334",
+      "number": "hBP02-067",
+      "rarity": "U",
+      "suffix": "",
+      "name": "ネリッサ・レイヴンクロフト",
+      "imageFile": "hBP02-067_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-067_U.png"
+    },
+    {
+      "id": "335",
+      "number": "hBP02-068",
+      "rarity": "R",
+      "suffix": "",
+      "name": "ネリッサ・レイヴンクロフト",
+      "imageFile": "hBP02-068_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-068_R.png"
+    },
+    {
+      "id": "336",
+      "number": "hBP02-069",
+      "rarity": "R",
+      "suffix": "",
+      "name": "魔法少女みこ",
+      "imageFile": "hBP02-069_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-069_R.png"
+    },
+    {
+      "id": "337",
+      "number": "hBP02-070",
+      "rarity": "R",
+      "suffix": "",
+      "name": "魔法少女かなた",
+      "imageFile": "hBP02-070_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-070_R.png"
+    },
+    {
+      "id": "338",
+      "number": "hBP02-071",
+      "rarity": "R",
+      "suffix": "",
+      "name": "魔法少女ルーナ",
+      "imageFile": "hBP02-071_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-071_R.png"
+    },
+    {
+      "id": "339",
+      "number": "hBP02-072",
+      "rarity": "R",
+      "suffix": "",
+      "name": "魔法少女シオン",
+      "imageFile": "hBP02-072_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-072_R.png"
+    },
+    {
+      "id": "340",
+      "number": "hBP02-073",
+      "rarity": "R",
+      "suffix": "",
+      "name": "魔法少女マリン",
+      "imageFile": "hBP02-073_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-073_R.png"
+    },
+    {
+      "id": "341",
+      "number": "hBP02-074",
+      "rarity": "R",
+      "suffix": "",
+      "name": "魔法少女クロヱ",
+      "imageFile": "hBP02-074_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-074_R.png"
+    },
+    {
+      "id": "342",
+      "number": "hBP02-075",
+      "rarity": "U",
+      "suffix": "",
+      "name": "アイドルサインペン",
+      "imageFile": "hBP02-075_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-075_U.png"
+    },
+    {
+      "id": "345",
+      "number": "hBP02-078",
+      "rarity": "U",
+      "suffix": "",
+      "name": "かなた建設",
+      "imageFile": "hBP02-078_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-078_U.png"
+    },
+    {
+      "id": "348",
+      "number": "hBP02-081",
+      "rarity": "U",
+      "suffix": "",
+      "name": "ホロライブ インドネシア2期生",
+      "imageFile": "hBP02-081_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-081_U.png"
+    },
+    {
+      "id": "349",
+      "number": "hBP02-082",
+      "rarity": "U",
+      "suffix": "",
+      "name": "ホロライブゲーマーズ",
+      "imageFile": "hBP02-082_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-082_U.png"
+    },
+    {
+      "id": "350",
+      "number": "hBP02-083",
+      "rarity": "U",
+      "suffix": "",
+      "name": "魔法のタンス",
+      "imageFile": "hBP02-083_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-083_U.png"
+    },
+    {
+      "id": "352",
+      "number": "hBP02-085",
+      "rarity": "U",
+      "suffix": "",
+      "name": "HOLOLIVE FANTASY",
+      "imageFile": "hBP02-085_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-085_U.png"
+    },
+    {
+      "id": "353",
+      "number": "hBP02-086",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ホロスパークリング",
+      "imageFile": "hBP02-086_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-086_C.png"
+    },
+    {
+      "id": "354",
+      "number": "hBP02-087",
+      "rarity": "C",
+      "suffix": "",
+      "name": "紫咲シオンの魔法のステッキ",
+      "imageFile": "hBP02-087_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-087_C.png"
+    },
+    {
+      "id": "356",
+      "number": "hBP02-089",
+      "rarity": "C",
+      "suffix": "",
+      "name": "おるやんけ",
+      "imageFile": "hBP02-089_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-089_C.png"
+    },
+    {
+      "id": "357",
+      "number": "hBP02-090",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ネジマキツネ",
+      "imageFile": "hBP02-090_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-090_C.png"
+    },
+    {
+      "id": "358",
+      "number": "hBP02-091",
+      "rarity": "C",
+      "suffix": "",
+      "name": "フブチュン",
+      "imageFile": "hBP02-091_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-091_C.png"
+    },
+    {
+      "id": "359",
+      "number": "hBP02-092",
+      "rarity": "U",
+      "suffix": "",
+      "name": "フブラ",
+      "imageFile": "hBP02-092_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-092_U.png"
+    },
+    {
+      "id": "360",
+      "number": "hBP02-093",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ミテイル",
+      "imageFile": "hBP02-093_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-093_C.png"
+    },
+    {
+      "id": "361",
+      "number": "hBP02-094",
+      "rarity": "C",
+      "suffix": "",
+      "name": "Tatang",
+      "imageFile": "hBP02-094_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-094_C.png"
+    },
+    {
+      "id": "363",
+      "number": "hBP02-096",
+      "rarity": "C",
+      "suffix": "",
+      "name": "イヌ",
+      "imageFile": "hBP02-096_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-096_C.png"
+    },
+    {
+      "id": "364",
+      "number": "hBP02-097",
+      "rarity": "C",
+      "suffix": "",
+      "name": "UDIN",
+      "imageFile": "hBP02-097_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-097_C.png"
+    },
+    {
+      "id": "365",
+      "number": "hBP02-098",
+      "rarity": "C",
+      "suffix": "",
+      "name": "Death-sensei",
+      "imageFile": "hBP02-098_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-098_C.png"
+    },
+    {
+      "id": "366",
+      "number": "hBP02-099",
+      "rarity": "C",
+      "suffix": "",
+      "name": "すこん部",
+      "imageFile": "hBP02-099_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-099_C.png"
+    },
+    {
+      "id": "367",
+      "number": "hBP02-100",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白銀聖騎士団",
+      "imageFile": "hBP02-100_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-100_C.png"
+    },
+    {
+      "id": "369",
+      "number": "hBP02-102",
+      "rarity": "C",
+      "suffix": "",
+      "name": "塩っ子",
+      "imageFile": "hBP02-102_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-102_C.png"
+    },
+    {
+      "id": "295",
+      "number": "hBP02-028",
+      "rarity": "C",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-028_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-028_C.png"
+    },
+    {
+      "id": "297",
+      "number": "hBP02-030",
+      "rarity": "C",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-030_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-030_C.png"
+    },
+    {
+      "id": "299",
+      "number": "hBP02-032",
+      "rarity": "R",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-032_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-032_R.png"
+    },
+    {
+      "id": "343",
+      "number": "hBP02-076",
+      "rarity": "C",
+      "suffix": "",
+      "name": "カスタムパソコン",
+      "imageFile": "hBP02-076_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-076_C.png"
+    },
+    {
+      "id": "344",
+      "number": "hBP02-077",
+      "rarity": "C",
+      "suffix": "",
+      "name": "レトロパソコン",
+      "imageFile": "hBP02-077_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-077_C.png"
+    },
+    {
+      "id": "346",
+      "number": "hBP02-079",
+      "rarity": "U",
+      "suffix": "",
+      "name": "爆発の魔法",
+      "imageFile": "hBP02-079_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-079_U.png"
+    },
+    {
+      "id": "347",
+      "number": "hBP02-080",
+      "rarity": "U",
+      "suffix": "",
+      "name": "秘密結社holoX",
+      "imageFile": "hBP02-080_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-080_U.png"
+    },
+    {
+      "id": "351",
+      "number": "hBP02-084",
+      "rarity": "U",
+      "suffix": "",
+      "name": "みっころね24",
+      "imageFile": "hBP02-084_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-084_U.png"
+    },
+    {
+      "id": "355",
+      "number": "hBP02-088",
+      "rarity": "U",
+      "suffix": "",
+      "name": "森カリオペの鎌",
+      "imageFile": "hBP02-088_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-088_U.png"
+    },
+    {
+      "id": "362",
+      "number": "hBP02-095",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ドクロくん",
+      "imageFile": "hBP02-095_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-095_C.png"
+    },
+    {
+      "id": "368",
+      "number": "hBP02-101",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ミオファ",
+      "imageFile": "hBP02-101_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-101_C.png"
+    },
+    {
+      "id": "168",
+      "number": "hY01-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白エール",
+      "imageFile": "hY01-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY01-001_C.png"
+    },
+    {
+      "id": "169",
+      "number": "hY02-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "緑エール",
+      "imageFile": "hY02-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY02-001_C.png"
+    },
+    {
+      "id": "170",
+      "number": "hY03-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "赤エール",
+      "imageFile": "hY03-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY03-001_C.png"
+    },
+    {
+      "id": "171",
+      "number": "hY04-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "青エール",
+      "imageFile": "hY04-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY04-001_C.png"
+    },
+    {
+      "id": "267",
+      "number": "hY05-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "紫エール",
+      "imageFile": "hY05-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY05-001_C.png"
+    },
+    {
+      "id": "370",
+      "number": "hBP02-001",
+      "rarity": "OUR",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-001_OUR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-001_OUR.png"
+    },
+    {
+      "id": "371",
+      "number": "hBP02-001",
+      "rarity": "SEC",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-001_SEC.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-001_SEC.png"
+    },
+    {
+      "id": "372",
+      "number": "hBP02-002",
+      "rarity": "OUR",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-002_OUR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-002_OUR.png"
+    },
+    {
+      "id": "373",
+      "number": "hBP02-003",
+      "rarity": "OUR",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-003_OUR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-003_OUR.png"
+    },
+    {
+      "id": "374",
+      "number": "hBP02-003",
+      "rarity": "SEC",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-003_SEC.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-003_SEC.png"
+    },
+    {
+      "id": "375",
+      "number": "hBP02-004",
+      "rarity": "OUR",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-004_OUR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-004_OUR.png"
+    },
+    {
+      "id": "376",
+      "number": "hBP02-004",
+      "rarity": "SEC",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-004_SEC.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-004_SEC.png"
+    },
+    {
+      "id": "377",
+      "number": "hBP02-005",
+      "rarity": "OUR",
+      "suffix": "",
+      "name": "紫咲シオン",
+      "imageFile": "hBP02-005_OUR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-005_OUR.png"
+    },
+    {
+      "id": "378",
+      "number": "hBP02-006",
+      "rarity": "OUR",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-006_OUR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-006_OUR.png"
+    },
+    {
+      "id": "379",
+      "number": "hBP02-007",
+      "rarity": "OUR",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-007_OUR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-007_OUR.png"
+    },
+    {
+      "id": "380",
+      "number": "hBP02-010",
+      "rarity": "S",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-010_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-010_S.png"
+    },
+    {
+      "id": "381",
+      "number": "hBP02-011",
+      "rarity": "S",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-011_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-011_S.png"
+    },
+    {
+      "id": "382",
+      "number": "hBP02-012",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-012_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-012_SR.png"
+    },
+    {
+      "id": "383",
+      "number": "hBP02-013",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-013_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-013_SR.png"
+    },
+    {
+      "id": "384",
+      "number": "hBP02-013",
+      "rarity": "UR",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-013_UR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-013_UR.png"
+    },
+    {
+      "id": "385",
+      "number": "hBP02-015",
+      "rarity": "S",
+      "suffix": "",
+      "name": "白銀ノエル",
+      "imageFile": "hBP02-015_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-015_S.png"
+    },
+    {
+      "id": "386",
+      "number": "hBP02-016",
+      "rarity": "S",
+      "suffix": "",
+      "name": "白銀ノエル",
+      "imageFile": "hBP02-016_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-016_S.png"
+    },
+    {
+      "id": "387",
+      "number": "hBP02-017",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "白銀ノエル",
+      "imageFile": "hBP02-017_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-017_SR.png"
+    },
+    {
+      "id": "388",
+      "number": "hBP02-017",
+      "rarity": "UR",
+      "suffix": "",
+      "name": "白銀ノエル",
+      "imageFile": "hBP02-017_UR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-017_UR.png"
+    },
+    {
+      "id": "389",
+      "number": "hBP02-019",
+      "rarity": "S",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-019_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-019_S.png"
+    },
+    {
+      "id": "390",
+      "number": "hBP02-020",
+      "rarity": "S",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-020_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-020_S.png"
+    },
+    {
+      "id": "391",
+      "number": "hBP02-021",
+      "rarity": "S",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-021_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-021_S.png"
+    },
+    {
+      "id": "392",
+      "number": "hBP02-022",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-022_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-022_SR.png"
+    },
+    {
+      "id": "393",
+      "number": "hBP02-023",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-023_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-023_SR.png"
+    },
+    {
+      "id": "394",
+      "number": "hBP02-023",
+      "rarity": "UR",
+      "suffix": "",
+      "name": "パヴォリア・レイネ",
+      "imageFile": "hBP02-023_UR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-023_UR.png"
+    },
+    {
+      "id": "395",
+      "number": "hBP02-025",
+      "rarity": "S",
+      "suffix": "",
+      "name": "大神ミオ",
+      "imageFile": "hBP02-025_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-025_S.png"
+    },
+    {
+      "id": "396",
+      "number": "hBP02-026",
+      "rarity": "S",
+      "suffix": "",
+      "name": "大神ミオ",
+      "imageFile": "hBP02-026_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-026_S.png"
+    },
+    {
+      "id": "397",
+      "number": "hBP02-027",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "大神ミオ",
+      "imageFile": "hBP02-027_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-027_SR.png"
+    },
+    {
+      "id": "398",
+      "number": "hBP02-027",
+      "rarity": "UR",
+      "suffix": "",
+      "name": "大神ミオ",
+      "imageFile": "hBP02-027_UR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-027_UR.png"
+    },
+    {
+      "id": "399",
+      "number": "hBP02-030",
+      "rarity": "S",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-030_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-030_S.png"
+    },
+    {
+      "id": "400",
+      "number": "hBP02-031",
+      "rarity": "S",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-031_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-031_S.png"
+    },
+    {
+      "id": "401",
+      "number": "hBP02-032",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-032_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-032_SR.png"
+    },
+    {
+      "id": "402",
+      "number": "hBP02-033",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-033_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-033_SR.png"
+    },
+    {
+      "id": "403",
+      "number": "hBP02-033",
+      "rarity": "UR",
+      "suffix": "",
+      "name": "宝鐘マリン",
+      "imageFile": "hBP02-033_UR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-033_UR.png"
+    },
+    {
+      "id": "404",
+      "number": "hBP02-034",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "百鬼あやめ",
+      "imageFile": "hBP02-034_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-034_SR.png"
+    },
+    {
+      "id": "405",
+      "number": "hBP02-034",
+      "rarity": "UR",
+      "suffix": "",
+      "name": "百鬼あやめ",
+      "imageFile": "hBP02-034_UR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-034_UR.png"
+    },
+    {
+      "id": "406",
+      "number": "hBP02-036",
+      "rarity": "S",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-036_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-036_S.png"
+    },
+    {
+      "id": "407",
+      "number": "hBP02-037",
+      "rarity": "S",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-037_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-037_S.png"
+    },
+    {
+      "id": "408",
+      "number": "hBP02-038",
+      "rarity": "S",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-038_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-038_S.png"
+    },
+    {
+      "id": "409",
+      "number": "hBP02-039",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-039_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-039_SR.png"
+    },
+    {
+      "id": "410",
+      "number": "hBP02-040",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-040_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-040_SR.png"
+    },
+    {
+      "id": "411",
+      "number": "hBP02-040",
+      "rarity": "UR",
+      "suffix": "",
+      "name": "沙花叉クロヱ",
+      "imageFile": "hBP02-040_UR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-040_UR.png"
+    },
+    {
+      "id": "412",
+      "number": "hBP02-041",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "猫又おかゆ",
+      "imageFile": "hBP02-041_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-041_SR.png"
+    },
+    {
+      "id": "413",
+      "number": "hBP02-041",
+      "rarity": "UR",
+      "suffix": "",
+      "name": "猫又おかゆ",
+      "imageFile": "hBP02-041_UR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-041_UR.png"
+    },
+    {
+      "id": "414",
+      "number": "hBP02-044",
+      "rarity": "S",
+      "suffix": "",
+      "name": "紫咲シオン",
+      "imageFile": "hBP02-044_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-044_S.png"
+    },
+    {
+      "id": "415",
+      "number": "hBP02-045",
+      "rarity": "S",
+      "suffix": "",
+      "name": "紫咲シオン",
+      "imageFile": "hBP02-045_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-045_S.png"
+    },
+    {
+      "id": "416",
+      "number": "hBP02-046",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "紫咲シオン",
+      "imageFile": "hBP02-046_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-046_SR.png"
+    },
+    {
+      "id": "417",
+      "number": "hBP02-047",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "紫咲シオン",
+      "imageFile": "hBP02-047_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-047_SR.png"
+    },
+    {
+      "id": "418",
+      "number": "hBP02-047",
+      "rarity": "UR",
+      "suffix": "",
+      "name": "紫咲シオン",
+      "imageFile": "hBP02-047_UR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-047_UR.png"
+    },
+    {
+      "id": "419",
+      "number": "hBP02-049",
+      "rarity": "S",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-049_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-049_S.png"
+    },
+    {
+      "id": "420",
+      "number": "hBP02-050",
+      "rarity": "S",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-050_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-050_S.png"
+    },
+    {
+      "id": "421",
+      "number": "hBP02-051",
+      "rarity": "S",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-051_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-051_S.png"
+    },
+    {
+      "id": "422",
+      "number": "hBP02-052",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-052_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-052_SR.png"
+    },
+    {
+      "id": "423",
+      "number": "hBP02-053",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-053_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-053_SR.png"
+    },
+    {
+      "id": "424",
+      "number": "hBP02-053",
+      "rarity": "UR",
+      "suffix": "",
+      "name": "クレイジー・オリー",
+      "imageFile": "hBP02-053_UR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-053_UR.png"
+    },
+    {
+      "id": "425",
+      "number": "hBP02-055",
+      "rarity": "S",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-055_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-055_S.png"
+    },
+    {
+      "id": "426",
+      "number": "hBP02-056",
+      "rarity": "S",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-056_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-056_S.png"
+    },
+    {
+      "id": "427",
+      "number": "hBP02-057",
+      "rarity": "S",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-057_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-057_S.png"
+    },
+    {
+      "id": "428",
+      "number": "hBP02-058",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-058_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-058_SR.png"
+    },
+    {
+      "id": "429",
+      "number": "hBP02-059",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-059_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-059_SR.png"
+    },
+    {
+      "id": "430",
+      "number": "hBP02-059",
+      "rarity": "UR",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP02-059_UR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-059_UR.png"
+    },
+    {
+      "id": "431",
+      "number": "hBP02-060",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "癒月ちょこ",
+      "imageFile": "hBP02-060_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-060_SR.png"
+    },
+    {
+      "id": "432",
+      "number": "hBP02-062",
+      "rarity": "S",
+      "suffix": "",
+      "name": "一伊那尓栖",
+      "imageFile": "hBP02-062_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-062_S.png"
+    },
+    {
+      "id": "433",
+      "number": "hBP02-063",
+      "rarity": "S",
+      "suffix": "",
+      "name": "一伊那尓栖",
+      "imageFile": "hBP02-063_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-063_S.png"
+    },
+    {
+      "id": "434",
+      "number": "hBP02-064",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "一伊那尓栖",
+      "imageFile": "hBP02-064_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-064_SR.png"
+    },
+    {
+      "id": "435",
+      "number": "hBP02-064",
+      "rarity": "UR",
+      "suffix": "",
+      "name": "一伊那尓栖",
+      "imageFile": "hBP02-064_UR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-064_UR.png"
+    },
+    {
+      "id": "436",
+      "number": "hBP02-066",
+      "rarity": "S",
+      "suffix": "",
+      "name": "ネリッサ・レイヴンクロフト",
+      "imageFile": "hBP02-066_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-066_S.png"
+    },
+    {
+      "id": "437",
+      "number": "hBP02-067",
+      "rarity": "S",
+      "suffix": "",
+      "name": "ネリッサ・レイヴンクロフト",
+      "imageFile": "hBP02-067_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-067_S.png"
+    },
+    {
+      "id": "438",
+      "number": "hBP02-068",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "ネリッサ・レイヴンクロフト",
+      "imageFile": "hBP02-068_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-068_SR.png"
+    },
+    {
+      "id": "439",
+      "number": "hBP02-069",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "魔法少女みこ",
+      "imageFile": "hBP02-069_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-069_SR.png"
+    },
+    {
+      "id": "440",
+      "number": "hBP02-070",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "魔法少女かなた",
+      "imageFile": "hBP02-070_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-070_SR.png"
+    },
+    {
+      "id": "441",
+      "number": "hBP02-071",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "魔法少女ルーナ",
+      "imageFile": "hBP02-071_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-071_SR.png"
+    },
+    {
+      "id": "442",
+      "number": "hBP02-072",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "魔法少女シオン",
+      "imageFile": "hBP02-072_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-072_SR.png"
+    },
+    {
+      "id": "443",
+      "number": "hBP02-073",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "魔法少女マリン",
+      "imageFile": "hBP02-073_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-073_SR.png"
+    },
+    {
+      "id": "444",
+      "number": "hBP02-074",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "魔法少女クロヱ",
+      "imageFile": "hBP02-074_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-074_SR.png"
+    },
+    {
+      "id": "448",
+      "number": "hBP02-075",
+      "rarity": "S",
+      "suffix": "",
+      "name": "アイドルサインペン",
+      "imageFile": "hBP02-075_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-075_S.png"
+    },
+    {
+      "id": "449",
+      "number": "hBP02-076",
+      "rarity": "S",
+      "suffix": "",
+      "name": "カスタムパソコン",
+      "imageFile": "hBP02-076_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-076_S.png"
+    },
+    {
+      "id": "450",
+      "number": "hBP02-077",
+      "rarity": "S",
+      "suffix": "",
+      "name": "レトロパソコン",
+      "imageFile": "hBP02-077_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-077_S.png"
+    },
+    {
+      "id": "451",
+      "number": "hBP02-078",
+      "rarity": "S",
+      "suffix": "",
+      "name": "かなた建設",
+      "imageFile": "hBP02-078_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-078_S.png"
+    },
+    {
+      "id": "452",
+      "number": "hBP02-079",
+      "rarity": "S",
+      "suffix": "",
+      "name": "爆発の魔法",
+      "imageFile": "hBP02-079_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-079_S.png"
+    },
+    {
+      "id": "453",
+      "number": "hBP02-080",
+      "rarity": "S",
+      "suffix": "",
+      "name": "秘密結社holoX",
+      "imageFile": "hBP02-080_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-080_S.png"
+    },
+    {
+      "id": "454",
+      "number": "hBP02-081",
+      "rarity": "S",
+      "suffix": "",
+      "name": "ホロライブ インドネシア2期生",
+      "imageFile": "hBP02-081_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-081_S.png"
+    },
+    {
+      "id": "455",
+      "number": "hBP02-082",
+      "rarity": "S",
+      "suffix": "",
+      "name": "ホロライブゲーマーズ",
+      "imageFile": "hBP02-082_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-082_S.png"
+    },
+    {
+      "id": "456",
+      "number": "hBP02-083",
+      "rarity": "S",
+      "suffix": "",
+      "name": "魔法のタンス",
+      "imageFile": "hBP02-083_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-083_S.png"
+    },
+    {
+      "id": "457",
+      "number": "hBP02-084",
+      "rarity": "S",
+      "suffix": "",
+      "name": "みっころね24",
+      "imageFile": "hBP02-084_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-084_S.png"
+    },
+    {
+      "id": "458",
+      "number": "hBP02-084",
+      "rarity": "SEC",
+      "suffix": "",
+      "name": "みっころね24",
+      "imageFile": "hBP02-084_SEC.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-084_SEC.png"
+    },
+    {
+      "id": "459",
+      "number": "hBP02-085",
+      "rarity": "S",
+      "suffix": "",
+      "name": "HOLOLIVE FANTASY",
+      "imageFile": "hBP02-085_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-085_S.png"
+    },
+    {
+      "id": "460",
+      "number": "hBP02-086",
+      "rarity": "S",
+      "suffix": "",
+      "name": "ホロスパークリング",
+      "imageFile": "hBP02-086_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-086_S.png"
+    },
+    {
+      "id": "461",
+      "number": "hBP02-087",
+      "rarity": "S",
+      "suffix": "",
+      "name": "紫咲シオンの魔法のステッキ",
+      "imageFile": "hBP02-087_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-087_S.png"
+    },
+    {
+      "id": "462",
+      "number": "hBP02-088",
+      "rarity": "S",
+      "suffix": "",
+      "name": "森カリオペの鎌",
+      "imageFile": "hBP02-088_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-088_S.png"
+    },
+    {
+      "id": "463",
+      "number": "hBP02-089",
+      "rarity": "S",
+      "suffix": "",
+      "name": "おるやんけ",
+      "imageFile": "hBP02-089_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-089_S.png"
+    },
+    {
+      "id": "464",
+      "number": "hBP02-090",
+      "rarity": "S",
+      "suffix": "",
+      "name": "ネジマキツネ",
+      "imageFile": "hBP02-090_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-090_S.png"
+    },
+    {
+      "id": "465",
+      "number": "hBP02-091",
+      "rarity": "S",
+      "suffix": "",
+      "name": "フブチュン",
+      "imageFile": "hBP02-091_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-091_S.png"
+    },
+    {
+      "id": "466",
+      "number": "hBP02-092",
+      "rarity": "S",
+      "suffix": "",
+      "name": "フブラ",
+      "imageFile": "hBP02-092_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-092_S.png"
+    },
+    {
+      "id": "467",
+      "number": "hBP02-093",
+      "rarity": "S",
+      "suffix": "",
+      "name": "ミテイル",
+      "imageFile": "hBP02-093_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-093_S.png"
+    },
+    {
+      "id": "468",
+      "number": "hBP02-094",
+      "rarity": "S",
+      "suffix": "",
+      "name": "Tatang",
+      "imageFile": "hBP02-094_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-094_S.png"
+    },
+    {
+      "id": "469",
+      "number": "hBP02-095",
+      "rarity": "S",
+      "suffix": "",
+      "name": "ドクロくん",
+      "imageFile": "hBP02-095_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-095_S.png"
+    },
+    {
+      "id": "470",
+      "number": "hBP02-096",
+      "rarity": "S",
+      "suffix": "",
+      "name": "イヌ",
+      "imageFile": "hBP02-096_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-096_S.png"
+    },
+    {
+      "id": "471",
+      "number": "hBP02-097",
+      "rarity": "S",
+      "suffix": "",
+      "name": "UDIN",
+      "imageFile": "hBP02-097_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-097_S.png"
+    },
+    {
+      "id": "472",
+      "number": "hBP02-098",
+      "rarity": "S",
+      "suffix": "",
+      "name": "Death-sensei",
+      "imageFile": "hBP02-098_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-098_S.png"
+    },
+    {
+      "id": "473",
+      "number": "hBP02-099",
+      "rarity": "S",
+      "suffix": "",
+      "name": "すこん部",
+      "imageFile": "hBP02-099_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-099_S.png"
+    },
+    {
+      "id": "474",
+      "number": "hBP02-100",
+      "rarity": "S",
+      "suffix": "",
+      "name": "白銀聖騎士団",
+      "imageFile": "hBP02-100_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-100_S.png"
+    },
+    {
+      "id": "475",
+      "number": "hBP02-101",
+      "rarity": "S",
+      "suffix": "",
+      "name": "ミオファ",
+      "imageFile": "hBP02-101_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-101_S.png"
+    },
+    {
+      "id": "476",
+      "number": "hBP02-102",
+      "rarity": "S",
+      "suffix": "",
+      "name": "塩っ子",
+      "imageFile": "hBP02-102_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-102_S.png"
+    },
+    {
+      "id": "445",
+      "number": "hSD02-009",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "百鬼あやめ",
+      "imageFile": "hSD02-009_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hSD02-009_SR.png"
+    },
+    {
+      "id": "446",
+      "number": "hSD03-009",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "猫又おかゆ",
+      "imageFile": "hSD03-009_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hSD03-009_SR.png"
+    },
+    {
+      "id": "447",
+      "number": "hSD04-009",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "癒月ちょこ",
+      "imageFile": "hSD04-009_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hSD04-009_SR.png"
+    },
+    {
+      "id": "477",
+      "number": "hY01-003",
+      "rarity": "SY",
+      "suffix": "",
+      "name": "白エール",
+      "imageFile": "hY01-003_SY.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hY01-003_SY.png"
+    },
+    {
+      "id": "478",
+      "number": "hY02-002",
+      "rarity": "SY",
+      "suffix": "",
+      "name": "緑エール",
+      "imageFile": "hY02-002_SY.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hY02-002_SY.png"
+    },
+    {
+      "id": "479",
+      "number": "hY03-002",
+      "rarity": "SY",
+      "suffix": "",
+      "name": "赤エール",
+      "imageFile": "hY03-002_SY.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hY03-002_SY.png"
+    },
+    {
+      "id": "480",
+      "number": "hY04-002",
+      "rarity": "SY",
+      "suffix": "",
+      "name": "青エール",
+      "imageFile": "hY04-002_SY.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hY04-002_SY.png"
+    },
+    {
+      "id": "481",
+      "number": "hY05-002",
+      "rarity": "SY",
+      "suffix": "",
+      "name": "紫エール",
+      "imageFile": "hY05-002_SY.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hY05-002_SY.png"
+    }
+  ]
+}

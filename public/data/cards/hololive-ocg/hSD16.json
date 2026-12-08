@@ -1,0 +1,375 @@
+{
+  "game": "hololive-ocg",
+  "set": "hSD16",
+  "setName": "ライブスタートデッキ さくらみこ",
+  "cards": [
+    {
+      "number": "hSD16-001",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hSD16-001:OC",
+          "label": "OC",
+          "rarity": "OC",
+          "officialId": "2088",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD16/hSD16-001_OC.png",
+          "products": [
+            "hSD16"
+          ],
+          "illustrator": "古弥月"
+        }
+      ],
+      "type": "oshi",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "推しスキル：[ホロパワー:-2]35Pこっちこっちー[ターンに1回]自分の〈35P〉が付いているホロメンがいるなら、自分のデッキを1枚引く。\nSP推しスキル：[ホロパワー:-2]35Pいくぞー！[ゲームに1回]自分のファンが付いている〈さくらみこ〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+50。",
+      "mentions": [
+        "35P",
+        "さくらみこ"
+      ],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hSD16-002",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hSD16-002:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2089",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD16/hSD16-002_C.png",
+          "products": [
+            "hSD16"
+          ],
+          "illustrator": "七海喜つゆり"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇さくらみこだよ～　20",
+      "mentions": [],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hSD16-003",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hSD16-003:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2090",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD16/hSD16-003_C.png",
+          "products": [
+            "hSD16"
+          ]
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 70,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：赤エリート巫女アイドル！ さくらみこだよ～　30",
+      "mentions": [],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hSD16-004",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hSD16-004:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2091",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD16/hSD16-004_C.png",
+          "products": [
+            "hSD16"
+          ]
+        },
+        {
+          "id": "hSD16-004:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "2989",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD16-004_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "ミュシャ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 80,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：コラボエフェクト後攻なんですｹｰﾄﾞ　\n自分が後攻で最初のターンなら、自分のデッキから〈35P〉1枚を公開し、このホロメンに付ける。そしてデッキをシャッフルする。\nアーツ：◇でゃまれ！　20",
+      "mentions": [
+        "35P"
+      ],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hSD16-005",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hSD16-005:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2092",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD16/hSD16-005_U.png",
+          "products": [
+            "hSD16"
+          ],
+          "illustrator": "月森もち"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "Debut",
+      "hp": 100,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇桜風ランニング　20\nサイコロを1回振る。3か5なら、自分のデッキを1枚引く。",
+      "mentions": [],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hSD16-006",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hSD16-006:C",
+          "label": "C",
+          "rarity": "C",
+          "officialId": "2093",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD16/hSD16-006_C.png",
+          "products": [
+            "hSD16"
+          ],
+          "illustrator": "まるえり"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "アーツ：◇みんなみててにぇ　20\nアーツ：赤◇いっくぞぉおおおお　50",
+      "mentions": [],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hSD16-007",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hSD16-007:U",
+          "label": "U",
+          "rarity": "U",
+          "officialId": "2094",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD16/hSD16-007_U.png",
+          "products": [
+            "hSD16"
+          ],
+          "illustrator": "みずあめ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 130,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ギフトみこの膝にごろーんってして　\n相手のターンで、このホロメンがダウンした時、自分のデッキを1枚引く。\nアーツ：◇みこの耳かきスキルに蕩けちゃえ　30+\n[センターポジション限定]サイコロを1回振る。3か5なら、このアーツ+10。",
+      "mentions": [],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hSD16-008",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hSD16-008:R",
+          "label": "R",
+          "rarity": "R",
+          "officialId": "2095",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD16/hSD16-008_R.png",
+          "products": [
+            "hSD16"
+          ],
+          "illustrator": "ぷらこ"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "1st",
+      "hp": 140,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：コラボエフェクト待ってたにぇ　\nサイコロを1回振る。3か5なら、自分のアーカイブの〈35P〉1枚を手札に戻す。\nアーツ：◇いっぱい遊ぼっ　30",
+      "mentions": [
+        "35P"
+      ],
+      "artist": "さくらみこ"
+    },
+    {
+      "number": "hSD16-009",
+      "name": {
+        "ja": "さくらみこ"
+      },
+      "variants": [
+        {
+          "id": "hSD16-009:RR",
+          "label": "RR",
+          "rarity": "RR",
+          "officialId": "2096",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD16/hSD16-009_RR.png",
+          "products": [
+            "hSD16"
+          ],
+          "illustrator": "wasabi60"
+        }
+      ],
+      "type": "holomem",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "bloomLevel": "2nd",
+      "hp": 170,
+      "tags": [
+        "#JP",
+        "#0期生",
+        "#ベイビー"
+      ],
+      "branches": [
+        "jp"
+      ],
+      "groups": [
+        "gen-0"
+      ],
+      "text": "キーワード：ブルームエフェクト35P、ありがとうだよー！　\nこのターンの間、自分のステージの〈35P〉1枚につき、このホロメンのアーツ+10。\nアーツ：赤◇◇この瞬間を見せてあげたいなって　100黄+30",
+      "mentions": [
+        "35P"
+      ],
+      "artist": "さくらみこ"
+    }
+  ]
+}

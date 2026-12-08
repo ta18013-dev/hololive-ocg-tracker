@@ -1,0 +1,432 @@
+{
+  "hSD12-009": {
+    "name": "古石ビジュー",
+    "number": "hSD12-009",
+    "rarity": "SR",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hCO02",
+        "name": "エクストリーマーカップ25-26 Final オフィシャルホロカコレクションA",
+        "officialCategory": "Accessories",
+        "releaseDate": "2026-10-11"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクト賑やかな家族　\n自分のデッキの上から3枚を見る。その中から、#Adventを持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nアーツ：◇とっても感謝してるの　30",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 130,
+    "bloom": "1st",
+    "illustrator": "Hellarts",
+    "officialId": "3003",
+    "fetchedAt": "2026-12-08T07:36:52.610Z"
+  },
+  "hSD12-003": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hSD12-003",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトパレ・モンローズのお話をお聞きになったことは？　\n相手のバックホロメン1人に特殊ダメージ10を与える。\nアーツ：◇アデュー、親愛なる聞き手様　20",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "よもさか",
+    "officialId": "1743",
+    "fetchedAt": "2026-12-08T07:43:51.825Z"
+  },
+  "hSD12-007": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hSD12-007",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：ギフトどんな知識が得られるかしら　\n[ターンに1回]このホロメンが相手のホロメンをダウンさせた時、自分のアーカイブのLIMITED以外のサポートカード1枚を手札に戻す。\nアーツ：青◇◇私達を見くびらないで貰える？　110白+50\n相手のDebut以外のホロメン1人に、自分のステージの#Adventを持つホロメン1人につき、特殊ダメージ10を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "株式会社ジーアングル",
+    "officialId": "2149",
+    "fetchedAt": "2026-12-08T07:43:54.144Z"
+  },
+  "hSD12-008": {
+    "name": "古石ビジュー",
+    "number": "hSD12-008",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト花売りの少女　\n自分が後攻で最初のターンなら、お互いのステージのエール1枚につき、自分のデッキを1枚引く。\nアーツ：◇私……この頃よく夢を見るの。　30",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 110,
+    "bloom": "Debut",
+    "illustrator": "よもさか",
+    "officialId": "2054",
+    "fetchedAt": "2026-12-08T07:43:56.457Z"
+  },
+  "hSD12-011": {
+    "name": "古石ビジュー",
+    "number": "hSD12-011",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトビブーと遊んでいかない？　\n自分のデッキを1枚引く。その後、自分のステージのエール1枚をアーカイブできる。アーカイブしたなら、自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+40。\nアーツ：紫◇◇◇キラキラぜーんぶ受け止めて！　110黄+50\nお互いのアーカイブのエール1色につき、このアーツに必要な無色-1。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 200,
+    "bloom": "2nd",
+    "illustrator": "株式会社ジーアングル",
+    "officialId": "2150",
+    "fetchedAt": "2026-12-08T07:43:58.784Z"
+  },
+  "hSD12-013": {
+    "name": "モココ・アビスガード",
+    "number": "hSD12-013",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトハッピー☆パピー -MOCOCO-　\n自分のステージのホロメン全員が#Adventを持つホロメンなら、自分のバックポジションのDebutホロメン1人をデッキの下に戻せる:自分のデッキを2枚引く。\nアーツ：◇ほんまにほんま～！！　30",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "hp": 130,
+    "bloom": "Debut",
+    "illustrator": "ゆがー",
+    "officialId": "2197",
+    "fetchedAt": "2026-12-08T07:44:01.103Z"
+  },
+  "hSD12-014": {
+    "name": "フワワ・アビスガード",
+    "number": "hSD12-014",
+    "rarity": "P",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ケモミミ"
+    ],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "キーワード：コラボエフェクトハッピー☆パピー -FUWAWA-　\n自分のステージのホロメン全員が#Adventを持つホロメンなら、自分のバックポジションのDebutホロメン1人をデッキの下に戻せる:自分のエールデッキの上から1枚を自分のホロメンに送る。\nアーツ：◇ほんまにほんまだよ！　30",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 100,
+    "bloom": "Debut",
+    "illustrator": "ゆがー",
+    "officialId": "2198",
+    "fetchedAt": "2026-12-08T07:44:03.428Z"
+  },
+  "hSD12-015": {
+    "name": "脱獄を果たした共犯者たち",
+    "number": "hSD12-015",
+    "rarity": "U",
+    "typeRaw": "サポート・イベント",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "このカードは、自分のステージのホロメン全員が#Adventを持つホロメンでなければ使えない。\n\n相手のセンターホロメンに特殊ダメージ20を与える。その後、自分のアーカイブのエール1枚を自分のホロメンに送る。\n\n自分の〈脱獄を果たした共犯者たち〉はターンに1回しか使えない。",
+    "mentions": [
+      "脱獄を果たした共犯者たち"
+    ],
+    "colorsRaw": [],
+    "illustrator": "黒井ススム",
+    "officialId": "1764",
+    "fetchedAt": "2026-12-08T07:44:05.744Z"
+  },
+  "hSD12-001": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hSD12-001",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-1]収集家[ターンに1回]自分のデッキの上から3枚を見る。その中から、サポートカード1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\nSP推しスキル：[ホロパワー:-3]リベリオン[ゲームに1回]相手のDebut以外のバックホロメン1人に、自分のアーカイブのサポートカード1枚につき、特殊ダメージ10を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "村カルキ",
+    "officialId": "1750",
+    "fetchedAt": "2026-12-08T07:48:57.491Z"
+  },
+  "hSD12-002": {
+    "name": "古石ビジュー",
+    "number": "hSD12-002",
+    "rarity": "OSR",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]Biboo Tax[ターンに1回]お互いのエールデッキの上から1枚をアーカイブする。アーカイブしたエール1色につき、自分のデッキを1枚引く。\nSP推しスキル：[ホロパワー:-2]古代魔石の輝き[ゲームに1回]相手のセンターホロメンに、自分のアーカイブの[#Adventを持つホロメンとエール]1枚につき、特殊ダメージ10を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "茶椿",
+    "officialId": "1751",
+    "fetchedAt": "2026-12-08T07:49:00.037Z"
+  },
+  "hSD12-004": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hSD12-004",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "アーツ：◇不穏な忠告　20\nこのアーツは、相手のバックホロメンも対象にできる。\nアーツ：青Just a Humble, Kind Witch　30\n自分のアーカイブにサポートカードが4枚以上あるなら、自分のエールデッキの上から1枚を自分の#Adventを持つホロメンに送る。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "VIGORE",
+    "officialId": "1753",
+    "fetchedAt": "2026-12-08T07:49:02.408Z"
+  },
+  "hSD12-005": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hSD12-005",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "キーワード：コラボエフェクト『異世界への旅立ちと幸せ』　\n自分のアーカイブのエール1枚を自分の#Adventを持つホロメンに送る。\nアーツ：◇車窓から見える星がとてもきれいよ　40",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 160,
+    "bloom": "1st",
+    "illustrator": "時坂まこと",
+    "officialId": "1754",
+    "fetchedAt": "2026-12-08T07:49:04.726Z"
+  },
+  "hSD12-006": {
+    "name": "シオリ・ノヴェラ",
+    "number": "hSD12-006",
+    "rarity": "R",
+    "typeRaw": "Buzzホロメン",
+    "tags": [
+      "#EN",
+      "#Advent"
+    ],
+    "products": [
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "キーワード：ブルームエフェクトA Study in Advent　\n自分の手札のサポートカード1枚をアーカイブできる:自分のデッキから、#Adventを持つ[Debutホロメンか1stホロメン]1枚を公開し、手札に加える。そしてデッキをシャッフルする。\nアーツ：青◇初歩的なことよ　40\n相手のホロメン1人に特殊ダメージ20を与える。\nエクストラ：このホロメンがダウンした時、自分のライフ-2",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "hp": 250,
+    "bloom": "1st",
+    "illustrator": "Rosuuri",
+    "officialId": "1755",
+    "fetchedAt": "2026-12-08T07:49:07.042Z"
+  },
+  "hSD12-010": {
+    "name": "古石ビジュー",
+    "number": "hSD12-010",
+    "rarity": "U",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#ベイビー"
+    ],
+    "products": [
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "アーツ：◇滲んでいく輝き　30\nアーツ：紫◇Your Princess AWAKENS!　50\nこのホロメンの紫以外のエール1枚をアーカイブできる:自分のアーカイブのホロメン1枚を手札に戻す。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 170,
+    "bloom": "1st",
+    "illustrator": "VIGORE",
+    "officialId": "1759",
+    "fetchedAt": "2026-12-08T07:49:09.586Z"
+  },
+  "hSD12-012": {
+    "name": "ネリッサ・レイヴンクロフト",
+    "number": "hSD12-012",
+    "rarity": "C",
+    "typeRaw": "ホロメン",
+    "tags": [
+      "#EN",
+      "#Advent",
+      "#歌",
+      "#トリ"
+    ],
+    "products": [
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "アーツ：紫◇◇◇綾なす想いは、儚きブルー　80\n自分のライフが3以下なら、このアーツに必要な無色-2。",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "hp": 140,
+    "bloom": "Debut",
+    "illustrator": "Ria",
+    "officialId": "1761",
+    "fetchedAt": "2026-12-08T07:49:11.897Z"
+  },
+  "hSD12-016": {
+    "name": "GEOW",
+    "number": "hSD12-016",
+    "rarity": "C",
+    "typeRaw": "サポート・マスコット",
+    "tags": [],
+    "products": [
+      {
+        "code": "hSD12",
+        "name": "スタートデッキ 推し Advent",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-02-20"
+      }
+    ],
+    "text": "このマスコットが付いているホロメンのHP+20。\n\nこのマスコットを手札から1st以上の〈古石ビジュー〉に付けた時、自分のステージのエール1枚をアーカイブできる:自分のエールデッキから、エール1枚を公開し、自分のホロメンに送る。そしてエールデッキをシャッフルする。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。",
+    "mentions": [
+      "古石ビジュー"
+    ],
+    "colorsRaw": [],
+    "illustrator": "はたほまめ",
+    "officialId": "1765",
+    "fetchedAt": "2026-12-08T07:49:14.255Z"
+  }
+}

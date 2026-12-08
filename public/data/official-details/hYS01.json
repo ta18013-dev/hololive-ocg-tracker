@@ -1,0 +1,94 @@
+{
+  "hYS01-001": {
+    "name": "七詩ムメイ",
+    "number": "hYS01-001",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hYS01",
+        "name": "スタートエールセット",
+        "officialCategory": "Accessories",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ホワイトバトン[ターンに1回]このターンの間、自分の白コラボホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]クイックガード[ゲームに1回]相手のターンで、自分の白ホロメンが相手からダメージを受ける時に使える:そのホロメン1人が受けるダメージ-20。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "松尾 省吾",
+    "officialId": "172",
+    "fetchedAt": "2026-12-08T07:52:57.195Z"
+  },
+  "hYS01-002": {
+    "name": "兎田ぺこら",
+    "number": "hYS01-002",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hYS01",
+        "name": "スタートエールセット",
+        "officialCategory": "Accessories",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]グリーンバトン[ターンに1回]このターンの間、自分の緑コラボホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]みんな頑張ろー！[ゲームに1回]自分の緑ホロメン全員のHP20回復。",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "松尾 省吾",
+    "officialId": "173",
+    "fetchedAt": "2026-12-08T07:52:59.727Z"
+  },
+  "hYS01-003": {
+    "name": "小鳥遊キアラ",
+    "number": "hYS01-003",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hYS01",
+        "name": "スタートエールセット",
+        "officialCategory": "Accessories",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]レッドバトン[ターンに1回]このターンの間、自分の赤コラボホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]さあ！もう一度！[ゲームに1回]自分のアーカイブの赤ホロメン1枚を手札に戻す。",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "松尾 省吾",
+    "officialId": "174",
+    "fetchedAt": "2026-12-08T07:53:02.075Z"
+  },
+  "hYS01-004": {
+    "name": "星街すいせい",
+    "number": "hYS01-004",
+    "rarity": "OC",
+    "typeRaw": "推しホロメン",
+    "tags": [],
+    "products": [
+      {
+        "code": "hYS01",
+        "name": "スタートエールセット",
+        "officialCategory": "Accessories",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "推しスキル：[ホロパワー:-2]ブルーバトン[ターンに1回]このターンの間、自分の青コラボホロメンのアーツ+20。\nSP推しスキル：[ホロパワー:-1]バックショット[ゲームに1回]自分のホロメンが相手のバックホロメンにダメージを与えた時に使える:その相手のバックホロメン1人に特殊ダメージ50を与える。",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "松尾 省吾",
+    "officialId": "175",
+    "fetchedAt": "2026-12-08T07:53:04.392Z"
+  }
+}

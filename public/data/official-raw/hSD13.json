@@ -1,0 +1,233 @@
+{
+  "expansion": "hSD13",
+  "name": "スタートデッキ 推し Justice",
+  "total": 25,
+  "fetchedAt": "2026-12-08T06:47:28.802Z",
+  "items": [
+    {
+      "id": "1769",
+      "number": "hSD13-001",
+      "rarity": "OSR",
+      "suffix": "",
+      "name": "エリザベス・ローズ・ブラッドフレイム",
+      "imageFile": "hSD13-001_OSR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-001_OSR.png"
+    },
+    {
+      "id": "1770",
+      "number": "hSD13-002",
+      "rarity": "OSR",
+      "suffix": "",
+      "name": "ジジ・ムリン",
+      "imageFile": "hSD13-002_OSR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-002_OSR.png"
+    },
+    {
+      "id": "1771",
+      "number": "hSD13-003",
+      "rarity": "C",
+      "suffix": "",
+      "name": "エリザベス・ローズ・ブラッドフレイム",
+      "imageFile": "hSD13-003_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-003_C.png"
+    },
+    {
+      "id": "1772",
+      "number": "hSD13-004",
+      "rarity": "C",
+      "suffix": "",
+      "name": "エリザベス・ローズ・ブラッドフレイム",
+      "imageFile": "hSD13-004_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-004_C.png"
+    },
+    {
+      "id": "1773",
+      "number": "hSD13-005",
+      "rarity": "U",
+      "suffix": "",
+      "name": "エリザベス・ローズ・ブラッドフレイム",
+      "imageFile": "hSD13-005_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-005_U.png"
+    },
+    {
+      "id": "1774",
+      "number": "hSD13-006",
+      "rarity": "U",
+      "suffix": "",
+      "name": "エリザベス・ローズ・ブラッドフレイム",
+      "imageFile": "hSD13-006_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-006_U.png"
+    },
+    {
+      "id": "1775",
+      "number": "hSD13-007",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "エリザベス・ローズ・ブラッドフレイム",
+      "imageFile": "hSD13-007_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-007_RR.png"
+    },
+    {
+      "id": "1776",
+      "number": "hSD13-008",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ジジ・ムリン",
+      "imageFile": "hSD13-008_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-008_C.png"
+    },
+    {
+      "id": "1777",
+      "number": "hSD13-009",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ジジ・ムリン",
+      "imageFile": "hSD13-009_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-009_C.png"
+    },
+    {
+      "id": "1778",
+      "number": "hSD13-010",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ジジ・ムリン",
+      "imageFile": "hSD13-010_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-010_C.png"
+    },
+    {
+      "id": "1779",
+      "number": "hSD13-011",
+      "rarity": "U",
+      "suffix": "",
+      "name": "ジジ・ムリン",
+      "imageFile": "hSD13-011_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-011_U.png"
+    },
+    {
+      "id": "1780",
+      "number": "hSD13-012",
+      "rarity": "U",
+      "suffix": "",
+      "name": "ジジ・ムリン",
+      "imageFile": "hSD13-012_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-012_U.png"
+    },
+    {
+      "id": "1781",
+      "number": "hSD13-013",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "ジジ・ムリン",
+      "imageFile": "hSD13-013_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-013_RR.png"
+    },
+    {
+      "id": "1782",
+      "number": "hSD13-014",
+      "rarity": "C",
+      "suffix": "",
+      "name": "セシリア・イマーグリーン",
+      "imageFile": "hSD13-014_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-014_C.png"
+    },
+    {
+      "id": "1783",
+      "number": "hSD13-015",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ラオーラ・パンテーラ",
+      "imageFile": "hSD13-015_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-015_C.png"
+    },
+    {
+      "id": "1784",
+      "number": "hSD13-016",
+      "rarity": "U",
+      "suffix": "",
+      "name": "Justice",
+      "imageFile": "hSD13-016_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-016_U.png"
+    },
+    {
+      "id": "1785",
+      "number": "hSD13-017",
+      "rarity": "U",
+      "suffix": "",
+      "name": "JUSTICE, JUST LIKE THAT!!!!",
+      "imageFile": "hSD13-017_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-017_U.png"
+    },
+    {
+      "id": "1786",
+      "number": "hSD13-018",
+      "rarity": "C",
+      "suffix": "",
+      "name": "Popo",
+      "imageFile": "hSD13-018_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-018_C.png"
+    },
+    {
+      "id": "145",
+      "number": "hBP01-104",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ふつうのパソコン",
+      "imageFile": "hBP01-104_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png"
+    },
+    {
+      "id": "652",
+      "number": "hBP03-088",
+      "rarity": "U",
+      "suffix": "",
+      "name": "凸待ち",
+      "imageFile": "hBP03-088_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-088_U.png"
+    },
+    {
+      "id": "1768",
+      "number": "hBP05-074_02",
+      "rarity": "C",
+      "suffix": "",
+      "name": "フレンドリーパソコン",
+      "imageFile": "hBP05-074_02_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hBP05-074_02_C.png"
+    },
+    {
+      "id": "16",
+      "number": "hSD01-016",
+      "rarity": "C",
+      "suffix": "",
+      "name": "春先のどか",
+      "imageFile": "hSD01-016_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-016_C.png"
+    },
+    {
+      "id": "19",
+      "number": "hSD01-019",
+      "rarity": "C",
+      "suffix": "02",
+      "name": "スゴイパソコン",
+      "imageFile": "hSD01-019_C_02.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-019_C_02.png"
+    },
+    {
+      "id": "170",
+      "number": "hY03-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "赤エール",
+      "imageFile": "hY03-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY03-001_C.png"
+    },
+    {
+      "id": "561",
+      "number": "hY06-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "黄エール",
+      "imageFile": "hY06-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hY06-001_C.png"
+    }
+  ]
+}

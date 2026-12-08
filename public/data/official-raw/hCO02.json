@@ -1,0 +1,62 @@
+{
+  "expansion": "hCO02",
+  "name": "エクストリーマーカップ25-26 Final オフィシャルホロカコレクションA",
+  "total": 6,
+  "fetchedAt": "2026-12-08T06:43:44.485Z",
+  "items": [
+    {
+      "id": "2998",
+      "number": "hBP02-011",
+      "rarity": "SR",
+      "suffix": "03",
+      "name": "白上フブキ",
+      "imageFile": "hBP02-011_SR_03.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO02/hBP02-011_SR_03.png"
+    },
+    {
+      "id": "2999",
+      "number": "hBP06-019",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "響咲リオナ",
+      "imageFile": "hBP06-019_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO02/hBP06-019_SR.png"
+    },
+    {
+      "id": "3000",
+      "number": "hBP09-012",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "大空スバル",
+      "imageFile": "hBP09-012_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO02/hBP09-012_SR.png"
+    },
+    {
+      "id": "3001",
+      "number": "hBP09-075",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "ネリッサ・レイヴンクロフト",
+      "imageFile": "hBP09-075_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO02/hBP09-075_SR.png"
+    },
+    {
+      "id": "3002",
+      "number": "hBP09-085",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "夏色まつり",
+      "imageFile": "hBP09-085_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO02/hBP09-085_SR.png"
+    },
+    {
+      "id": "3003",
+      "number": "hSD12-009",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "古石ビジュー",
+      "imageFile": "hSD12-009_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO02/hSD12-009_SR.png"
+    }
+  ]
+}

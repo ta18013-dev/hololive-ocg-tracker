@@ -1,0 +1,62 @@
+{
+  "expansion": "hCO03",
+  "name": "エクストリーマーカップ25-26 Final オフィシャルホロカコレクションB",
+  "total": 6,
+  "fetchedAt": "2026-12-08T06:43:47.575Z",
+  "items": [
+    {
+      "id": "3004",
+      "number": "hBP01-071",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "尾丸ポルカ",
+      "imageFile": "hBP01-071_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO03/hBP01-071_SR.png"
+    },
+    {
+      "id": "3005",
+      "number": "hBP04-012",
+      "rarity": "SR",
+      "suffix": "03",
+      "name": "博衣こより",
+      "imageFile": "hBP04-012_SR_03.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO03/hBP04-012_SR_03.png"
+    },
+    {
+      "id": "3006",
+      "number": "hBP04-035",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "一条莉々華",
+      "imageFile": "hBP04-035_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO03/hBP04-035_SR.png"
+    },
+    {
+      "id": "3007",
+      "number": "hBP06-059",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "森カリオペ",
+      "imageFile": "hBP06-059_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO03/hBP06-059_SR.png"
+    },
+    {
+      "id": "3008",
+      "number": "hBP07-072",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "ラプラス・ダークネス",
+      "imageFile": "hBP07-072_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO03/hBP07-072_SR.png"
+    },
+    {
+      "id": "3009",
+      "number": "hBP08-071",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "一伊那尓栖",
+      "imageFile": "hBP08-071_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO03/hBP08-071_SR.png"
+    }
+  ]
+}

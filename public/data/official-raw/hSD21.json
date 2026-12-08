@@ -1,0 +1,188 @@
+{
+  "expansion": "hSD21",
+  "name": "スタートデッキ アソビ★まわり隊！推し 熱千めら",
+  "total": 20,
+  "fetchedAt": "2026-12-08T06:43:41.403Z",
+  "items": [
+    {
+      "id": "3043",
+      "number": "hSD21-001",
+      "rarity": "OSR",
+      "suffix": "",
+      "name": "熱千めら",
+      "imageFile": "hSD21-001_OSR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-001_OSR.png"
+    },
+    {
+      "id": "3044",
+      "number": "hSD21-002",
+      "rarity": "C",
+      "suffix": "",
+      "name": "熱千めら",
+      "imageFile": "hSD21-002_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-002_C.png"
+    },
+    {
+      "id": "3045",
+      "number": "hSD21-003",
+      "rarity": "U",
+      "suffix": "",
+      "name": "熱千めら",
+      "imageFile": "hSD21-003_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-003_U.png"
+    },
+    {
+      "id": "3046",
+      "number": "hSD21-004",
+      "rarity": "C",
+      "suffix": "",
+      "name": "熱千めら",
+      "imageFile": "hSD21-004_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-004_C.png"
+    },
+    {
+      "id": "3047",
+      "number": "hSD21-005",
+      "rarity": "U",
+      "suffix": "",
+      "name": "熱千めら",
+      "imageFile": "hSD21-005_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-005_U.png"
+    },
+    {
+      "id": "3048",
+      "number": "hSD21-006",
+      "rarity": "R",
+      "suffix": "",
+      "name": "熱千めら",
+      "imageFile": "hSD21-006_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-006_R.png"
+    },
+    {
+      "id": "3049",
+      "number": "hSD21-007",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "熱千めら",
+      "imageFile": "hSD21-007_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-007_RR.png"
+    },
+    {
+      "id": "3050",
+      "number": "hSD21-008",
+      "rarity": "U",
+      "suffix": "",
+      "name": "熱千めらの拍子木",
+      "imageFile": "hSD21-008_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-008_U.png"
+    },
+    {
+      "id": "145",
+      "number": "hBP01-104",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ふつうのパソコン",
+      "imageFile": "hBP01-104_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png"
+    },
+    {
+      "id": "1264",
+      "number": "hBP05-074",
+      "rarity": "C",
+      "suffix": "",
+      "name": "フレンドリーパソコン",
+      "imageFile": "hBP05-074_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-074_C.png"
+    },
+    {
+      "id": "17",
+      "number": "hSD01-017",
+      "rarity": "C",
+      "suffix": "",
+      "name": "マネちゃん",
+      "imageFile": "hSD01-017_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-017_C.png"
+    },
+    {
+      "id": "3042",
+      "number": "hSD14-010",
+      "rarity": "C",
+      "suffix": "03",
+      "name": "holoAN",
+      "imageFile": "hSD14-010_C_03.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD14-010_C_03.png"
+    },
+    {
+      "id": "3035",
+      "number": "hSD20-008",
+      "rarity": "C",
+      "suffix": "",
+      "name": "宙科そぴあ",
+      "imageFile": "hSD20-008_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-008_C.png"
+    },
+    {
+      "id": "3036",
+      "number": "hSD20-009",
+      "rarity": "U",
+      "suffix": "",
+      "name": "宙科そぴあ",
+      "imageFile": "hSD20-009_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-009_U.png"
+    },
+    {
+      "id": "3037",
+      "number": "hSD20-010",
+      "rarity": "R",
+      "suffix": "",
+      "name": "宙科そぴあ",
+      "imageFile": "hSD20-010_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-010_R.png"
+    },
+    {
+      "id": "3038",
+      "number": "hSD20-011",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "宙科そぴあ",
+      "imageFile": "hSD20-011_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-011_RR.png"
+    },
+    {
+      "id": "3039",
+      "number": "hSD20-012",
+      "rarity": "U",
+      "suffix": "",
+      "name": "アソビ★まわり隊！",
+      "imageFile": "hSD20-012_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-012_U.png"
+    },
+    {
+      "id": "3040",
+      "number": "hSD20-013",
+      "rarity": "U",
+      "suffix": "",
+      "name": "ぐるぐるTIME！",
+      "imageFile": "hSD20-013_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-013_U.png"
+    },
+    {
+      "id": "171",
+      "number": "hY04-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "青エール",
+      "imageFile": "hY04-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY04-001_C.png"
+    },
+    {
+      "id": "267",
+      "number": "hY05-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "紫エール",
+      "imageFile": "hY05-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY05-001_C.png"
+    }
+  ]
+}

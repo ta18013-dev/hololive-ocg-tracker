@@ -1,0 +1,161 @@
+{
+  "expansion": "hSD14",
+  "name": "ライブスタートデッキ 白上フブキ",
+  "total": 17,
+  "fetchedAt": "2026-12-08T06:46:08.447Z",
+  "items": [
+    {
+      "id": "2076",
+      "number": "hBP01-104_02",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ふつうのパソコン",
+      "imageFile": "hBP01-104_02_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hBP01-104_02_C.png"
+    },
+    {
+      "id": "2065",
+      "number": "hSD14-001",
+      "rarity": "OC",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hSD14-001_OC.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-001_OC.png"
+    },
+    {
+      "id": "2066",
+      "number": "hSD14-002",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hSD14-002_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-002_C.png"
+    },
+    {
+      "id": "2067",
+      "number": "hSD14-003",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hSD14-003_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-003_C.png"
+    },
+    {
+      "id": "2068",
+      "number": "hSD14-004",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hSD14-004_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-004_C.png"
+    },
+    {
+      "id": "2069",
+      "number": "hSD14-005",
+      "rarity": "U",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hSD14-005_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-005_U.png"
+    },
+    {
+      "id": "2070",
+      "number": "hSD14-006",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hSD14-006_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-006_C.png"
+    },
+    {
+      "id": "2071",
+      "number": "hSD14-007",
+      "rarity": "U",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hSD14-007_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-007_U.png"
+    },
+    {
+      "id": "2072",
+      "number": "hSD14-008",
+      "rarity": "R",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hSD14-008_R.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-008_R.png"
+    },
+    {
+      "id": "2073",
+      "number": "hSD14-009",
+      "rarity": "RR",
+      "suffix": "",
+      "name": "白上フブキ",
+      "imageFile": "hSD14-009_RR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-009_RR.png"
+    },
+    {
+      "id": "2075",
+      "number": "hSD14-011",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ありよりのアリゲーター",
+      "imageFile": "hSD14-011_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-011_C.png"
+    },
+    {
+      "id": "344",
+      "number": "hBP02-077",
+      "rarity": "C",
+      "suffix": "",
+      "name": "レトロパソコン",
+      "imageFile": "hBP02-077_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-077_C.png"
+    },
+    {
+      "id": "351",
+      "number": "hBP02-084",
+      "rarity": "U",
+      "suffix": "",
+      "name": "みっころね24",
+      "imageFile": "hBP02-084_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-084_U.png"
+    },
+    {
+      "id": "17",
+      "number": "hSD01-017",
+      "rarity": "C",
+      "suffix": "",
+      "name": "マネちゃん",
+      "imageFile": "hSD01-017_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-017_C.png"
+    },
+    {
+      "id": "19",
+      "number": "hSD01-019",
+      "rarity": "C",
+      "suffix": "02",
+      "name": "スゴイパソコン",
+      "imageFile": "hSD01-019_C_02.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-019_C_02.png"
+    },
+    {
+      "id": "2074",
+      "number": "hSD14-010",
+      "rarity": "C",
+      "suffix": "",
+      "name": "holoAN",
+      "imageFile": "hSD14-010_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-010_C.png"
+    },
+    {
+      "id": "168",
+      "number": "hY01-001",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白エール",
+      "imageFile": "hY01-001_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY01-001_C.png"
+    }
+  ]
+}

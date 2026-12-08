@@ -1,0 +1,339 @@
+{
+  "hY01-001": {
+    "name": "白エール",
+    "number": "hY01-001",
+    "rarity": "C",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP01",
+        "name": "ブースターパック「ブルーミングレディアンス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-09-20"
+      },
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      },
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      },
+      {
+        "code": "hSD01",
+        "name": "スタートデッキ「ときのそら＆AZKi」",
+        "officialCategory": "Decks",
+        "releaseDate": "2024-09-20"
+      },
+      {
+        "code": "hSD05",
+        "name": "スタートデッキ 白 轟はじめ",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-02-28"
+      },
+      {
+        "code": "hSD08",
+        "name": "スタートデッキ 白 天音かなた",
+        "officialCategory": "Decks",
+        "releaseDate": "2025-08-29"
+      },
+      {
+        "code": "hSD14",
+        "name": "ライブスタートデッキ 白上フブキ",
+        "officialCategory": "Decks",
+        "releaseDate": "2026-04-24"
+      },
+      {
+        "code": "hYS01",
+        "name": "スタートエールセット",
+        "officialCategory": "Accessories",
+        "releaseDate": "2024-09-20"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "はずき",
+    "officialId": "168",
+    "fetchedAt": "2026-12-08T06:58:53.315Z"
+  },
+  "hY01-003": {
+    "name": "白エール",
+    "number": "hY01-003",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP02",
+        "name": "ブースターパック「クインテットスペクトラム」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2024-12-20"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "リズ",
+    "officialId": "477",
+    "fetchedAt": "2026-12-08T07:03:15.409Z"
+  },
+  "hY01-004": {
+    "name": "白エール",
+    "number": "hY01-004",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP03",
+        "name": "ブースターパック「エリートスパーク」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-03-21"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "リズ",
+    "officialId": "797",
+    "fetchedAt": "2026-12-08T07:08:14.496Z"
+  },
+  "hY01-006": {
+    "name": "白エール",
+    "number": "hY01-006",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP04",
+        "name": "ブースターパック「キュリアスユニバース」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-06-20"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "リズ",
+    "officialId": "1082",
+    "fetchedAt": "2026-12-08T07:12:41.586Z"
+  },
+  "hY01-007": {
+    "name": "白エール",
+    "number": "hY01-007",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP05",
+        "name": "ブースターパック「エンチャントレガリア」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-09-19"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "リズ",
+    "officialId": "1390",
+    "fetchedAt": "2026-12-08T07:17:00.937Z"
+  },
+  "hY01-010": {
+    "name": "白エール",
+    "number": "hY01-010",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP06",
+        "name": "ブースターパック「アヤカシヴァーミリオン」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2025-12-19"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "株式会社スタジオヴィガ",
+    "officialId": "1712",
+    "fetchedAt": "2026-12-08T07:22:04.941Z"
+  },
+  "hY01-012": {
+    "name": "白エール",
+    "number": "hY01-012",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP07",
+        "name": "ブースターパック「ディーヴァフィーバー」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-03-13"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "ごとー",
+    "officialId": "2026",
+    "fetchedAt": "2026-12-08T07:27:22.688Z"
+  },
+  "hY01-013": {
+    "name": "白エール",
+    "number": "hY01-013",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP08",
+        "name": "ブースターパック バウンサーバウンド",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-06-19"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "ごとー",
+    "officialId": "2450",
+    "fetchedAt": "2026-12-08T07:32:10.755Z"
+  },
+  "hY01-015": {
+    "name": "白エール",
+    "number": "hY01-015",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP09",
+        "name": "ブースターパック「ボリュームヴォルテックス」",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-09-19"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "くるみつ",
+    "officialId": "2971",
+    "fetchedAt": "2026-12-08T07:36:37.817Z"
+  },
+  "hY01-014": {
+    "name": "白エール",
+    "number": "hY01-014",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hEB01",
+        "name": "エクストラブースター サマー・ホログラム",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-08-21"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "ごとー",
+    "officialId": "2676",
+    "fetchedAt": "2026-12-08T07:38:54.266Z"
+  },
+  "hY01-002": {
+    "name": "白エール",
+    "number": "hY01-002",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "餡こたく",
+    "officialId": "196",
+    "fetchedAt": "2026-12-08T07:44:47.041Z"
+  },
+  "hY01-005": {
+    "name": "白エール",
+    "number": "hY01-005",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "しろみにみ",
+    "officialId": "805",
+    "fetchedAt": "2026-12-08T07:44:49.444Z"
+  },
+  "hY01-009": {
+    "name": "白エール",
+    "number": "hY01-009",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。\n\n■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "officialId": "1128",
+    "fetchedAt": "2026-12-08T07:44:51.969Z"
+  }
+}
