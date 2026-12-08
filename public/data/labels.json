@@ -123,14 +123,12 @@
       "source": "user"
     },
     "booster/regular": {
-      "ja": "ブースターパック",
-      "en": "Booster Pack",
+      "en": "General (hBP Series)",
       "source": "user"
     },
     "booster/extra": {
-      "ja": "エクストラブースター",
-      "en": "Extra Booster",
-      "source": "en-cardlist"
+      "en": "Special (Other)",
+      "source": "user"
     },
     "deck": {
       "ja": "スタートデッキ",

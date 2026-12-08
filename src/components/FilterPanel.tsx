@@ -4,9 +4,9 @@ import type { Card } from '../lib/types';
 import { activeCount, emptyFilter, type FilterState } from '../lib/shared/filter';
 import { dual } from '../lib/shared/labels';
 import { allGroups, normTag } from '../lib/shared/talents';
-import { productHeadline, shortNameEn, shortNameJa } from '../lib/shared/products';
 import { ChipGroup, toggleIn } from './ChipGroup';
 import { TalentTree } from './TalentTree';
+import { ProductTree } from './ProductTree';
 
 interface Props {
   refs: RefData;
@@ -52,23 +52,8 @@ export function FilterPanel({ refs, cards, filter: f, setFilter, resultCount, se
     ].filter((g) => g.items.length);
   }, [rarity]);
 
-  // 收錄商品：依主要分類（ブースターパック／スタートデッキ／其他）分組，同組依發售日新到舊；只列出卡表中有出現的商品
-  const productGroups = useMemo(() => {
-    const used = new Set(cards.flatMap((c) => c.variants.flatMap((v) => v.products)));
-    const order = ['booster', 'deck', 'other'];
-    const groups = new Map<string, string[]>();
-    for (const c of used) {
-      const k = products[c]?.category ?? 'other';
-      groups.set(k, [...(groups.get(k) ?? []), c]);
-    }
-    return [...groups]
-      .sort(([a], [b]) => order.indexOf(a) - order.indexOf(b))
-      .map(([k, list]) => ({
-        key: k,
-        title: L('productCategory', k),
-        items: list.sort((a, b) => (products[b]?.releaseDate ?? '').localeCompare(products[a]?.releaseDate ?? '') || a.localeCompare(b))
-      }));
-  }, [cards, products, labels]);
+  // 收錄商品：卡表中有出現的商品代碼（階層選單見 ProductTree）
+  const usedProducts = useMemo(() => [...new Set(cards.flatMap((c) => c.variants.flatMap((v) => v.products)))], [cards]);
 
   // tag：卡表中出現過的 tag，依出現次數排序。
   // 分部（#JP／#EN／#ID）與團體 tag 已在「所屬團體」選單中，不重複列出。
@@ -85,7 +70,6 @@ export function FilterPanel({ refs, cards, filter: f, setFilter, resultCount, se
 
   const allSub = SUBTYPES.every((s) => f.types.includes(s));
   const someSub = SUBTYPES.some((s) => f.types.includes(s));
-  const prodLabel = (c: string) => (products[c] ? dual({ ja: shortNameJa(products[c]), en: shortNameEn(products[c]) }) : c);
 
   return (
     <aside className={`filter-panel${open ? ' open' : ''}`} aria-label="篩選條件">
@@ -179,39 +163,8 @@ export function FilterPanel({ refs, cards, filter: f, setFilter, resultCount, se
           ))}
         </Section>
 
-        <Section title="收錄商品" count={f.products.length} defaultOpen={false}>
-          {productGroups.map((g) => {
-            const all = g.items.every((c) => f.products.includes(c));
-            const some = g.items.some((c) => f.products.includes(c));
-            return (
-              <div key={g.key} className="f-subgroup">
-                <label className="check sub-title">
-                  <input
-                    type="checkbox"
-                    checked={all}
-                    ref={(el) => {
-                      if (el) el.indeterminate = some && !all;
-                    }}
-                    onChange={() => set({ products: all ? f.products.filter((c) => !g.items.includes(c)) : [...new Set([...f.products, ...g.items])] })}
-                  />
-                  {g.title}
-                </label>
-                <ul className="product-list">
-                  {g.items.map((c) => (
-                    <li key={c}>
-                      <label className="check">
-                        <input type="checkbox" checked={f.products.includes(c)} onChange={() => set({ products: toggleIn(f.products, c) })} />
-                        <span className="product-name">
-                          <small className="muted">{productHeadline(c, products[c])}</small>
-                          <span>{prodLabel(c)}</span>
-                        </span>
-                      </label>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            );
-          })}
+        <Section title="收錄商品" count={f.products.length}>
+          <ProductTree products={products} labels={labels} used={usedProducts} selected={f.products} onChange={(next) => set({ products: next })} />
         </Section>
 
         <Section title="tag" count={f.tags.length} defaultOpen={false}>
