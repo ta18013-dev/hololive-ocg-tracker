@@ -1,0 +1,73 @@
+name: Update card data
+on:
+  workflow_dispatch:
+    inputs:
+      products:
+        description: '要抓的商品代碼（空白分隔，例：hBP09 hSD21）；all＝全部商品'
+        required: true
+        default: 'all'
+      detail_limit:
+        description: '本次最多抓幾張卡片詳細頁（0＝不限；第一次全部約需 1 小時）'
+        required: true
+        default: '0'
+  schedule:
+    - cron: '0 18 * * 0'   # 每週一 02:00（台灣時間）自動檢查新卡
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: update-cards
+  cancel-in-progress: false
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - run: npm ci
+
+      - name: 1. 商品清單（官方卡表首頁）
+        run: npm run fetch-products
+
+      - name: 2. 各商品卡片清單
+        env:
+          PRODUCTS: ${{ github.event.inputs.products || 'all' }}
+        run: |
+          if [ "$PRODUCTS" = "all" ]; then
+            CODES=$(node -e "console.log(Object.keys(require('./public/data/products.json')).join(' '))")
+          else
+            CODES="$PRODUCTS"
+          fi
+          FAILED=""
+          for c in $CODES; do
+            npm run fetch-official -- "$c" || FAILED="$FAILED $c"
+          done
+          if [ -n "$FAILED" ]; then echo "::warning::以下商品抓取失敗，沿用舊資料：$FAILED"; fi
+
+      - name: 3. 卡片詳細資料（增量，已抓過的不重抓）
+        env:
+          LIMIT: ${{ github.event.inputs.detail_limit || '0' }}
+        run: |
+          if [ "$LIMIT" = "0" ]; then npm run fetch-details; else npm run fetch-details -- --limit "$LIMIT"; fi
+
+      - name: 4. 彙整卡表並驗證
+        run: |
+          npm run build-cards
+          npm run validate
+
+      - name: 5. 有變動就存檔並重新發佈網站
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$(git status --porcelain public/data)" ]; then
+            git config user.name "card-bot"
+            git config user.email "card-bot@users.noreply.github.com"
+            git add public/data
+            git commit -m "chore: update card data $(date -u +%F)"
+            git push
+            gh workflow run deploy.yml
+          else
+            echo "卡表沒有變動"
+          fi
