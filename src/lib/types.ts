@@ -151,4 +151,8 @@ export interface Settings {
   showImages: boolean;
   /** 使用者調整過的預設目標（依稀有度）；未列出者用 target-defaults.json */
   targetOverrides: Record<string, number>;
+  /** 鏡頭讀卡：顯示診斷資訊（掃描規劃 4.6） */
+  scanDiagnostics: boolean;
+  /** 鏡頭讀卡：開啟時補光燈預設狀態 */
+  scanTorchDefault: boolean;
 }

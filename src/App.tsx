@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db, setRow } from './lib/db';
 import { loadIndex, loadPrices, loadRefs, loadSet, type RefData } from './lib/data';
@@ -14,6 +14,9 @@ import { CardTile } from './components/CardTile';
 import { DetailPanel } from './components/DetailPanel';
 import { FilterPanel } from './components/FilterPanel';
 import { SettingsPanel } from './components/SettingsPanel';
+
+// 鏡頭讀卡：進入掃描畫面才載入（掃描規劃 7.2）
+const ScanPage = lazy(() => import('./features/scan/ScanPage'));
 
 const EMPTY: CollectionRow[] = [];
 const PAGE = 120;
@@ -32,6 +35,7 @@ export function App() {
   const [filter, setFilter] = useState<FilterState>(() => emptyFilter(settings.searchTextDefault));
   const [detail, setDetail] = useState<Card | null>(null);
   const [limit, setLimit] = useState(PAGE);
+  const [scanning, setScanning] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -149,6 +153,9 @@ export function App() {
         <div className="title">
           <h1>hololive OCG 收藏紀錄</h1>
           <div className="actions">
+            <button type="button" className="scan-btn" onClick={() => setScanning(true)} disabled={!refs || allCards.length === 0}>
+              📷 掃描
+            </button>
             <button type="button" onClick={() => setShowSettings((v) => !v)} aria-expanded={showSettings}>
               設定
             </button>
@@ -270,6 +277,11 @@ export function App() {
         <DetailPanel card={detail} refs={refs} rows={rows} prices={prices} settings={settings} rate={rate} onChange={onChange} onClose={closeDetail} />
       )}
       {filterOpen && <div className="sheet-backdrop" onClick={() => setFilterOpen(false)} />}
+      {scanning && refs && (
+        <Suspense fallback={<div className="scan"><p className="scan-loading">載入掃描功能中…</p></div>}>
+          <ScanPage cards={allCards} refs={refs} rows={rows} settings={settings} onClose={() => setScanning(false)} />
+        </Suspense>
+      )}
     </div>
   );
 }
