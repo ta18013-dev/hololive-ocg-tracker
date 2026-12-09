@@ -255,3 +255,30 @@ label.check { display: flex; flex-direction: row !important; align-items: center
 .scan-actions { display: flex; gap: 10px; width: 100%; }
 .scan-actions button { flex: 1; min-height: 46px; }
 .scan-actions button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
+
+/* Google Sheet 同步（規劃 13） */
+.sync { flex-basis: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; }
+.sync legend { color: var(--muted); font-size: .85rem; padding: 0 4px; }
+.sync p { margin: 0; font-size: .9rem; }
+.sync a { color: var(--accent, #7cc4ff); }
+.sync-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.sync-actions.end { justify-content: flex-end; }
+.sync .primary, .sync-review .primary { background: var(--accent, #4a8cff); color: #fff; border-color: transparent; }
+.sync-busy { color: var(--muted); }
+.sync-msg.error { color: #ff8080; }
+.sync-choose { display: flex; flex-direction: column; gap: 8px; }
+.sync-choose input { width: 100%; }
+.sync-backups ul { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: .85rem; }
+.sync-backups li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.sync-overlay { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; padding: 12px; }
+.sync-review { width: min(100%, 520px); max-height: 92vh; overflow-y: auto; background: var(--surface); color: var(--text); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+.sync-review h2 { margin: 0; font-size: 1.1rem; }
+.sync-review h3 { margin: 0 0 6px; font-size: .95rem; }
+.sync-review table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+.sync-review th, .sync-review td { border-bottom: 1px solid var(--line); padding: 6px; text-align: center; }
+.sync-note { color: var(--muted); font-size: .85rem; margin: 0; }
+.sync-conflicts { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.sync-conflicts li { background: var(--raised); border-radius: 8px; padding: 8px; display: flex; flex-direction: column; gap: 4px; font-size: .85rem; }
+.sync-conflicts label { display: flex; flex-direction: row; align-items: center; gap: 8px; min-height: 40px; color: var(--text); font-size: .9rem; }
+.sync-cname { font-weight: 600; }
+.sync-skipped { font-size: .8rem; color: var(--muted); padding-left: 18px; }
