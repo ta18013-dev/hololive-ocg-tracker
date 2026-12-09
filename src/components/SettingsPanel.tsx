@@ -1,5 +1,6 @@
 import type { RefData } from '../lib/data';
-import type { Settings } from '../lib/types';
+import type { Card, Settings } from '../lib/types';
+import { SyncPanel } from '../features/sync/SyncPanel';
 import { defaultTarget } from '../lib/shared/rarity';
 
 interface Props {
@@ -7,12 +8,14 @@ interface Props {
   update: (p: Partial<Settings>) => void;
   snapshotRate: number | undefined;
   refs: RefData;
+  cards: Card[];
 }
 
-export function SettingsPanel({ settings, update, snapshotRate, refs }: Props) {
+export function SettingsPanel({ settings, update, snapshotRate, refs, cards }: Props) {
   const rarities = [...new Set([...Object.values(refs.rarity.tables).flatMap((t) => t.flat()), ...refs.rarity.untiered])];
   return (
     <section className="panel" aria-label="設定">
+      <SyncPanel cards={cards} />
       <label>
         價格顯示方式
         <select value={settings.priceMode} onChange={(e) => update({ priceMode: e.target.value as Settings['priceMode'] })}>

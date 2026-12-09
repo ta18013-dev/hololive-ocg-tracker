@@ -214,7 +214,7 @@ export function App() {
         )}
       </header>
 
-      {showSettings && refs && <SettingsPanel settings={settings} update={updateSettings} snapshotRate={priceFile?.fx.JPYTWD} refs={refs} />}
+      {showSettings && refs && <SettingsPanel settings={settings} update={updateSettings} snapshotRate={priceFile?.fx.JPYTWD} refs={refs} cards={allCards} />}
 
       <div className="layout">
         {refs && (
