@@ -1,0 +1,97 @@
+// 鏡頭讀卡純函式測試（掃描規劃 4.1～4.4）
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import type { Card } from '../src/lib/types.js';
+import { buildNumberIndex, candidates, editDistance, parseLine } from '../src/features/scan/parseLine.js';
+import { meanDiff, normalizeForOcr, sharpness, videoRectToPhoto, viewRectToImage } from '../src/features/scan/frame.js';
+
+const v = (number: string, rarity: string, suffix?: string, officialId = '1') => ({
+  id: `${number}:${rarity}${suffix ? ':' + suffix : ''}`,
+  label: suffix ? `${rarity} パラレル${suffix}` : rarity,
+  rarity,
+  ...(suffix ? { suffix } : {}),
+  officialId,
+  products: []
+});
+const cards: Card[] = [
+  { number: 'hBP09-002', name: { ja: '轟はじめ' }, variants: [v('hBP09-002', 'OSR', undefined, '10'), v('hBP09-002', 'OUR', undefined, '11'), v('hBP09-002', 'SEC', undefined, '12')] },
+  { number: 'hBP09-036', name: { ja: '大神ミオ' }, variants: [v('hBP09-036', 'RR'), v('hBP09-036', 'SR')] },
+  { number: 'hY02-013', name: { ja: '緑エール' }, variants: [v('hY02-013', 'SY')] },
+  { number: 'hBP03-051', name: { ja: '常闇トワ' }, variants: [v('hBP03-051', 'C', '02', '30'), v('hBP03-051', 'C', undefined, '20')] },
+  { number: 'hBP09-030', name: { ja: 'x' }, variants: [v('hBP09-030', 'C')] },
+  { number: 'hBP09-038', name: { ja: 'y' }, variants: [v('hBP09-038', 'C')] }
+];
+const idx = buildNumberIndex(cards);
+
+test('卡號＋稀有度：卡號在右側（Illust … 稀有度 卡號）', () => {
+  assert.deepEqual(parseLine('Illust: gaha  RR  hBP09-036', idx), { number: 'hBP09-036', distance: 0, rarity: 'RR' });
+  assert.deepEqual(parseLine('illust : kurumitsu SY hY02-013', idx), { number: 'hY02-013', distance: 0, rarity: 'SY' });
+});
+
+test('卡號＋稀有度：卡號在左側（推し OSR：卡號 – 稀有度 – Illust）', () => {
+  assert.deepEqual(parseLine('hBP09-002 – OSR – Illust: pofuyami', idx), { number: 'hBP09-002', distance: 0, rarity: 'OSR' });
+});
+
+test('常見誤認校正：O/0、I/1、S/5、漏讀 h、橫線誤認', () => {
+  assert.equal(parseLine('Illust OUR hBPO9-OO2', idx).number, 'hBP09-002');
+  assert.equal(parseLine('Illust 0UR hBP09-002', idx).rarity, 'OUR', '稀有度中的 0 → O');
+  assert.equal(parseLine('5EC BP09-002', idx).number, 'hBP09-002', '漏讀開頭的 h');
+  assert.equal(parseLine('5EC BP09-002', idx).rarity, 'SEC');
+  assert.equal(parseLine('RR hBP09_036', idx).number, 'hBP09-036');
+  assert.equal(parseLine('RR hBP09 - 036', idx).number, 'hBP09-036');
+});
+
+test('稀有度必須屬於該卡號；讀不到稀有度時只回傳卡號', () => {
+  assert.deepEqual(parseLine('Illust gaha UR hBP09-036', idx), { number: 'hBP09-036', distance: 0 });
+  assert.deepEqual(parseLine('hBP09-036', idx), { number: 'hBP09-036', distance: 0 });
+});
+
+test('對不到或有歧義時不猜', () => {
+  assert.deepEqual(parseLine('Illust: someone', idx), {});
+  assert.deepEqual(parseLine('hBP09-03X', idx), {}, '030 與 038 距離相同 → 不猜');
+  assert.deepEqual(parseLine('hBP07-999', idx), {});
+});
+
+test('候選版本：依稀有度篩選、第一版優先；讀不到稀有度時全部列出', () => {
+  const c = cards[3];
+  assert.deepEqual(candidates(c, 'C').map((x) => x.id), ['hBP03-051:C', 'hBP03-051:C:02']);
+  assert.deepEqual(candidates(cards[0], 'OUR').map((x) => x.id), ['hBP09-002:OUR']);
+  assert.deepEqual(candidates(cards[0]).map((x) => x.rarity), ['OSR', 'OUR', 'SEC']);
+});
+
+test('編輯距離', () => {
+  assert.equal(editDistance('HBP09-002', 'HBP09-002'), 0);
+  assert.equal(editDistance('HBP09-003', 'HBP09-002'), 1);
+  assert.equal(editDistance('BP09-002', 'HBP09-002'), 1);
+});
+
+test('畫面分析：差異、清晰度、對比正規化（暗底反相）', () => {
+  const flat = new Uint8Array(100).fill(120);
+  const stripes = new Uint8Array(100).map((_, i) => (i % 2 ? 0 : 255));
+  assert.equal(meanDiff(flat, flat), 0);
+  assert.ok(meanDiff(flat, stripes) > 100);
+  assert.equal(sharpness(flat, 10, 10), 0);
+  assert.ok(sharpness(stripes, 10, 10) > 100);
+  const dark = new Uint8Array([10, 10, 10, 10, 200]);
+  const out = normalizeForOcr(dark);
+  assert.ok(out[0] > out[4], '暗底亮字 → 反相成亮底暗字');
+});
+
+test('對位框座標換算：object-fit cover 與照片置中裁切', () => {
+  // 1080x1920 影片顯示在 360x640 預覽（同比例）
+  assert.deepEqual(viewRectToImage({ x: 0.05, y: 0.5, w: 0.9, h: 0.1 }, 360, 640, 1080, 1920), { x: 54, y: 960, w: 972, h: 192 });
+  // 1920x1080 橫向影片放在 360x640 直向預覽：高度填滿、左右裁切
+  const r = viewRectToImage({ x: 0, y: 0, w: 1, h: 1 }, 360, 640, 1920, 1080);
+  assert.equal(Math.round(r.h), 1080);
+  assert.equal(Math.round(r.w), 608);
+  // 1080x1920 影片 → 3000x4000 照片（3:4）：影片為照片的置中裁切
+  const p = videoRectToPhoto({ x: 0, y: 0, w: 1080, h: 1920 }, 1080, 1920, 3000, 4000);
+  assert.equal(Math.round(p.h), 4000);
+  assert.equal(Math.round(p.w), 2250);
+  assert.equal(Math.round(p.x), 375);
+});
+
+test('稀有度只比對完整單字（繪師名結尾不會被誤認）', () => {
+  assert.deepEqual(parseLine('Illust: ARTHUR hBP09-036', idx), { number: 'hBP09-036', distance: 0 });
+  assert.equal(parseLine('Illust: ARTHUR SR hBP09-036', idx).rarity, 'SR');
+});

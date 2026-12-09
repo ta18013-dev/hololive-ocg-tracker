@@ -1,0 +1,33 @@
+// 鏡頭讀卡的可調參數（掃描規劃 4.1、4.6）。依實際使用的診斷資料調整這裡即可，不需改流程。
+export const scanConfig = {
+  /** 偵測間隔（毫秒） */
+  intervalMs: 300,
+  /** 對位框：寬度占畫面寬度比例、高寬比（高 / 寬）。框內放卡片最下緣那一行 */
+  stripWidthRatio: 0.9,
+  stripAspect: 0.16,
+  /** 框內文字高度約占框高的比例（用於估算文字像素大小） */
+  stripTextRatio: 0.3,
+  /** 估算文字高度低於此值（像素）時改用全解析度拍照（支援時） */
+  minTextPx: 20,
+  /** OCR 前把文字放大到約這個高度（像素） */
+  ocrTextPx: 40,
+  /** 支援變焦時的預設倍率 */
+  defaultZoom: 2,
+  /** 畫面穩定判斷：縮圖平均差異低於此值視為不動（0–255） */
+  stableDiff: 6,
+  /** 連續幾次穩定才辨識 */
+  stableFrames: 2,
+  /** 清晰度門檻（平均梯度，0–255）；低於此值視為模糊 */
+  minSharpness: 6,
+  /** 自動擷取：連續幾次辨識結果相同才算成功（降低卡套反光誤讀） */
+  agreeCount: 2,
+  /** 確認後判斷「卡片已移開」：與確認當下畫面的差異高於此值 */
+  removedDiff: 18,
+  /** 連續幾次穩定但讀不到卡號後，自動升級為全解析度拍照 */
+  escalateAfterFailures: 3,
+  /** 讀不到卡號多久後顯示提示（毫秒） */
+  hintAfterMs: 5000,
+  /** 卡號比對容許的編輯距離 */
+  maxEditDistance: 1
+};
+export type ScanConfig = typeof scanConfig;

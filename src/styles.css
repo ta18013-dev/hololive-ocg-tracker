@@ -216,3 +216,42 @@ label.check { display: flex; flex-direction: row !important; align-items: center
   .detail-body { flex-direction: row; align-items: flex-start; }
   .detail-image { width: 240px; flex: none; align-self: flex-start; }
 }
+
+/* ---- 鏡頭讀卡（掃描規劃 6.2） ---- */
+.scan-btn { border-color: var(--accent); }
+.scan { position: fixed; inset: 0; z-index: 60; background: #000; color: #fff; display: flex; flex-direction: column; }
+.scan-loading { margin: auto; }
+.scan-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.scan-top { position: relative; z-index: 2; display: flex; gap: 8px; align-items: center; padding: calc(8px + env(safe-area-inset-top)) 10px 8px; background: linear-gradient(rgba(0,0,0,.6), transparent); }
+.scan-top .scan-mode { margin-right: auto; font-size: .85rem; opacity: .85; }
+.scan-top button { background: rgba(0,0,0,.45); border-color: rgba(255,255,255,.3); color: #fff; }
+.scan-top button[aria-pressed='true'] { background: #e8c53f; color: #000; }
+.scan-guide { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.scan-strip { position: absolute; left: 50%; transform: translateX(-50%); border: 3px solid #7c8cff; border-radius: 8px; box-shadow: 0 0 0 9999px rgba(0,0,0,.45); }
+.scan-bottom { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 14px 16px calc(18px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(0,0,0,.75)); text-align: center; }
+.scan-bottom p { margin: 0; font-size: .9rem; text-shadow: 0 1px 2px #000; }
+.scan-error { color: var(--warn); background: rgba(0,0,0,.7); padding: 8px 12px; border-radius: 8px; }
+.scan-zoom { display: flex; align-items: center; gap: 8px; font-size: .85rem; }
+.scan-zoom input { width: 160px; }
+.scan-shutter { min-width: 160px; min-height: 48px; border-radius: 999px; background: rgba(255,255,255,.92); color: #111; font-weight: 700; border: none; }
+.scan-log { position: absolute; z-index: 3; top: calc(56px + env(safe-area-inset-top)); right: 10px; left: 10px; max-height: 50vh; overflow-y: auto; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
+.scan-log-head { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 6px; }
+.scan-log-head strong { margin-right: auto; }
+.scan-log ul { list-style: none; margin: 0; padding: 0; }
+.scan-log li { display: flex; justify-content: space-between; align-items: center; padding: 4px 0; border-bottom: 1px solid var(--line); font-size: .85rem; }
+.scan-diag { position: absolute; z-index: 3; left: 8px; bottom: calc(150px + env(safe-area-inset-bottom)); max-width: calc(100% - 16px); pointer-events: none; background: rgba(0,0,0,.7); border-radius: 8px; padding: 6px 8px; font-size: .68rem; }
+.scan-diag pre { margin: 0 0 4px; white-space: pre-wrap; word-break: break-all; }
+.scan-diag button { pointer-events: auto; font-size: .7rem; min-height: 28px; padding: 2px 8px; }
+.scan-popup-backdrop { position: absolute; inset: 0; z-index: 4; background: rgba(0,0,0,.45); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.scan-popup { width: min(100%, 360px); max-height: 92vh; overflow-y: auto; background: var(--surface); color: var(--text); border-radius: 16px; padding: 14px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.scan-popup h2 { margin: 0; font-size: 1.1rem; }
+.scan-popup .card-img.size-large { width: min(60vw, 200px); }
+.scan-result { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.scan-number { font-size: 1.3rem; font-weight: 700; letter-spacing: .02em; }
+.scan-versions { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; align-items: center; }
+.scan-qty { display: flex; gap: 8px; align-items: center; }
+.owned-next { color: var(--owned); }
+.scan-tips { margin: 0; padding-left: 18px; font-size: .9rem; }
+.scan-actions { display: flex; gap: 10px; width: 100%; }
+.scan-actions button { flex: 1; min-height: 46px; }
+.scan-actions button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }

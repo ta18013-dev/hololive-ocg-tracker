@@ -56,6 +56,14 @@ export function SettingsPanel({ settings, update, snapshotRate, refs }: Props) {
         <input type="checkbox" checked={settings.showImages} onChange={(e) => update({ showImages: e.target.checked })} />
         顯示卡圖（官方圖片網址）
       </label>
+      <label className="check">
+        <input type="checkbox" checked={settings.scanTorchDefault} onChange={(e) => update({ scanTorchDefault: e.target.checked })} />
+        鏡頭讀卡：開啟時打開補光燈（帶卡套容易反光，建議關閉）
+      </label>
+      <label className="check">
+        <input type="checkbox" checked={settings.scanDiagnostics} onChange={(e) => update({ scanDiagnostics: e.target.checked })} />
+        鏡頭讀卡：顯示掃描診斷資訊
+      </label>
       <fieldset className="targets">
         <legend>預設目標數量（依稀有度；個別版本可在詳細面板覆寫）</legend>
         {rarities.map((r) => (

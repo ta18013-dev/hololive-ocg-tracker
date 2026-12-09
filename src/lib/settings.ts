@@ -10,7 +10,9 @@ export const defaultSettings: Settings = {
   staleDays: 14,
   searchTextDefault: false,
   showImages: true,
-  targetOverrides: {}
+  targetOverrides: {},
+  scanDiagnostics: false,
+  scanTorchDefault: false
 };
 
 function load(): Settings {
