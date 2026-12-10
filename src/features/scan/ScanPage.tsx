@@ -11,7 +11,7 @@ import { openCamera, type Camera } from './camera';
 import { downsample, meanDiff, sharpness, toGray, videoRectToPhoto, viewRectToImage, type Rect } from './frame';
 import { getOcr, prepareStrip, recognizeLine } from './ocr';
 import { makeZip } from './zip';
-import { buildNumberIndex, candidates, parseLine, type ParsedLine } from './parseLine';
+import { buildNumberIndex, candidates, normNumber, parseLine, type ParsedLine } from './parseLine';
 import { addScan, clearSession, loadSession, undoScan, type ScanEntry } from './scanLog';
 import { diagText, emptyDiag, type Diagnostics } from './diagnostics';
 
@@ -24,7 +24,7 @@ interface Props {
 }
 
 type Popup =
-  | { kind: 'found'; card: Card; rarity?: string; cands: Variant[]; selected: string; qty: number; alternates?: string[] }
+  | { kind: 'found'; card: Card; rarity?: string; cands: Variant[]; selected: string; qty: number; alternates?: string[]; uncertain?: boolean }
   | { kind: 'failed' };
 
 const MODE_KEY = 'scan:captureMode';
@@ -72,7 +72,9 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     agree: 0,
     failures: 0,
     lastSeenAt: Date.now(),
-    awaitRemoval: null as Uint8Array | null,
+    /** 剛確認加入的卡號：卡片還在框內時不再跳出（v0.6.7 改為以讀值判斷，不靠畫面差異） */
+    blockNumber: null as string | null,
+    noRead: 0,
     // 取像方式每次開啟掃描都重新判斷（v0.6.2：不再記住升級結果，避免卡在拍照模式）
     mode: null as 'preview' | 'photo' | null
   });
@@ -259,20 +261,22 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
       }
     }
     keepRaw(src, rect);
-    // 整個框以稀疏文字模式辨識（v0.6.5，依實機影像測試）；手動擷取讀不到時換一個縮放比例再試
-    // 自動擷取每次輪流使用兩種縮放比例（實機測試：兩種比例各自讀得到不同的卡）
-    const alt = !thorough && loop.current.autoTries % 2 === 1;
-    const targetPx = alt ? cfg.ocrTextPxAlt : cfg.ocrTextPx;
-    let text = await recognizeLine(prepareStrip(src, rect, textPx, targetPx));
-    let parsed: ParsedLine = parseLine(text, index, cfg.maxEditDistance);
-    if (!parsed.number && !parsed.alternates && thorough) {
-      const t = await recognizeLine(prepareStrip(src, rect, textPx, cfg.ocrTextPxAlt));
-      text += ` ｜ ${t}`;
+    // 整個框以稀疏文字模式辨識。自動擷取每次輪流用一種組合（字高＋前處理）；手動擷取依序試到讀到為止（v0.6.7）
+    const passes = cfg.autoPasses;
+    const order = thorough ? passes : [passes[(Math.max(1, loop.current.autoTries) - 1) % passes.length]];
+    const texts: string[] = [];
+    let parsed: ParsedLine = {};
+    for (const pass of order) {
+      const t = await recognizeLine(prepareStrip(src, rect, textPx, pass.px, pass.prep));
+      texts.push(t);
       parsed = parseLine(t, index, cfg.maxEditDistance);
+      if (parsed.number || parsed.alternates) break;
     }
+    const text = texts.join(' ｜ ');
+    const passText = order.map((p) => `${p.px}px/${p.prep}`).join('、');
     if (src instanceof ImageBitmap) src.close();
     const ms = Math.round(performance.now() - t0);
-    if (!parsed.number) {
+    if (!parsed.number && (thorough || !loop.current.blockNumber)) {
       const L = loop.current;
       recordFail(thorough ? '手動' : '自動', {
         OCR文字: text || '（空白）',
@@ -281,7 +285,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
         取像方式: mode === 'photo' ? '全解析度照片' : '預覽畫面',
         框內影像: `${Math.round(rect.w)}×${Math.round(rect.h)}`,
         估算字高px: textPx.toFixed(1),
-        OCR字高目標px: thorough ? `${cfg.ocrTextPx}／${cfg.ocrTextPxAlt}` : targetPx,
+        辨識組合: passText,
         清晰度: L.lastSharp.toFixed(1),
         畫面差異: L.lastDiff.toFixed(1),
         穩定次數: L.stable,
@@ -301,7 +305,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     const cands = candidates(card, p.rarity);
     loop.current.running = false;
     videoRef.current?.pause();
-    setPopup({ kind: 'found', card, rarity: p.rarity, cands, selected: cands[0].id, qty: 1, alternates: p.number ? undefined : p.alternates });
+    setPopup({ kind: 'found', card, rarity: p.rarity, cands, selected: cands[0].id, qty: 1, alternates: p.number ? (p.nearby?.length ? [p.number, ...p.nearby] : undefined) : p.alternates, uncertain: !p.number });
     setStatus('popup');
     setDiag((d) => ({ ...d, success: d.success + 1 }));
   };
@@ -322,13 +326,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
             const sharp = sharpness(t.g, t.w, t.h);
             updDiag({ sharpness: sharp });
             L.lastSharp = sharp;
-            // 確認後：等卡片移開（畫面與確認當下差異夠大）才接受下一張
-            if (L.awaitRemoval) {
-              if (meanDiff(t.g, L.awaitRemoval) > cfg.removedDiff) {
-                L.awaitRemoval = null;
-                setNotice('');
-              }
-            } else {
+            {
               // 穩定判斷用小縮圖（容忍手持輕微晃動）；一直不穩定時也定期強制辨識（v0.6.4）
               const small = downsample(t.g, t.w, t.h, cfg.stableThumbW).g;
               const diff = L.prevSmall ? meanDiff(small, L.prevSmall) : 255;
@@ -344,7 +342,24 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
                 setDiag((d) => ({ ...d, autoTries: d.autoTries + 1 }));
                 const p = await recognize(r, mode, false);
                 if (!L.running) return;
-                if (p.number) {
+                // 確認後：同一張卡還在框內就忽略；讀到別的卡號，或連續讀不到（卡片已移開）才接受下一張
+                let handled = false;
+                if (L.blockNumber) {
+                  if (p.number === L.blockNumber) {
+                    L.noRead = 0;
+                    handled = true;
+                  } else {
+                    if (p.number || ++L.noRead >= cfg.releaseAfterNoRead) {
+                      L.blockNumber = null;
+                      L.noRead = 0;
+                      setNotice('');
+                    }
+                    if (!p.number) handled = true;
+                  }
+                }
+                if (handled) {
+                  // 等待卡片移開中
+                } else if (p.number) {
                   // 只比卡號：稀有度字小，常常這次讀到、下次沒讀到，不應讓計數重來
                   const key = p.number;
                   if (key !== L.lastKey) L.lastRarity = undefined;
@@ -378,7 +393,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
               }
             }
             L.prevThumb = t.g;
-            setHint(Date.now() - L.lastSeenAt > cfg.hintAfterMs && !L.awaitRemoval);
+            setHint(Date.now() - L.lastSeenAt > cfg.hintAfterMs && !L.blockNumber);
           }
         } catch (e) {
           updDiag({ lastResult: `錯誤：${(e as Error).message}` });
@@ -393,10 +408,11 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
   }, [status]);
 
   // ---- 操作 ----
-  const resume = useCallback((awaitRemoval: boolean) => {
+  /** 回到掃描；confirmed＝剛加入的卡號（該卡移開前不再跳出） */
+  const resume = useCallback((confirmed: string | null) => {
     const L = loop.current;
-    const r = stripRect();
-    L.awaitRemoval = awaitRemoval && r ? grabThumb(r)?.g ?? null : null;
+    L.blockNumber = confirmed;
+    L.noRead = 0;
     L.prevThumb = null;
     L.stable = 0;
     L.agree = 0;
@@ -405,7 +421,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     L.running = true;
     setPopup(null);
     setHint(false);
-    setNotice(awaitRemoval ? '已加入，請換下一張' : '');
+    setNotice(confirmed ? '已加入，請換下一張' : '');
     videoRef.current?.play().catch(() => undefined);
     setStatus('scanning');
   }, []);
@@ -438,7 +454,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     if (!popup || popup.kind !== 'found') return;
     const v = popup.cands.find((x) => x.id === popup.selected)!;
     setSession(await addScan({ variantId: v.id, number: popup.card.number, label: v.label, qty: popup.qty }, session));
-    resume(true);
+    resume(popup.card.number);
   };
 
   const toggleTorch = async () => {
@@ -584,7 +600,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
                   <li>反光嚴重時關閉補光燈</li>
                 </ul>
                 <div className="scan-actions">
-                  <button type="button" className="primary" onClick={() => resume(false)}>
+                  <button type="button" className="primary" onClick={() => resume(null)}>
                     重新掃描
                   </button>
                 </div>
@@ -595,9 +611,19 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
                   <CardImage card={popup.card} variant={imageVariant(popup.card, selectedVariant, refs.rarity)} show={settings.showImages} size="large" />
                   <div className="scan-result">
                     <div className="scan-number">{popup.card.number}</div>
+                    <NumberFix
+                      current={popup.card.number}
+                      onPick={(n) => {
+                        const card = index.byNumber.get(normNumber(n));
+                        if (!card) return false;
+                        const cands = candidates(card, undefined);
+                        setPopup({ ...popup, card, rarity: undefined, cands, selected: cands[0].id, alternates: undefined, uncertain: false });
+                        return true;
+                      }}
+                    />
                     {popup.alternates && (
                       <div className="scan-versions" role="group" aria-label="卡號候選">
-                        <span className="muted small">卡號無法確定，請選擇：</span>
+                        <span className="muted small">{popup.uncertain ? '卡號無法確定，請選擇：' : '其他可能卡號：'}</span>
                         {popup.alternates.map((n) => (
                           <button
                             key={n}
@@ -643,7 +669,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
                     </div>
                   </div>
                   <div className="scan-actions">
-                    <button type="button" onClick={() => resume(false)}>
+                    <button type="button" onClick={() => resume(null)}>
                       重新掃描
                     </button>
                     <button type="button" className="primary" onClick={confirm}>
@@ -659,3 +685,41 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     </div>
   );
 }
+
+/** 浮窗中手動修改卡號（OCR 把數字讀錯時，例：090 讀成 080） */
+function NumberFix({ current, onPick }: { current: string; onPick: (n: string) => boolean }) {
+  const [open, setOpen] = useState(false);
+  const [value, setValue] = useState(current);
+  const [bad, setBad] = useState(false);
+  useEffect(() => {
+    setValue(current);
+    setBad(false);
+  }, [current]);
+  if (!open)
+    return (
+      <button type="button" className="link-btn small" onClick={() => setOpen(true)}>
+        卡號不對？手動修改
+      </button>
+    );
+  const submit = () => {
+    const ok = onPick(value.trim());
+    setBad(!ok);
+    if (ok) setOpen(false);
+  };
+  return (
+    <form
+      className="scan-numfix"
+      onSubmit={(e) => {
+        e.preventDefault();
+        submit();
+      }}
+    >
+      <input value={value} onChange={(e) => setValue(e.target.value)} aria-label="卡號" autoCapitalize="none" spellCheck={false} />
+      <button type="submit" className="chip-btn small">
+        套用
+      </button>
+      {bad && <span className="muted small">找不到這個卡號</span>}
+    </form>
+  );
+}
+

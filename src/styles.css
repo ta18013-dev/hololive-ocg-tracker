@@ -304,3 +304,9 @@ label.check { display: flex; flex-direction: row !important; align-items: center
 .variant-table .wish-btn { margin: 0 auto; }
 .variant-table .wish-btn svg { background: transparent; border-color: var(--line); stroke: var(--muted); }
 .variant-table .wish-btn.on svg { border-color: #ff4d6d; }
+
+/* 浮窗：手動修改卡號（v0.6.7） */
+.link-btn { all: unset; cursor: pointer; color: var(--accent, #7cc4ff); text-decoration: underline; min-height: 32px; display: inline-flex; align-items: center; }
+.link-btn.small { font-size: .8rem; }
+.scan-numfix { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.scan-numfix input { width: 9.5em; font-variant-numeric: tabular-nums; }
