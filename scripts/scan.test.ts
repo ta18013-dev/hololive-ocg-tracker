@@ -2,7 +2,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { Card } from '../src/lib/types.js';
-import { buildNumberIndex, candidates, editDistance, parseLine } from '../src/features/scan/parseLine.js';
+import { buildNumberIndex, candidates, editDistance, parseLine, type ParsedLine } from '../src/features/scan/parseLine.js';
+
+/** 比較解析結果時不含 nearby（相近卡號清單另外測試） */
+const core = ({ nearby: _n, ...rest }: ParsedLine) => rest;
 import { meanDiff, normalizeForOcr, sharpness, videoRectToPhoto, viewRectToImage } from '../src/features/scan/frame.js';
 
 const v = (number: string, rarity: string, suffix?: string, officialId = '1') => ({
@@ -24,12 +27,12 @@ const cards: Card[] = [
 const idx = buildNumberIndex(cards);
 
 test('卡號＋稀有度：卡號在右側（Illust … 稀有度 卡號）', () => {
-  assert.deepEqual(parseLine('Illust: gaha  RR  hBP09-036', idx), { number: 'hBP09-036', distance: 0, rarity: 'RR' });
-  assert.deepEqual(parseLine('illust : kurumitsu SY hY02-013', idx), { number: 'hY02-013', distance: 0, rarity: 'SY' });
+  assert.deepEqual(core(parseLine('Illust: gaha  RR  hBP09-036', idx)), { number: 'hBP09-036', distance: 0, rarity: 'RR' });
+  assert.deepEqual(core(parseLine('illust : kurumitsu SY hY02-013', idx)), { number: 'hY02-013', distance: 0, rarity: 'SY' });
 });
 
 test('卡號＋稀有度：卡號在左側（推し OSR：卡號 – 稀有度 – Illust）', () => {
-  assert.deepEqual(parseLine('hBP09-002 – OSR – Illust: pofuyami', idx), { number: 'hBP09-002', distance: 0, rarity: 'OSR' });
+  assert.deepEqual(core(parseLine('hBP09-002 – OSR – Illust: pofuyami', idx)), { number: 'hBP09-002', distance: 0, rarity: 'OSR' });
 });
 
 test('常見誤認校正：O/0、I/1、S/5、漏讀 h、橫線誤認', () => {
@@ -42,14 +45,14 @@ test('常見誤認校正：O/0、I/1、S/5、漏讀 h、橫線誤認', () => {
 });
 
 test('稀有度必須屬於該卡號；讀不到稀有度時只回傳卡號', () => {
-  assert.deepEqual(parseLine('Illust gaha UR hBP09-036', idx), { number: 'hBP09-036', distance: 0 });
-  assert.deepEqual(parseLine('hBP09-036', idx), { number: 'hBP09-036', distance: 0 });
+  assert.deepEqual(core(parseLine('Illust gaha UR hBP09-036', idx)), { number: 'hBP09-036', distance: 0 });
+  assert.deepEqual(core(parseLine('hBP09-036', idx)), { number: 'hBP09-036', distance: 0 });
 });
 
 test('對不到或有歧義時不猜', () => {
-  assert.deepEqual(parseLine('Illust: someone', idx), {});
-  assert.deepEqual(parseLine('hBP09-03X', idx), {}, '030 與 038 距離相同 → 不猜');
-  assert.deepEqual(parseLine('hBP07-999', idx), {});
+  assert.deepEqual(core(parseLine('Illust: someone', idx)), {});
+  assert.deepEqual(core(parseLine('hBP09-03X', idx)), {}, '030 與 038 距離相同 → 不猜');
+  assert.deepEqual(core(parseLine('hBP07-999', idx)), {});
 });
 
 test('候選版本：依稀有度篩選、第一版優先；讀不到稀有度時全部列出', () => {
@@ -92,7 +95,7 @@ test('對位框座標換算：object-fit cover 與照片置中裁切', () => {
 });
 
 test('稀有度只比對完整單字（繪師名結尾不會被誤認）', () => {
-  assert.deepEqual(parseLine('Illust: ARTHUR hBP09-036', idx), { number: 'hBP09-036', distance: 0 });
+  assert.deepEqual(core(parseLine('Illust: ARTHUR hBP09-036', idx)), { number: 'hBP09-036', distance: 0 });
   assert.equal(parseLine('Illust: ARTHUR SR hBP09-036', idx).rarity, 'SR');
 });
 
@@ -104,7 +107,7 @@ test('卡號分隔符讀成「.」、空白或漏讀；8 讀成 B；稀有度協
     assert.equal(parseLine(t, index, 1).number, 'hBP08-059', t);
   assert.equal(parseLine('RR hBP0B.059', index, 1).rarity, 'RR');
   // 9 讀成 3：讀到的 RR 只屬於 059 → 選 059
-  assert.deepEqual(parseLine('RR hBP08-053', index, 1), { number: 'hBP08-059', distance: 1, rarity: 'RR' });
+  assert.deepEqual(core(parseLine('RR hBP08-053', index, 1)), { number: 'hBP08-059', distance: 1, rarity: 'RR' });
   // 沒有稀有度可參考時，照讀到的卡號
   assert.equal(parseLine('hBP08-053', index, 1).number, 'hBP08-053');
   assert.equal(parseLine('C hBP08-053', index, 1).number, 'hBP08-053');
@@ -120,8 +123,8 @@ test('hEB01 的 1 漏讀；相鄰卡號很多時不會把正確讀到的卡號�
       cards.push(mk(n, n === 'hEB01-024' || n === 'hBP08-059' || i % 7 === 0 ? ['RR', 'SR'] : ['C', 'U']));
     }
   const index = buildNumberIndex(cards as never);
-  assert.deepEqual(parseLine('RR hEB0 -024', index, 1), { number: 'hEB01-024', distance: 1, rarity: 'RR' });
-  assert.deepEqual(parseLine('Illust: x RR hEB01-024', index, 1), { number: 'hEB01-024', distance: 0, rarity: 'RR' });
+  assert.deepEqual(core(parseLine('RR hEB0 -024', index, 1)), { number: 'hEB01-024', distance: 1, rarity: 'RR' });
+  assert.deepEqual(core(parseLine('Illust: x RR hEB01-024', index, 1)), { number: 'hEB01-024', distance: 0, rarity: 'RR' });
   assert.equal(parseLine('RR hBP0B.059', index, 1).number, 'hBP08-059');
   // 讀到 hBP08-053（C／U），RR 屬於 056 與 059 兩張 → 無法唯一更正，照讀到的 053
   assert.equal(parseLine('RR hBP08-053', index, 1).number, 'hBP08-053');
@@ -154,11 +157,49 @@ test('實機影像的 OCR 結果（v0.6.5，稀疏文字模式）', async () => 
       cards.push(mk(n, ['hBP08-059', 'hEB01-024'].includes(n) ? ['RR', 'SR'] : ['C', 'U', 'R']));
     }
   const index = buildNumberIndex(cards as never);
-  assert.deepEqual(parseLine('illust Bx A: RR hEBO1-024 ROE ER Xe SERA OA Oe SPC IANA', index, 1), { number: 'hEB01-024', distance: 0, rarity: 'RR' });
-  assert.deepEqual(parseLine('EAN illust : HY EE RR hBPOB.059 oR CA', index, 1), { number: 'hBP08-059', distance: 0, rarity: 'RR' });
+  assert.deepEqual(core(parseLine('illust Bx A: RR hEBO1-024 ROE ER Xe SERA OA Oe SPC IANA', index, 1)), { number: 'hEB01-024', distance: 0, rarity: 'RR' });
+  assert.deepEqual(core(parseLine('EAN illust : HY EE RR hBPOB.059 oR CA', index, 1)), { number: 'hBP08-059', distance: 0, rarity: 'RR' });
   assert.equal(parseLine('ia a illust: pe: XT A1RR oes hEBO1-024 Ne oy PS', index, 1).number, 'hEB01-024');
   // S 可能是 3、5、8，稀有度讀成 AR（無效）→ 列出候選
-  assert.deepEqual(parseLine('A 0 illust LEER AR hBPOS.059 do aS', index, 1).alternates, ['hBP03-059', 'hBP05-059', 'hBP08-059']);
+  assert.deepEqual(core(parseLine('A 0 illust LEER AR hBPOS.059 do aS', index, 1)).alternates, ['hBP03-059', 'hBP05-059', 'hBP08-059']);
   // 有 RR 時，S 對到唯一有 RR 的 hBP08-059
   assert.equal(parseLine('RR hBPOS.059', index, 1).number, 'hBP08-059');
+});
+
+test('實機失敗紀錄（v0.6.7）：流水號後多一個字、前綴前黏著稀有度、相近卡號列出', async () => {
+  const { parseLine, buildNumberIndex } = await import('../src/features/scan/parseLine.js');
+  const mk = (n: string, r: string[]) => ({ number: n, type: 'holomem', variants: r.map((x) => ({ id: `${n}:${x}`, rarity: x, label: x, products: [] })) });
+  const cards = [];
+  for (const s of ['hBP07', 'hEB01', 'hSD17'])
+    for (let i = 1; i <= 100; i++) {
+      const n = `${s}-${String(i).padStart(3, '0')}`;
+      cards.push(mk(n, ['hBP07-090', 'hEB01-024', 'hSD17-009'].includes(n) ? ['RR', 'SR'] : ['C', 'U']));
+    }
+  const index = buildNumberIndex(cards as never);
+  assert.equal(parseLine('athens A A BC id Cia illust: RR hEBO1:0247- BETA Re', index, 1).number, 'hEB01-024');
+  assert.equal(parseLine('ilusti pb RRR hB R07-090 ox oo', index, 1).number, undefined); // 前綴中間斷開，不硬猜
+  // RR7 不是有效稀有度：照讀到的 080（浮窗可手動改卡號）
+  assert.equal(parseLine('C5 5 illusts obj RR7 hBRO7:-080', index, 1).number, 'hBP07-080');
+  const p = parseLine('ilustfereen302 JRANNSD17.009 GEA', index, 1);
+  assert.equal(p.number, 'hSD17-009');
+  const q = parseLine('RR hBP07-080', index, 1);
+  assert.equal(q.number, 'hBP07-090');
+  const r = parseLine('hBP07-080', index, 1);
+  assert.equal(r.number, 'hBP07-080');
+  assert.deepEqual(r.nearby, ['hBP07-030']); // 只列外形相近（8↔3）者，不列一大串相差 1 字的卡號
+  // 讀到 S（可能是 5 或 8）：選定一張後，另一張列為相近卡號
+  const n = parseLine('hBP07-0S0', index, 1);
+  assert.ok(n.alternates?.includes('hBP07-050') && n.alternates?.includes('hBP07-080'));
+});
+
+test('流水號裡的 S（實機：hBPOB.0S9）', async () => {
+  const { parseLine, buildNumberIndex } = await import('../src/features/scan/parseLine.js');
+  const mk = (n: string, r: string[]) => ({ number: n, type: 'holomem', variants: r.map((x) => ({ id: `${n}:${x}`, rarity: x, label: x, products: [] })) });
+  const cards = [];
+  for (let i = 1; i <= 100; i++) {
+    const n = `hBP08-${String(i).padStart(3, '0')}`;
+    cards.push(mk(n, n === 'hBP08-059' ? ['RR'] : ['C']));
+  }
+  const index = buildNumberIndex(cards as never);
+  assert.equal(parseLine('lust 552 RR hBPOB.0S9', index, 1).number, 'hBP08-059');
 });

@@ -51,6 +51,8 @@ export interface ParsedLine {
   distance?: number;
   /** 無法唯一決定時的候選卡號（例：Z 可能是 2 或 7），供手動擷取的浮窗選擇 */
   alternates?: string[];
+  /** 已決定卡號時，其他相差不到 1 字的卡號（浮窗中可一鍵改選；實機曾把 090 讀成 080） */
+  nearby?: string[];
 }
 
 /**
@@ -62,7 +64,8 @@ export interface ParsedLine {
 export function parseLine(text: string, index: NumberIndex, maxDistance = 1): ParsedLine {
   const up = text.toUpperCase().replace(/[–—−ー_=~]/g, '-');
   // 卡號與流水號之間的「-」常被讀成「.」「,」「:」、空白或漏讀（例：hBP0B.059、hBP08 059）
-  const re = /([A-Z0-9|]{2,7})\s?[-.,:;·・]?\s?([A-Z0-9|]{3})(?![A-Z0-9|])/g;
+  // 流水號後面可能多黏一個雜訊字元（實機：hEBO1:0247），不要求流水號後面斷開；分隔符可能連續兩個（:-）
+  const re = /([A-Z0-9|]{2,7})\s?[-.,:;·・]{0,2}\s?([A-Z0-9|]{3})/g;
   /** 候選卡號 → 最小編輯距離與在文字中的位置 */
   const found = new Map<string, { d: number; at: number; end: number }>();
   const spans: [number, number][] = [];
@@ -70,17 +73,32 @@ export function parseLine(text: string, index: NumberIndex, maxDistance = 1): Pa
     const cur = found.get(num);
     if (!cur || d < cur.d) found.set(num, { d, at, end });
   };
-  for (const m of up.matchAll(re)) {
+  // 允許重疊比對：每個起點都試一次（例：「RR HBP09-036」中「RR HBP」不成立時，仍要從 HBP09 開始再試）
+  const matches: RegExpExecArray[] = [];
+  for (let i = 0; i < up.length; ) {
+    re.lastIndex = i;
+    const m = re.exec(up);
+    if (!m) break;
+    matches.push(m);
+    i = m.index + 1;
+  }
+  for (const m of matches) {
     const prefix = m[1];
     const tail = [...m[2]].map((ch) => TO_DIGIT[ch] ?? ch).join('');
-    if (!/^\d{3}$/.test(tail)) continue;
+    // 流水號：數字，或外形像數字但無法確定的 S、Z、T（交給 editDistance 判斷）
+    if (!/^[0-9SZT]{3}$/.test(tail)) continue;
     const at = m.index ?? 0;
     const end = at + m[0].length;
     // 前綴：開頭的 H 可能讀錯或漏讀，兩種都試
     // 系列代碼最後 2 碼是數字（hBP08、hEB01、hY02）：這 2 碼也做誤認校正（例：HEBO1 → HEB01）
     const p2 = prefix.length >= 4 ? prefix.slice(0, -2) + [...prefix.slice(-2)].map((ch) => TO_DIGIT[ch] ?? ch).join('') : prefix;
+    // 前綴前面可能黏著稀有度或雜訊（實機：RRHBR07）：也從最後一個 H 開始試
+    const fromH = (px: string) => (px.lastIndexOf('H') > 0 ? px.slice(px.lastIndexOf('H')) : '');
     const tries = new Set(
-      [p2, prefix].flatMap((px) => [`${px}-${tail}`, px.startsWith('H') ? '' : `H${px}-${tail}`, `H${px.slice(1)}-${tail}`]).filter(Boolean)
+      [p2, prefix, fromH(p2), fromH(prefix)]
+        .filter((px) => px.length >= 2)
+        .flatMap((px) => [`${px}-${tail}`, px.startsWith('H') ? '' : `H${px}-${tail}`, `H${px.slice(1)}-${tail}`])
+        .filter(Boolean)
     );
     let hit = false;
     for (const cand of tries) {
@@ -148,7 +166,13 @@ export function parseLine(text: string, index: NumberIndex, maxDistance = 1): Pa
     return amb ? { alternates: amb.map((x) => index.byNumber.get(x.num)!.number).sort().slice(0, 6) } : {};
   }
   const card = index.byNumber.get(best.num)!;
-  return { number: card.number, distance: best.d, ...(best.rarity ? { rarity: best.rarity } : {}) };
+  const nearby = scored
+    // 只列只差外形相近字元（半個字）者，避免列出一大串只差 1 個數字的卡號
+    .filter((x) => x.num !== best.num && x.d < 1)
+    .sort((a, b) => (a.rarity ? 0 : 1) - (b.rarity ? 0 : 1) || a.d - b.d || a.num.localeCompare(b.num))
+    .slice(0, 4)
+    .map((x) => index.byNumber.get(x.num)!.number);
+  return { number: card.number, distance: best.d, ...(best.rarity ? { rarity: best.rarity } : {}), ...(nearby.length ? { nearby } : {}) };
 }
 
 /**

@@ -82,7 +82,7 @@ export function videoRectToPhoto(r: Rect, vidW: number, vidH: number, phW: numbe
 }
 
 /** 對比拉伸（2%–98% 分位）並在背景偏暗時反相，讓文字成為白底黑字 */
-export function normalizeForOcr(g: Uint8Array): Uint8Array {
+export function normalizeForOcr(g: Uint8Array, invertDark = true): Uint8Array {
   const hist = new Array(256).fill(0);
   for (const v of g) hist[v]++;
   const lo = percentile(hist, g.length, 0.02);
@@ -95,7 +95,7 @@ export function normalizeForOcr(g: Uint8Array): Uint8Array {
     out[i] = v;
     sum += v;
   }
-  if (sum / g.length < 128) for (let i = 0; i < out.length; i++) out[i] = 255 - out[i];
+  if (invertDark && sum / g.length < 128) for (let i = 0; i < out.length; i++) out[i] = 255 - out[i];
   return out;
 }
 function percentile(hist: number[], total: number, p: number): number {

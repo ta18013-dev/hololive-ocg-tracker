@@ -9,10 +9,13 @@ export const scanConfig = {
   stripTextRatio: 0.3,
   /** 估算文字高度低於此值（像素）時改用全解析度拍照（支援時） */
   minTextPx: 20,
-  /** OCR 前把文字放大到約這個高度（像素） */
-  ocrTextPx: 44,
-  /** 第二種縮放比例的字高（像素）：自動擷取輪流使用，手動擷取讀不到時再試（依實機影像測試，44／38 最佳） */
-  ocrTextPxAlt: 38,
+  /** 自動擷取輪流使用的組合（字高 px＋前處理）；依實機失敗影像離線測試，4 種合計讀得到的卡最多 */
+  autoPasses: [
+    { px: 44, prep: 'gray' },
+    { px: 44, prep: 'max' },
+    { px: 38, prep: 'gray' },
+    { px: 44, prep: 'sharp' }
+  ] as { px: number; prep: 'gray' | 'max' | 'sharp' }[],
   /** 支援變焦時的預設倍率 */
   defaultZoom: 2,
   /** 畫面穩定判斷：縮圖平均差異低於此值視為不動（0–255） */
@@ -29,8 +32,8 @@ export const scanConfig = {
   agreeCount: 2,
   /** 卡號完全相符且稀有度屬於該卡時，一次就跳出浮窗（仍需按確認才寫入） */
   acceptConfidentAtOnce: true,
-  /** 確認後判斷「卡片已移開」：與確認當下畫面的差異高於此值 */
-  removedDiff: 18,
+  /** 確認後判斷「卡片已移開」：連續幾次讀不到卡號（讀到別的卡號則立即接受） */
+  releaseAfterNoRead: 2,
   /** 連續幾次穩定但讀不到卡號後，自動升級為全解析度拍照 */
   escalateAfterFailures: 3,
   /** 預覽畫面估算字高低於此值（像素）才會升級為拍照；字夠大時讀不到通常不是解析度問題 */
