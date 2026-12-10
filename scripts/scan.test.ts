@@ -95,3 +95,17 @@ test('稀有度只比對完整單字（繪師名結尾不會被誤認）', () =>
   assert.deepEqual(parseLine('Illust: ARTHUR hBP09-036', idx), { number: 'hBP09-036', distance: 0 });
   assert.equal(parseLine('Illust: ARTHUR SR hBP09-036', idx).rarity, 'SR');
 });
+
+test('卡號分隔符讀成「.」、空白或漏讀；8 讀成 B；稀有度協助選出正確卡號', async () => {
+  const { parseLine, buildNumberIndex } = await import('../src/features/scan/parseLine.js');
+  const mk = (n: string, r: string[]) => ({ number: n, type: 'holomem', variants: r.map((x) => ({ id: `${n}:${x}`, rarity: x, label: x, products: [] })) });
+  const index = buildNumberIndex([mk('hBP08-053', ['C']), mk('hBP08-059', ['RR', 'SR']), mk('hBP08-058', ['U'])] as never);
+  for (const t of ['RR hBP0B.059', 'hBP08.059', 'RR hBP08 059', 'RR hBP08059', 'Illust: gaha RR hBP0B.O59', 'Illust：gaha RR hBP08-059'])
+    assert.equal(parseLine(t, index, 1).number, 'hBP08-059', t);
+  assert.equal(parseLine('RR hBP0B.059', index, 1).rarity, 'RR');
+  // 9 讀成 3：讀到的 RR 只屬於 059 → 選 059
+  assert.deepEqual(parseLine('RR hBP08-053', index, 1), { number: 'hBP08-059', distance: 1, rarity: 'RR' });
+  // 沒有稀有度可參考時，照讀到的卡號
+  assert.equal(parseLine('hBP08-053', index, 1).number, 'hBP08-053');
+  assert.equal(parseLine('C hBP08-053', index, 1).number, 'hBP08-053');
+});

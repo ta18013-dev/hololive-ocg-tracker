@@ -52,49 +52,82 @@ export interface ParsedLine {
  */
 export function parseLine(text: string, index: NumberIndex, maxDistance = 1): ParsedLine {
   const up = text.toUpperCase().replace(/[–—−ー_=~]/g, '-');
-  const re = /([A-Z0-9|]{2,7})\s?-\s?([A-Z0-9|]{3})/g;
-  let best: { num: string; d: number; at: number; end: number; tie: boolean } | null = null;
+  // 卡號與流水號之間的「-」常被讀成「.」「,」「:」、空白或漏讀（例：hBP0B.059、hBP08 059）
+  const re = /([A-Z0-9|]{2,7})\s?[-.,:;·・]?\s?([A-Z0-9|]{3})(?![A-Z0-9|])/g;
+  /** 候選卡號 → 最小編輯距離與在文字中的位置 */
+  const found = new Map<string, { d: number; at: number; end: number }>();
+  const spans: [number, number][] = [];
+  const add = (num: string, d: number, at: number, end: number) => {
+    const cur = found.get(num);
+    if (!cur || d < cur.d) found.set(num, { d, at, end });
+  };
   for (const m of up.matchAll(re)) {
     const prefix = m[1];
     const tail = [...m[2]].map((ch) => TO_DIGIT[ch] ?? ch).join('');
     if (!/^\d{3}$/.test(tail)) continue;
+    const at = m.index ?? 0;
+    const end = at + m[0].length;
     // 前綴：開頭的 H 可能讀錯或漏讀，兩種都試
     const tries = new Set([`${prefix}-${tail}`, prefix.startsWith('H') ? '' : `H${prefix}-${tail}`, `H${prefix.slice(1)}-${tail}`].filter(Boolean));
+    let hit = false;
     for (const cand of tries) {
-      // 前綴的數字部分（例：BP09 的 09）也做誤認校正
+      // 前綴的數字部分（例：BP0B 的 0B → 08）也做誤認校正
       const fixed = cand.replace(/^([A-Z]+)([A-Z0-9|]*)-/, (_, a: string, b: string) => a + [...b].map((ch) => TO_DIGIT[ch] ?? ch).join('') + '-');
       for (const c of new Set([cand, fixed])) {
-        if (index.byNumber.has(c)) {
-          if (!best || best.d > 0) best = { num: c, d: 0, at: m.index ?? 0, end: (m.index ?? 0) + m[0].length, tie: false };
-          continue;
-        }
+        // 完全相符時也列出相差 1 字的卡號，讓稀有度有機會更正（例：059 讀成 053）
         for (const k of index.numbers) {
           const d = editDistance(c, k);
-          if (d > maxDistance) continue;
-          if (!best || d < best.d) best = { num: k, d, at: m.index ?? 0, end: (m.index ?? 0) + m[0].length, tie: false };
-          else if (d === best.d && k !== best.num) best.tie = true;
+          if (d <= maxDistance) {
+            add(k, d, at, end);
+            hit = true;
+          }
         }
       }
     }
+    if (hit) spans.push([at, end]);
   }
-  if (!best || best.tie) return {};
-  const card = index.byNumber.get(best.num)!;
-  const have = new Set(card.variants.map((v) => v.rarity));
-  // 稀有度：卡號以外的英數字片段，校正後在已知清單且屬於該卡；取最靠近卡號者
-  let rarity: string | undefined;
-  let bestGap = Infinity;
+  if (!found.size) return {};
+
+  // 文字中卡號以外、校正後屬於已知稀有度的片段
+  const tokens: { tok: string; at: number; len: number }[] = [];
   for (const m of up.matchAll(/(?<![A-Z0-9])[A-Z0-9]{1,3}(?![A-Z0-9])/g)) {
     const at = m.index ?? 0;
-    if (at >= best.at && at < best.end) continue;
+    if (spans.some(([s, e]) => at >= s && at < e)) continue;
     const tok = [...m[0]].map((ch) => TO_LETTER[ch] ?? ch).join('');
-    if (!RARITIES.includes(tok) || !have.has(tok)) continue;
-    const gap = at < best.at ? best.at - (at + m[0].length) : at - best.end;
-    if (gap < bestGap) {
-      bestGap = gap;
-      rarity = tok;
-    }
+    if (RARITIES.includes(tok)) tokens.push({ tok, at, len: m[0].length });
   }
-  return { number: card.number, distance: best.d, ...(rarity ? { rarity } : {}) };
+  const rarityFor = (num: string, pos: { at: number; end: number }) => {
+    const have = new Set(index.byNumber.get(num)!.variants.map((v) => v.rarity));
+    let r: string | undefined;
+    let gap = Infinity;
+    for (const t of tokens) {
+      if (!have.has(t.tok)) continue;
+      const g = t.at < pos.at ? pos.at - (t.at + t.len) : t.at - pos.end;
+      if (g < gap) {
+        gap = g;
+        r = t.tok;
+      }
+    }
+    return r;
+  };
+
+  // 選擇：讀到的稀有度屬於該卡者可抵 1 個字的差異（例：讀成 hBP08-053 但稀有度 RR 只屬於 hBP08-059 → 選 059）
+  const scored = [...found].map(([num, pos]) => {
+    const rarity = rarityFor(num, pos);
+    return { num, d: pos.d, rarity, score: pos.d - (rarity ? 1 : 0) };
+  });
+  // 同分時：有稀有度佐證者優先，其次字差較少者
+  const key = (x: (typeof scored)[number]) => [x.score, x.rarity ? 0 : 1, x.d];
+  scored.sort((a, b) => {
+    const ka = key(a);
+    const kb = key(b);
+    return ka[0] - kb[0] || ka[1] - kb[1] || ka[2] - kb[2];
+  });
+  const best = scored[0];
+  const second = scored[1];
+  if (second && key(second).every((v, i) => v === key(best)[i])) return {}; // 無法區分
+  const card = index.byNumber.get(best.num)!;
+  return { number: card.number, distance: best.d, ...(best.rarity ? { rarity: best.rarity } : {}) };
 }
 
 /**
