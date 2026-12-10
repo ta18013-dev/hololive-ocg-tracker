@@ -1,6 +1,6 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { db, setRow } from './lib/db';
+import { db, setRow, type RowPatch } from './lib/db';
 import { loadIndex, loadPrices, loadRefs, loadSet, type RefData } from './lib/data';
 import { useSettings } from './lib/settings';
 import { entryToTwd, effectiveRate, fmtDate, isStale, ntd, priceModeLabel, shopLabel } from './lib/price';
@@ -73,14 +73,17 @@ export function App() {
   // 篩選＋每張卡的顯示版本（勾選的稀有度、收錄商品會限制顯示版本）
   const visible = useMemo(() => {
     if (!refs) return [];
+    // 稀有度、收錄商品、只看缺卡、只看想要都以「版本」判斷（AND），再從符合的版本中取顯示版本（規劃 14.2）
     const keep = (v: Variant) =>
-      (!filter.rarities.length || filter.rarities.includes(v.rarity)) && (!filter.products.length || v.products.some((p) => filter.products.includes(p)));
+      (!filter.rarities.length || filter.rarities.includes(v.rarity)) &&
+      (!filter.products.length || v.products.some((p) => filter.products.includes(p))) &&
+      (!filter.onlyMissing || missingCount(targetOf(v), rows.get(v.id)?.owned ?? 0) > 0) &&
+      (!filter.onlyWish || !!rows.get(v.id)?.wish);
     const out: { card: Card; variant: Variant }[] = [];
     for (const card of allCards) {
       if (!matchCard(card, filter, refs.talents)) continue;
       const variant = displayVariant(card, refs.rarity, keep);
       if (!variant) continue;
-      if (filter.onlyMissing && missingCount(targetOf(variant), rows.get(variant.id)?.owned ?? 0) === 0) continue;
       out.push({ card, variant });
     }
     return orderCards(out, refs.products, filter.products);
@@ -123,7 +126,8 @@ export function App() {
   }, [allCards, refs, rows, prices, rate, targetOf]);
 
   const onOwned = useCallback((variantId: string, n: number) => setRow(variantId, { owned: n }), []);
-  const onChange = useCallback((variantId: string, patch: { owned?: number; target?: number | null }) => setRow(variantId, patch), []);
+  const onChange = useCallback((variantId: string, patch: RowPatch) => setRow(variantId, patch), []);
+  const onWish = useCallback((variantId: string, wish: boolean) => setRow(variantId, { wish }), []);
   const closeDetail = useCallback(() => setDetail(null), []);
 
   const infoOf = (variantId: string) => {
@@ -255,11 +259,13 @@ export function App() {
                 variant={variant}
                 imageV={imageVariant(card, variant, refs!.rarity)}
                 owned={rows.get(variant.id)?.owned ?? 0}
+                wish={!!rows.get(variant.id)?.wish}
                 target={targetOf(variant)}
                 yuyu={prices[variant.id]?.find((e) => e.shop === 'yuyu-tei')}
                 settings={settings}
                 rate={rate}
                 onOwned={onOwned}
+                onWish={onWish}
                 onOpen={setDetail}
               />
             ))}

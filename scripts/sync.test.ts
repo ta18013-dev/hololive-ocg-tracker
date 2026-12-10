@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { countChanges, defaultChoice, resolve, threeWayMerge, type Pair } from '../src/features/sync/merge3.js';
 import { colLetter, parseSheet, planWrite, remotePairs, sheetIdFrom, stampNow } from '../src/features/sync/sheetFormat.js';
 
-const P = (owned: number, target: number | null = null): Pair => ({ owned, target });
+const P = (owned: number, target: number | null = null, wish = false): Pair => ({ owned, target, wish });
 const M = (o: Record<string, Pair>) => new Map(Object.entries(o));
 
 test('三方比對：只有一邊改過時採用該邊', () => {
@@ -77,7 +77,8 @@ test('寫入規劃：更新既有列、刪除歸零與重複列、保留未知�
   const info = (id: string) => ({ number: id.split(':')[0], name: 'N', label: id.split(':')[1], products: ['hBP02', 'hBP09'] });
   const plan = planWrite(p, merged, info, 'NOW');
   assert.deepEqual(plan.deleteRows, [4, 1]);
-  assert.equal(plan.header.length, 9);
+  assert.equal(plan.header.length, 10); // 既有 Sheet 沒有「想要」欄：補在最右側
+  assert.equal(plan.header[9], '想要');
   assert.deepEqual(plan.rows.map((r) => r.variantId), ['hBP01-002:R', 'ZZZ-1:C', 'hBP01-003:U', '', 'hBP02-001:C']);
   assert.equal(plan.rows[0].owned, 5);
   assert.equal(plan.rows[0].updatedAt, 'NOW');
@@ -89,7 +90,7 @@ test('寫入規劃：更新既有列、刪除歸零與重複列、保留未知�
 
 test('寫入規劃：空白 Sheet 建立標題；未改變的列保留原更新時間', () => {
   const plan = planWrite(parseSheet([], known), M({ 'hBP01-001:C': P(1) }), () => undefined, 'NOW');
-  assert.deepEqual(plan.header, ['variantId', '卡號', '卡名', '稀有度', '出處', '持有', '目標', '更新時間']);
+  assert.deepEqual(plan.header, ['variantId', '卡號', '卡名', '稀有度', '出處', '持有', '目標', '想要', '更新時間']);
   assert.equal(plan.rows.length, 1);
   const p = parseSheet(values.slice(0, 2), known);
   assert.equal(planWrite(p, M({ 'hBP01-001:C': P(2) }), () => undefined, 'NOW').rows[0].updatedAt, 'x');
@@ -102,4 +103,28 @@ test('工具函式：欄號、網址取 ID、台北時間', () => {
   assert.equal(sheetIdFrom('https://docs.google.com/spreadsheets/d/1AbcDEFghijKLmnopQRstuVWxyz0123456789/edit#gid=0'), '1AbcDEFghijKLmnopQRstuVWxyz0123456789');
   assert.equal(sheetIdFrom('not a url'), null);
   assert.equal(stampNow(new Date('2026-12-09T03:20:00Z')), '2026-12-09 11:20');
+});
+
+test('想要標記：三方比對、只有想要的版本不算空白、Sheet 讀寫 ♥', () => {
+  const r = threeWayMerge(M({ a: P(1) }), M({ a: P(1, null, true), b: P(0, null, true) }), M({ a: P(2) }));
+  assert.equal(r.conflicts.length, 0);
+  assert.deepEqual(r.merged.get('a'), P(2, null, true));
+  assert.deepEqual(r.merged.get('b'), P(0, null, true));
+  const c = threeWayMerge(M({ a: P(1, null, true) }), M({ a: P(1, null, false) }), M({ a: P(1, 3, true) }));
+  assert.deepEqual(c.merged.get('a'), P(1, 3, false)); // 裝置取消想要、Sheet 改目標：兩者都保留
+  const v = [
+    ['variantId', '持有', '目標', '想要'],
+    ['hBP01-001:C', 0, '', '♥'],
+    ['hBP01-002:C', 1, '', 'TRUE'],
+    ['hBP01-003:C', 1, '', ''],
+    ['hBP01-004:C', 1, '', '好想要']
+  ];
+  const p = parseSheet(v, known);
+  assert.deepEqual(p.rows.get('hBP01-001:C')?.pair, P(0, null, true));
+  assert.equal(p.rows.get('hBP01-002:C')?.pair.wish, true);
+  assert.equal(p.rows.get('hBP01-003:C')?.pair.wish, false);
+  assert.ok(p.invalid.has('hBP01-004:C'));
+  const plan = planWrite(p, M({ 'hBP01-001:C': P(0, null, true), 'hBP01-002:C': P(1), 'hBP01-003:C': P(1), 'hBP01-004:C': P(1, null, true) }), () => undefined, 'NOW');
+  assert.deepEqual(plan.deleteRows, []);
+  assert.deepEqual(plan.rows.map((r) => r.wish), ['♥', '', '', '♥']);
 });

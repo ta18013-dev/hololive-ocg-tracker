@@ -2,7 +2,7 @@
 import { db } from '../../lib/db';
 import type { CollectionRow } from '../../lib/types';
 import { KEEP_BACKUPS } from './config';
-import { countChanges, isEmpty, threeWayMerge, type ChangeCount, type MergeResult, type Pair } from './merge3';
+import { countChanges, EMPTY, isEmpty, samePair, threeWayMerge, type ChangeCount, type MergeResult, type Pair } from './merge3';
 import { parseSheet, planWrite, remotePairs, stampNow, type ParsedSheet, type Skipped, type VariantInfo } from './sheetFormat';
 import { readCollection, writeCollection, type SheetMeta } from './sheetsApi';
 
@@ -22,8 +22,9 @@ export async function unlink() {
   await db.kv.bulkDelete([K.sheet, K.base, K.last]);
 }
 
-type BaseRec = Record<string, [number, number | null]>;
-const toMap = (b: BaseRec | undefined) => new Map(Object.entries(b ?? {}).map(([id, [owned, target]]) => [id, { owned, target }]));
+// 基準：[持有, 目標, 想要]；v0.5.0 的基準沒有第 3 項，視為沒有想要標記
+type BaseRec = Record<string, [number, number | null, boolean?]>;
+const toMap = (b: BaseRec | undefined) => new Map(Object.entries(b ?? {}).map(([id, [owned, target, wish]]) => [id, { owned, target, wish: !!wish }]));
 
 export interface Preview {
   sheetId: string;
@@ -42,7 +43,7 @@ export async function prepare(sheetId: string, known: (id: string) => boolean): 
   const parsed = parseSheet(values, known);
   const rows = await db.collection.toArray();
   const local = new Map<string, Pair>();
-  for (const r of rows) if (r.owned || r.target !== null) local.set(r.variantId, { owned: r.owned, target: r.target });
+  for (const r of rows) if (r.owned || r.target !== null || r.wish) local.set(r.variantId, { owned: r.owned, target: r.target, wish: !!r.wish });
   const baseRec = await kvGet<{ sheetId: string; rows: BaseRec }>(K.base);
   // 基準只對同一份 Sheet 有效；換了 Sheet 視為第一次同步
   const firstSync = !baseRec || baseRec.sheetId !== sheetId;
@@ -81,16 +82,16 @@ export async function apply(p: Preview, merged: Map<string, Pair>, info: (id: st
   const now = new Date().toISOString();
   const changed: CollectionRow[] = [];
   for (const id of new Set([...p.local.keys(), ...merged.keys()])) {
-    const m = merged.get(id) ?? { owned: 0, target: null };
-    const l = p.local.get(id) ?? { owned: 0, target: null };
-    if (m.owned !== l.owned || m.target !== l.target) changed.push({ variantId: id, owned: m.owned, target: m.target, updatedAt: now });
+    const m = merged.get(id) ?? EMPTY;
+    const l = p.local.get(id) ?? EMPTY;
+    if (!samePair(m, l)) changed.push({ variantId: id, owned: m.owned, target: m.target, wish: m.wish, updatedAt: now });
   }
   if (changed.length) await db.collection.bulkPut(changed);
   const stamp = stampNow();
   const plan = planWrite(p.parsed, merged, info, stamp);
   await writeCollection(p.sheetId, p.tab, plan, deviceName(), stamp);
   const rows: BaseRec = {};
-  for (const [id, m] of merged) if (!isEmpty(m)) rows[id] = [m.owned, m.target];
+  for (const [id, m] of merged) if (!isEmpty(m)) rows[id] = [m.owned, m.target, m.wish];
   await kvSet(K.base, { sheetId: p.sheetId, rows });
   const state = { sheetId: p.sheetId, url: p.url, lastSync: now };
   await saveState(state);

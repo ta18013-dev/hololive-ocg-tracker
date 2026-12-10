@@ -1,7 +1,7 @@
 // Sheet 表格 ↔ 收藏的轉換（規劃 13.2）。純函式，可測試。
 import { EMPTY, isEmpty, type Pair } from './merge3';
 
-export type ColKey = 'variantId' | 'number' | 'name' | 'rarity' | 'products' | 'owned' | 'target' | 'updatedAt';
+export type ColKey = 'variantId' | 'number' | 'name' | 'rarity' | 'products' | 'owned' | 'target' | 'wish' | 'updatedAt';
 /** 網頁讀寫的欄位（以標題文字找欄位，不依順序；使用者可自行增加其他欄位） */
 export const COLUMNS: { key: ColKey; title: string }[] = [
   { key: 'variantId', title: 'variantId' },
@@ -11,6 +11,7 @@ export const COLUMNS: { key: ColKey; title: string }[] = [
   { key: 'products', title: '出處' },
   { key: 'owned', title: '持有' },
   { key: 'target', title: '目標' },
+  { key: 'wish', title: '想要' },
   { key: 'updatedAt', title: '更新時間' }
 ];
 
@@ -45,6 +46,16 @@ export interface ParsedSheet {
 }
 
 const text = (c: Cell) => (c === null || c === undefined ? '' : String(c).trim());
+
+/** 想要欄：♥、✓、v、1、TRUE、○＝有；空白、0、FALSE＝沒有（規劃 14.4） */
+function parseWish(c: Cell): boolean | 'bad' {
+  if (c === true) return true;
+  if (c === false) return false;
+  const s = text(c).toLowerCase();
+  if (s === '' || s === '0' || s === 'false') return false;
+  if (['♥', '❤', '❤️', '✓', '✔', 'v', '1', 'true', '○', 'o', 'y', 'yes'].includes(s)) return true;
+  return 'bad';
+}
 
 /** 解析整數（≥ 0）；空白回傳 blank */
 function parseCount(c: Cell): number | 'blank' | 'bad' {
@@ -82,13 +93,15 @@ export function parseSheet(values: Cell[][], known: (id: string) => boolean): Pa
     }
     const o = col.owned === undefined ? 'blank' : parseCount(r[col.owned]);
     const t = col.target === undefined ? 'blank' : parseCount(r[col.target]);
-    if (o === 'bad' || t === 'bad') {
+    const w = col.wish === undefined ? false : parseWish(r[col.wish]);
+    if (o === 'bad' || t === 'bad' || w === 'bad') {
       invalid.add(id);
       rows.set(id, { pair: EMPTY, index: i });
-      skipped.push({ row: i + 1, variantId: id, reason: `${o === 'bad' ? '持有' : '目標'}不是 0 以上的整數（改用裝置的值覆寫）` });
+      const what = o === 'bad' ? '持有不是 0 以上的整數' : t === 'bad' ? '目標不是 0 以上的整數' : '想要欄看不懂（請用 ♥ 或留空）';
+      skipped.push({ row: i + 1, variantId: id, reason: `${what}（改用裝置的值覆寫）` });
       continue;
     }
-    rows.set(id, { pair: { owned: o === 'blank' ? 0 : o, target: t === 'blank' ? null : t }, index: i });
+    rows.set(id, { pair: { owned: o === 'blank' ? 0 : o, target: t === 'blank' ? null : t, wish: w }, index: i });
   }
   return { header, col, rows, skipped, invalid, duplicates, values };
 }
@@ -146,6 +159,7 @@ export function planWrite(p: ParsedSheet, merged: Map<string, Pair>, info: (id: 
       products: i?.products.join('、') ?? '',
       owned: m.owned,
       target: m.target ?? '',
+      wish: m.wish ? '♥' : '',
       updatedAt: stamp ?? (old && p.col.updatedAt !== undefined ? old[p.col.updatedAt] ?? '' : '')
     };
   };
@@ -158,7 +172,7 @@ export function planWrite(p: ParsedSheet, merged: Map<string, Pair>, info: (id: 
     const entry = id ? p.rows.get(id) : undefined;
     if (entry && entry.index === i) {
       const m = merged.get(id)!;
-      const changed = p.invalid.has(id) || entry.pair.owned !== m.owned || entry.pair.target !== m.target;
+      const changed = p.invalid.has(id) || entry.pair.owned !== m.owned || entry.pair.target !== m.target || entry.pair.wish !== m.wish;
       rows.push(row(id, m, changed ? now : undefined, r));
       present.add(id);
     } else {

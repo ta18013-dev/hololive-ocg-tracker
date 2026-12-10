@@ -22,6 +22,8 @@ export interface FilterState {
   products: string[];
   tags: string[];
   onlyMissing: boolean;
+  /** 只看想要（與只看缺卡為 AND，規劃 14.2） */
+  onlyWish: boolean;
 }
 
 export const emptyFilter = (searchText = false): FilterState => ({
@@ -37,7 +39,8 @@ export const emptyFilter = (searchText = false): FilterState => ({
   rarities: [],
   products: [],
   tags: [],
-  onlyMissing: false
+  onlyMissing: false,
+  onlyWish: false
 });
 
 /** 目前有幾個篩選條件被設定（顯示在「清除」按鈕旁） */
@@ -54,7 +57,8 @@ export function activeCount(f: FilterState): number {
     f.rarities.length +
     f.products.length +
     f.tags.length +
-    (f.onlyMissing ? 1 : 0)
+    (f.onlyMissing ? 1 : 0) +
+    (f.onlyWish ? 1 : 0)
   );
 }
 
