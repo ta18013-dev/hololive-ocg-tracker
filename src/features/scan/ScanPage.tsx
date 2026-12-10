@@ -62,6 +62,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     prevThumb: null as Uint8Array | null,
     prevSmall: null as Uint8Array | null,
     lastTryAt: Date.now(),
+    autoTries: 0,
     stable: 0,
     lastKey: '',
     lastRarity: undefined as string | undefined,
@@ -205,30 +206,13 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
       }
     }
     keepRaw(src, rect);
-    // 分成右段、左段各自辨識（v0.6.3）：減少繪師名等雜訊，單行模式較準
-    const hw = rect.w * cfg.halfWidthRatio;
-    const parts: Rect[] = [
-      { x: rect.x + rect.w - hw, y: rect.y, w: hw, h: rect.h },
-      { x: rect.x, y: rect.y, w: hw, h: rect.h }
-    ];
-    const texts: string[] = [];
-    let parsed: ParsedLine = {};
-    for (const part of parts) {
-      const t = await recognizeLine(prepareStrip(src, part, textPx, cfg.ocrTextPx));
-      texts.push(t);
-      parsed = parseLine(t, index, cfg.maxEditDistance);
-      if (parsed.number) break;
-    }
-    let text = texts.join(' ｜ ');
-    if (!parsed.number && thorough) {
-      // 手動擷取：整行改用稀疏文字模式再試一次
-      const canvas = prepareStrip(src, rect, textPx, cfg.ocrTextPx);
-      const w = await getOcr();
-      const { PSM } = await import('tesseract.js');
-      await w.setParameters({ tessedit_pageseg_mode: PSM.SPARSE_TEXT });
-      const { data } = await w.recognize(canvas);
-      await w.setParameters({ tessedit_pageseg_mode: PSM.SINGLE_LINE });
-      const t = data.text.replace(/\s+/g, ' ').trim();
+    // 整個框以稀疏文字模式辨識（v0.6.5，依實機影像測試）；手動擷取讀不到時換一個縮放比例再試
+    // 自動擷取每次輪流使用兩種縮放比例（實機測試：兩種比例各自讀得到不同的卡）
+    const alt = !thorough && loop.current.autoTries % 2 === 1;
+    let text = await recognizeLine(prepareStrip(src, rect, textPx, alt ? cfg.ocrTextPxAlt : cfg.ocrTextPx));
+    let parsed: ParsedLine = parseLine(text, index, cfg.maxEditDistance);
+    if (!parsed.number && !parsed.alternates && thorough) {
+      const t = await recognizeLine(prepareStrip(src, rect, textPx, cfg.ocrTextPxAlt));
       text += ` ｜ ${t}`;
       parsed = parseLine(t, index, cfg.maxEditDistance);
     }
@@ -283,6 +267,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
               if ((L.stable >= cfg.stableFrames || overdue) && sharp >= cfg.minSharpness) {
                 L.lastTryAt = Date.now();
                 const mode = decideMode(r);
+                L.autoTries++;
                 setDiag((d) => ({ ...d, autoTries: d.autoTries + 1 }));
                 const p = await recognize(r, mode, false);
                 if (!L.running) return;
@@ -296,7 +281,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
                   L.failures = 0;
                   L.lastSeenAt = Date.now();
                   // 卡號完全相符且有稀有度佐證：一次就跳出浮窗（仍需按確認）
-                  const confident = cfg.acceptConfidentAtOnce && p.distance === 0 && !!p.rarity;
+                  const confident = cfg.acceptConfidentAtOnce && (p.distance ?? 9) <= 0.5 && !!p.rarity;
                   if (L.agree >= cfg.agreeCount || confident) {
                     L.agree = 0;
                     L.lastKey = '';

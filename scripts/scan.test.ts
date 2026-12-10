@@ -143,3 +143,22 @@ test('實機讀值（v0.6.3）：多讀一個 O、P/R 與 7/Z 誤認', async () 
   assert.deepEqual(amb.alternates, ['hBP02-090', 'hBP07-090']);
   assert.equal(parseLine('RRR IND 7009 oO ASA NA SA', index, 1).number, undefined);
 });
+
+test('實機影像的 OCR 結果（v0.6.5，稀疏文字模式）', async () => {
+  const { parseLine, buildNumberIndex } = await import('../src/features/scan/parseLine.js');
+  const mk = (n: string, r: string[]) => ({ number: n, type: 'holomem', variants: r.map((x) => ({ id: `${n}:${x}`, rarity: x, label: x, products: [] })) });
+  const cards = [];
+  for (const s of ['hBP03', 'hBP05', 'hBP08', 'hEB01'])
+    for (let i = 1; i <= 110; i++) {
+      const n = `${s}-${String(i).padStart(3, '0')}`;
+      cards.push(mk(n, ['hBP08-059', 'hEB01-024'].includes(n) ? ['RR', 'SR'] : ['C', 'U', 'R']));
+    }
+  const index = buildNumberIndex(cards as never);
+  assert.deepEqual(parseLine('illust Bx A: RR hEBO1-024 ROE ER Xe SERA OA Oe SPC IANA', index, 1), { number: 'hEB01-024', distance: 0, rarity: 'RR' });
+  assert.deepEqual(parseLine('EAN illust : HY EE RR hBPOB.059 oR CA', index, 1), { number: 'hBP08-059', distance: 0, rarity: 'RR' });
+  assert.equal(parseLine('ia a illust: pe: XT A1RR oes hEBO1-024 Ne oy PS', index, 1).number, 'hEB01-024');
+  // S 可能是 3、5、8，稀有度讀成 AR（無效）→ 列出候選
+  assert.deepEqual(parseLine('A 0 illust LEER AR hBPOS.059 do aS', index, 1).alternates, ['hBP03-059', 'hBP05-059', 'hBP08-059']);
+  // 有 RR 時，S 對到唯一有 RR 的 hBP08-059
+  assert.equal(parseLine('RR hBPOS.059', index, 1).number, 'hBP08-059');
+});

@@ -21,7 +21,8 @@ export function getOcr(onProgress?: (p: number) => void): Promise<Worker> {
         }
       });
       await worker.setParameters({
-        tessedit_pageseg_mode: PSM.SINGLE_LINE,
+        // 稀疏文字模式（v0.6.5）：框內除了卡號那一行還有卡圖與邊框，單行模式會整行讀不到
+        tessedit_pageseg_mode: PSM.SPARSE_TEXT,
         tessedit_char_whitelist: 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-:. ',
         preserve_interword_spaces: '1'
       });
@@ -39,7 +40,8 @@ export function getOcr(onProgress?: (p: number) => void): Promise<Worker> {
  * textPx：估算的原始文字高度，用來決定放大倍率。
  */
 export function prepareStrip(src: CanvasImageSource, r: Rect, textPx: number, targetTextPx: number): HTMLCanvasElement {
-  const scale = Math.min(4, Math.max(1, targetTextPx / Math.max(1, textPx)));
+  // 可放大也可縮小：字太大時縮小反而較準（實機 69 px → 約 48 px）
+  const scale = Math.min(4, Math.max(0.3, targetTextPx / Math.max(1, textPx)));
   const w = Math.max(1, Math.round(r.w * scale));
   const h = Math.max(1, Math.round(r.h * scale));
   const c = document.createElement('canvas');
