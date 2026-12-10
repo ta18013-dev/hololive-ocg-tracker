@@ -14,6 +14,21 @@ export function toGray(data: Uint8ClampedArray, w: number, h: number): Uint8Arra
 }
 
 /** 兩張同尺寸灰階縮圖的平均絕對差異 */
+/** 灰階影像縮小（區塊平均），用於穩定判斷：輕微晃動在縮圖上幾乎不造成差異 */
+export function downsample(g: Uint8Array, w: number, h: number, tw: number): { g: Uint8Array; w: number; h: number } {
+  const f = Math.max(1, Math.floor(w / tw));
+  const ow = Math.max(1, Math.floor(w / f));
+  const oh = Math.max(1, Math.floor(h / f));
+  const out = new Uint8Array(ow * oh);
+  for (let y = 0; y < oh; y++)
+    for (let x = 0; x < ow; x++) {
+      let s = 0;
+      for (let dy = 0; dy < f; dy++) for (let dx = 0; dx < f; dx++) s += g[(y * f + dy) * w + x * f + dx];
+      out[y * ow + x] = Math.round(s / (f * f));
+    }
+  return { g: out, w: ow, h: oh };
+}
+
 export function meanDiff(a: Uint8Array, b: Uint8Array): number {
   if (a.length !== b.length || a.length === 0) return 255;
   let s = 0;

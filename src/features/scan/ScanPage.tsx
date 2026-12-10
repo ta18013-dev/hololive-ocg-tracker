@@ -8,7 +8,7 @@ import { CardImage } from '../../components/CardImage';
 import { CountInput } from '../../components/CountInput';
 import { scanConfig as cfg } from './config';
 import { openCamera, type Camera } from './camera';
-import { meanDiff, sharpness, toGray, videoRectToPhoto, viewRectToImage, type Rect } from './frame';
+import { downsample, meanDiff, sharpness, toGray, videoRectToPhoto, viewRectToImage, type Rect } from './frame';
 import { getOcr, prepareStrip, recognizeLine } from './ocr';
 import { buildNumberIndex, candidates, parseLine, type ParsedLine } from './parseLine';
 import { addScan, clearSession, loadSession, undoScan, type ScanEntry } from './scanLog';
@@ -23,7 +23,7 @@ interface Props {
 }
 
 type Popup =
-  | { kind: 'found'; card: Card; rarity?: string; cands: Variant[]; selected: string; qty: number }
+  | { kind: 'found'; card: Card; rarity?: string; cands: Variant[]; selected: string; qty: number; alternates?: string[] }
   | { kind: 'failed' };
 
 const MODE_KEY = 'scan:captureMode';
@@ -60,6 +60,8 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     running: false,
     busy: false,
     prevThumb: null as Uint8Array | null,
+    prevSmall: null as Uint8Array | null,
+    lastTryAt: Date.now(),
     stable: 0,
     lastKey: '',
     lastRarity: undefined as string | undefined,
@@ -161,6 +163,32 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     return mode;
   };
 
+  /** 最近一次辨識的原始影像（未處理），供診斷「儲存影像」使用 */
+  const rawRef = useRef<HTMLCanvasElement | null>(null);
+  const keepRaw = (src: CanvasImageSource, r: Rect) => {
+    if (!settings.scanDiagnostics) return;
+    const c = (rawRef.current ??= document.createElement('canvas'));
+    c.width = Math.max(1, Math.round(r.w));
+    c.height = Math.max(1, Math.round(r.h));
+    c.getContext('2d')!.drawImage(src, r.x, r.y, r.w, r.h, 0, 0, c.width, c.height);
+  };
+  const saveRaw = () => {
+    const c = rawRef.current;
+    if (!c) {
+      setNotice('還沒有辨識過的影像');
+      return;
+    }
+    c.toBlob((b) => {
+      if (!b) return;
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(b);
+      a.download = `scan-strip-${new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19)}.png`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+      setNotice('已儲存最近一次辨識的影像');
+    }, 'image/png');
+  };
+
   /** 執行一次辨識（自動或手動） */
   const recognize = async (r: Rect, mode: 'preview' | 'photo', thorough: boolean): Promise<ParsedLine> => {
     const t0 = performance.now();
@@ -176,18 +204,33 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
         src = bmp;
       }
     }
-    const canvas = prepareStrip(src, rect, textPx, cfg.ocrTextPx);
-    let text = await recognizeLine(canvas);
-    let parsed = parseLine(text, index, cfg.maxEditDistance);
+    keepRaw(src, rect);
+    // 分成右段、左段各自辨識（v0.6.3）：減少繪師名等雜訊，單行模式較準
+    const hw = rect.w * cfg.halfWidthRatio;
+    const parts: Rect[] = [
+      { x: rect.x + rect.w - hw, y: rect.y, w: hw, h: rect.h },
+      { x: rect.x, y: rect.y, w: hw, h: rect.h }
+    ];
+    const texts: string[] = [];
+    let parsed: ParsedLine = {};
+    for (const part of parts) {
+      const t = await recognizeLine(prepareStrip(src, part, textPx, cfg.ocrTextPx));
+      texts.push(t);
+      parsed = parseLine(t, index, cfg.maxEditDistance);
+      if (parsed.number) break;
+    }
+    let text = texts.join(' ｜ ');
     if (!parsed.number && thorough) {
-      // 手動擷取：改用稀疏文字模式再試一次
+      // 手動擷取：整行改用稀疏文字模式再試一次
+      const canvas = prepareStrip(src, rect, textPx, cfg.ocrTextPx);
       const w = await getOcr();
       const { PSM } = await import('tesseract.js');
       await w.setParameters({ tessedit_pageseg_mode: PSM.SPARSE_TEXT });
       const { data } = await w.recognize(canvas);
       await w.setParameters({ tessedit_pageseg_mode: PSM.SINGLE_LINE });
-      text = data.text.replace(/\s+/g, ' ').trim();
-      parsed = parseLine(text, index, cfg.maxEditDistance);
+      const t = data.text.replace(/\s+/g, ' ').trim();
+      text += ` ｜ ${t}`;
+      parsed = parseLine(t, index, cfg.maxEditDistance);
     }
     if (src instanceof ImageBitmap) src.close();
     updDiag({
@@ -199,11 +242,11 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
   };
 
   const openPopup = (p: ParsedLine) => {
-    const card = index.byNumber.get(p.number!.toUpperCase())!;
+    const card = index.byNumber.get((p.number ?? p.alternates![0]).toUpperCase())!;
     const cands = candidates(card, p.rarity);
     loop.current.running = false;
     videoRef.current?.pause();
-    setPopup({ kind: 'found', card, rarity: p.rarity, cands, selected: cands[0].id, qty: 1 });
+    setPopup({ kind: 'found', card, rarity: p.rarity, cands, selected: cands[0].id, qty: 1, alternates: p.number ? undefined : p.alternates });
     setStatus('popup');
     setDiag((d) => ({ ...d, success: d.success + 1 }));
   };
@@ -230,12 +273,18 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
                 setNotice('');
               }
             } else {
-              const diff = L.prevThumb ? meanDiff(t.g, L.prevThumb) : 255;
+              // 穩定判斷用小縮圖（容忍手持輕微晃動）；一直不穩定時也定期強制辨識（v0.6.4）
+              const small = downsample(t.g, t.w, t.h, cfg.stableThumbW).g;
+              const diff = L.prevSmall ? meanDiff(small, L.prevSmall) : 255;
+              L.prevSmall = small;
+              updDiag({ diff: Math.min(diff, 255) });
               L.stable = diff < cfg.stableDiff ? L.stable + 1 : 0;
-              if (L.stable >= cfg.stableFrames && sharp >= cfg.minSharpness) {
+              const overdue = Date.now() - L.lastTryAt > cfg.forceAfterMs;
+              if ((L.stable >= cfg.stableFrames || overdue) && sharp >= cfg.minSharpness) {
+                L.lastTryAt = Date.now();
                 const mode = decideMode(r);
-                // 自動擷取也在單行辨識失敗時改用稀疏文字模式再試（與手動擷取相同）
-                const p = await recognize(r, mode, true);
+                setDiag((d) => ({ ...d, autoTries: d.autoTries + 1 }));
+                const p = await recognize(r, mode, false);
                 if (!L.running) return;
                 if (p.number) {
                   // 只比卡號：稀有度字小，常常這次讀到、下次沒讀到，不應讓計數重來
@@ -246,7 +295,9 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
                   if (p.rarity) L.lastRarity = p.rarity;
                   L.failures = 0;
                   L.lastSeenAt = Date.now();
-                  if (L.agree >= cfg.agreeCount) {
+                  // 卡號完全相符且有稀有度佐證：一次就跳出浮窗（仍需按確認）
+                  const confident = cfg.acceptConfidentAtOnce && p.distance === 0 && !!p.rarity;
+                  if (L.agree >= cfg.agreeCount || confident) {
                     L.agree = 0;
                     L.lastKey = '';
                     openPopup({ ...p, rarity: p.rarity ?? L.lastRarity });
@@ -313,7 +364,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
       const mode = cameraRef.current?.info.photo ? 'photo' : 'preview';
       updDiag({ estTextPx: r.h * cfg.stripTextRatio });
       const p = await recognize(r, mode, true);
-      if (p.number) openPopup(p);
+      if (p.number || p.alternates?.length) openPopup(p);
       else {
         videoRef.current?.pause();
         setPopup({ kind: 'failed' });
@@ -448,6 +499,9 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
           <button type="button" onClick={() => navigator.clipboard?.writeText(diagText(diag)).then(() => setNotice('已複製診斷資料'))}>
             複製診斷資料
           </button>
+          <button type="button" onClick={saveRaw}>
+            儲存影像
+          </button>
         </div>
       )}
 
@@ -475,6 +529,26 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
                   <CardImage card={popup.card} variant={imageVariant(popup.card, selectedVariant, refs.rarity)} show={settings.showImages} size="large" />
                   <div className="scan-result">
                     <div className="scan-number">{popup.card.number}</div>
+                    {popup.alternates && (
+                      <div className="scan-versions" role="group" aria-label="卡號候選">
+                        <span className="muted small">卡號無法確定，請選擇：</span>
+                        {popup.alternates.map((n) => (
+                          <button
+                            key={n}
+                            type="button"
+                            className="chip-btn small"
+                            aria-pressed={n === popup.card.number}
+                            onClick={() => {
+                              const card = index.byNumber.get(n.toUpperCase())!;
+                              const cands = candidates(card, undefined);
+                              setPopup({ ...popup, card, rarity: undefined, cands, selected: cands[0].id });
+                            }}
+                          >
+                            {n}
+                          </button>
+                        ))}
+                      </div>
+                    )}
                     <div>
                       {popup.card.name.ja}　<strong>{selectedVariant.label}</strong>
                     </div>
