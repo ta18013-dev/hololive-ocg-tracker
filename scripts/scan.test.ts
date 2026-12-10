@@ -177,7 +177,7 @@ test('實機失敗紀錄（v0.6.7）：流水號後多一個字、前綴前黏�
     }
   const index = buildNumberIndex(cards as never);
   assert.equal(parseLine('athens A A BC id Cia illust: RR hEBO1:0247- BETA Re', index, 1).number, 'hEB01-024');
-  assert.equal(parseLine('ilusti pb RRR hB R07-090 ox oo', index, 1).number, undefined); // 前綴中間斷開，不硬猜
+  assert.equal(parseLine('ilusti pb RRR hB R07-090 ox oo', index, 1).number, 'hBP07-090'); // 前綴中間斷開：去掉空白再試
   // RR7 不是有效稀有度：照讀到的 080（浮窗可手動改卡號）
   assert.equal(parseLine('C5 5 illusts obj RR7 hBRO7:-080', index, 1).number, 'hBP07-080');
   const p = parseLine('ilustfereen302 JRANNSD17.009 GEA', index, 1);
@@ -202,4 +202,42 @@ test('流水號裡的 S（實機：hBPOB.0S9）', async () => {
   }
   const index = buildNumberIndex(cards as never);
   assert.equal(parseLine('lust 552 RR hBPOB.0S9', index, 1).number, 'hBP08-059');
+});
+
+test('實機失敗紀錄 2（v0.6.8）：卡號中間的空白、重複讀到的字、- 讀成 I', async () => {
+  const { parseLine, buildNumberIndex } = await import('../src/features/scan/parseLine.js');
+  const mk = (n: string, r: string[]) => ({ number: n, type: 'holomem', variants: r.map((x) => ({ id: `${n}:${x}`, rarity: x, label: x, products: [] })) });
+  const cards = [];
+  for (const s of ['hBP04', 'hBP07', 'hBP08', 'hEB01'])
+    for (let i = 1; i <= 100; i++) {
+      const n = `${s}-${String(i).padStart(3, '0')}`;
+      cards.push(mk(n, ['hBP04-072', 'hBP07-090', 'hBP08-059', 'hEB01-024'].includes(n) ? ['RR', 'SR'] : ['C', 'U']));
+    }
+  const index = buildNumberIndex(cards as never);
+  assert.equal(parseLine('Lo ME illust: BARR hEBO 1-024', index, 1).number, 'hEB01-024');
+  assert.equal(parseLine('TAR llust :s EN 2 RR hBPOBIO59 A a 5 Yo', index, 1).number, 'hBP08-059');
+  assert.equal(parseLine('lust: pbj RR. hBRO7:0 90 Sie Re', index, 1).number, 'hBP07-090');
+  assert.equal(parseLine('St 3 lust fies reen322 RR::hBP 04-072 or 3', index, 1).number, 'hBP04-072');
+  assert.equal(parseLine('7 llust:green3222 2 RR hBR0O4-072 Zh 25', index, 1).number, 'hBP04-072');
+  assert.equal(parseLine('tgreen322: R BPR0O4-072 A 5', index, 1).number, 'hBP04-072');
+});
+
+test('PaddleOCR 前後處理（v0.7.0）：連通區塊找方框、CTC 解碼、縮放', async () => {
+  const { boxesFromProb, ctcDecode, resizeRaw } = await import('../src/features/scan/paddle.js');
+  // 20×10 的機率圖，中間一塊文字
+  const pw = 20, ph = 10;
+  const prob = new Float32Array(pw * ph);
+  for (let y = 3; y <= 6; y++) for (let x = 4; x <= 15; x++) prob[y * pw + x] = 0.9;
+  const boxes = boxesFromProb(prob, pw, ph, 2, 2, 40, 20);
+  assert.equal(boxes.length, 1);
+  assert.ok(boxes[0].x < 8 && boxes[0].x + boxes[0].w > 32 && boxes[0].y < 6 && boxes[0].y + boxes[0].h > 14);
+  // CTC：0＝空白；連續重複只算一次
+  const dict = ['h', 'B', 'P'];
+  const steps = [1, 1, 0, 2, 0, 0, 3, 3];
+  const data = new Float32Array(steps.length * 4);
+  steps.forEach((c, t) => (data[t * 4 + c] = 1));
+  assert.equal(ctcDecode(data, steps.length, 4, dict).text, 'hBP');
+  const img = resizeRaw({ data: new Uint8ClampedArray(4 * 4 * 4).fill(200), width: 4, height: 4 }, 2, 2);
+  assert.equal(img.width, 2);
+  assert.equal(img.data[0], 200);
 });

@@ -9,7 +9,7 @@ import { CountInput } from '../../components/CountInput';
 import { scanConfig as cfg } from './config';
 import { openCamera, type Camera } from './camera';
 import { downsample, meanDiff, sharpness, toGray, videoRectToPhoto, viewRectToImage, type Rect } from './frame';
-import { getOcr, prepareStrip, recognizeLine } from './ocr';
+import { getPaddle, readCanvas } from './paddleWeb';
 import { makeZip } from './zip';
 import { buildNumberIndex, candidates, normNumber, parseLine, type ParsedLine } from './parseLine';
 import { addScan, clearSession, loadSession, undoScan, type ScanEntry } from './scanLog';
@@ -113,7 +113,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
           setTorch(true);
         }
         setStatus('loading');
-        await getOcr((p) => setOcrProgress(p));
+        await getPaddle((p) => setOcrProgress(p));
         if (cancelled) return;
         loop.current.running = true;
         loop.current.lastSeenAt = Date.now();
@@ -245,6 +245,16 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     setFailCount(0);
   };
 
+  /** 裁出框內原始影像（寬度上限 1600 px，避免照片模式的影像過大） */
+  const cropCanvas = (src: CanvasImageSource, r: Rect): HTMLCanvasElement => {
+    const s = Math.min(1, 1600 / r.w);
+    const c = document.createElement('canvas');
+    c.width = Math.max(1, Math.round(r.w * s));
+    c.height = Math.max(1, Math.round(r.h * s));
+    c.getContext('2d', { willReadFrequently: true })!.drawImage(src, r.x, r.y, r.w, r.h, 0, 0, c.width, c.height);
+    return c;
+  };
+
   /** 執行一次辨識（自動或手動） */
   const recognize = async (r: Rect, mode: 'preview' | 'photo', thorough: boolean): Promise<ParsedLine> => {
     const t0 = performance.now();
@@ -261,19 +271,11 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
       }
     }
     keepRaw(src, rect);
-    // 整個框以稀疏文字模式辨識。自動擷取每次輪流用一種組合（字高＋前處理）；手動擷取依序試到讀到為止（v0.6.7）
-    const passes = cfg.autoPasses;
-    const order = thorough ? passes : [passes[(Math.max(1, loop.current.autoTries) - 1) % passes.length]];
-    const texts: string[] = [];
-    let parsed: ParsedLine = {};
-    for (const pass of order) {
-      const t = await recognizeLine(prepareStrip(src, rect, textPx, pass.px, pass.prep));
-      texts.push(t);
-      parsed = parseLine(t, index, cfg.maxEditDistance);
-      if (parsed.number || parsed.alternates) break;
-    }
-    const text = texts.join(' ｜ ');
-    const passText = order.map((p) => `${p.px}px/${p.prep}`).join('、');
+    // PaddleOCR（v0.7.0）：框內原始影像直接交給文字偵測＋辨識，不需前處理與多次嘗試
+    const res = await readCanvas(cropCanvas(src, rect));
+    const text = res.text;
+    const parsed: ParsedLine = parseLine(text, index, cfg.maxEditDistance);
+    const passText = `偵測 ${res.detMs} ms＋辨識 ${res.recMs} ms，${res.lines.length} 行`;
     if (src instanceof ImageBitmap) src.close();
     const ms = Math.round(performance.now() - t0);
     if (!parsed.number && (thorough || !loop.current.blockNumber)) {
@@ -285,7 +287,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
         取像方式: mode === 'photo' ? '全解析度照片' : '預覽畫面',
         框內影像: `${Math.round(rect.w)}×${Math.round(rect.h)}`,
         估算字高px: textPx.toFixed(1),
-        辨識組合: passText,
+        辨識: passText,
         清晰度: L.lastSharp.toFixed(1),
         畫面差異: L.lastDiff.toFixed(1),
         穩定次數: L.stable,
@@ -503,7 +505,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
 
       <div className="scan-bottom">
         {status === 'starting' && <p>開啟相機中…</p>}
-        {status === 'loading' && <p>載入辨識引擎中… {Math.round(ocrProgress * 100)}%（第一次使用需下載約 7 MB）</p>}
+        {status === 'loading' && <p>載入辨識引擎中… {Math.round(ocrProgress * 100)}%（第一次使用需下載約 27 MB，之後不需再下載）</p>}
         {status === 'scanning' && (
           <p>
             {notice ||

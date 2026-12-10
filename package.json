@@ -1,11 +1,11 @@
 {
   "name": "hololive-ocg-tracker",
   "private": true,
-  "version": "0.6.7",
+  "version": "0.7.0",
   "type": "module",
   "scripts": {
-    "dev": "node scripts/copy-ocr.mjs && vite",
-    "build": "node scripts/copy-ocr.mjs && tsc --noEmit && vite build",
+    "dev": "node scripts/copy-paddle.mjs && vite",
+    "build": "node scripts/copy-paddle.mjs && tsc --noEmit && vite build",
     "preview": "vite preview",
     "validate": "tsx scripts/validate-data.ts",
     "prices": "tsx scripts/update-prices.ts",
@@ -14,15 +14,15 @@
     "build-cards": "tsx scripts/build-cards.ts",
     "fetch-details": "tsx scripts/fetch-official-details.ts",
     "fetch-products": "tsx scripts/fetch-products.ts",
-    "ocr-assets": "node scripts/copy-ocr.mjs"
+    "ocr-assets": "node scripts/copy-paddle.mjs"
   },
   "dependencies": {
-    "@tesseract.js-data/eng": "^1.0.0",
+    "@gutenye/ocr-models": "^1.4.2",
     "dexie": "^4.0.8",
     "dexie-react-hooks": "^1.1.7",
+    "onnxruntime-web": "^1.22.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "tesseract.js": "^7.0.0"
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
