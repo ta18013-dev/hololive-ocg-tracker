@@ -25,7 +25,10 @@ export function editDistance(a: string, b: string): number {
   let prev = Array.from({ length: n + 1 }, (_, j) => j);
   for (let i = 1; i <= m; i++) {
     const cur = [i];
-    for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + subCost(a[i - 1], b[j - 1]));
+    // 讀值 a 多出的字元若與相鄰字元相同或外形相近（OCR 重複讀到同一個字，例：hBP0O4），只算半個字
+    const stutter = (i > 1 && (a[i - 1] === a[i - 2] || confusable(a[i - 1], a[i - 2]))) || (i < m && (a[i - 1] === a[i] || confusable(a[i - 1], a[i])));
+    const del = stutter ? 0.5 : 1;
+    for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + del, cur[j - 1] + 1, prev[j - 1] + subCost(a[i - 1], b[j - 1]));
     prev = cur;
   }
   return prev[n];
@@ -61,11 +64,22 @@ export interface ParsedLine {
  *  2. 數字位置做誤認校正，與已知卡號比對，取編輯距離最小且唯一者（≤ maxDistance）
  *  3. 在卡號附近找稀有度（必須是該卡號存在的稀有度）
  */
+/**
+ * 解析 OCR 文字。先照原文解析；讀不到時把英數字之間的空白去掉再試一次
+ * （實機：hEBO 1-024、hBP 04-072、hBRO7:0 90、h BR0O4-072）。
+ */
 export function parseLine(text: string, index: NumberIndex, maxDistance = 1): ParsedLine {
+  const first = parseOnce(text, index, maxDistance);
+  if (first.number || first.alternates) return first;
+  const squashed = text.replace(/(?<=[A-Za-z0-9|])\s+(?=[A-Za-z0-9|])/g, '');
+  return squashed === text ? first : parseOnce(squashed, index, maxDistance);
+}
+
+function parseOnce(text: string, index: NumberIndex, maxDistance: number): ParsedLine {
   const up = text.toUpperCase().replace(/[–—−ー_=~]/g, '-');
   // 卡號與流水號之間的「-」常被讀成「.」「,」「:」、空白或漏讀（例：hBP0B.059、hBP08 059）
   // 流水號後面可能多黏一個雜訊字元（實機：hEBO1:0247），不要求流水號後面斷開；分隔符可能連續兩個（:-）
-  const re = /([A-Z0-9|]{2,7})\s?[-.,:;·・]{0,2}\s?([A-Z0-9|]{3})/g;
+  const re = /([A-Z0-9|]{2,7})\s?[-.,:;·・IL|]{0,2}\s?([A-Z0-9|]{3})/g;
   /** 候選卡號 → 最小編輯距離與在文字中的位置 */
   const found = new Map<string, { d: number; at: number; end: number }>();
   const spans: [number, number][] = [];
