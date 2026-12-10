@@ -89,14 +89,14 @@ export function App() {
     return orderCards(out, refs.products, filter.products);
   }, [allCards, filter, refs, rows, targetOf]);
 
-  // 剛開啟時預設只顯示最新的ブースターパック（只套用一次；「清除全部」後顯示全部）
+  // 剛開啟時預設：最新的ブースターパック＋只看想要＋只看缺卡（只套用一次；「清除全部」後顯示全部，規劃 14.2）
   const defaulted = useRef(false);
   useEffect(() => {
     if (defaulted.current || !refs || sets.length === 0) return;
     defaulted.current = true;
     const used = new Set(allCards.flatMap((c) => c.variants.flatMap((v) => v.products)));
     const latest = latestBooster(refs.products, used);
-    if (latest) setFilter((f) => (f.products.length ? f : { ...f, products: [latest] }));
+    setFilter((f) => ({ ...f, onlyWish: true, onlyMissing: true, ...(latest && !f.products.length ? { products: [latest] } : {}) }));
   }, [refs, sets, allCards]);
 
   useEffect(() => setLimit(PAGE), [filter]);
