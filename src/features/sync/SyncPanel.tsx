@@ -10,7 +10,7 @@ import { apply, listBackups, loadState, prepare, restoreBackup, summarize, unlin
 type Step = { kind: 'idle' } | { kind: 'busy'; text: string } | { kind: 'choose' } | { kind: 'review'; preview: Preview };
 
 const fmt = (iso?: string) => (iso ? new Date(iso).toLocaleString('zh-TW', { hour12: false }) : '—');
-const pairText = (p: Pair) => `持有 ${p.owned}／目標 ${p.target ?? '預設'}`;
+const pairText = (p: Pair) => `持有 ${p.owned}／目標 ${p.target ?? '預設'}${p.wish ? '／♥' : ''}`;
 
 export function SyncPanel({ cards }: { cards: Card[] }) {
   const info = useMemo(() => {
@@ -173,7 +173,7 @@ export function SyncPanel({ cards }: { cards: Card[] }) {
           <ul>
             {backups.map((b) => (
               <li key={b.at}>
-                {fmt(b.at)}｜{b.reason}｜{b.rows.filter((r) => r.owned || r.target !== null).length} 筆
+                {fmt(b.at)}｜{b.reason}｜{b.rows.filter((r) => r.owned || r.target !== null || r.wish).length} 筆
                 <button type="button" onClick={() => restore(b)}>
                   還原
                 </button>

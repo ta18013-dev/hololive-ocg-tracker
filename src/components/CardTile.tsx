@@ -4,6 +4,7 @@ import { fmtDate, formatJpy, isStale } from '../lib/price';
 import { missingCount } from '../lib/shared/rarity';
 import { CardImage } from './CardImage';
 import { CountInput } from './CountInput';
+import { WishButton } from './WishButton';
 
 interface Props {
   card: Card;
@@ -11,16 +12,18 @@ interface Props {
   /** 顯示卡圖用的版本（S 共用 C／U／R 的圖） */
   imageV: Variant;
   owned: number;
+  wish: boolean;
   target: number;
   yuyu: PriceEntry | undefined;
   settings: Settings;
   rate: number | null;
   onOwned: (variantId: string, n: number) => void;
+  onWish: (variantId: string, wish: boolean) => void;
   onOpen: (card: Card) => void;
 }
 
 /** 格狀畫面的一格（規劃 10.2）：卡圖、數量列（尚缺／持有）、遊々亭價格、牌塔（預留空位） */
-export const CardTile = memo(function CardTile({ card, variant, imageV, owned, target, yuyu, settings, rate, onOwned, onOpen }: Props) {
+export const CardTile = memo(function CardTile({ card, variant, imageV, owned, wish, target, yuyu, settings, rate, onOwned, onWish, onOpen }: Props) {
   const missing = missingCount(target, owned);
   const others = card.variants.length - 1;
   return (
@@ -34,6 +37,7 @@ export const CardTile = memo(function CardTile({ card, variant, imageV, owned, t
           {variant.products.length > 1 && <span className="reprint">再收錄</span>}
         </span>
       </button>
+      <WishButton className="tile-wish" on={wish} onToggle={() => onWish(variant.id, !wish)} label={`${card.number} ${variant.label}`} />
       <div className="tile-row qty">
         <span className={`missing${missing > 0 ? ' need' : ''}`} title={`目標 ${target} 張`}>
           缺 <b>{missing}</b>

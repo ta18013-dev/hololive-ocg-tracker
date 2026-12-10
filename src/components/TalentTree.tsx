@@ -11,7 +11,6 @@ interface Props {
   onChange: (next: { branches: string[]; groups: string[]; members: string[] }) => void;
 }
 
-const memberLabel = (m: Member) => dual({ ja: m.ja, en: m.en });
 const matches = (m: Member, q: string) => !q || m.ja.toLowerCase().includes(q) || m.en.toLowerCase().includes(q);
 
 /**
@@ -64,7 +63,10 @@ export function TalentTree({ talents, branches, groups, members, onChange }: Pro
         <li key={g.id + m.ja} className="tree-row level-member">
           <label>
             <input type="checkbox" checked={members.includes(m.ja)} onChange={() => set({ members: toggleIn(members, m.ja) })} />
-            {memberLabel(m)}
+            <span className="member-name">
+              <span>{m.ja}</span>
+              {m.en && m.en !== m.ja && <small className="muted">{m.en}</small>}
+            </span>
           </label>
         </li>
       ));

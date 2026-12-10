@@ -137,6 +137,8 @@ export interface CollectionRow {
   owned: number;
   /** 目標數量；null＝使用稀有度預設（規劃 10.5） */
   target: number | null;
+  /** 想要標記（規劃 14.3）；舊資料沒有此欄位＝false */
+  wish?: boolean;
   updatedAt: string;
 }
 export type PriceMode = 'jpy' | 'divided' | 'twd';

@@ -282,3 +282,25 @@ label.check { display: flex; flex-direction: row !important; align-items: center
 .sync-conflicts label { display: flex; flex-direction: row; align-items: center; gap: 8px; min-height: 40px; color: var(--text); font-size: .9rem; }
 .sync-cname { font-weight: 600; }
 .sync-skipped { font-size: .8rem; color: var(--muted); padding-left: 18px; }
+
+/* 下拉選單：只有最下層選項縮排、間距加大；成員英文名換行（規劃 14.5） */
+.tree ul { padding-left: 0; }
+.level-member { padding-left: 30px; padding-top: 5px; padding-bottom: 5px; }
+.level-group > .tree-row { font-weight: 400; }
+.member-name { display: flex; flex-direction: column; line-height: 1.3; }
+.member-name small { font-size: .75rem; }
+
+/* 想要標記（規劃 14.2、14.3） */
+.f-only { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.wish-check .heart { color: #ff4d6d; margin-right: 2px; }
+.tile { position: relative; }
+.wish-btn { width: 44px; height: 44px; padding: 0; margin: 0; border: none; background: none; display: grid; place-items: center; cursor: pointer; min-height: 0; }
+.wish-btn svg { width: 30px; height: 30px; padding: 6px; box-sizing: border-box; border-radius: 50%; background: rgba(10, 10, 16, .55); border: 1.5px solid rgba(255, 255, 255, .85); fill: none; stroke: #fff; stroke-width: 2.2; overflow: visible; }
+.wish-btn.on svg { border-color: #ff4d6d; }
+.wish-btn.on svg path { fill: #ff4d6d; stroke: #ff4d6d; }
+.wish-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; border-radius: 50%; }
+.tile-wish { position: absolute; top: 2px; right: 2px; z-index: 2; }
+.variant-table .wish-col { width: 44px; padding: 0; text-align: center; }
+.variant-table .wish-btn { margin: 0 auto; }
+.variant-table .wish-btn svg { background: transparent; border-color: var(--line); stroke: var(--muted); }
+.variant-table .wish-btn.on svg { border-color: #ff4d6d; }

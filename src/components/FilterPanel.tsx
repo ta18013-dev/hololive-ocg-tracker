@@ -91,14 +91,33 @@ export function FilterPanel({ refs, cards, filter: f, setFilter, resultCount, se
             <input type="checkbox" checked={f.searchText} onChange={(e) => set({ searchText: e.target.checked })} />
             同時搜尋卡片敘述
           </label>
-          <label className="check">
-            <input type="checkbox" checked={f.onlyMissing} onChange={(e) => set({ onlyMissing: e.target.checked })} />
-            只看缺卡
-          </label>
+          <div className="f-only">
+            <label className="check">
+              <input type="checkbox" checked={f.onlyMissing} onChange={(e) => set({ onlyMissing: e.target.checked })} />
+              只看缺卡
+            </label>
+            <label className="check wish-check">
+              <input type="checkbox" checked={f.onlyWish} onChange={(e) => set({ onlyWish: e.target.checked })} />
+              <span className="heart" aria-hidden="true">♥</span>只看想要
+            </label>
+          </div>
         </div>
+
+        <Section title="レアリティ (Rarity)" count={f.rarities.length}>
+          {rarityGroups.map((g) => (
+            <div key={g.title} className="f-subgroup">
+              <span className="sub-title">{g.title}</span>
+              <ChipGroup label={`レアリティ ${g.title}`} options={g.items.map((r) => ({ value: r, label: r }))} selected={f.rarities} onToggle={(v) => set({ rarities: toggleIn(f.rarities, v) })} />
+            </div>
+          ))}
+        </Section>
 
         <Section title="所屬團體" count={f.branches.length + f.groups.length + f.members.length}>
           <TalentTree talents={talents} branches={f.branches} groups={f.groups} members={f.members} onChange={(n) => set(n)} />
+        </Section>
+
+        <Section title="收錄商品" count={f.products.length}>
+          <ProductTree products={products} labels={labels} used={usedProducts} selected={f.products} onChange={(next) => set({ products: next })} />
         </Section>
 
         <Section title="カードタイプ (Card Type)" count={f.types.length + (f.limited ? 1 : 0)}>
@@ -136,7 +155,7 @@ export function FilterPanel({ refs, cards, filter: f, setFilter, resultCount, se
           <p className="hint">LIMITED 為縮小範圍：與其他勾選的種類同時成立。</p>
         </Section>
 
-        <Section title="Bloomレベル (Bloom Level)" count={f.bloom.length}>
+        <Section title="Bloomレベル (Level)" count={f.bloom.length}>
           <ChipGroup label="Bloomレベル" options={BLOOMS.map((b) => ({ value: b, label: L('bloom', b) }))} selected={f.bloom} onToggle={(v) => set({ bloom: toggleIn(f.bloom, v) })} />
         </Section>
 
@@ -152,19 +171,6 @@ export function FilterPanel({ refs, cards, filter: f, setFilter, resultCount, se
             }}
           />
           <p className="hint">勾選多色＝同時具有所有勾選顏色；勾選顏色時不含支援卡。</p>
-        </Section>
-
-        <Section title="レアリティ (Rarity)" count={f.rarities.length}>
-          {rarityGroups.map((g) => (
-            <div key={g.title} className="f-subgroup">
-              <span className="sub-title">{g.title}</span>
-              <ChipGroup label={`レアリティ ${g.title}`} options={g.items.map((r) => ({ value: r, label: r }))} selected={f.rarities} onToggle={(v) => set({ rarities: toggleIn(f.rarities, v) })} />
-            </div>
-          ))}
-        </Section>
-
-        <Section title="收錄商品" count={f.products.length}>
-          <ProductTree products={products} labels={labels} used={usedProducts} selected={f.products} onChange={(next) => set({ products: next })} />
         </Section>
 
         <Section title="tag" count={f.tags.length} defaultOpen={false}>

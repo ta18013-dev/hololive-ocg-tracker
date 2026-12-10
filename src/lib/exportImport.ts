@@ -16,19 +16,19 @@ export async function exportJson() {
   const rows = await db.collection.toArray();
   download(
     `ocg-collection-${stamp()}.json`,
-    JSON.stringify({ app: 'hololive-ocg-tracker', version: 2, exportedAt: new Date().toISOString(), rows }, null, 2),
+    JSON.stringify({ app: 'hololive-ocg-tracker', version: 3, exportedAt: new Date().toISOString(), rows }, null, 2),
     'application/json'
   );
 }
 
 export async function exportCsv(infoOf: (variantId: string) => { number: string; name: string; label: string; target: number }) {
   const rows = await db.collection.toArray();
-  const lines = ['variantId,number,name,version,owned,target,missing'];
+  const lines = ['variantId,number,name,version,owned,target,missing,wish'];
   for (const r of rows) {
-    if (r.owned === 0 && r.target === null) continue;
+    if (r.owned === 0 && r.target === null && !r.wish) continue;
     const l = infoOf(r.variantId);
     const target = r.target ?? l.target;
-    lines.push([r.variantId, l.number, l.name, l.label, r.owned, target, Math.max(0, target - r.owned)].map((v) => `"${String(v).replace(/"/g, '""')}"`).join(','));
+    lines.push([r.variantId, l.number, l.name, l.label, r.owned, target, Math.max(0, target - r.owned), r.wish ? '♥' : ''].map((v) => `"${String(v).replace(/"/g, '""')}"`).join(','));
   }
   download(`ocg-collection-${stamp()}.csv`, '\ufeff' + lines.join('\n'), 'text/csv');
 }
@@ -45,6 +45,7 @@ export async function importJson(file: File): Promise<number> {
         variantId: r.variantId as string,
         owned: toCount(r.owned),
         target: t === null || t === undefined ? null : toCount(t),
+        wish: r.wish === true,
         updatedAt: r.updatedAt as string
       };
     });

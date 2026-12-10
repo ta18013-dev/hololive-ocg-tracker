@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
+import { WishButton } from './WishButton';
+import type { RowPatch } from '../lib/db';
 import type { RefData } from '../lib/data';
 import type { Card, CollectionRow, PriceEntry, Settings } from '../lib/types';
 import { formatJpy, isStale, searchLinks } from '../lib/price';
@@ -15,7 +17,7 @@ interface Props {
   prices: Record<string, PriceEntry[]>;
   settings: Settings;
   rate: number | null;
-  onChange: (variantId: string, patch: { owned?: number; target?: number | null }) => void;
+  onChange: (variantId: string, patch: RowPatch) => void;
   onClose: () => void;
 }
 
@@ -104,6 +106,9 @@ export function DetailPanel({ card, refs, rows, prices, settings, rate, onChange
             <table className="variant-table">
               <thead>
                 <tr>
+                  <th scope="col" className="wish-col">
+                    <span className="sr-only">想要</span>
+                  </th>
                   <th scope="col">
                     <span className="sr-only">稀有度</span>
                   </th>
@@ -124,9 +129,15 @@ export function DetailPanel({ card, refs, rows, prices, settings, rate, onChange
                     <tr
                       key={v.id}
                       className={`${isSel ? 'selected' : ''}${missingCount(target, owned) === 0 ? ' done' : ''}`}
-                      onClickCapture={() => setSelectedId(v.id)}
+                      onClickCapture={(e) => {
+                        // 點愛心不切換卡圖（規劃 14.3）
+                        if (!(e.target as HTMLElement).closest('.wish-btn')) setSelectedId(v.id);
+                      }}
                       aria-selected={isSel}
                     >
+                      <td className="wish-col">
+                        <WishButton on={!!row?.wish} onToggle={() => onChange(v.id, { wish: !row?.wish })} label={v.label} />
+                      </td>
                       <th scope="row">
                         <button type="button" className="row-select" onClick={() => setSelectedId(v.id)} aria-label={`顯示 ${v.label} 的卡圖`}>
                           {v.rarity}

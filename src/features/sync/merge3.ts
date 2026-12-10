@@ -3,12 +3,15 @@ export interface Pair {
   owned: number;
   /** null＝使用稀有度預設 */
   target: number | null;
+  /** 想要標記（規劃 14.4） */
+  wish: boolean;
 }
-export const EMPTY: Pair = { owned: 0, target: null };
-export const isEmpty = (p: Pair) => p.owned === 0 && p.target === null;
-export const samePair = (a: Pair, b: Pair) => a.owned === b.owned && a.target === b.target;
+export const EMPTY: Pair = { owned: 0, target: null, wish: false };
+export const isEmpty = (p: Pair) => p.owned === 0 && p.target === null && !p.wish;
+export const samePair = (a: Pair, b: Pair) => a.owned === b.owned && a.target === b.target && a.wish === b.wish;
 
-export type Field = 'owned' | 'target';
+export type Field = 'owned' | 'target' | 'wish';
+const FIELDS: Field[] = ['owned', 'target', 'wish'];
 export interface Conflict {
   id: string;
   fields: Field[];
@@ -39,15 +42,15 @@ export function threeWayMerge(base: Map<string, Pair>, local: Map<string, Pair>,
     const b = base.get(id) ?? EMPTY;
     const l = local.get(id) ?? EMPTY;
     const r = remote.get(id) ?? EMPTY;
-    const o = pick(b.owned, l.owned, r.owned);
-    const t = pick(b.target, l.target, r.target);
-    const partial = { owned: o.value, target: t.value };
-    if (o.conflict || t.conflict) {
-      const fields: Field[] = [];
-      if (o.conflict) fields.push('owned');
-      if (t.conflict) fields.push('target');
-      conflicts.push({ id, fields, local: l, remote: r, partial });
-    } else merged.set(id, partial);
+    const partial = { ...EMPTY };
+    const fields: Field[] = [];
+    for (const f of FIELDS) {
+      const x = pick<Pair[Field]>(b[f], l[f], r[f]);
+      (partial as Record<Field, Pair[Field]>)[f] = x.value;
+      if (x.conflict) fields.push(f);
+    }
+    if (fields.length) conflicts.push({ id, fields, local: l, remote: r, partial });
+    else merged.set(id, partial);
   }
   conflicts.sort((a, b) => a.id.localeCompare(b.id, 'en', { numeric: true }));
   return { merged, conflicts };
@@ -59,7 +62,7 @@ export function resolve(result: MergeResult, choice: (c: Conflict) => 'local' | 
   for (const c of result.conflicts) {
     const src = choice(c) === 'local' ? c.local : c.remote;
     const p = { ...c.partial };
-    for (const f of c.fields) (p as Record<Field, number | null>)[f] = src[f];
+    for (const f of c.fields) (p as Record<Field, Pair[Field]>)[f] = src[f];
     out.set(c.id, p);
   }
   return out;
@@ -69,6 +72,7 @@ export function resolve(result: MergeResult, choice: (c: Conflict) => 'local' | 
 export function defaultChoice(c: Conflict): 'local' | 'remote' {
   if (c.fields.includes('owned') && c.remote.owned > c.local.owned) return 'remote';
   if (!c.fields.includes('owned') && c.fields.includes('target') && (c.remote.target ?? -1) > (c.local.target ?? -1)) return 'remote';
+  if (c.fields.length === 1 && c.fields[0] === 'wish' && c.remote.wish) return 'remote';
   return 'local';
 }
 

@@ -36,12 +36,14 @@ export const toCount = (n: unknown): number => {
 };
 
 /** 更新某版本的持有數或目標數。target 傳 null＝改回稀有度預設。0 持有的列也保留，讓「刪除」能在合併時正確傳遞。 */
-export async function setRow(variantId: string, patch: { owned?: number; target?: number | null }) {
+export type RowPatch = { owned?: number; target?: number | null; wish?: boolean };
+export async function setRow(variantId: string, patch: RowPatch) {
   const cur = await db.collection.get(variantId);
   await db.collection.put({
     variantId,
     owned: toCount(patch.owned ?? cur?.owned ?? 0),
     target: patch.target === undefined ? cur?.target ?? null : patch.target === null ? null : toCount(patch.target),
+    wish: patch.wish ?? cur?.wish ?? false,
     updatedAt: new Date().toISOString()
   });
 }
