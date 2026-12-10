@@ -5,7 +5,8 @@ export const RARITIES = ['C', 'U', 'R', 'RR', 'S', 'SR', 'UR', 'SEC', 'OC', 'OSR
 
 /** 數字位置常見誤認：字母 → 數字 */
 // Z（2 或 7）、T（1 或 7）不直接換成數字，交給 editDistance 的相近字元處理，避免偏向其中一個
-const TO_DIGIT: Record<string, string> = { O: '0', D: '0', Q: '0', I: '1', L: '1', '|': '1', S: '5', B: '8', G: '6' };
+// S 也可能是 5 或 8（實機：hBP08 讀成 hBPOS）
+const TO_DIGIT: Record<string, string> = { O: '0', D: '0', Q: '0', I: '1', L: '1', '|': '1', B: '8', G: '6' };
 /** 稀有度位置常見誤認：數字 → 字母 */
 const TO_LETTER: Record<string, string> = { '0': 'O', '1': 'I', '5': 'S', '8': 'B', '2': 'Z', '6': 'G' };
 
@@ -14,7 +15,7 @@ export const normNumber = (n: string) => n.toUpperCase().replace(/\s+/g, '');
 
 /** Levenshtein 編輯距離 */
 /** 外形相近、OCR 常互相誤認的字元：互換只算半個字的差異（v0.6.3） */
-const CONFUSABLE = ['0ODQU', '1ILJ|T', '2Z7', '8B3', '5S', '6G', 'PR', 'EF', 'CG', 'MN', 'HN'];
+const CONFUSABLE = ['0ODQU', '1ILJ|T', '2Z7', '8BS3', '5S', '6G', 'PR', 'EF', 'CG', 'MN', 'HN'];
 const confusable = (x: string, y: string) => CONFUSABLE.some((g) => g.includes(x) && g.includes(y));
 const subCost = (x: string, y: string) => (x === y ? 0 : confusable(x, y) ? 0.5 : 1);
 
@@ -76,7 +77,11 @@ export function parseLine(text: string, index: NumberIndex, maxDistance = 1): Pa
     const at = m.index ?? 0;
     const end = at + m[0].length;
     // 前綴：開頭的 H 可能讀錯或漏讀，兩種都試
-    const tries = new Set([`${prefix}-${tail}`, prefix.startsWith('H') ? '' : `H${prefix}-${tail}`, `H${prefix.slice(1)}-${tail}`].filter(Boolean));
+    // 系列代碼最後 2 碼是數字（hBP08、hEB01、hY02）：這 2 碼也做誤認校正（例：HEBO1 → HEB01）
+    const p2 = prefix.length >= 4 ? prefix.slice(0, -2) + [...prefix.slice(-2)].map((ch) => TO_DIGIT[ch] ?? ch).join('') : prefix;
+    const tries = new Set(
+      [p2, prefix].flatMap((px) => [`${px}-${tail}`, px.startsWith('H') ? '' : `H${px}-${tail}`, `H${px.slice(1)}-${tail}`]).filter(Boolean)
+    );
     let hit = false;
     for (const cand of tries) {
       // 前綴的數字部分（例：BP0B 的 0B → 08）也做誤認校正
