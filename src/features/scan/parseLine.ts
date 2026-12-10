@@ -111,21 +111,21 @@ export function parseLine(text: string, index: NumberIndex, maxDistance = 1): Pa
     return r;
   };
 
-  // 選擇：讀到的稀有度屬於該卡者可抵 1 個字的差異（例：讀成 hBP08-053 但稀有度 RR 只屬於 hBP08-059 → 選 059）
-  const scored = [...found].map(([num, pos]) => {
-    const rarity = rarityFor(num, pos);
-    return { num, d: pos.d, rarity, score: pos.d - (rarity ? 1 : 0) };
-  });
-  // 同分時：有稀有度佐證者優先，其次字差較少者
-  const key = (x: (typeof scored)[number]) => [x.score, x.rarity ? 0 : 1, x.d];
-  scored.sort((a, b) => {
-    const ka = key(a);
-    const kb = key(b);
-    return ka[0] - kb[0] || ka[1] - kb[1] || ka[2] - kb[2];
-  });
-  const best = scored[0];
-  const second = scored[1];
-  if (second && key(second).every((v, i) => v === key(best)[i])) return {}; // 無法區分
+  // 選擇順序（v0.6.2）：
+  //  1. 完全相符且有稀有度佐證
+  //  2. 相差 1 字、有稀有度佐證，且只有 1 張（例：讀成 053 但 RR 只屬於 059 → 059）
+  //  3. 完全相符（沒有稀有度佐證）
+  //  4. 相差 1 字且只有 1 張
+  // 同一組有多張而無法區分時，往下一組找；都不行則視為讀不到
+  const scored = [...found].map(([num, pos]) => ({ num, d: pos.d, rarity: rarityFor(num, pos) }));
+  const groups = [
+    scored.filter((x) => x.d === 0 && x.rarity),
+    scored.filter((x) => x.d === 1 && x.rarity),
+    scored.filter((x) => x.d === 0),
+    scored.filter((x) => x.d === 1)
+  ];
+  const best = groups.find((g) => g.length === 1)?.[0];
+  if (!best) return {};
   const card = index.byNumber.get(best.num)!;
   return { number: card.number, distance: best.d, ...(best.rarity ? { rarity: best.rarity } : {}) };
 }

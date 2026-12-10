@@ -25,6 +25,8 @@ export const scanConfig = {
   removedDiff: 18,
   /** 連續幾次穩定但讀不到卡號後，自動升級為全解析度拍照 */
   escalateAfterFailures: 3,
+  /** 預覽畫面估算字高低於此值（像素）才會升級為拍照；字夠大時讀不到通常不是解析度問題 */
+  escalateBelowTextPx: 30,
   /** 讀不到卡號多久後顯示提示（毫秒） */
   hintAfterMs: 5000,
   /** 卡號比對容許的編輯距離 */
