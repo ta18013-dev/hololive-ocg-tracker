@@ -62,6 +62,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     prevThumb: null as Uint8Array | null,
     stable: 0,
     lastKey: '',
+    lastRarity: undefined as string | undefined,
     agree: 0,
     failures: 0,
     lastSeenAt: Date.now(),
@@ -228,15 +229,19 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
                 const p = await recognize(r, mode, false);
                 if (!L.running) return;
                 if (p.number) {
-                  const key = `${p.number}|${p.rarity ?? ''}`;
+                  // 只比卡號：稀有度字小，常常這次讀到、下次沒讀到，不應讓計數重來
+                  const key = p.number;
+                  if (key !== L.lastKey) L.lastRarity = undefined;
                   L.agree = key === L.lastKey ? L.agree + 1 : 1;
                   L.lastKey = key;
+                  if (p.rarity) L.lastRarity = p.rarity;
                   L.failures = 0;
                   L.lastSeenAt = Date.now();
                   if (L.agree >= cfg.agreeCount) {
                     L.agree = 0;
                     L.lastKey = '';
-                    openPopup(p);
+                    openPopup({ ...p, rarity: p.rarity ?? L.lastRarity });
+                    L.lastRarity = undefined;
                     return;
                   }
                 } else {
