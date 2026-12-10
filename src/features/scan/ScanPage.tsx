@@ -10,6 +10,7 @@ import { scanConfig as cfg } from './config';
 import { openCamera, type Camera } from './camera';
 import { downsample, meanDiff, sharpness, toGray, videoRectToPhoto, viewRectToImage, type Rect } from './frame';
 import { getOcr, prepareStrip, recognizeLine } from './ocr';
+import { makeZip } from './zip';
 import { buildNumberIndex, candidates, parseLine, type ParsedLine } from './parseLine';
 import { addScan, clearSession, loadSession, undoScan, type ScanEntry } from './scanLog';
 import { diagText, emptyDiag, type Diagnostics } from './diagnostics';
@@ -63,6 +64,8 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     prevSmall: null as Uint8Array | null,
     lastTryAt: Date.now(),
     autoTries: 0,
+    lastSharp: 0,
+    lastDiff: 0,
     stable: 0,
     lastKey: '',
     lastRarity: undefined as string | undefined,
@@ -190,6 +193,56 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     }, 'image/png');
   };
 
+  /**
+   * 失敗紀錄（診斷開啟時）：辨識讀不到卡號時自動保留框內原始影像與當時的數值，
+   * 只存在記憶體（關閉掃描畫面即清除），由使用者按「下載失敗紀錄」存到本機。
+   */
+  interface FailRecord {
+    at: string;
+    kind: '自動' | '手動';
+    png: Blob;
+    info: Record<string, string | number>;
+  }
+  const failsRef = useRef<FailRecord[]>([]);
+  const [failCount, setFailCount] = useState(0);
+  const MAX_FAILS = 30;
+  const recordFail = (kind: FailRecord['kind'], info: FailRecord['info']) => {
+    const c = rawRef.current;
+    if (!settings.scanDiagnostics || !c) return;
+    c.toBlob((png) => {
+      if (!png) return;
+      failsRef.current = [...failsRef.current, { at: new Date().toISOString(), kind, png, info }].slice(-MAX_FAILS);
+      setFailCount(failsRef.current.length);
+    }, 'image/png');
+  };
+  const downloadFails = async () => {
+    const list = failsRef.current;
+    if (!list.length) {
+      setNotice('目前沒有失敗紀錄');
+      return;
+    }
+    const pad = (n: number) => String(n).padStart(2, '0');
+    const entries = [];
+    const lines = [diagText(diag), '', `失敗紀錄 ${list.length} 筆（最多保留最近 ${MAX_FAILS} 筆）`, ''];
+    for (let i = 0; i < list.length; i++) {
+      const f = list[i];
+      const name = `fail-${pad(i + 1)}-${f.kind === '自動' ? 'auto' : 'manual'}.png`;
+      entries.push({ name, data: new Uint8Array(await f.png.arrayBuffer()) });
+      lines.push(`[${pad(i + 1)}] ${f.at}　${f.kind}　${name}`, ...Object.entries(f.info).map(([k, v]) => `    ${k}：${v}`), '');
+    }
+    entries.push({ name: 'log.txt', data: new TextEncoder().encode(lines.join('\n')) });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(makeZip(entries));
+    a.download = `scan-fails-${new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19)}.zip`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+    setNotice(`已下載 ${list.length} 筆失敗紀錄`);
+  };
+  const clearFails = () => {
+    failsRef.current = [];
+    setFailCount(0);
+  };
+
   /** 執行一次辨識（自動或手動） */
   const recognize = async (r: Rect, mode: 'preview' | 'photo', thorough: boolean): Promise<ParsedLine> => {
     const t0 = performance.now();
@@ -209,7 +262,8 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     // 整個框以稀疏文字模式辨識（v0.6.5，依實機影像測試）；手動擷取讀不到時換一個縮放比例再試
     // 自動擷取每次輪流使用兩種縮放比例（實機測試：兩種比例各自讀得到不同的卡）
     const alt = !thorough && loop.current.autoTries % 2 === 1;
-    let text = await recognizeLine(prepareStrip(src, rect, textPx, alt ? cfg.ocrTextPxAlt : cfg.ocrTextPx));
+    const targetPx = alt ? cfg.ocrTextPxAlt : cfg.ocrTextPx;
+    let text = await recognizeLine(prepareStrip(src, rect, textPx, targetPx));
     let parsed: ParsedLine = parseLine(text, index, cfg.maxEditDistance);
     if (!parsed.number && !parsed.alternates && thorough) {
       const t = await recognizeLine(prepareStrip(src, rect, textPx, cfg.ocrTextPxAlt));
@@ -217,10 +271,27 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
       parsed = parseLine(t, index, cfg.maxEditDistance);
     }
     if (src instanceof ImageBitmap) src.close();
+    const ms = Math.round(performance.now() - t0);
+    if (!parsed.number) {
+      const L = loop.current;
+      recordFail(thorough ? '手動' : '自動', {
+        OCR文字: text || '（空白）',
+        結果: parsed.alternates ? `無法確定：${parsed.alternates.join('、')}` : '讀不到卡號',
+        耗時ms: ms,
+        取像方式: mode === 'photo' ? '全解析度照片' : '預覽畫面',
+        框內影像: `${Math.round(rect.w)}×${Math.round(rect.h)}`,
+        估算字高px: textPx.toFixed(1),
+        OCR字高目標px: thorough ? `${cfg.ocrTextPx}／${cfg.ocrTextPxAlt}` : targetPx,
+        清晰度: L.lastSharp.toFixed(1),
+        畫面差異: L.lastDiff.toFixed(1),
+        穩定次數: L.stable,
+        補光燈: (cameraRef.current?.track.getSettings() as { torch?: boolean } | undefined)?.torch ? '開' : '關'
+      });
+    }
     updDiag({
       lastText: text,
       lastResult: parsed.number ? `${parsed.number} ${parsed.rarity ?? '（稀有度未讀到）'}` : '讀不到卡號',
-      lastMs: Math.round(performance.now() - t0)
+      lastMs: ms
     });
     return parsed;
   };
@@ -250,6 +321,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
           if (r && t) {
             const sharp = sharpness(t.g, t.w, t.h);
             updDiag({ sharpness: sharp });
+            L.lastSharp = sharp;
             // 確認後：等卡片移開（畫面與確認當下差異夠大）才接受下一張
             if (L.awaitRemoval) {
               if (meanDiff(t.g, L.awaitRemoval) > cfg.removedDiff) {
@@ -262,6 +334,7 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
               const diff = L.prevSmall ? meanDiff(small, L.prevSmall) : 255;
               L.prevSmall = small;
               updDiag({ diff: Math.min(diff, 255) });
+              L.lastDiff = Math.min(diff, 255);
               L.stable = diff < cfg.stableDiff ? L.stable + 1 : 0;
               const overdue = Date.now() - L.lastTryAt > cfg.forceAfterMs;
               if ((L.stable >= cfg.stableFrames || overdue) && sharp >= cfg.minSharpness) {
@@ -487,6 +560,14 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
           <button type="button" onClick={saveRaw}>
             儲存影像
           </button>
+          <button type="button" onClick={downloadFails} disabled={failCount === 0}>
+            下載失敗紀錄（{failCount}）
+          </button>
+          {failCount > 0 && (
+            <button type="button" onClick={clearFails}>
+              清除紀錄
+            </button>
+          )}
         </div>
       )}
 
