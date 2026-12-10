@@ -109,3 +109,22 @@ test('卡號分隔符讀成「.」、空白或漏讀；8 讀成 B；稀有度協
   assert.equal(parseLine('hBP08-053', index, 1).number, 'hBP08-053');
   assert.equal(parseLine('C hBP08-053', index, 1).number, 'hBP08-053');
 });
+
+test('hEB01 的 1 漏讀；相鄰卡號很多時不會把正確讀到的卡號改錯', async () => {
+  const { parseLine, buildNumberIndex } = await import('../src/features/scan/parseLine.js');
+  const mk = (n: string, r: string[]) => ({ number: n, type: 'holomem', variants: r.map((x) => ({ id: `${n}:${x}`, rarity: x, label: x, products: [] })) });
+  const cards = [];
+  for (const s of ['hBP08', 'hEB01'])
+    for (let i = 1; i <= 80; i++) {
+      const n = `${s}-${String(i).padStart(3, '0')}`;
+      cards.push(mk(n, n === 'hEB01-024' || n === 'hBP08-059' || i % 7 === 0 ? ['RR', 'SR'] : ['C', 'U']));
+    }
+  const index = buildNumberIndex(cards as never);
+  assert.deepEqual(parseLine('RR hEB0 -024', index, 1), { number: 'hEB01-024', distance: 1, rarity: 'RR' });
+  assert.deepEqual(parseLine('Illust: x RR hEB01-024', index, 1), { number: 'hEB01-024', distance: 0, rarity: 'RR' });
+  assert.equal(parseLine('RR hBP0B.059', index, 1).number, 'hBP08-059');
+  // 讀到 hBP08-053（C／U），RR 屬於 056 與 059 兩張 → 無法唯一更正，照讀到的 053
+  assert.equal(parseLine('RR hBP08-053', index, 1).number, 'hBP08-053');
+  // 稀有度讀錯成 R（不屬於任何候選）→ 照讀到的卡號
+  assert.equal(parseLine('R hBP08-059', index, 1).number, 'hBP08-059');
+});

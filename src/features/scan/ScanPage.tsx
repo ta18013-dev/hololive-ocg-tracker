@@ -67,8 +67,16 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
     failures: 0,
     lastSeenAt: Date.now(),
     awaitRemoval: null as Uint8Array | null,
-    mode: (localStorage.getItem(MODE_KEY) as 'preview' | 'photo' | null) ?? null
+    // 取像方式每次開啟掃描都重新判斷（v0.6.2：不再記住升級結果，避免卡在拍照模式）
+    mode: null as 'preview' | 'photo' | null
   });
+  useEffect(() => {
+    try {
+      localStorage.removeItem(MODE_KEY);
+    } catch {
+      /* 無法存取時略過 */
+    }
+  }, []);
 
   const updDiag = (p: Partial<Diagnostics>) => setDiag((d) => ({ ...d, ...p }));
 
@@ -226,7 +234,8 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
               L.stable = diff < cfg.stableDiff ? L.stable + 1 : 0;
               if (L.stable >= cfg.stableFrames && sharp >= cfg.minSharpness) {
                 const mode = decideMode(r);
-                const p = await recognize(r, mode, false);
+                // 自動擷取也在單行辨識失敗時改用稀疏文字模式再試（與手動擷取相同）
+                const p = await recognize(r, mode, true);
                 if (!L.running) return;
                 if (p.number) {
                   // 只比卡號：稀有度字小，常常這次讀到、下次沒讀到，不應讓計數重來
@@ -249,15 +258,12 @@ export default function ScanPage({ cards, refs, rows, settings, onClose }: Props
                   L.lastKey = '';
                   L.failures++;
                   setDiag((d) => ({ ...d, fail: d.fail + 1 }));
-                  // 連續讀不到：升級為全解析度照片並記住（掃描規劃 4.1）
-                  if (L.failures >= cfg.escalateAfterFailures && L.mode === 'preview' && cameraRef.current?.info.photo) {
+                  // 連續讀不到且預覽畫面的字偏小時，才改用全解析度照片（只在本次掃描有效）
+                  const est = r.h * cfg.stripTextRatio;
+                  if (L.failures >= cfg.escalateAfterFailures && L.mode === 'preview' && est < cfg.escalateBelowTextPx && cameraRef.current?.info.photo) {
                     L.mode = 'photo';
                     L.failures = 0;
-                    try {
-                      localStorage.setItem(MODE_KEY, 'photo');
-                    } catch {
-                      /* 無法儲存時只在本次使用 */
-                    }
+                    updDiag({ mode: 'photo' });
                   }
                 }
               }
