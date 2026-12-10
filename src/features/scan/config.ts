@@ -9,13 +9,6 @@ export const scanConfig = {
   stripTextRatio: 0.3,
   /** 估算文字高度低於此值（像素）時改用全解析度拍照（支援時） */
   minTextPx: 20,
-  /** 自動擷取輪流使用的組合（字高 px＋前處理）；依實機失敗影像離線測試，4 種合計讀得到的卡最多 */
-  autoPasses: [
-    { px: 44, prep: 'gray' },
-    { px: 44, prep: 'max' },
-    { px: 38, prep: 'gray' },
-    { px: 44, prep: 'sharp' }
-  ] as { px: number; prep: 'gray' | 'max' | 'sharp' }[],
   /** 支援變焦時的預設倍率 */
   defaultZoom: 2,
   /** 畫面穩定判斷：縮圖平均差異低於此值視為不動（0–255） */
