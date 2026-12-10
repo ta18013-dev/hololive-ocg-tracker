@@ -128,3 +128,18 @@ test('hEB01 的 1 漏讀；相鄰卡號很多時不會把正確讀到的卡號�
   // 稀有度讀錯成 R（不屬於任何候選）→ 照讀到的卡號
   assert.equal(parseLine('R hBP08-059', index, 1).number, 'hBP08-059');
 });
+
+test('實機讀值（v0.6.3）：多讀一個 O、P/R 與 7/Z 誤認', async () => {
+  const { parseLine, buildNumberIndex } = await import('../src/features/scan/parseLine.js');
+  const mk = (n: string, r: string[]) => ({ number: n, type: 'holomem', variants: r.map((x) => ({ id: `${n}:${x}`, rarity: x, label: x, products: [] })) });
+  const cards = [];
+  for (const s of ['hBP02', 'hBP04', 'hBP07', 'hEB01', 'hSD17'])
+    for (let i = 1; i <= 100; i++) cards.push(mk(`${s}-${String(i).padStart(3, '0')}`, i % 9 === 0 ? ['RR', 'SR'] : ['C', 'U']));
+  const index = buildNumberIndex(cards as never);
+  assert.equal(parseLine('hBP0O4-072', index, 1).number, 'hBP04-072');
+  // Z 可能是 2 或 7：無法唯一決定 → 列出候選，由浮窗選擇
+  const amb = parseLine('illust: hBR0Z 090 Lo', index, 1);
+  assert.equal(amb.number, undefined);
+  assert.deepEqual(amb.alternates, ['hBP02-090', 'hBP07-090']);
+  assert.equal(parseLine('RRR IND 7009 oO ASA NA SA', index, 1).number, undefined);
+});

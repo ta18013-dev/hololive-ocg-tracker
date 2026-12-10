@@ -4,7 +4,8 @@ import type { Card, Variant } from '../../lib/types';
 export const RARITIES = ['C', 'U', 'R', 'RR', 'S', 'SR', 'UR', 'SEC', 'OC', 'OSR', 'OUR', 'SY', 'HR', 'P'];
 
 /** 數字位置常見誤認：字母 → 數字 */
-const TO_DIGIT: Record<string, string> = { O: '0', D: '0', Q: '0', I: '1', L: '1', '|': '1', T: '7', S: '5', B: '8', Z: '2', G: '6' };
+// Z（2 或 7）、T（1 或 7）不直接換成數字，交給 editDistance 的相近字元處理，避免偏向其中一個
+const TO_DIGIT: Record<string, string> = { O: '0', D: '0', Q: '0', I: '1', L: '1', '|': '1', S: '5', B: '8', G: '6' };
 /** 稀有度位置常見誤認：數字 → 字母 */
 const TO_LETTER: Record<string, string> = { '0': 'O', '1': 'I', '5': 'S', '8': 'B', '2': 'Z', '6': 'G' };
 
@@ -12,13 +13,18 @@ const TO_LETTER: Record<string, string> = { '0': 'O', '1': 'I', '5': 'S', '8': '
 export const normNumber = (n: string) => n.toUpperCase().replace(/\s+/g, '');
 
 /** Levenshtein 編輯距離 */
+/** 外形相近、OCR 常互相誤認的字元：互換只算半個字的差異（v0.6.3） */
+const CONFUSABLE = ['0ODQU', '1ILJ|T', '2Z7', '8B3', '5S', '6G', 'PR', 'EF', 'CG', 'MN', 'HN'];
+const confusable = (x: string, y: string) => CONFUSABLE.some((g) => g.includes(x) && g.includes(y));
+const subCost = (x: string, y: string) => (x === y ? 0 : confusable(x, y) ? 0.5 : 1);
+
 export function editDistance(a: string, b: string): number {
   const m = a.length, n = b.length;
   if (Math.abs(m - n) > 3) return 99;
   let prev = Array.from({ length: n + 1 }, (_, j) => j);
   for (let i = 1; i <= m; i++) {
     const cur = [i];
-    for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + subCost(a[i - 1], b[j - 1]));
     prev = cur;
   }
   return prev[n];
@@ -42,6 +48,8 @@ export interface ParsedLine {
   rarity?: string;
   /** 卡號比對的編輯距離 */
   distance?: number;
+  /** 無法唯一決定時的候選卡號（例：Z 可能是 2 或 7），供手動擷取的浮窗選擇 */
+  alternates?: string[];
 }
 
 /**
@@ -118,14 +126,22 @@ export function parseLine(text: string, index: NumberIndex, maxDistance = 1): Pa
   //  4. 相差 1 字且只有 1 張
   // 同一組有多張而無法區分時，往下一組找；都不行則視為讀不到
   const scored = [...found].map(([num, pos]) => ({ num, d: pos.d, rarity: rarityFor(num, pos) }));
+  // 相差的字數（可為 0.5）取最小者；同組多張時無法區分
+  const nearest = (xs: typeof scored) => {
+    const min = Math.min(...xs.map((x) => x.d));
+    return xs.filter((x) => x.d === min);
+  };
   const groups = [
     scored.filter((x) => x.d === 0 && x.rarity),
-    scored.filter((x) => x.d === 1 && x.rarity),
+    nearest(scored.filter((x) => x.d > 0 && x.rarity)),
     scored.filter((x) => x.d === 0),
-    scored.filter((x) => x.d === 1)
+    nearest(scored.filter((x) => x.d > 0))
   ];
   const best = groups.find((g) => g.length === 1)?.[0];
-  if (!best) return {};
+  if (!best) {
+    const amb = groups.find((g) => g.length > 1);
+    return amb ? { alternates: amb.map((x) => index.byNumber.get(x.num)!.number).sort().slice(0, 6) } : {};
+  }
   const card = index.byNumber.get(best.num)!;
   return { number: card.number, distance: best.d, ...(best.rarity ? { rarity: best.rarity } : {}) };
 }
