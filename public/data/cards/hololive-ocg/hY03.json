@@ -507,6 +507,64 @@
       "groups": [],
       "text": "",
       "mentions": []
+    },
+    {
+      "number": "hY03-021",
+      "name": {
+        "ja": "赤エール"
+      },
+      "variants": [
+        {
+          "id": "hY03-021:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3196",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY03-021_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "めめんち"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
+    },
+    {
+      "number": "hY03-022",
+      "name": {
+        "ja": "赤エール"
+      },
+      "variants": [
+        {
+          "id": "hY03-022:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3197",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY03-022_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "めめんち"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
     }
   ]
 }

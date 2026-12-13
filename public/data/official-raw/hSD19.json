@@ -2,17 +2,8 @@
   "expansion": "hSD19",
   "name": "ライブスタートデッキ 大空スバル",
   "total": 17,
-  "fetchedAt": "2026-12-08T06:46:35.622Z",
+  "fetchedAt": "2026-12-13T19:07:31.765Z",
   "items": [
-    {
-      "id": "2129",
-      "number": "hBP01-104_07",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ふつうのパソコン",
-      "imageFile": "hBP01-104_07_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD19/hBP01-104_07_C.png"
-    },
     {
       "id": "2119",
       "number": "hSD19-001",

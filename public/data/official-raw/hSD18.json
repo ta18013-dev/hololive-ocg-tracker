@@ -2,17 +2,8 @@
   "expansion": "hSD18",
   "name": "ライブスタートデッキ 森カリオペ",
   "total": 16,
-  "fetchedAt": "2026-12-08T06:46:30.287Z",
+  "fetchedAt": "2026-12-13T19:07:26.338Z",
   "items": [
-    {
-      "id": "2118",
-      "number": "hBP01-104_06",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ふつうのパソコン",
-      "imageFile": "hBP01-104_06_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD18/hBP01-104_06_C.png"
-    },
     {
       "id": "2109",
       "number": "hSD18-001",

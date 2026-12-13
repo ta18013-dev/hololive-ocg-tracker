@@ -2,89 +2,8 @@
   "expansion": "hBP05",
   "name": "ブースターパック「エンチャントレガリア」",
   "total": 217,
-  "fetchedAt": "2026-12-08T06:48:59.134Z",
+  "fetchedAt": "2026-12-13T19:09:54.793Z",
   "items": [
-    {
-      "id": "1254",
-      "number": "hBP01-032_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "アキ・ローゼンタール",
-      "imageFile": "hBP01-032_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-032_02_C.png"
-    },
-    {
-      "id": "1255",
-      "number": "hBP01-038_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "兎田ぺこら",
-      "imageFile": "hBP01-038_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-038_02_C.png"
-    },
-    {
-      "id": "1256",
-      "number": "hBP01-052_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "アイラニ・イオフィフティーン",
-      "imageFile": "hBP01-052_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-052_02_C.png"
-    },
-    {
-      "id": "1257",
-      "number": "hBP01-068_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "尾丸ポルカ",
-      "imageFile": "hBP01-068_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-068_02_C.png"
-    },
-    {
-      "id": "1258",
-      "number": "hBP01-076_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "星街すいせい",
-      "imageFile": "hBP01-076_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-076_02_C.png"
-    },
-    {
-      "id": "1260",
-      "number": "hBP01-082_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "こぼ・かなえる",
-      "imageFile": "hBP01-082_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-082_02_C.png"
-    },
-    {
-      "id": "1252",
-      "number": "hBP02-008_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "白上フブキ",
-      "imageFile": "hBP02-008_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP02-008_02_C.png"
-    },
-    {
-      "id": "1253",
-      "number": "hBP02-014_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "白銀ノエル",
-      "imageFile": "hBP02-014_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP02-014_02_C.png"
-    },
-    {
-      "id": "1262",
-      "number": "hBP02-065_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ネリッサ・レイヴンクロフト",
-      "imageFile": "hBP02-065_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP02-065_02_C.png"
-    },
     {
       "id": "1179",
       "number": "hBP05-001",
@@ -840,33 +759,6 @@
       "name": "Jailbird",
       "imageFile": "hBP05-087_U.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-087_U.png"
-    },
-    {
-      "id": "1259",
-      "number": "hSD03-002_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "猫又おかゆ",
-      "imageFile": "hSD03-002_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hSD03-002_02_C.png"
-    },
-    {
-      "id": "1261",
-      "number": "hSD04-002_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "癒月ちょこ",
-      "imageFile": "hSD04-002_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hSD04-002_02_C.png"
-    },
-    {
-      "id": "1263",
-      "number": "hSD07-002_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "不知火フレア",
-      "imageFile": "hSD07-002_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hSD07-002_02_C.png"
     },
     {
       "id": "1278",

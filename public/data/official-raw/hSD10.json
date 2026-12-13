@@ -2,7 +2,7 @@
   "expansion": "hSD10",
   "name": "スタートデッキ FLOW GLOW 推し 輪堂千速",
   "total": 19,
-  "fetchedAt": "2026-12-08T06:48:16.485Z",
+  "fetchedAt": "2026-12-13T19:09:11.969Z",
   "items": [
     {
       "id": "1456",
@@ -147,15 +147,6 @@
       "name": "FLOW GLOW",
       "imageFile": "hSD10-012_U.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-012_U.png"
-    },
-    {
-      "id": "1468",
-      "number": "hSD10-013_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ふぐ太郎",
-      "imageFile": "hSD10-013_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hSD10-013_02_C.png"
     },
     {
       "id": "169",

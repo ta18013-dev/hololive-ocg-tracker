@@ -285,5 +285,27 @@
     ],
     "officialId": "1133",
     "fetchedAt": "2026-12-08T07:45:23.209Z"
+  },
+  "hY05-015": {
+    "name": "紫エール",
+    "number": "hY05-015",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "紫"
+    ],
+    "illustrator": "kappe(ひらやま)",
+    "officialId": "3201",
+    "fetchedAt": "2026-12-13T19:19:18.884Z"
   }
 }

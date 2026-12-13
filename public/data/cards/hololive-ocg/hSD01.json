@@ -734,35 +734,6 @@
       "mentions": []
     },
     {
-      "number": "hSD01-016_02",
-      "name": {
-        "ja": "春先のどか"
-      },
-      "variants": [
-        {
-          "id": "hSD01-016_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1145",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD08/hSD01-016_02_C.png",
-          "products": [
-            "hSD08",
-            "hSD09"
-          ],
-          "illustrator": "ミシュネ"
-        }
-      ],
-      "type": "support",
-      "subtype": "staff",
-      "limited": true,
-      "colors": [],
-      "tags": [],
-      "branches": [],
-      "groups": [],
-      "text": "自分のデッキを3枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
-      "mentions": []
-    },
-    {
       "number": "hSD01-017",
       "name": {
         "ja": "マネちゃん"
@@ -806,44 +777,6 @@
             "hPR"
           ],
           "illustrator": "株式会社HIKE / Trigono"
-        }
-      ],
-      "type": "support",
-      "subtype": "staff",
-      "limited": true,
-      "colors": [],
-      "tags": [],
-      "branches": [],
-      "groups": [],
-      "text": "このカードは、自分の手札がこのカードを含まずに1枚以上なければ使えない。\n\n自分の手札すべてをデッキに戻してシャッフルする。そして自分のデッキを5枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
-      "mentions": []
-    },
-    {
-      "number": "hSD01-017_02",
-      "name": {
-        "ja": "マネちゃん"
-      },
-      "variants": [
-        {
-          "id": "hSD01-017_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "951",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hSD01-017_02_C.png",
-          "products": [
-            "hBP04"
-          ],
-          "illustrator": "こまいぬ"
-        },
-        {
-          "id": "hSD01-017_02:S",
-          "label": "S",
-          "rarity": "S",
-          "officialId": "1058",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hSD01-017_02_S.png",
-          "products": [
-            "hBP04"
-          ]
         }
       ],
       "type": "support",

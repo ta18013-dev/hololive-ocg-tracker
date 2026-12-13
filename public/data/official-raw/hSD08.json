@@ -2,7 +2,7 @@
   "expansion": "hSD08",
   "name": "スタートデッキ 白 天音かなた",
   "total": 17,
-  "fetchedAt": "2026-12-08T06:49:04.754Z",
+  "fetchedAt": "2026-12-13T19:10:00.568Z",
   "items": [
     {
       "id": "1138",
@@ -147,15 +147,6 @@
       "name": "ホロライブ4期生",
       "imageFile": "hBP03-093_U_02.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD08/hBP03-093_U_02.png"
-    },
-    {
-      "id": "1145",
-      "number": "hSD01-016_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "春先のどか",
-      "imageFile": "hSD01-016_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD08/hSD01-016_02_C.png"
     }
   ]
 }

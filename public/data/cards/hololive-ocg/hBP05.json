@@ -4149,35 +4149,6 @@
       "mentions": []
     },
     {
-      "number": "hBP05-074_02",
-      "name": {
-        "ja": "フレンドリーパソコン"
-      },
-      "variants": [
-        {
-          "id": "hBP05-074_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1768",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hBP05-074_02_C.png",
-          "products": [
-            "hSD12",
-            "hSD13"
-          ],
-          "illustrator": "risumi"
-        }
-      ],
-      "type": "support",
-      "subtype": "item",
-      "limited": false,
-      "colors": [],
-      "tags": [],
-      "branches": [],
-      "groups": [],
-      "text": "自分のデッキから、エクストラ「このホロメンはデッキに何枚でも入れられる」を持つDebutホロメン1～2枚を公開し、ステージに出す。そしてデッキをシャッフルする。Debutホロメンを2枚出したなら、さらに、自分の手札1枚をデッキの下に戻す。",
-      "mentions": []
-    },
-    {
       "number": "hBP05-075",
       "name": {
         "ja": "牛丼"
@@ -4377,62 +4348,6 @@
             "hBP05"
           ],
           "illustrator": "さかなへん"
-        }
-      ],
-      "type": "support",
-      "subtype": "event",
-      "limited": true,
-      "colors": [],
-      "tags": [],
-      "branches": [],
-      "groups": [],
-      "text": "自分のデッキを2枚引く。その後、直前の相手のターンに自分のホロメンがダウンしていて、自分のライフが相手のライフより少ないなら、アーカイブのエール1枚を自分のホロメン1人に送る。\n\nLIMITED:ターンに1枚しか使えない。",
-      "mentions": []
-    },
-    {
-      "number": "hBP05-079_01",
-      "name": {
-        "ja": "み俺恥"
-      },
-      "variants": [
-        {
-          "id": "hBP05-079_01:P",
-          "label": "P",
-          "rarity": "P",
-          "officialId": "1411",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP05-079_01_P.png",
-          "products": [
-            "hPR"
-          ],
-          "illustrator": "ろぼくろ / roboqlo"
-        }
-      ],
-      "type": "support",
-      "subtype": "event",
-      "limited": true,
-      "colors": [],
-      "tags": [],
-      "branches": [],
-      "groups": [],
-      "text": "自分のデッキを2枚引く。その後、直前の相手のターンに自分のホロメンがダウンしていて、自分のライフが相手のライフより少ないなら、アーカイブのエール1枚を自分のホロメン1人に送る。\n\nLIMITED:ターンに1枚しか使えない。",
-      "mentions": []
-    },
-    {
-      "number": "hBP05-079_02",
-      "name": {
-        "ja": "み俺恥"
-      },
-      "variants": [
-        {
-          "id": "hBP05-079_02:P",
-          "label": "P",
-          "rarity": "P",
-          "officialId": "1412",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP05-079_02_P.png",
-          "products": [
-            "hPR"
-          ],
-          "illustrator": "もちみこ"
         }
       ],
       "type": "support",

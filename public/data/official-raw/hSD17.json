@@ -2,17 +2,8 @@
   "expansion": "hSD17",
   "name": "ライブスタートデッキ 星街すいせい",
   "total": 17,
-  "fetchedAt": "2026-12-08T06:46:24.823Z",
+  "fetchedAt": "2026-12-13T19:07:20.788Z",
   "items": [
-    {
-      "id": "2108",
-      "number": "hBP01-104_05",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ふつうのパソコン",
-      "imageFile": "hBP01-104_05_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD17/hBP01-104_05_C.png"
-    },
     {
       "id": "2098",
       "number": "hSD17-001",

@@ -272,5 +272,49 @@
     ],
     "officialId": "1134",
     "fetchedAt": "2026-12-08T07:45:28.025Z"
+  },
+  "hY06-015": {
+    "name": "黄エール",
+    "number": "hY06-015",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "HASU",
+    "officialId": "3202",
+    "fetchedAt": "2026-12-13T19:19:21.475Z"
+  },
+  "hY06-016": {
+    "name": "黄エール",
+    "number": "hY06-016",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "kappe(ひらやま)",
+    "officialId": "3203",
+    "fetchedAt": "2026-12-13T19:19:23.798Z"
   }
 }

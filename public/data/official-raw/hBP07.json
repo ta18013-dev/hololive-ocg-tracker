@@ -2,89 +2,8 @@
   "expansion": "hBP07",
   "name": "ブースターパック「ディーヴァフィーバー」",
   "total": 249,
-  "fetchedAt": "2026-12-08T06:47:17.600Z",
+  "fetchedAt": "2026-12-13T19:08:13.482Z",
   "items": [
-    {
-      "id": "1897",
-      "number": "hBP01-024_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ベスティア・ゼータ",
-      "imageFile": "hBP01-024_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP01-024_02_C.png"
-    },
-    {
-      "id": "1898",
-      "number": "hBP01-044_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "AZKi",
-      "imageFile": "hBP01-044_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP01-044_02_C.png"
-    },
-    {
-      "id": "1902",
-      "number": "hBP01-092_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "オーロ・クロニー",
-      "imageFile": "hBP01-092_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP01-092_02_C.png"
-    },
-    {
-      "id": "1899",
-      "number": "hBP02-024_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "大神ミオ",
-      "imageFile": "hBP02-024_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP02-024_02_C.png"
-    },
-    {
-      "id": "1901",
-      "number": "hBP03-031_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "赤井はあと",
-      "imageFile": "hBP03-031_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP03-031_02_C.png"
-    },
-    {
-      "id": "1905",
-      "number": "hBP03-067_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "角巻わため",
-      "imageFile": "hBP03-067_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP03-067_02_C.png"
-    },
-    {
-      "id": "1903",
-      "number": "hBP04-050_03",
-      "rarity": "C",
-      "suffix": "",
-      "name": "シオリ・ノヴェラ",
-      "imageFile": "hBP04-050_03_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP04-050_03_C.png"
-    },
-    {
-      "id": "1904",
-      "number": "hBP04-054_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ラプラス・ダークネス",
-      "imageFile": "hBP04-054_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP04-054_02_C.png"
-    },
-    {
-      "id": "1906",
-      "number": "hBP04-083_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "桃鈴ねね",
-      "imageFile": "hBP04-083_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP04-083_02_C.png"
-    },
     {
       "id": "1787",
       "number": "hBP07-001",
@@ -1076,24 +995,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP07-110_C.png"
     },
     {
-      "id": "1900",
-      "number": "hSD10-002_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "輪堂千速",
-      "imageFile": "hSD10-002_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hSD10-002_02_C.png"
-    },
-    {
-      "id": "1907",
-      "number": "hSD11-002_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "虎金妃笑虎",
-      "imageFile": "hSD11-002_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hSD11-002_02_C.png"
-    },
-    {
       "id": "165",
       "number": "hBP01-124",
       "rarity": "C",
@@ -1121,15 +1022,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-112_U.png"
     },
     {
-      "id": "1468",
-      "number": "hSD10-013_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ふぐ太郎",
-      "imageFile": "hSD10-013_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hSD10-013_02_C.png"
-    },
-    {
       "id": "2020",
       "number": "hBP01-024",
       "rarity": "HR",
@@ -1155,15 +1047,6 @@
       "name": "オーロ・クロニー",
       "imageFile": "hBP01-092_HR.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP01-092_HR.png"
-    },
-    {
-      "id": "2022",
-      "number": "hBP03-025_02",
-      "rarity": "HR",
-      "suffix": "",
-      "name": "さくらみこ",
-      "imageFile": "hBP03-025_02_HR.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP03-025_02_HR.png"
     },
     {
       "id": "2025",

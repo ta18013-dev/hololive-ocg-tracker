@@ -370,5 +370,71 @@
     "illustrator": "ソじま/株式会社アイエヌオー",
     "officialId": "1165",
     "fetchedAt": "2026-12-08T07:52:37.295Z"
+  },
+  "hY04-018": {
+    "name": "青エール",
+    "number": "hY04-018",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "HASU",
+    "officialId": "3198",
+    "fetchedAt": "2026-12-13T19:19:11.632Z"
+  },
+  "hY04-019": {
+    "name": "青エール",
+    "number": "hY04-019",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "二十日／HATSUKA",
+    "officialId": "3199",
+    "fetchedAt": "2026-12-13T19:19:13.992Z"
+  },
+  "hY04-020": {
+    "name": "青エール",
+    "number": "hY04-020",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "青"
+    ],
+    "illustrator": "めめんち",
+    "officialId": "3200",
+    "fetchedAt": "2026-12-13T19:19:16.547Z"
   }
 }

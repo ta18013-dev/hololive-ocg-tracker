@@ -2,7 +2,7 @@
   "expansion": "hBP04",
   "name": "ブースターパック「キュリアスユニバース」",
   "total": 225,
-  "fetchedAt": "2026-12-08T06:49:53.797Z",
+  "fetchedAt": "2026-12-13T19:10:50.133Z",
   "items": [
     {
       "id": "861",
@@ -815,15 +815,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-090_U.png"
     },
     {
-      "id": "954",
-      "number": "hBP04-091",
-      "rarity": "U",
-      "suffix": "",
-      "name": "限界飯",
-      "imageFile": "hBP04-091_U.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-091_U.png"
-    },
-    {
       "id": "955",
       "number": "hBP04-092",
       "rarity": "U",
@@ -932,6 +923,15 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-104_C.png"
     },
     {
+      "id": "954",
+      "number": "hBP04-091",
+      "rarity": "U",
+      "suffix": "",
+      "name": "限界飯",
+      "imageFile": "hBP04-091_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-091_U.png"
+    },
+    {
       "id": "960",
       "number": "hBP04-096",
       "rarity": "U",
@@ -957,24 +957,6 @@
       "name": "雪民",
       "imageFile": "hBP04-106_U.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-106_U.png"
-    },
-    {
-      "id": "959",
-      "number": "hBP02-084_02",
-      "rarity": "U",
-      "suffix": "",
-      "name": "みっころね24",
-      "imageFile": "hBP02-084_02_U.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP02-084_02_U.png"
-    },
-    {
-      "id": "1066",
-      "number": "hBP02-084_02",
-      "rarity": "SR",
-      "suffix": "",
-      "name": "みっころね24",
-      "imageFile": "hBP02-084_02_SR.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP02-084_02_SR.png"
     },
     {
       "id": "971",
@@ -1956,24 +1938,6 @@
       "name": "雪民",
       "imageFile": "hBP04-106_S.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-106_S.png"
-    },
-    {
-      "id": "951",
-      "number": "hSD01-017_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "マネちゃん",
-      "imageFile": "hSD01-017_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hSD01-017_02_C.png"
-    },
-    {
-      "id": "1058",
-      "number": "hSD01-017_02",
-      "rarity": "S",
-      "suffix": "",
-      "name": "マネちゃん",
-      "imageFile": "hSD01-017_02_S.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hSD01-017_02_S.png"
     },
     {
       "id": "1082",

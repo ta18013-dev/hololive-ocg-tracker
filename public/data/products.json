@@ -1,4 +1,11 @@
 {
+  "hBP10": {
+    "name": "ブースターパック グローリー・エコー",
+    "category": "booster",
+    "subcategory": "regular",
+    "officialCategory": "BOOSTERS",
+    "releaseDate": "2026-12-18"
+  },
   "hSD20": {
     "name": "スタートデッキ アソビ★まわり隊！推し 百灯キョーコ",
     "category": "deck",

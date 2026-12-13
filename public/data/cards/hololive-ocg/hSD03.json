@@ -94,45 +94,6 @@
       "artist": "猫又おかゆ"
     },
     {
-      "number": "hSD03-002_02",
-      "name": {
-        "ja": "猫又おかゆ"
-      },
-      "variants": [
-        {
-          "id": "hSD03-002_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1259",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hSD03-002_02_C.png",
-          "products": [
-            "hBP05"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "blue"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 100,
-      "tags": [
-        "#JP",
-        "#ゲーマーズ",
-        "#ケモミミ"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gamers"
-      ],
-      "text": "アーツ：◇もぐもぐ～おかゆ～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "猫又おかゆ"
-    },
-    {
       "number": "hSD03-003",
       "name": {
         "ja": "猫又おかゆ"

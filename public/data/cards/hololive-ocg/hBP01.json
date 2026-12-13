@@ -1086,45 +1086,6 @@
       "artist": "ときのそら"
     },
     {
-      "number": "hBP01-022_02",
-      "name": {
-        "ja": "ときのそら"
-      },
-      "variants": [
-        {
-          "id": "hBP01-022_02:P",
-          "label": "P",
-          "rarity": "P",
-          "officialId": "2032",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-022_02_P.png",
-          "products": [
-            "hPR"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "white"
-      ],
-      "bloomLevel": "1st",
-      "hp": 110,
-      "tags": [
-        "#JP",
-        "#0期生",
-        "#歌"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-0"
-      ],
-      "text": "キーワード：ブルームエフェクト楽しむ準備はできてる！？　\n自分のデッキを1枚引く。\nアーツ：◇最高の一日にしようね♪　40",
-      "mentions": [],
-      "artist": "ときのそら"
-    },
-    {
       "number": "hBP01-023",
       "name": {
         "ja": "ときのそら"
@@ -1208,44 +1169,6 @@
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-024_P.png",
           "products": [
             "hPR"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "white"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 100,
-      "tags": [
-        "#ID",
-        "#ID3期生"
-      ],
-      "branches": [
-        "id"
-      ],
-      "groups": [
-        "id-gen-3"
-      ],
-      "text": "アーツ：◇ミッションスタート　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "ベスティア・ゼータ"
-    },
-    {
-      "number": "hBP01-024_02",
-      "name": {
-        "ja": "ベスティア・ゼータ"
-      },
-      "variants": [
-        {
-          "id": "hBP01-024_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1897",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP01-024_02_C.png",
-          "products": [
-            "hBP07"
           ]
         }
       ],
@@ -1676,6 +1599,17 @@
           ]
         },
         {
+          "id": "hBP01-032:C:03",
+          "label": "C パラレル03",
+          "rarity": "C",
+          "suffix": "03",
+          "officialId": "3182",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP01-032_C_03.png",
+          "products": [
+            "hBP10"
+          ]
+        },
+        {
           "id": "hBP01-032:HR",
           "label": "HR",
           "rarity": "HR",
@@ -1693,46 +1627,6 @@
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-032_P.png",
           "products": [
             "hPR"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "green"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 100,
-      "tags": [
-        "#JP",
-        "#1期生",
-        "#ハーフエルフ",
-        "#お酒"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-1"
-      ],
-      "text": "アーツ：◇アロ～ナ！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "アキ・ローゼンタール"
-    },
-    {
-      "number": "hBP01-032_02",
-      "name": {
-        "ja": "アキ・ローゼンタール"
-      },
-      "variants": [
-        {
-          "id": "hBP01-032_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1254",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-032_02_C.png",
-          "products": [
-            "hBP05"
           ]
         }
       ],
@@ -2020,6 +1914,17 @@
           ]
         },
         {
+          "id": "hBP01-038:C:03",
+          "label": "C パラレル03",
+          "rarity": "C",
+          "suffix": "03",
+          "officialId": "3183",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP01-038_C_03.png",
+          "products": [
+            "hBP10"
+          ]
+        },
+        {
           "id": "hBP01-038:P",
           "label": "P",
           "rarity": "P",
@@ -2027,45 +1932,6 @@
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-038_P.png",
           "products": [
             "hPR"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "green"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 90,
-      "tags": [
-        "#JP",
-        "#3期生",
-        "#ケモミミ"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-3"
-      ],
-      "text": "アーツ：緑こんぺこー！　20+\nサイコロを1回振れる:偶数の時、このアーツ+20。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "兎田ぺこら"
-    },
-    {
-      "number": "hBP01-038_02",
-      "name": {
-        "ja": "兎田ぺこら"
-      },
-      "variants": [
-        {
-          "id": "hBP01-038_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1255",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-038_02_C.png",
-          "products": [
-            "hBP05"
           ]
         }
       ],
@@ -2467,45 +2333,6 @@
       "artist": "AZKi"
     },
     {
-      "number": "hBP01-044_02",
-      "name": {
-        "ja": "AZKi"
-      },
-      "variants": [
-        {
-          "id": "hBP01-044_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1898",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP01-044_02_C.png",
-          "products": [
-            "hBP07"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "green"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 100,
-      "tags": [
-        "#JP",
-        "#0期生",
-        "#歌"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-0"
-      ],
-      "text": "アーツ：◇こんあずき～　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "AZKi"
-    },
-    {
       "number": "hBP01-045",
       "name": {
         "ja": "AZKi"
@@ -2691,44 +2518,6 @@
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-048_P.png",
           "products": [
             "hPR"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "green"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 120,
-      "tags": [
-        "#JP",
-        "#秘密結社holoX"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "holox"
-      ],
-      "text": "アーツ：◇皆殿、風真いろはでござる～　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "風真いろは"
-    },
-    {
-      "number": "hBP01-048_03",
-      "name": {
-        "ja": "風真いろは"
-      },
-      "variants": [
-        {
-          "id": "hBP01-048_03:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1583",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP01-048_03_C.png",
-          "products": [
-            "hBP06"
           ]
         }
       ],
@@ -2983,45 +2772,6 @@
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-052_P.png",
           "products": [
             "hPR"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "green"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 70,
-      "tags": [
-        "#ID",
-        "#ID1期生",
-        "#絵"
-      ],
-      "branches": [
-        "id"
-      ],
-      "groups": [
-        "id-gen-1"
-      ],
-      "text": "アーツ：◇スラマッパギ！　10\n自分のステージのエール1枚を、自分の#IDを持つホロメンに付け替えられる。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "アイラニ・イオフィフティーン"
-    },
-    {
-      "number": "hBP01-052_02",
-      "name": {
-        "ja": "アイラニ・イオフィフティーン"
-      },
-      "variants": [
-        {
-          "id": "hBP01-052_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1256",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-052_02_C.png",
-          "products": [
-            "hBP05"
           ]
         }
       ],
@@ -3987,45 +3737,6 @@
       "artist": "尾丸ポルカ"
     },
     {
-      "number": "hBP01-068_02",
-      "name": {
-        "ja": "尾丸ポルカ"
-      },
-      "variants": [
-        {
-          "id": "hBP01-068_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1257",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-068_02_C.png",
-          "products": [
-            "hBP05"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "red"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 70,
-      "tags": [
-        "#JP",
-        "#5期生",
-        "#ケモミミ"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-5"
-      ],
-      "text": "アーツ：◇ポルカおるよ！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "尾丸ポルカ"
-    },
-    {
       "number": "hBP01-069",
       "name": {
         "ja": "尾丸ポルカ"
@@ -4294,45 +4005,6 @@
       "artist": "ハコス・ベールズ"
     },
     {
-      "number": "hBP01-072_02",
-      "name": {
-        "ja": "ハコス・ベールズ"
-      },
-      "variants": [
-        {
-          "id": "hBP01-072_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1586",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP01-072_02_C.png",
-          "products": [
-            "hBP06"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "red"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 80,
-      "tags": [
-        "#EN",
-        "#Promise",
-        "#ケモミミ"
-      ],
-      "branches": [
-        "en"
-      ],
-      "groups": [
-        "promise"
-      ],
-      "text": "アーツ：◇WAZZUP!!　20\nこのホロメンに赤エールが付いているなら、サイコロを1回振れる:奇数なら、相手のコラボホロメンに特殊ダメージ20を与える。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "ハコス・ベールズ"
-    },
-    {
       "number": "hBP01-073",
       "name": {
         "ja": "ハコス・ベールズ"
@@ -4538,45 +4210,6 @@
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-076_P_2.png",
           "products": [
             "hPR"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "blue"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 90,
-      "tags": [
-        "#JP",
-        "#0期生",
-        "#歌"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-0"
-      ],
-      "text": "アーツ：◇スターの原石　20\n相手のバックホロメン1人に特殊ダメージ10を与える（ダウンしても相手のライフは減らない）。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "星街すいせい"
-    },
-    {
-      "number": "hBP01-076_02",
-      "name": {
-        "ja": "星街すいせい"
-      },
-      "variants": [
-        {
-          "id": "hBP01-076_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1258",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-076_02_C.png",
-          "products": [
-            "hBP05"
           ]
         }
       ],
@@ -4869,46 +4502,6 @@
       "artist": "星街すいせい"
     },
     {
-      "number": "hBP01-081_02",
-      "name": {
-        "ja": "星街すいせい"
-      },
-      "variants": [
-        {
-          "id": "hBP01-081_02:SR",
-          "label": "SR",
-          "rarity": "SR",
-          "officialId": "1174",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS01/hBP01-081_02_SR.png",
-          "products": [
-            "hCS01"
-          ],
-          "illustrator": "雪子"
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "blue"
-      ],
-      "bloomLevel": "2nd",
-      "hp": 210,
-      "tags": [
-        "#JP",
-        "#0期生",
-        "#歌"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-0"
-      ],
-      "text": "キーワード：コラボエフェクト空を駆ける光　\n自分のエールデッキの上から1枚を、自分の青ホロメンに送る。\nアーツ：青青青◇輝く彗星　60+赤+50\nこのホロメンの青エール2枚をアーカイブできる:このホロメンに重なっているホロメン1枚につき、このアーツ+60（このアーツは相手のバックホロメンも対象にできる）。",
-      "mentions": [],
-      "artist": "星街すいせい"
-    },
-    {
       "number": "hBP01-082",
       "name": {
         "ja": "こぼ・かなえる"
@@ -4932,44 +4525,6 @@
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-082_P.png",
           "products": [
             "hPR"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "blue"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 100,
-      "tags": [
-        "#ID",
-        "#ID3期生"
-      ],
-      "branches": [
-        "id"
-      ],
-      "groups": [
-        "id-gen-3"
-      ],
-      "text": "アーツ：青ぼこぼこぼこぼ　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "こぼ・かなえる"
-    },
-    {
-      "number": "hBP01-082_02",
-      "name": {
-        "ja": "こぼ・かなえる"
-      },
-      "variants": [
-        {
-          "id": "hBP01-082_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1260",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-082_02_C.png",
-          "products": [
-            "hBP05"
           ]
         }
       ],
@@ -5280,45 +4835,6 @@
       "artist": "ムーナ・ホシノヴァ"
     },
     {
-      "number": "hBP01-088_02",
-      "name": {
-        "ja": "ムーナ・ホシノヴァ"
-      },
-      "variants": [
-        {
-          "id": "hBP01-088_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1588",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP01-088_02_C.png",
-          "products": [
-            "hBP06"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "blue"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 90,
-      "tags": [
-        "#ID",
-        "#ID1期生",
-        "#歌"
-      ],
-      "branches": [
-        "id"
-      ],
-      "groups": [
-        "id-gen-1"
-      ],
-      "text": "アーツ：青ムーン ムーン ムーナだよ！　10\nサイコロを1回振れる:偶数なら、相手のバックホロメン1人に特殊ダメージ20を与える。ただし、ダウンしても相手のライフは減らない。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "ムーナ・ホシノヴァ"
-    },
-    {
       "number": "hBP01-089",
       "name": {
         "ja": "ムーナ・ホシノヴァ"
@@ -5524,44 +5040,6 @@
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-092_P.png",
           "products": [
             "hPR"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "blue"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 70,
-      "tags": [
-        "#EN",
-        "#Promise"
-      ],
-      "branches": [
-        "en"
-      ],
-      "groups": [
-        "promise"
-      ],
-      "text": "アーツ：青クロにちは～　10\nこのホロメンのエール1枚を、自分の他の#Promiseを持つホロメンに付け替えられる。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "オーロ・クロニー"
-    },
-    {
-      "number": "hBP01-092_02",
-      "name": {
-        "ja": "オーロ・クロニー"
-      },
-      "variants": [
-        {
-          "id": "hBP01-092_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1902",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP01-092_02_C.png",
-          "products": [
-            "hBP07"
           ]
         }
       ],
@@ -6160,174 +5638,6 @@
       "branches": [],
       "groups": [],
       "text": "自分のデッキから、Debutホロメン1枚を公開し、ステージに出す。そしてデッキをシャッフルする。",
-      "mentions": []
-    },
-    {
-      "number": "hBP01-104_02",
-      "name": {
-        "ja": "ふつうのパソコン"
-      },
-      "variants": [
-        {
-          "id": "hBP01-104_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "2076",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hBP01-104_02_C.png",
-          "products": [
-            "hSD14"
-          ],
-          "illustrator": "イマフク"
-        }
-      ],
-      "type": "support",
-      "subtype": "item",
-      "limited": false,
-      "colors": [],
-      "tags": [],
-      "branches": [],
-      "groups": [],
-      "text": "自分のデッキから、Debutホロメン１枚を公開し、ステージに出す。そしてデッキをシャッフルする。",
-      "mentions": []
-    },
-    {
-      "number": "hBP01-104_03",
-      "name": {
-        "ja": "ふつうのパソコン"
-      },
-      "variants": [
-        {
-          "id": "hBP01-104_03:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "2087",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD15/hBP01-104_03_C.png",
-          "products": [
-            "hSD15"
-          ],
-          "illustrator": "瞭"
-        }
-      ],
-      "type": "support",
-      "subtype": "item",
-      "limited": false,
-      "colors": [],
-      "tags": [],
-      "branches": [],
-      "groups": [],
-      "text": "自分のデッキから、Debutホロメン１枚を公開し、ステージに出す。そしてデッキをシャッフルする。",
-      "mentions": []
-    },
-    {
-      "number": "hBP01-104_04",
-      "name": {
-        "ja": "ふつうのパソコン"
-      },
-      "variants": [
-        {
-          "id": "hBP01-104_04:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "2097",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD16/hBP01-104_04_C.png",
-          "products": [
-            "hSD16"
-          ],
-          "illustrator": "瞭"
-        }
-      ],
-      "type": "support",
-      "subtype": "item",
-      "limited": false,
-      "colors": [],
-      "tags": [],
-      "branches": [],
-      "groups": [],
-      "text": "自分のデッキから、Debutホロメン１枚を公開し、ステージに出す。そしてデッキをシャッフルする。",
-      "mentions": []
-    },
-    {
-      "number": "hBP01-104_05",
-      "name": {
-        "ja": "ふつうのパソコン"
-      },
-      "variants": [
-        {
-          "id": "hBP01-104_05:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "2108",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD17/hBP01-104_05_C.png",
-          "products": [
-            "hSD17"
-          ],
-          "illustrator": "瞭"
-        }
-      ],
-      "type": "support",
-      "subtype": "item",
-      "limited": false,
-      "colors": [],
-      "tags": [],
-      "branches": [],
-      "groups": [],
-      "text": "自分のデッキから、Debutホロメン１枚を公開し、ステージに出す。そしてデッキをシャッフルする。",
-      "mentions": []
-    },
-    {
-      "number": "hBP01-104_06",
-      "name": {
-        "ja": "ふつうのパソコン"
-      },
-      "variants": [
-        {
-          "id": "hBP01-104_06:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "2118",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD18/hBP01-104_06_C.png",
-          "products": [
-            "hSD18"
-          ],
-          "illustrator": "瞭"
-        }
-      ],
-      "type": "support",
-      "subtype": "item",
-      "limited": false,
-      "colors": [],
-      "tags": [],
-      "branches": [],
-      "groups": [],
-      "text": "自分のデッキから、Debutホロメン１枚を公開し、ステージに出す。そしてデッキをシャッフルする。",
-      "mentions": []
-    },
-    {
-      "number": "hBP01-104_07",
-      "name": {
-        "ja": "ふつうのパソコン"
-      },
-      "variants": [
-        {
-          "id": "hBP01-104_07:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "2129",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD19/hBP01-104_07_C.png",
-          "products": [
-            "hSD19"
-          ],
-          "illustrator": "瞭"
-        }
-      ],
-      "type": "support",
-      "subtype": "item",
-      "limited": false,
-      "colors": [],
-      "tags": [],
-      "branches": [],
-      "groups": [],
-      "text": "自分のデッキから、Debutホロメン１枚を公開し、ステージに出す。そしてデッキをシャッフルする。",
       "mentions": []
     },
     {

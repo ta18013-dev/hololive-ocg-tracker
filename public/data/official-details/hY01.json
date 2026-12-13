@@ -335,5 +335,93 @@
     ],
     "officialId": "1128",
     "fetchedAt": "2026-12-08T07:44:51.969Z"
+  },
+  "hY01-018": {
+    "name": "白エール",
+    "number": "hY01-018",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "二十日／HATSUKA",
+    "officialId": "3192",
+    "fetchedAt": "2026-12-13T19:18:57.214Z"
+  },
+  "hY01-019": {
+    "name": "白エール",
+    "number": "hY01-019",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "めめんち",
+    "officialId": "3193",
+    "fetchedAt": "2026-12-13T19:18:59.528Z"
+  },
+  "hY01-020": {
+    "name": "白エール",
+    "number": "hY01-020",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "二十日／HATSUKA",
+    "officialId": "3194",
+    "fetchedAt": "2026-12-13T19:19:01.860Z"
+  },
+  "hY01-021": {
+    "name": "白エール",
+    "number": "hY01-021",
+    "rarity": "P",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hPR",
+        "name": "PRカード",
+        "officialCategory": "PRカード"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "二十日／HATSUKA",
+    "officialId": "3195",
+    "fetchedAt": "2026-12-13T19:19:04.413Z"
   }
 }

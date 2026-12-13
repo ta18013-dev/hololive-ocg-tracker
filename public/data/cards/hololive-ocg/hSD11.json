@@ -50,6 +50,17 @@
           ]
         },
         {
+          "id": "hSD11-002:C:03",
+          "label": "C パラレル03",
+          "rarity": "C",
+          "suffix": "03",
+          "officialId": "3189",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hSD11-002_C_03.png",
+          "products": [
+            "hBP10"
+          ]
+        },
+        {
           "id": "hSD11-002:P",
           "label": "P",
           "rarity": "P",
@@ -78,118 +89,6 @@
       ],
       "text": "アーツ：◇ニコたんが～来たァー！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
       "mentions": [],
-      "artist": "虎金妃笑虎"
-    },
-    {
-      "number": "hSD11-002_02",
-      "name": {
-        "ja": "虎金妃笑虎"
-      },
-      "variants": [
-        {
-          "id": "hSD11-002_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1907",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hSD11-002_02_C.png",
-          "products": [
-            "hBP07"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "yellow"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 130,
-      "tags": [
-        "#DEV_IS",
-        "#FLOW GLOW"
-      ],
-      "branches": [],
-      "groups": [
-        "flow-glow"
-      ],
-      "text": "アーツ：◇ニコたんが～来たァー！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "虎金妃笑虎"
-    },
-    {
-      "number": "hSD11-003_C",
-      "name": {
-        "ja": "虎金妃笑虎"
-      },
-      "variants": [
-        {
-          "id": "hSD11-003_C:re",
-          "label": "re",
-          "rarity": "re",
-          "officialId": "1471",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-003_C_re.png",
-          "products": [
-            "hSD11"
-          ],
-          "illustrator": "Whoami"
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "yellow"
-      ],
-      "bloomLevel": "1st",
-      "hp": 180,
-      "tags": [
-        "#DEV_IS",
-        "#FLOW GLOW"
-      ],
-      "branches": [],
-      "groups": [
-        "flow-glow"
-      ],
-      "text": "アーツ：◇◇にこと出会えたの何かのキセキ　50\nアーツ：◇◇◇期待せよ 牙で噛まれちゃうシゲキ　80",
-      "mentions": [],
-      "artist": "虎金妃笑虎"
-    },
-    {
-      "number": "hSD11-004_U",
-      "name": {
-        "ja": "虎金妃笑虎"
-      },
-      "variants": [
-        {
-          "id": "hSD11-004_U:re",
-          "label": "re",
-          "rarity": "re",
-          "officialId": "1472",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-004_U_re.png",
-          "products": [
-            "hSD11"
-          ],
-          "illustrator": "猫山 桜梨"
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "yellow"
-      ],
-      "bloomLevel": "1st",
-      "hp": 150,
-      "tags": [
-        "#DEV_IS",
-        "#FLOW GLOW"
-      ],
-      "branches": [],
-      "groups": [
-        "flow-glow"
-      ],
-      "text": "キーワード：ブルームエフェクト人を笑顔にするためならば　\n自分のステージのエール2枚をアーカイブできる:自分のアーカイブの〈虎金妃笑虎〉1枚を手札に戻す。\nアーツ：黄◇自分の人生すらも捧げられる　30\n自分のエールデッキの上から1枚を自分の〈虎金妃笑虎〉に送れる。",
-      "mentions": [
-        "虎金妃笑虎"
-      ],
       "artist": "虎金妃笑虎"
     },
     {
@@ -303,6 +202,17 @@
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hSD11-007_C_02.png",
           "products": [
             "hBP08"
+          ]
+        },
+        {
+          "id": "hSD11-007:C:03",
+          "label": "C パラレル03",
+          "rarity": "C",
+          "suffix": "03",
+          "officialId": "3190",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hSD11-007_C_03.png",
+          "products": [
+            "hBP10"
           ]
         },
         {

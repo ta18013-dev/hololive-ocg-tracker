@@ -2,17 +2,8 @@
   "expansion": "hSD16",
   "name": "ライブスタートデッキ さくらみこ",
   "total": 17,
-  "fetchedAt": "2026-12-08T06:46:19.352Z",
+  "fetchedAt": "2026-12-13T19:07:15.229Z",
   "items": [
-    {
-      "id": "2097",
-      "number": "hBP01-104_04",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ふつうのパソコン",
-      "imageFile": "hBP01-104_04_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD16/hBP01-104_04_C.png"
-    },
     {
       "id": "2088",
       "number": "hSD16-001",

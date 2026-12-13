@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-08",
+  "dataVersion": "2026-12-13",
   "games": [
     {
       "id": "hololive-ocg",
@@ -54,6 +54,11 @@
           "id": "hBP09",
           "name": "ブースターパック「ボリュームヴォルテックス」",
           "file": "cards/hololive-ocg/hBP09.json"
+        },
+        {
+          "id": "hBP10",
+          "name": "ブースターパック グローリー・エコー",
+          "file": "cards/hololive-ocg/hBP10.json"
         },
         {
           "id": "hEB01",

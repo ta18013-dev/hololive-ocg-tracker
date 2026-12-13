@@ -94,45 +94,6 @@
       "artist": "百鬼あやめ"
     },
     {
-      "number": "hSD02-002_02",
-      "name": {
-        "ja": "百鬼あやめ"
-      },
-      "variants": [
-        {
-          "id": "hSD02-002_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1585",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hSD02-002_02_C.png",
-          "products": [
-            "hBP06"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "red"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 90,
-      "tags": [
-        "#JP",
-        "#2期生",
-        "#シューター"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-2"
-      ],
-      "text": "アーツ：赤こんなきり～　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "百鬼あやめ"
-    },
-    {
       "number": "hSD02-003",
       "name": {
         "ja": "百鬼あやめ"
@@ -382,45 +343,6 @@
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hSD02-007_U_02.png",
           "products": [
             "hEB01"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "red"
-      ],
-      "bloomLevel": "1st",
-      "hp": 120,
-      "tags": [
-        "#JP",
-        "#2期生",
-        "#シューター"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-2"
-      ],
-      "text": "キーワード：ブルームエフェクトどーっちどっち♪　\nDebutからBloomした時、自分のデッキの上から2枚を見る。その中から、1枚を公開し、手札に加える。そして残ったカードをアーカイブする。\nアーツ：◇輝いた余を見逃さないでね～～！！　30",
-      "mentions": [],
-      "artist": "百鬼あやめ"
-    },
-    {
-      "number": "hSD02-007_02",
-      "name": {
-        "ja": "百鬼あやめ"
-      },
-      "variants": [
-        {
-          "id": "hSD02-007_02:P",
-          "label": "P",
-          "rarity": "P",
-          "officialId": "2035",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD02-007_02_P.png",
-          "products": [
-            "hPR"
           ]
         }
       ],

@@ -2,7 +2,7 @@
   "expansion": "hSD13",
   "name": "スタートデッキ 推し Justice",
   "total": 25,
-  "fetchedAt": "2026-12-08T06:47:28.802Z",
+  "fetchedAt": "2026-12-13T19:08:24.755Z",
   "items": [
     {
       "id": "1769",
@@ -183,15 +183,6 @@
       "name": "凸待ち",
       "imageFile": "hBP03-088_U.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-088_U.png"
-    },
-    {
-      "id": "1768",
-      "number": "hBP05-074_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "フレンドリーパソコン",
-      "imageFile": "hBP05-074_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD12/hBP05-074_02_C.png"
     },
     {
       "id": "16",

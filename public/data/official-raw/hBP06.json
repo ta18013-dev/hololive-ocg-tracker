@@ -2,107 +2,8 @@
   "expansion": "hBP06",
   "name": "ブースターパック「アヤカシヴァーミリオン」",
   "total": 243,
-  "fetchedAt": "2026-12-08T06:48:10.842Z",
+  "fetchedAt": "2026-12-13T19:09:06.384Z",
   "items": [
-    {
-      "id": "1583",
-      "number": "hBP01-048_03",
-      "rarity": "C",
-      "suffix": "",
-      "name": "風真いろは",
-      "imageFile": "hBP01-048_03_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP01-048_03_C.png"
-    },
-    {
-      "id": "1586",
-      "number": "hBP01-072_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ハコス・ベールズ",
-      "imageFile": "hBP01-072_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP01-072_02_C.png"
-    },
-    {
-      "id": "1588",
-      "number": "hBP01-088_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ムーナ・ホシノヴァ",
-      "imageFile": "hBP01-088_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP01-088_02_C.png"
-    },
-    {
-      "id": "1589",
-      "number": "hBP02-054_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "森カリオペ",
-      "imageFile": "hBP02-054_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP02-054_02_C.png"
-    },
-    {
-      "id": "1584",
-      "number": "hBP03-009_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "姫森ルーナ",
-      "imageFile": "hBP03-009_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP03-009_02_C.png"
-    },
-    {
-      "id": "1590",
-      "number": "hBP03-057_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ロボ子さん",
-      "imageFile": "hBP03-057_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP03-057_02_C.png"
-    },
-    {
-      "id": "1591",
-      "number": "hBP03-061_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "戌神ころね",
-      "imageFile": "hBP03-061_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP03-061_02_C.png"
-    },
-    {
-      "id": "1582",
-      "number": "hBP04-016_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ラオーラ・パンテーラ",
-      "imageFile": "hBP04-016_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP04-016_02_C.png"
-    },
-    {
-      "id": "1587",
-      "number": "hBP04-043_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "雪花ラミィ",
-      "imageFile": "hBP04-043_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP04-043_02_C.png"
-    },
-    {
-      "id": "1593",
-      "number": "hBP04-067_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "大空スバル",
-      "imageFile": "hBP04-067_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP04-067_02_C.png"
-    },
-    {
-      "id": "1592",
-      "number": "hBP04-079_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "夏色まつり",
-      "imageFile": "hBP04-079_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP04-079_02_C.png"
-    },
     {
       "id": "1478",
       "number": "hBP06-001",
@@ -1038,15 +939,6 @@
       "name": "スバ友",
       "imageFile": "hBP06-104_C.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP06-104_C.png"
-    },
-    {
-      "id": "1585",
-      "number": "hSD02-002_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "百鬼あやめ",
-      "imageFile": "hSD02-002_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hSD02-002_02_C.png"
     },
     {
       "id": "669",

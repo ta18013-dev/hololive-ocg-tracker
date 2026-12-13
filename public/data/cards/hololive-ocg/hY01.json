@@ -395,6 +395,122 @@
       "groups": [],
       "text": "",
       "mentions": []
+    },
+    {
+      "number": "hY01-018",
+      "name": {
+        "ja": "白エール"
+      },
+      "variants": [
+        {
+          "id": "hY01-018:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3192",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY01-018_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "二十日／HATSUKA"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
+    },
+    {
+      "number": "hY01-019",
+      "name": {
+        "ja": "白エール"
+      },
+      "variants": [
+        {
+          "id": "hY01-019:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3193",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY01-019_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "めめんち"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
+    },
+    {
+      "number": "hY01-020",
+      "name": {
+        "ja": "白エール"
+      },
+      "variants": [
+        {
+          "id": "hY01-020:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3194",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY01-020_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "二十日／HATSUKA"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
+    },
+    {
+      "number": "hY01-021",
+      "name": {
+        "ja": "白エール"
+      },
+      "variants": [
+        {
+          "id": "hY01-021:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3195",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY01-021_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "二十日／HATSUKA"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
     }
   ]
 }

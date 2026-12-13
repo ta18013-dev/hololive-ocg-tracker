@@ -336,6 +336,35 @@
       "groups": [],
       "text": "",
       "mentions": []
+    },
+    {
+      "number": "hY05-015",
+      "name": {
+        "ja": "紫エール"
+      },
+      "variants": [
+        {
+          "id": "hY05-015:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3201",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY05-015_P.png",
+          "products": [
+            "hPR"
+          ],
+          "illustrator": "kappe(ひらやま)"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "purple"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
     }
   ]
 }

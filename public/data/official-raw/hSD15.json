@@ -2,17 +2,8 @@
   "expansion": "hSD15",
   "name": "ライブスタートデッキ 儒烏風亭らでん",
   "total": 17,
-  "fetchedAt": "2026-12-08T06:46:13.827Z",
+  "fetchedAt": "2026-12-13T19:07:09.590Z",
   "items": [
-    {
-      "id": "2087",
-      "number": "hBP01-104_03",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ふつうのパソコン",
-      "imageFile": "hBP01-104_03_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD15/hBP01-104_03_C.png"
-    },
     {
       "id": "2077",
       "number": "hSD15-001",

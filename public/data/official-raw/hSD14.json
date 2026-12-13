@@ -2,17 +2,8 @@
   "expansion": "hSD14",
   "name": "ライブスタートデッキ 白上フブキ",
   "total": 17,
-  "fetchedAt": "2026-12-08T06:46:08.447Z",
+  "fetchedAt": "2026-12-13T19:07:04.170Z",
   "items": [
-    {
-      "id": "2076",
-      "number": "hBP01-104_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ふつうのパソコン",
-      "imageFile": "hBP01-104_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hBP01-104_02_C.png"
-    },
     {
       "id": "2065",
       "number": "hSD14-001",

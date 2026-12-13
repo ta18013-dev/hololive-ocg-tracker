@@ -94,45 +94,6 @@
       "artist": "不知火フレア"
     },
     {
-      "number": "hSD07-002_02",
-      "name": {
-        "ja": "不知火フレア"
-      },
-      "variants": [
-        {
-          "id": "hSD07-002_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1263",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hSD07-002_02_C.png",
-          "products": [
-            "hBP05"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "yellow"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 110,
-      "tags": [
-        "#JP",
-        "#3期生",
-        "#ハーフエルフ"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-3"
-      ],
-      "text": "アーツ：◇こんぬいー！　20\nアーツ：◇◇◇不知火フレアだよ！　60\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "不知火フレア"
-    },
-    {
       "number": "hSD07-003",
       "name": {
         "ja": "不知火フレア"

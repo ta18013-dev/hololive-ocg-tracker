@@ -83,45 +83,6 @@
       "artist": "癒月ちょこ"
     },
     {
-      "number": "hSD04-002_02",
-      "name": {
-        "ja": "癒月ちょこ"
-      },
-      "variants": [
-        {
-          "id": "hSD04-002_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1261",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hSD04-002_02_C.png",
-          "products": [
-            "hBP05"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "purple"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 100,
-      "tags": [
-        "#JP",
-        "#2期生",
-        "#料理"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-2"
-      ],
-      "text": "アーツ：◇魔界の保健医　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "癒月ちょこ"
-    },
-    {
       "number": "hSD04-003",
       "name": {
         "ja": "癒月ちょこ"

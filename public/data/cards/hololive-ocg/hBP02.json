@@ -385,48 +385,6 @@
       "artist": "白上フブキ"
     },
     {
-      "number": "hBP02-008_02",
-      "name": {
-        "ja": "白上フブキ"
-      },
-      "variants": [
-        {
-          "id": "hBP02-008_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1252",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP02-008_02_C.png",
-          "products": [
-            "hBP05"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "white"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 100,
-      "tags": [
-        "#JP",
-        "#1期生",
-        "#ゲーマーズ",
-        "#ケモミミ",
-        "#絵"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-1",
-        "gamers"
-      ],
-      "text": "アーツ：◇こんこんきーつね！　30\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "白上フブキ"
-    },
-    {
       "number": "hBP02-009",
       "name": {
         "ja": "白上フブキ"
@@ -776,49 +734,6 @@
       "artist": "白上フブキ"
     },
     {
-      "number": "hBP02-013_02",
-      "name": {
-        "ja": "白上フブキ"
-      },
-      "variants": [
-        {
-          "id": "hBP02-013_02:SR",
-          "label": "SR",
-          "rarity": "SR",
-          "officialId": "1175",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCS01/hBP02-013_02_SR.png",
-          "products": [
-            "hCS01"
-          ],
-          "illustrator": "雪子"
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "white"
-      ],
-      "bloomLevel": "2nd",
-      "hp": 180,
-      "tags": [
-        "#JP",
-        "#1期生",
-        "#ゲーマーズ",
-        "#ケモミミ",
-        "#絵"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-1",
-        "gamers"
-      ],
-      "text": "キーワード：ギフトみんなと一緒！　\nこのホロメンは、異なるカード名のマスコットを2枚まで付けられる。\nアーツ：白白◇マスコットたちの饗宴　80+紫+50\n自分のステージのマスコット1枚につき、このアーツ+20。",
-      "mentions": [],
-      "artist": "白上フブキ"
-    },
-    {
       "number": "hBP02-014",
       "name": {
         "ja": "白銀ノエル"
@@ -863,45 +778,6 @@
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP02-014_P.png",
           "products": [
             "hPR"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "white"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 130,
-      "tags": [
-        "#JP",
-        "#3期生",
-        "#お酒"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gen-3"
-      ],
-      "text": "アーツ：◇こんまっする～！　20\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "白銀ノエル"
-    },
-    {
-      "number": "hBP02-014_02",
-      "name": {
-        "ja": "白銀ノエル"
-      },
-      "variants": [
-        {
-          "id": "hBP02-014_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1253",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP02-014_02_C.png",
-          "products": [
-            "hBP05"
           ]
         }
       ],
@@ -1643,46 +1519,6 @@
         "gamers"
       ],
       "text": "アーツ：◇うちうち、うちだよ～大神ミオだよ～　10\n自分のステージのエール1枚を自分の#JPを持つホロメンに付け替えられる。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "大神ミオ"
-    },
-    {
-      "number": "hBP02-024_02",
-      "name": {
-        "ja": "大神ミオ"
-      },
-      "variants": [
-        {
-          "id": "hBP02-024_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1899",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP02-024_02_C.png",
-          "products": [
-            "hBP07"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "green"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 90,
-      "tags": [
-        "#JP",
-        "#ゲーマーズ",
-        "#ケモミミ",
-        "#料理"
-      ],
-      "branches": [
-        "jp"
-      ],
-      "groups": [
-        "gamers"
-      ],
-      "text": "アーツ：◇うちうち、うちだよ～大神ミオだよ～　10\n自分のステージのエール1枚を、自分の#JPを持つホロメンに付け替えられる。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
       "mentions": [],
       "artist": "大神ミオ"
     },
@@ -3450,85 +3286,6 @@
       "artist": "森カリオペ"
     },
     {
-      "number": "hBP02-054_02",
-      "name": {
-        "ja": "森カリオペ"
-      },
-      "variants": [
-        {
-          "id": "hBP02-054_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1589",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP02-054_02_C.png",
-          "products": [
-            "hBP06"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "purple"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 90,
-      "tags": [
-        "#EN",
-        "#Myth",
-        "#歌"
-      ],
-      "branches": [
-        "en"
-      ],
-      "groups": [
-        "myth"
-      ],
-      "text": "アーツ：◇グリム・リーパーの第一弟子　30+\n自分のアーカイブにホロメンがあるなら、このアーツ+10。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "森カリオペ"
-    },
-    {
-      "number": "hBP02-054_03",
-      "name": {
-        "ja": "森カリオペ"
-      },
-      "variants": [
-        {
-          "id": "hBP02-054_03:P",
-          "label": "P",
-          "rarity": "P",
-          "officialId": "1737",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP02-054_03_P.png",
-          "products": [
-            "hPR"
-          ],
-          "illustrator": "MON"
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "purple"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 90,
-      "tags": [
-        "#EN",
-        "#Myth",
-        "#歌"
-      ],
-      "branches": [
-        "en"
-      ],
-      "groups": [
-        "myth"
-      ],
-      "text": "アーツ：◇グリム・リーパーの第一弟子　30+\n自分のアーカイブにホロメンがある時、このアーツ+10。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "森カリオペ"
-    },
-    {
       "number": "hBP02-055",
       "name": {
         "ja": "森カリオペ"
@@ -4186,46 +3943,6 @@
         "advent"
       ],
       "text": "アーツ：◇Hiya darlings!　30+\nこのホロメンに赤エールが付いているなら、このアーツ+10。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
-      "mentions": [],
-      "artist": "ネリッサ・レイヴンクロフト"
-    },
-    {
-      "number": "hBP02-065_02",
-      "name": {
-        "ja": "ネリッサ・レイヴンクロフト"
-      },
-      "variants": [
-        {
-          "id": "hBP02-065_02:C",
-          "label": "C",
-          "rarity": "C",
-          "officialId": "1262",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP02-065_02_C.png",
-          "products": [
-            "hBP05"
-          ]
-        }
-      ],
-      "type": "holomem",
-      "limited": false,
-      "colors": [
-        "purple"
-      ],
-      "bloomLevel": "Debut",
-      "hp": 90,
-      "tags": [
-        "#EN",
-        "#Advent",
-        "#歌",
-        "#トリ"
-      ],
-      "branches": [
-        "en"
-      ],
-      "groups": [
-        "advent"
-      ],
-      "text": "アーツ：◇Hiya darlings!　30+\nこのホロメンに赤エールが付いている時、このアーツ+10。\nエクストラ：このホロメンはデッキに何枚でも入れられる",
       "mentions": [],
       "artist": "ネリッサ・レイヴンクロフト"
     },
@@ -5151,44 +4868,6 @@
       "mentions": []
     },
     {
-      "number": "hBP02-084_02",
-      "name": {
-        "ja": "みっころね24"
-      },
-      "variants": [
-        {
-          "id": "hBP02-084_02:SR",
-          "label": "SR",
-          "rarity": "SR",
-          "officialId": "1066",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP02-084_02_SR.png",
-          "products": [
-            "hBP04"
-          ]
-        },
-        {
-          "id": "hBP02-084_02:U",
-          "label": "U",
-          "rarity": "U",
-          "officialId": "959",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP02-084_02_U.png",
-          "products": [
-            "hBP04"
-          ],
-          "illustrator": "成田タメゾウ"
-        }
-      ],
-      "type": "support",
-      "subtype": "event",
-      "limited": true,
-      "colors": [],
-      "tags": [],
-      "branches": [],
-      "groups": [],
-      "text": "自分のデッキを2枚引き、サイコロを1回振る:3か5か6の時、自分のデッキから、Debutホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。2か4の時、自分のデッキを1枚引く。\n\nLIMITED:ターンに1枚しか使えない。",
-      "mentions": []
-    },
-    {
       "number": "hBP02-085",
       "name": {
         "ja": "HOLOLIVE FANTASY"
@@ -5235,34 +4914,6 @@
           "products": [
             "hSD09"
           ]
-        }
-      ],
-      "type": "support",
-      "subtype": "event",
-      "limited": true,
-      "colors": [],
-      "tags": [],
-      "branches": [],
-      "groups": [],
-      "text": "このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#3期生を持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。",
-      "mentions": []
-    },
-    {
-      "number": "hBP02-085_02",
-      "name": {
-        "ja": "HOLOLIVE FANTASY"
-      },
-      "variants": [
-        {
-          "id": "hBP02-085_02:P",
-          "label": "P",
-          "rarity": "P",
-          "officialId": "1164",
-          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP02-085_02_P.png",
-          "products": [
-            "hPR"
-          ],
-          "illustrator": "スライム"
         }
       ],
       "type": "support",

@@ -2,7 +2,7 @@
   "expansion": "hSD09",
   "name": "スタートデッキ 赤 宝鐘マリン",
   "total": 17,
-  "fetchedAt": "2026-12-08T06:49:10.218Z",
+  "fetchedAt": "2026-12-13T19:10:06.106Z",
   "items": [
     {
       "id": "1147",
@@ -147,15 +147,6 @@
       "name": "HOLOLIVE FANTASY",
       "imageFile": "hBP02-085_U_02.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD09/hBP02-085_U_02.png"
-    },
-    {
-      "id": "1145",
-      "number": "hSD01-016_02",
-      "rarity": "C",
-      "suffix": "",
-      "name": "春先のどか",
-      "imageFile": "hSD01-016_02_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD08/hSD01-016_02_C.png"
     }
   ]
 }
