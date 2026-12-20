@@ -468,5 +468,28 @@
     "illustrator": "めめんち",
     "officialId": "3197",
     "fetchedAt": "2026-12-13T19:19:09.106Z"
+  },
+  "hY03-019": {
+    "name": "赤エール",
+    "number": "hY03-019",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP10",
+        "name": "ブースターパック グローリー・エコー",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-12-18"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "赤"
+    ],
+    "illustrator": "ごとー",
+    "officialId": "3327",
+    "fetchedAt": "2026-12-20T18:54:34.520Z"
   }
 }

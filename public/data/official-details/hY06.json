@@ -316,5 +316,28 @@
     "illustrator": "kappe(ひらやま)",
     "officialId": "3203",
     "fetchedAt": "2026-12-13T19:19:23.798Z"
+  },
+  "hY06-013": {
+    "name": "黄エール",
+    "number": "hY06-013",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP10",
+        "name": "ブースターパック グローリー・エコー",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-12-18"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "黄"
+    ],
+    "illustrator": "ごとー",
+    "officialId": "3330",
+    "fetchedAt": "2026-12-20T18:54:41.753Z"
   }
 }

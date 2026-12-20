@@ -397,6 +397,35 @@
       "mentions": []
     },
     {
+      "number": "hY01-016",
+      "name": {
+        "ja": "白エール"
+      },
+      "variants": [
+        {
+          "id": "hY01-016:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "3325",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hY01-016_SY.png",
+          "products": [
+            "hBP10"
+          ],
+          "illustrator": "ごとー"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "white"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
+    },
+    {
       "number": "hY01-018",
       "name": {
         "ja": "白エール"

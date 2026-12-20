@@ -1161,6 +1161,17 @@
           "products": [
             "hEB01"
           ]
+        },
+        {
+          "id": "hEB01-022:SR:02",
+          "label": "SR パラレル02",
+          "rarity": "SR",
+          "suffix": "02",
+          "officialId": "3205",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSS01/hEB01-022_SR_02.png",
+          "products": [
+            "hSS01"
+          ]
         }
       ],
       "type": "holomem",

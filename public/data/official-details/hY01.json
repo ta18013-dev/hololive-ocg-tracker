@@ -423,5 +423,28 @@
     "illustrator": "二十日／HATSUKA",
     "officialId": "3195",
     "fetchedAt": "2026-12-13T19:19:04.413Z"
+  },
+  "hY01-016": {
+    "name": "白エール",
+    "number": "hY01-016",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP10",
+        "name": "ブースターパック グローリー・エコー",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-12-18"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "白"
+    ],
+    "illustrator": "ごとー",
+    "officialId": "3325",
+    "fetchedAt": "2026-12-20T18:54:29.675Z"
   }
 }

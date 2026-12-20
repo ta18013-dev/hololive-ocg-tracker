@@ -313,5 +313,28 @@
     ],
     "officialId": "1129",
     "fetchedAt": "2026-12-08T07:44:56.824Z"
+  },
+  "hY02-014": {
+    "name": "緑エール",
+    "number": "hY02-014",
+    "rarity": "SY",
+    "typeRaw": "エール",
+    "tags": [],
+    "products": [
+      {
+        "code": "hBP10",
+        "name": "ブースターパック グローリー・エコー",
+        "officialCategory": "Boosters",
+        "releaseDate": "2026-12-18"
+      }
+    ],
+    "text": "",
+    "mentions": [],
+    "colorsRaw": [
+      "緑"
+    ],
+    "illustrator": "ごとー",
+    "officialId": "3326",
+    "fetchedAt": "2026-12-20T18:54:32.195Z"
   }
 }

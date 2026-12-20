@@ -835,6 +835,16 @@
           ]
         },
         {
+          "id": "hBP03-016:HR",
+          "label": "HR",
+          "rarity": "HR",
+          "officialId": "3319",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP03-016_HR.png",
+          "products": [
+            "hBP10"
+          ]
+        },
+        {
           "id": "hBP03-016:P",
           "label": "P",
           "rarity": "P",

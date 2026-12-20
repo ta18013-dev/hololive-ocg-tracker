@@ -428,6 +428,35 @@
       "mentions": []
     },
     {
+      "number": "hY04-016",
+      "name": {
+        "ja": "青エール"
+      },
+      "variants": [
+        {
+          "id": "hY04-016:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "3328",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hY04-016_SY.png",
+          "products": [
+            "hBP10"
+          ],
+          "illustrator": "ごとー"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "blue"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
+    },
+    {
       "number": "hY04-018",
       "name": {
         "ja": "青エール"

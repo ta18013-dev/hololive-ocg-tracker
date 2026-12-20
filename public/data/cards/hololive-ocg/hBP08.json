@@ -5230,6 +5230,16 @@
           ]
         },
         {
+          "id": "hBP08-101:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "3265",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP08-101_SR.png",
+          "products": [
+            "hBP10"
+          ]
+        },
+        {
           "id": "hBP08-101:U",
           "label": "U",
           "rarity": "U",

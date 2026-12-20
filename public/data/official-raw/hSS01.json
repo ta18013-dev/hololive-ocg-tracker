@@ -1,0 +1,35 @@
+{
+  "expansion": "hSS01",
+  "name": "クリスマススペシャルセット2026",
+  "total": 3,
+  "fetchedAt": "2026-12-20T18:44:16.152Z",
+  "items": [
+    {
+      "id": "3204",
+      "number": "hBP07-065",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "AZKi",
+      "imageFile": "hBP07-065_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSS01/hBP07-065_SR.png"
+    },
+    {
+      "id": "3206",
+      "number": "hBP09-079",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "雪花ラミィ",
+      "imageFile": "hBP09-079_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSS01/hBP09-079_SR.png"
+    },
+    {
+      "id": "3205",
+      "number": "hEB01-022",
+      "rarity": "SR",
+      "suffix": "02",
+      "name": "博衣こより",
+      "imageFile": "hEB01-022_SR_02.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSS01/hEB01-022_SR_02.png"
+    }
+  ]
+}

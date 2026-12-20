@@ -366,6 +366,35 @@
       "groups": [],
       "text": "",
       "mentions": []
+    },
+    {
+      "number": "hY02-014",
+      "name": {
+        "ja": "緑エール"
+      },
+      "variants": [
+        {
+          "id": "hY02-014:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "3326",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hY02-014_SY.png",
+          "products": [
+            "hBP10"
+          ],
+          "illustrator": "ごとー"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "green"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
     }
   ]
 }

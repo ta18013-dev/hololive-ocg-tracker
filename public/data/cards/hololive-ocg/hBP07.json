@@ -3426,6 +3426,16 @@
           "products": [
             "hBP07"
           ]
+        },
+        {
+          "id": "hBP07-065:SR",
+          "label": "SR",
+          "rarity": "SR",
+          "officialId": "3204",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSS01/hBP07-065_SR.png",
+          "products": [
+            "hSS01"
+          ]
         }
       ],
       "type": "holomem",

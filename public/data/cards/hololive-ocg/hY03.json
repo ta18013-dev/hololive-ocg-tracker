@@ -509,6 +509,35 @@
       "mentions": []
     },
     {
+      "number": "hY03-019",
+      "name": {
+        "ja": "赤エール"
+      },
+      "variants": [
+        {
+          "id": "hY03-019:SY",
+          "label": "SY",
+          "rarity": "SY",
+          "officialId": "3327",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hY03-019_SY.png",
+          "products": [
+            "hBP10"
+          ],
+          "illustrator": "ごとー"
+        }
+      ],
+      "type": "cheer",
+      "limited": false,
+      "colors": [
+        "red"
+      ],
+      "tags": [],
+      "branches": [],
+      "groups": [],
+      "text": "",
+      "mentions": []
+    },
+    {
       "number": "hY03-021",
       "name": {
         "ja": "赤エール"
