@@ -128,3 +128,38 @@ test('想要標記：三方比對、只有想要的版本不算空白、Sheet �
   assert.deepEqual(plan.deleteRows, []);
   assert.deepEqual(plan.rows.map((r) => r.wish), ['♥', '', '', '♥']);
 });
+
+test('遊々亭價格（Google Sheet IMPORTXML，v0.8.0）：網址、公式、解析、版本對應', async () => {
+  const { yuyuPath, formulaFor, parseColumn, buildPrices, defaultCodes } = await import('../src/features/sync/yuyuSheet.js');
+  assert.equal(yuyuPath('hBP09'), 'hbp09');
+  assert.equal(yuyuPath('hEB01'), 'heb01');
+  assert.equal(yuyuPath('hSD01'), 'search?vers[]=hsd01');
+  assert.equal(yuyuPath('hPR'), null);
+  assert.deepEqual(defaultCodes(['hPR', 'hBP01', 'hSD02', 'hBP10', 'hBP09']), ['hSD02', 'hBP10', 'hBP09', 'hBP01']);
+  assert.match(formulaFor('C'), /^=IMPORTXML\("https:\/\/yuyu-tei\.jp\/sell\/hocg\/s\/"&C2, "\/\/\*\[contains\(@class,'card-product'\)\]/);
+
+  const rows = parseColumn(['hBP09-002 SEC 轟はじめ(パラレル/サイン)', '49,800 円', 'hBP09-090 C コラボパソコン', 'hBP04-106 U 雪民(パラレル/hBP09)', '30 円']);
+  assert.equal(rows.length, 3);
+  assert.deepEqual(rows[0], { number: 'hBP09-002', rarity: 'SEC', name: '轟はじめ', marks: ['パラレル/サイン'], price: 49800 });
+  assert.equal(rows[1].price, null); // 價格缺漏不會錯位
+  assert.equal(rows[2].price, 30);
+
+  const v = (id: string, rarity: string, products: string[], suffix?: string) => ({ id, rarity, label: rarity, products, ...(suffix ? { suffix } : {}) });
+  const cards = [
+    { number: 'hBP09-002', variants: [v('hBP09-002:SEC', 'SEC', ['hBP09'])] },
+    { number: 'hBP09-090', variants: [v('hBP09-090:C', 'C', ['hBP09'])] },
+    { number: 'hBP04-106', variants: [v('hBP04-106:U', 'U', ['hBP04']), v('hBP04-106:U:02', 'U', ['hBP09'], '02')] }
+  ];
+  const cols = [
+    ['hBP09', 'hbp09', 'hBP09-002 SEC 轟はじめ(パラレル/サイン)', '49,800 円', 'hBP09-090 C コラボパソコン', '120 円', 'hBP04-106 U 雪民(パラレル/hBP09)', '30 円', 'hBP04-106 U 雪民', '20 円'],
+    ['hSD01', 'search?vers[]=hsd01', '#N/A'],
+    // 其他頁面的「注目の商品」也列出 hBP09-002：以本系列那一欄的價格為準
+    ['hBP04', 'hbp04', 'hBP09-002 SEC 轟はじめ(パラレル/サイン)', '99,999 円', 'hBP04-106 U 雪民', '25 円']
+  ];
+  const r = buildPrices(cols as never, cards as never, 'NOW');
+  assert.equal(r.prices['hBP09-002:SEC'][0].price, 49800);
+  assert.equal(r.prices['hBP09-090:C'][0].price, 120);
+  assert.equal(r.prices['hBP04-106:U:02'][0].price, 30);
+  assert.equal(r.prices['hBP04-106:U'][0].price, 25); // hBP04 欄（本系列）優先於 hBP09 欄的 20 円
+  assert.deepEqual(r.series.map((s) => [s.code, s.ok]), [['hBP09', true], ['hSD01', false], ['hBP04', true]]);
+});

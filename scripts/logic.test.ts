@@ -193,3 +193,4 @@ test('預設系列：最新的ブースターパック', () => {
   assert.equal(latestBooster(ps, new Set(['hBP01', 'hEB01'])), 'hEB01');
   assert.equal(latestBooster(ps, new Set(['hSD21'])), undefined);
 });
+

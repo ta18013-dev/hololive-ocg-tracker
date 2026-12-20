@@ -12,6 +12,9 @@ export class ApiError extends Error {
   }
 }
 
+/** 帶 Google 權杖呼叫 Sheets／Drive API（401 時重新登入一次；其他錯誤轉成中文說明） */
+export const sheetCall = <T = unknown>(url: string, init: RequestInit = {}) => call<T>(url, init);
+
 async function call<T>(url: string, init: RequestInit = {}, retried = false): Promise<T> {
   const t = await getToken();
   const res = await fetch(url, {
