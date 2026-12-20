@@ -5,6 +5,7 @@ import { loadGis, signOut } from './googleAuth';
 import { defaultChoice, resolve, type Conflict, type Pair } from './merge3';
 import { sheetIdFrom, type VariantInfo } from './sheetFormat';
 import { createSheet, findSheets, getMeta } from './sheetsApi';
+import { refreshYuyu, yuyuSummary } from './yuyuSheet';
 import { apply, listBackups, loadState, prepare, restoreBackup, summarize, unlink, type Backup, type Preview, type SyncState } from './sync';
 
 type Step = { kind: 'idle' } | { kind: 'busy'; text: string } | { kind: 'choose' } | { kind: 'review'; preview: Preview };
@@ -94,7 +95,17 @@ export function SyncPanel({ cards }: { cards: Card[] }) {
       const next = await apply(preview, merged, (id) => info.get(id));
       setState(next);
       setBackups(await listBackups());
-      setMsg({ text: `同步完成：裝置更新 ${s.device.added + s.device.modified + s.device.cleared} 筆，Sheet 更新 ${s.sheet.added + s.sheet.modified + s.sheet.cleared} 筆。` });
+      const done = `同步完成：裝置更新 ${s.device.added + s.device.modified + s.device.cleared} 筆，Sheet 更新 ${s.sheet.added + s.sheet.modified + s.sheet.cleared} 筆。`;
+      setMsg({ text: done });
+      // 順便讀回遊々亭價格（規劃 16）；失敗不影響收藏同步
+      setStep({ kind: 'busy', text: '讀取 Google Sheet 的遊々亭價格…' });
+      try {
+        const codes = [...new Set(cards.flatMap((c) => c.variants.flatMap((v) => v.products)))];
+        const r = await refreshYuyu(cards, codes);
+        if (r) setMsg({ text: `${done}${yuyuSummary(r)}。` });
+      } catch (e) {
+        setMsg({ text: `${done}遊々亭價格讀取失敗：${(e as Error).message}` });
+      }
       setStep({ kind: 'idle' });
     } catch (e) {
       fail(e);

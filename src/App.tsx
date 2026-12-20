@@ -1,11 +1,15 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db, setRow, type RowPatch } from './lib/db';
+import { fetchLiveFx } from './lib/refresh';
+import { getToken } from './features/sync/googleAuth';
+import { loadState } from './features/sync/sync';
+import { loadYuyu, refreshYuyu, YUYU_EVENT, yuyuSummary, type YuyuPrices } from './features/sync/yuyuSheet';
 import { loadIndex, loadPrices, loadRefs, loadSet, type RefData } from './lib/data';
 import { useSettings } from './lib/settings';
 import { entryToTwd, effectiveRate, fmtDate, isStale, ntd, priceModeLabel, shopLabel } from './lib/price';
 import { exportCsv, exportJson, importJson } from './lib/exportImport';
-import type { Card, CardSet, CollectionRow, DataIndex, PriceFile, Variant } from './lib/types';
+import type { Card, CardSet, CollectionRow, DataIndex, PriceEntry, PriceFile, Variant } from './lib/types';
 import { activeCount, emptyFilter, matchCard, type FilterState } from './lib/shared/filter';
 import { defaultTarget, displayVariant, imageVariant, missingCount } from './lib/shared/rarity';
 import { orderCards } from './lib/shared/order';
@@ -36,6 +40,12 @@ export function App() {
   const [detail, setDetail] = useState<Card | null>(null);
   const [limit, setLimit] = useState(PAGE);
   const [scanning, setScanning] = useState(false);
+  /** 按鈕即時取得的匯率（與價格檔的匯率取較新者） */
+  const [liveFx, setLiveFx] = useState<PriceFile['fx'] | null>(null);
+  const [refreshing, setRefreshing] = useState(false);
+  useEffect(() => {
+    db.kv.get('fx:live').then((r) => r && setLiveFx(r.value as PriceFile['fx']));
+  }, []);
   const fileRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -61,8 +71,63 @@ export function App() {
 
   const rowList = useLiveQuery(() => db.collection.toArray(), [], EMPTY);
   const rows = useMemo(() => new Map(rowList.map((r) => [r.variantId, r])), [rowList]);
-  const rate = effectiveRate(settings, priceFile?.fx.JPYTWD);
-  const prices = priceFile?.prices ?? {};
+  const fx = liveFx && (!priceFile || liveFx.fetchedAt > priceFile.fx.fetchedAt) ? liveFx : priceFile?.fx;
+  const rate = effectiveRate(settings, fx?.JPYTWD);
+
+  /** 單一按鈕：匯率（open.er-api.com）＋從同步用 Google Sheet 讀回遊々亭價格（規劃 16） */
+  const refreshPrices = async () => {
+    if (refreshing) return;
+    setRefreshing(true);
+    const msgs: string[] = [];
+    const sheetLinked = !!(await loadState()).sheetId;
+    // 先取得 Google 權杖：必須在按鈕事件中盡早呼叫，登入視窗才不會被瀏覽器擋住
+    const token = sheetLinked ? getToken().catch((e: Error) => e) : null;
+    try {
+      const f = await fetchLiveFx();
+      await db.kv.put({ key: 'fx:live', value: f });
+      setLiveFx(f);
+      msgs.push(`匯率已更新：1 JPY = ${f.JPYTWD} TWD`);
+    } catch (e) {
+      msgs.push(`匯率更新失敗：${(e as Error).message}`);
+    }
+    if (!token) {
+      msgs.push('遊々亭價格：請先到設定頁連結 Google Sheet（與 Google Sheet 同步）');
+    } else {
+      setToast([...msgs, '讀取 Google Sheet 的遊々亭價格…'].join('；'));
+      try {
+        const t = await token;
+        if (t instanceof Error) throw t;
+        const r = await refreshYuyu(allCards, [...new Set(allCards.flatMap((c) => c.variants.flatMap((v) => v.products)))]);
+        if (r) msgs.push(yuyuSummary(r));
+      } catch (e) {
+        msgs.push(`遊々亭價格讀取失敗：${(e as Error).message}`);
+      }
+    }
+    setToast(msgs.join('；'));
+    setRefreshing(false);
+  };
+
+  // 遊々亭價格（Google Sheet 讀回，存在裝置上）；同步完成或按鈕更新後重新載入
+  const [yuyu, setYuyu] = useState<YuyuPrices | null>(null);
+  useEffect(() => {
+    const load = () => loadYuyu().then(setYuyu);
+    load();
+    window.addEventListener(YUYU_EVENT, load);
+    return () => window.removeEventListener(YUYU_EVENT, load);
+  }, []);
+
+  // 有 Google Sheet 讀回的遊々亭價格時，以它取代網站價格檔中的遊々亭價格；其他來源（牌塔）照舊
+  const prices = useMemo(() => {
+    const base = priceFile?.prices ?? {};
+    if (!yuyu) return base;
+    const out: Record<string, PriceEntry[]> = {};
+    for (const [id, list] of Object.entries(base)) {
+      const rest = list.filter((e) => e.shop !== 'yuyu-tei');
+      if (rest.length) out[id] = rest;
+    }
+    for (const [id, list] of Object.entries(yuyu.prices)) out[id] = [...list, ...(out[id] ?? [])];
+    return out;
+  }, [priceFile, yuyu]);
   const allCards = useMemo(() => sets.flatMap((s) => s.cards), [sets]);
 
   const targetOf = useCallback(
@@ -192,7 +257,12 @@ export function App() {
         </dl>
         {priceFile && (
           <ul className="sources" aria-label="價格來源狀態">
-            {Object.entries(priceFile.sources).map(([id, s]) => {
+            {yuyu && (
+              <li className={`chip ${yuyu.series.some((x) => !x.ok) ? 'partial' : 'ok'}${isStale(yuyu.readAt, settings.staleDays) ? ' stale' : ''}`}>
+                遊々亭：最後讀取 {fmtDate(yuyu.readAt)}（經 Google Sheet，{Object.keys(yuyu.prices).length} 個版本）
+              </li>
+            )}
+            {Object.entries(priceFile.sources).filter(([id]) => !(yuyu && id === 'yuyu-tei')).map(([id, s]) => {
               const stale = s.lastSuccessAt ? isStale(s.lastSuccessAt, settings.staleDays) : true;
               return (
                 <li key={id} className={`chip ${s.status}${stale ? ' stale' : ''}`}>
@@ -205,7 +275,12 @@ export function App() {
             })}
             <li className="chip">
               價格：{priceModeLabel(settings)}｜1 JPY = {rate ?? '—'} TWD
-              {settings.fxMode === 'manual' ? '（手動）' : `（${priceFile.fx.source}，${fmtDate(priceFile.fx.fetchedAt)}）`}
+              {settings.fxMode === 'manual' ? '（手動）' : fx ? `（${fx.source}，${fmtDate(fx.fetchedAt)}）` : ''}
+            </li>
+            <li>
+              <button type="button" className="refresh-btn" onClick={refreshPrices} disabled={refreshing} aria-busy={refreshing}>
+                {refreshing ? '更新中…' : '🔄 更新價格與匯率'}
+              </button>
             </li>
           </ul>
         )}
@@ -218,7 +293,7 @@ export function App() {
         )}
       </header>
 
-      {showSettings && refs && <SettingsPanel settings={settings} update={updateSettings} snapshotRate={priceFile?.fx.JPYTWD} refs={refs} cards={allCards} />}
+      {showSettings && refs && <SettingsPanel settings={settings} update={updateSettings} snapshotRate={fx?.JPYTWD} refs={refs} cards={allCards} />}
 
       <div className="layout">
         {refs && (
