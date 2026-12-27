@@ -1452,6 +1452,16 @@
       },
       "variants": [
         {
+          "id": "hBP06-029:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3336",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP06-029_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
           "id": "hBP06-029:S",
           "label": "S",
           "rarity": "S",
@@ -3085,6 +3095,16 @@
       },
       "variants": [
         {
+          "id": "hBP06-059:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3337",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP06-059_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
           "id": "hBP06-059:R",
           "label": "R",
           "rarity": "R",
@@ -3579,6 +3599,16 @@
         "ja": "戌神ころね"
       },
       "variants": [
+        {
+          "id": "hBP06-068:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3338",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP06-068_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
         {
           "id": "hBP06-068:S",
           "label": "S",

@@ -2,7 +2,7 @@
   "expansion": "hSD10",
   "name": "スタートデッキ FLOW GLOW 推し 輪堂千速",
   "total": 19,
-  "fetchedAt": "2026-12-20T18:48:52.047Z",
+  "fetchedAt": "2026-12-27T18:44:03.096Z",
   "items": [
     {
       "id": "1456",
@@ -59,15 +59,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-006_RR.png"
     },
     {
-      "id": "1462",
-      "number": "hSD10-007",
-      "rarity": "C",
-      "suffix": "",
-      "name": "綺々羅々ヴィヴィ",
-      "imageFile": "hSD10-007_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-007_C.png"
-    },
-    {
       "id": "1463",
       "number": "hSD10-008",
       "rarity": "C",
@@ -120,6 +111,15 @@
       "name": "マネちゃん",
       "imageFile": "hSD01-017_C.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-017_C.png"
+    },
+    {
+      "id": "1462",
+      "number": "hSD10-007",
+      "rarity": "C",
+      "suffix": "",
+      "name": "綺々羅々ヴィヴィ",
+      "imageFile": "hSD10-007_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-007_C.png"
     },
     {
       "id": "1465",

@@ -2,7 +2,7 @@
   "expansion": "hBP01",
   "name": "ブースターパック「ブルーミングレディアンス」",
   "total": 153,
-  "fetchedAt": "2026-12-20T18:52:55.109Z",
+  "fetchedAt": "2026-12-27T18:47:49.940Z",
   "items": [
     {
       "id": "22",
@@ -257,15 +257,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-031_R.png"
     },
     {
-      "id": "66",
-      "number": "hBP01-032",
-      "rarity": "C",
-      "suffix": "",
-      "name": "アキ・ローゼンタール",
-      "imageFile": "hBP01-032_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-032_C.png"
-    },
-    {
       "id": "67",
       "number": "hBP01-033",
       "rarity": "U",
@@ -309,15 +300,6 @@
       "name": "アキ・ローゼンタール",
       "imageFile": "hBP01-037_R.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-037_R.png"
-    },
-    {
-      "id": "72",
-      "number": "hBP01-038",
-      "rarity": "C",
-      "suffix": "",
-      "name": "兎田ぺこら",
-      "imageFile": "hBP01-038_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-038_C.png"
     },
     {
       "id": "73",
@@ -617,15 +599,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-071_RR.png"
     },
     {
-      "id": "111",
-      "number": "hBP01-072",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ハコス・ベールズ",
-      "imageFile": "hBP01-072_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-072_C.png"
-    },
-    {
       "id": "112",
       "number": "hBP01-073",
       "rarity": "C",
@@ -759,15 +732,6 @@
       "name": "こぼ・かなえる",
       "imageFile": "hBP01-087_R.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-087_R.png"
-    },
-    {
-      "id": "128",
-      "number": "hBP01-088",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ムーナ・ホシノヴァ",
-      "imageFile": "hBP01-088_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-088_C.png"
     },
     {
       "id": "129",
@@ -1047,6 +1011,42 @@
       "name": "天音かなた",
       "imageFile": "hBP01-013_R_02.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD08/hBP01-013_R_02.png"
+    },
+    {
+      "id": "66",
+      "number": "hBP01-032",
+      "rarity": "C",
+      "suffix": "",
+      "name": "アキ・ローゼンタール",
+      "imageFile": "hBP01-032_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-032_C.png"
+    },
+    {
+      "id": "72",
+      "number": "hBP01-038",
+      "rarity": "C",
+      "suffix": "",
+      "name": "兎田ぺこら",
+      "imageFile": "hBP01-038_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-038_C.png"
+    },
+    {
+      "id": "111",
+      "number": "hBP01-072",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ハコス・ベールズ",
+      "imageFile": "hBP01-072_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-072_C.png"
+    },
+    {
+      "id": "128",
+      "number": "hBP01-088",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ムーナ・ホシノヴァ",
+      "imageFile": "hBP01-088_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-088_C.png"
     },
     {
       "id": "145",

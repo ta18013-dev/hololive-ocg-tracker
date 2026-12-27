@@ -764,7 +764,8 @@
             "hSD18",
             "hSD19",
             "hSD20",
-            "hSD21"
+            "hSD21",
+            "sele10"
           ]
         },
         {
@@ -774,7 +775,8 @@
           "officialId": "505",
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD01-017_P.png",
           "products": [
-            "hPR"
+            "hPR",
+            "sele10"
           ],
           "illustrator": "株式会社HIKE / Trigono"
         }

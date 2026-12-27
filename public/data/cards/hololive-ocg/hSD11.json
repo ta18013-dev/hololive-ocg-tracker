@@ -46,7 +46,8 @@
           "officialId": "1470",
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-002_C.png",
           "products": [
-            "hSD11"
+            "hSD11",
+            "sele10"
           ]
         },
         {
@@ -57,7 +58,8 @@
           "officialId": "3189",
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hSD11-002_C_03.png",
           "products": [
-            "hBP10"
+            "hBP10",
+            "sele10"
           ]
         },
         {
@@ -67,7 +69,8 @@
           "officialId": "1726",
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD11-002_P.png",
           "products": [
-            "hPR"
+            "hPR",
+            "sele10"
           ],
           "illustrator": "おげげ"
         }
@@ -190,7 +193,8 @@
           "officialId": "1475",
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-007_C.png",
           "products": [
-            "hSD11"
+            "hSD11",
+            "sele10"
           ]
         },
         {
@@ -201,7 +205,8 @@
           "officialId": "2321",
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hSD11-007_C_02.png",
           "products": [
-            "hBP08"
+            "hBP08",
+            "sele10"
           ]
         },
         {
@@ -212,7 +217,8 @@
           "officialId": "3190",
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hSD11-007_C_03.png",
           "products": [
-            "hBP10"
+            "hBP10",
+            "sele10"
           ]
         },
         {
@@ -222,7 +228,8 @@
           "officialId": "2447",
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hSD11-007_HR.png",
           "products": [
-            "hBP08"
+            "hBP08",
+            "sele10"
           ],
           "illustrator": "ふじさわ犬一"
         },
@@ -233,7 +240,8 @@
           "officialId": "1724",
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD11-007_P.png",
           "products": [
-            "hPR"
+            "hPR",
+            "sele10"
           ]
         }
       ],

@@ -2,7 +2,7 @@
   "expansion": "hSD11",
   "name": "スタートデッキ FLOW GLOW 推し 虎金妃笑虎",
   "total": 19,
-  "fetchedAt": "2026-12-20T18:48:57.455Z",
+  "fetchedAt": "2026-12-27T18:44:08.871Z",
   "items": [
     {
       "id": "1469",
@@ -12,15 +12,6 @@
       "name": "虎金妃笑虎",
       "imageFile": "hSD11-001_OSR.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-001_OSR.png"
-    },
-    {
-      "id": "1470",
-      "number": "hSD11-002",
-      "rarity": "C",
-      "suffix": "",
-      "name": "虎金妃笑虎",
-      "imageFile": "hSD11-002_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-002_C.png"
     },
     {
       "id": "1473",
@@ -39,15 +30,6 @@
       "name": "虎金妃笑虎",
       "imageFile": "hSD11-006_RR.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-006_RR.png"
-    },
-    {
-      "id": "1475",
-      "number": "hSD11-007",
-      "rarity": "C",
-      "suffix": "",
-      "name": "水宮枢",
-      "imageFile": "hSD11-007_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-007_C.png"
     },
     {
       "id": "1476",
@@ -129,6 +111,24 @@
       "name": "FLOW GLOW",
       "imageFile": "hSD10-012_U.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD10/hSD10-012_U.png"
+    },
+    {
+      "id": "1470",
+      "number": "hSD11-002",
+      "rarity": "C",
+      "suffix": "",
+      "name": "虎金妃笑虎",
+      "imageFile": "hSD11-002_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-002_C.png"
+    },
+    {
+      "id": "1475",
+      "number": "hSD11-007",
+      "rarity": "C",
+      "suffix": "",
+      "name": "水宮枢",
+      "imageFile": "hSD11-007_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD11-007_C.png"
     },
     {
       "id": "171",

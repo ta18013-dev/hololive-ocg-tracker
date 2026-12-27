@@ -2784,6 +2784,16 @@
           "illustrator": "saihate"
         },
         {
+          "id": "hBP07-053:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3339",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP07-053_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
           "id": "hBP07-053:S",
           "label": "S",
           "rarity": "S",
@@ -3189,6 +3199,16 @@
         "ja": "シオリ・ノヴェラ"
       },
       "variants": [
+        {
+          "id": "hBP07-061:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3340",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP07-061_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
         {
           "id": "hBP07-061:R",
           "label": "R",

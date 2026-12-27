@@ -2,7 +2,7 @@
   "expansion": "hEB01",
   "name": "エクストラブースター サマー・ホログラム",
   "total": 214,
-  "fetchedAt": "2026-12-20T18:45:42.139Z",
+  "fetchedAt": "2026-12-27T18:40:53.700Z",
   "items": [
     {
       "id": "2510",
@@ -446,15 +446,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP05-060_R_02.png"
     },
     {
-      "id": "2567",
-      "number": "hBP05-074",
-      "rarity": "C",
-      "suffix": "04",
-      "name": "フレンドリーパソコン",
-      "imageFile": "hBP05-074_C_04.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP05-074_C_04.png"
-    },
-    {
       "id": "2476",
       "number": "hEB01-001",
       "rarity": "OSR",
@@ -894,6 +885,15 @@
       "name": "こよりの助手くん",
       "imageFile": "hBP04-105_U.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-105_U.png"
+    },
+    {
+      "id": "2567",
+      "number": "hBP05-074",
+      "rarity": "C",
+      "suffix": "04",
+      "name": "フレンドリーパソコン",
+      "imageFile": "hBP05-074_C_04.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hBP05-074_C_04.png"
     },
     {
       "id": "18",

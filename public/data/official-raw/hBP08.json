@@ -2,7 +2,7 @@
   "expansion": "hBP08",
   "name": "ブースターパック バウンサーバウンド",
   "total": 251,
-  "fetchedAt": "2026-12-20T18:46:27.478Z",
+  "fetchedAt": "2026-12-27T18:41:38.626Z",
   "items": [
     {
       "id": "2314",
@@ -986,15 +986,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-100_U.png"
     },
     {
-      "id": "2304",
-      "number": "hBP08-101",
-      "rarity": "U",
-      "suffix": "",
-      "name": "We are ReGLOSS",
-      "imageFile": "hBP08-101_U.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-101_U.png"
-    },
-    {
       "id": "2305",
       "number": "hBP08-102",
       "rarity": "C",
@@ -1074,6 +1065,15 @@
       "name": "Takodachi",
       "imageFile": "hBP08-110_C.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-110_C.png"
+    },
+    {
+      "id": "2304",
+      "number": "hBP08-101",
+      "rarity": "U",
+      "suffix": "",
+      "name": "We are ReGLOSS",
+      "imageFile": "hBP08-101_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-101_U.png"
     },
     {
       "id": "2321",
@@ -2111,15 +2111,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-100_S.png"
     },
     {
-      "id": "2434",
-      "number": "hBP08-101",
-      "rarity": "S",
-      "suffix": "",
-      "name": "We are ReGLOSS",
-      "imageFile": "hBP08-101_S.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-101_S.png"
-    },
-    {
       "id": "2435",
       "number": "hBP08-102",
       "rarity": "S",
@@ -2199,6 +2190,15 @@
       "name": "Takodachi",
       "imageFile": "hBP08-110_S.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-110_S.png"
+    },
+    {
+      "id": "2434",
+      "number": "hBP08-101",
+      "rarity": "S",
+      "suffix": "",
+      "name": "We are ReGLOSS",
+      "imageFile": "hBP08-101_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-101_S.png"
     },
     {
       "id": "2447",

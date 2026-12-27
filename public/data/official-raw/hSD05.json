@@ -2,7 +2,7 @@
   "expansion": "hSD05",
   "name": "スタートデッキ 白 轟はじめ",
   "total": 20,
-  "fetchedAt": "2026-12-20T18:51:20.713Z",
+  "fetchedAt": "2026-12-27T18:46:27.225Z",
   "items": [
     {
       "id": "530",
@@ -21,15 +21,6 @@
       "name": "轟はじめ",
       "imageFile": "hSD05-001_OC.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-001_OC.png"
-    },
-    {
-      "id": "518",
-      "number": "hSD05-002",
-      "rarity": "C",
-      "suffix": "",
-      "name": "轟はじめ",
-      "imageFile": "hSD05-002_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-002_C.png"
     },
     {
       "id": "519",
@@ -174,6 +165,15 @@
       "name": "マネちゃん",
       "imageFile": "hSD01-017_C.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-017_C.png"
+    },
+    {
+      "id": "518",
+      "number": "hSD05-002",
+      "rarity": "C",
+      "suffix": "",
+      "name": "轟はじめ",
+      "imageFile": "hSD05-002_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-002_C.png"
     },
     {
       "id": "168",

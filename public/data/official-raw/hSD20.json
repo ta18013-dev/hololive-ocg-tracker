@@ -2,8 +2,44 @@
   "expansion": "hSD20",
   "name": "スタートデッキ アソビ★まわり隊！推し 百灯キョーコ",
   "total": 20,
-  "fetchedAt": "2026-12-20T18:44:07.229Z",
+  "fetchedAt": "2026-12-27T18:39:25.637Z",
   "items": [
+    {
+      "id": "145",
+      "number": "hBP01-104",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ふつうのパソコン",
+      "imageFile": "hBP01-104_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png"
+    },
+    {
+      "id": "1264",
+      "number": "hBP05-074",
+      "rarity": "C",
+      "suffix": "",
+      "name": "フレンドリーパソコン",
+      "imageFile": "hBP05-074_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-074_C.png"
+    },
+    {
+      "id": "17",
+      "number": "hSD01-017",
+      "rarity": "C",
+      "suffix": "",
+      "name": "マネちゃん",
+      "imageFile": "hSD01-017_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-017_C.png"
+    },
+    {
+      "id": "3042",
+      "number": "hSD14-010",
+      "rarity": "C",
+      "suffix": "03",
+      "name": "holoAN",
+      "imageFile": "hSD14-010_C_03.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD14-010_C_03.png"
+    },
     {
       "id": "3028",
       "number": "hSD20-001",
@@ -68,51 +104,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-007_RR.png"
     },
     {
-      "id": "3041",
-      "number": "hSD20-014",
-      "rarity": "U",
-      "suffix": "",
-      "name": "百灯キョーコの拡声器",
-      "imageFile": "hSD20-014_U.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-014_U.png"
-    },
-    {
-      "id": "145",
-      "number": "hBP01-104",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ふつうのパソコン",
-      "imageFile": "hBP01-104_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png"
-    },
-    {
-      "id": "1264",
-      "number": "hBP05-074",
-      "rarity": "C",
-      "suffix": "",
-      "name": "フレンドリーパソコン",
-      "imageFile": "hBP05-074_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-074_C.png"
-    },
-    {
-      "id": "17",
-      "number": "hSD01-017",
-      "rarity": "C",
-      "suffix": "",
-      "name": "マネちゃん",
-      "imageFile": "hSD01-017_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-017_C.png"
-    },
-    {
-      "id": "3042",
-      "number": "hSD14-010",
-      "rarity": "C",
-      "suffix": "03",
-      "name": "holoAN",
-      "imageFile": "hSD14-010_C_03.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD14-010_C_03.png"
-    },
-    {
       "id": "3035",
       "number": "hSD20-008",
       "rarity": "C",
@@ -165,6 +156,15 @@
       "name": "ぐるぐるTIME！",
       "imageFile": "hSD20-013_U.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-013_U.png"
+    },
+    {
+      "id": "3041",
+      "number": "hSD20-014",
+      "rarity": "U",
+      "suffix": "",
+      "name": "百灯キョーコの拡声器",
+      "imageFile": "hSD20-014_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-014_U.png"
     },
     {
       "id": "170",

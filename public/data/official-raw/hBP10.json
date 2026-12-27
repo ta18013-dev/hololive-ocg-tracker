@@ -2,7 +2,7 @@
   "expansion": "hBP10",
   "name": "ブースターパック グローリー・エコー",
   "total": 236,
-  "fetchedAt": "2026-12-20T18:44:01.708Z",
+  "fetchedAt": "2026-12-27T18:39:20.166Z",
   "items": [
     {
       "id": "3182",
@@ -66,6 +66,15 @@
       "name": "一条莉々華",
       "imageFile": "hBP04-032_C_02.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP04-032_C_02.png"
+    },
+    {
+      "id": "954",
+      "number": "hBP04-091",
+      "rarity": "U",
+      "suffix": "",
+      "name": "限界飯",
+      "imageFile": "hBP04-091_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-091_U.png"
     },
     {
       "id": "3080",
@@ -993,15 +1002,6 @@
       "name": "水宮枢",
       "imageFile": "hSD11-007_C_03.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hSD11-007_C_03.png"
-    },
-    {
-      "id": "954",
-      "number": "hBP04-091",
-      "rarity": "U",
-      "suffix": "",
-      "name": "限界飯",
-      "imageFile": "hBP04-091_U.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-091_U.png"
     },
     {
       "id": "3319",

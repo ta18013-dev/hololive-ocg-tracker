@@ -2,7 +2,7 @@
   "expansion": "hBP03",
   "name": "ブースターパック「エリートスパーク」",
   "total": 244,
-  "fetchedAt": "2026-12-20T18:51:15.189Z",
+  "fetchedAt": "2026-12-27T18:46:21.614Z",
   "items": [
     {
       "id": "565",
@@ -77,15 +77,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-008_OSR.png"
     },
     {
-      "id": "573",
-      "number": "hBP03-009",
-      "rarity": "C",
-      "suffix": "",
-      "name": "姫森ルーナ",
-      "imageFile": "hBP03-009_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-009_C.png"
-    },
-    {
       "id": "574",
       "number": "hBP03-010",
       "rarity": "U",
@@ -138,15 +129,6 @@
       "name": "轟はじめ",
       "imageFile": "hBP03-015_RR.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-015_RR.png"
-    },
-    {
-      "id": "580",
-      "number": "hBP03-016",
-      "rarity": "C",
-      "suffix": "",
-      "name": "獅白ぼたん",
-      "imageFile": "hBP03-016_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-016_C.png"
     },
     {
       "id": "581",
@@ -455,15 +437,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-050_R.png"
     },
     {
-      "id": "615",
-      "number": "hBP03-051",
-      "rarity": "C",
-      "suffix": "",
-      "name": "常闇トワ",
-      "imageFile": "hBP03-051_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-051_C.png"
-    },
-    {
       "id": "616",
       "number": "hBP03-052",
       "rarity": "U",
@@ -651,15 +624,6 @@
       "name": "角巻わため",
       "imageFile": "hBP03-072_RR.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-072_RR.png"
-    },
-    {
-      "id": "637",
-      "number": "hBP03-073",
-      "rarity": "C",
-      "suffix": "",
-      "name": "アユンダ・リス",
-      "imageFile": "hBP03-073_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-073_C.png"
     },
     {
       "id": "638",
@@ -975,6 +939,42 @@
       "name": "Risuners",
       "imageFile": "hBP03-113_C.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-113_C.png"
+    },
+    {
+      "id": "573",
+      "number": "hBP03-009",
+      "rarity": "C",
+      "suffix": "",
+      "name": "姫森ルーナ",
+      "imageFile": "hBP03-009_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-009_C.png"
+    },
+    {
+      "id": "580",
+      "number": "hBP03-016",
+      "rarity": "C",
+      "suffix": "",
+      "name": "獅白ぼたん",
+      "imageFile": "hBP03-016_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-016_C.png"
+    },
+    {
+      "id": "615",
+      "number": "hBP03-051",
+      "rarity": "C",
+      "suffix": "",
+      "name": "常闇トワ",
+      "imageFile": "hBP03-051_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-051_C.png"
+    },
+    {
+      "id": "637",
+      "number": "hBP03-073",
+      "rarity": "C",
+      "suffix": "",
+      "name": "アユンダ・リス",
+      "imageFile": "hBP03-073_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-073_C.png"
     },
     {
       "id": "652",

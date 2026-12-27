@@ -46,7 +46,8 @@
           "officialId": "518",
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD05/hSD05-002_C.png",
           "products": [
-            "hSD05"
+            "hSD05",
+            "sele10"
           ]
         },
         {
@@ -57,7 +58,8 @@
           "officialId": "2839",
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hSD05-002_C_02.png",
           "products": [
-            "hBP09"
+            "hBP09",
+            "sele10"
           ]
         },
         {
@@ -67,7 +69,8 @@
           "officialId": "2970",
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hSD05-002_HR.png",
           "products": [
-            "hBP09"
+            "hBP09",
+            "sele10"
           ],
           "illustrator": "耳ン"
         },
@@ -78,7 +81,8 @@
           "officialId": "858",
           "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD05-002_P.png",
           "products": [
-            "hPR"
+            "hPR",
+            "sele10"
           ]
         }
       ],

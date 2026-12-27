@@ -2,7 +2,7 @@
   "expansion": "hBP09",
   "name": "ブースターパック「ボリュームヴォルテックス」",
   "total": 255,
-  "fetchedAt": "2026-12-20T18:45:04.593Z",
+  "fetchedAt": "2026-12-27T18:40:22.148Z",
   "items": [
     {
       "id": "2829",
@@ -93,6 +93,24 @@
       "name": "夏色まつり",
       "imageFile": "hBP04-079_C_02.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP04-079_C_02.png"
+    },
+    {
+      "id": "970",
+      "number": "hBP04-106",
+      "rarity": "U",
+      "suffix": "",
+      "name": "雪民",
+      "imageFile": "hBP04-106_U.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-106_U.png"
+    },
+    {
+      "id": "1265",
+      "number": "hBP05-075",
+      "rarity": "C",
+      "suffix": "",
+      "name": "牛丼",
+      "imageFile": "hBP05-075_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-075_C.png"
     },
     {
       "id": "2718",
@@ -1110,24 +1128,6 @@
       "name": "綺々羅々ヴィヴィ",
       "imageFile": "hSD10-007_C_02.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hSD10-007_C_02.png"
-    },
-    {
-      "id": "970",
-      "number": "hBP04-106",
-      "rarity": "U",
-      "suffix": "",
-      "name": "雪民",
-      "imageFile": "hBP04-106_U.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-106_U.png"
-    },
-    {
-      "id": "1265",
-      "number": "hBP05-075",
-      "rarity": "C",
-      "suffix": "",
-      "name": "牛丼",
-      "imageFile": "hBP05-075_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-075_C.png"
     },
     {
       "id": "2965",

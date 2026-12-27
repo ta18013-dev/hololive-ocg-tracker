@@ -2,7 +2,7 @@
   "expansion": "hBP02",
   "name": "ブースターパック「クインテットスペクトラム」",
   "total": 219,
-  "fetchedAt": "2026-12-20T18:52:11.238Z",
+  "fetchedAt": "2026-12-27T18:47:09.553Z",
   "items": [
     {
       "id": "268",
@@ -122,15 +122,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-013_RR.png"
     },
     {
-      "id": "281",
-      "number": "hBP02-014",
-      "rarity": "C",
-      "suffix": "",
-      "name": "白銀ノエル",
-      "imageFile": "hBP02-014_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-014_C.png"
-    },
-    {
       "id": "282",
       "number": "hBP02-015",
       "rarity": "C",
@@ -210,15 +201,6 @@
       "name": "パヴォリア・レイネ",
       "imageFile": "hBP02-023_RR.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-023_RR.png"
-    },
-    {
-      "id": "291",
-      "number": "hBP02-024",
-      "rarity": "C",
-      "suffix": "",
-      "name": "大神ミオ",
-      "imageFile": "hBP02-024_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-024_C.png"
     },
     {
       "id": "292",
@@ -554,15 +536,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-064_RR.png"
     },
     {
-      "id": "332",
-      "number": "hBP02-065",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ネリッサ・レイヴンクロフト",
-      "imageFile": "hBP02-065_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-065_C.png"
-    },
-    {
       "id": "333",
       "number": "hBP02-066",
       "rarity": "C",
@@ -824,6 +797,24 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-102_C.png"
     },
     {
+      "id": "281",
+      "number": "hBP02-014",
+      "rarity": "C",
+      "suffix": "",
+      "name": "白銀ノエル",
+      "imageFile": "hBP02-014_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-014_C.png"
+    },
+    {
+      "id": "291",
+      "number": "hBP02-024",
+      "rarity": "C",
+      "suffix": "",
+      "name": "大神ミオ",
+      "imageFile": "hBP02-024_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-024_C.png"
+    },
+    {
       "id": "295",
       "number": "hBP02-028",
       "rarity": "C",
@@ -849,6 +840,15 @@
       "name": "宝鐘マリン",
       "imageFile": "hBP02-032_R.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-032_R.png"
+    },
+    {
+      "id": "332",
+      "number": "hBP02-065",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ネリッサ・レイヴンクロフト",
+      "imageFile": "hBP02-065_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/hBP02-065_C.png"
     },
     {
       "id": "343",

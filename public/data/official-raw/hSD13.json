@@ -2,7 +2,7 @@
   "expansion": "hSD13",
   "name": "スタートデッキ 推し Justice",
   "total": 25,
-  "fetchedAt": "2026-12-20T18:48:04.346Z",
+  "fetchedAt": "2026-12-27T18:43:16.620Z",
   "items": [
     {
       "id": "1769",
@@ -66,15 +66,6 @@
       "name": "エリザベス・ローズ・ブラッドフレイム",
       "imageFile": "hSD13-007_RR.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-007_RR.png"
-    },
-    {
-      "id": "1776",
-      "number": "hSD13-008",
-      "rarity": "C",
-      "suffix": "",
-      "name": "ジジ・ムリン",
-      "imageFile": "hSD13-008_C.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-008_C.png"
     },
     {
       "id": "1777",
@@ -201,6 +192,15 @@
       "name": "スゴイパソコン",
       "imageFile": "hSD01-019_C_02.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-019_C_02.png"
+    },
+    {
+      "id": "1776",
+      "number": "hSD13-008",
+      "rarity": "C",
+      "suffix": "",
+      "name": "ジジ・ムリン",
+      "imageFile": "hSD13-008_C.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD13-008_C.png"
     },
     {
       "id": "170",

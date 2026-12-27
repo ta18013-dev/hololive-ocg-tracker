@@ -2,7 +2,7 @@
   "expansion": "hCO02",
   "name": "エクストリーマーカップ25-26 Final オフィシャルホロカコレクションA",
   "total": 6,
-  "fetchedAt": "2026-12-20T18:44:19.306Z",
+  "fetchedAt": "2026-12-27T18:39:37.681Z",
   "items": [
     {
       "id": "2998",
@@ -21,6 +21,15 @@
       "name": "響咲リオナ",
       "imageFile": "hBP06-019_SR.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO02/hBP06-019_SR.png"
+    },
+    {
+      "id": "3003",
+      "number": "hSD12-009",
+      "rarity": "SR",
+      "suffix": "",
+      "name": "古石ビジュー",
+      "imageFile": "hSD12-009_SR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO02/hSD12-009_SR.png"
     },
     {
       "id": "3000",
@@ -48,15 +57,6 @@
       "name": "夏色まつり",
       "imageFile": "hBP09-085_SR.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO02/hBP09-085_SR.png"
-    },
-    {
-      "id": "3003",
-      "number": "hSD12-009",
-      "rarity": "SR",
-      "suffix": "",
-      "name": "古石ビジュー",
-      "imageFile": "hSD12-009_SR.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO02/hSD12-009_SR.png"
     }
   ]
 }

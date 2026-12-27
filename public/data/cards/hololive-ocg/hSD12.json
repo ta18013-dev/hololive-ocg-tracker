@@ -345,6 +345,16 @@
           ]
         },
         {
+          "id": "hSD12-009:P",
+          "label": "P",
+          "rarity": "P",
+          "officialId": "3350",
+          "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD12-009_P.png",
+          "products": [
+            "hPR"
+          ]
+        },
+        {
           "id": "hSD12-009:SR",
           "label": "SR",
           "rarity": "SR",

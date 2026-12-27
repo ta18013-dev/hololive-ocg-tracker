@@ -2,7 +2,7 @@
   "expansion": "hBP05",
   "name": "ブースターパック「エンチャントレガリア」",
   "total": 217,
-  "fetchedAt": "2026-12-20T18:49:34.714Z",
+  "fetchedAt": "2026-12-27T18:44:44.809Z",
   "items": [
     {
       "id": "1179",
@@ -806,15 +806,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-082_U.png"
     },
     {
-      "id": "1370",
-      "number": "hBP01-032",
-      "rarity": "HR",
-      "suffix": "",
-      "name": "アキ・ローゼンタール",
-      "imageFile": "hBP01-032_HR.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-032_HR.png"
-    },
-    {
       "id": "1371",
       "number": "hBP01-068",
       "rarity": "HR",
@@ -831,24 +822,6 @@
       "name": "星街すいせい",
       "imageFile": "hBP01-076_HR.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-076_HR.png"
-    },
-    {
-      "id": "1369",
-      "number": "hBP02-014",
-      "rarity": "HR",
-      "suffix": "",
-      "name": "白銀ノエル",
-      "imageFile": "hBP02-014_HR.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP02-014_HR.png"
-    },
-    {
-      "id": "1373",
-      "number": "hBP02-085",
-      "rarity": "HR",
-      "suffix": "",
-      "name": "ネリッサ・レイヴンクロフト",
-      "imageFile": "hBP02-085_HR.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP02-085_HR.png"
     },
     {
       "id": "1280",
@@ -1652,24 +1625,6 @@
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-073_SR.png"
     },
     {
-      "id": "1375",
-      "number": "hBP05-074",
-      "rarity": "S",
-      "suffix": "",
-      "name": "フレンドリーパソコン",
-      "imageFile": "hBP05-074_S.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-074_S.png"
-    },
-    {
-      "id": "1376",
-      "number": "hBP05-075",
-      "rarity": "S",
-      "suffix": "",
-      "name": "牛丼",
-      "imageFile": "hBP05-075_S.png",
-      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-075_S.png"
-    },
-    {
       "id": "1377",
       "number": "hBP05-076",
       "rarity": "S",
@@ -1785,6 +1740,51 @@
       "name": "不知火フレア",
       "imageFile": "hSD07-002_HR.png",
       "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hSD07-002_HR.png"
+    },
+    {
+      "id": "1370",
+      "number": "hBP01-032",
+      "rarity": "HR",
+      "suffix": "",
+      "name": "アキ・ローゼンタール",
+      "imageFile": "hBP01-032_HR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP01-032_HR.png"
+    },
+    {
+      "id": "1369",
+      "number": "hBP02-014",
+      "rarity": "HR",
+      "suffix": "",
+      "name": "白銀ノエル",
+      "imageFile": "hBP02-014_HR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP02-014_HR.png"
+    },
+    {
+      "id": "1373",
+      "number": "hBP02-085",
+      "rarity": "HR",
+      "suffix": "",
+      "name": "ネリッサ・レイヴンクロフト",
+      "imageFile": "hBP02-085_HR.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP02-085_HR.png"
+    },
+    {
+      "id": "1375",
+      "number": "hBP05-074",
+      "rarity": "S",
+      "suffix": "",
+      "name": "フレンドリーパソコン",
+      "imageFile": "hBP05-074_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-074_S.png"
+    },
+    {
+      "id": "1376",
+      "number": "hBP05-075",
+      "rarity": "S",
+      "suffix": "",
+      "name": "牛丼",
+      "imageFile": "hBP05-075_S.png",
+      "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-075_S.png"
     },
     {
       "id": "1384",
