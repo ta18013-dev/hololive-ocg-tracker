@@ -2,6 +2,7 @@ import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } fro
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db, setRow, type RowPatch } from './lib/db';
 import { fetchLiveFx } from './lib/refresh';
+import { WantedImage } from './components/WantedImage';
 import { getToken } from './features/sync/googleAuth';
 import { loadState } from './features/sync/sync';
 import { loadYuyu, refreshYuyu, YUYU_EVENT, yuyuSummary, type YuyuPrices } from './features/sync/yuyuSheet';
@@ -40,6 +41,7 @@ export function App() {
   const [detail, setDetail] = useState<Card | null>(null);
   const [limit, setLimit] = useState(PAGE);
   const [scanning, setScanning] = useState(false);
+  const [showWanted, setShowWanted] = useState(false);
   /** 按鈕即時取得的匯率（與價格檔的匯率取較新者） */
   const [liveFx, setLiveFx] = useState<PriceFile['fx'] | null>(null);
   const [refreshing, setRefreshing] = useState(false);
@@ -225,6 +227,9 @@ export function App() {
             <button type="button" className="scan-btn" onClick={() => setScanning(true)} disabled={!refs || allCards.length === 0}>
               📷 掃描
             </button>
+            <button type="button" onClick={() => setShowWanted(true)} disabled={!refs || allCards.length === 0}>
+              🖼 收卡圖
+            </button>
             <button type="button" onClick={() => setShowSettings((v) => !v)} aria-expanded={showSettings}>
               設定
             </button>
@@ -358,6 +363,9 @@ export function App() {
         <DetailPanel card={detail} refs={refs} rows={rows} prices={prices} settings={settings} rate={rate} onChange={onChange} onClose={closeDetail} />
       )}
       {filterOpen && <div className="sheet-backdrop" onClick={() => setFilterOpen(false)} />}
+      {showWanted && refs && (
+        <WantedImage cards={allCards} rows={rows} order={refs.rarity} products={refs.products} showImages={settings.showImages} onClose={() => setShowWanted(false)} />
+      )}
       {scanning && refs && (
         <Suspense fallback={<div className="scan"><p className="scan-loading">載入掃描功能中…</p></div>}>
           <ScanPage cards={allCards} refs={refs} rows={rows} settings={settings} onClose={() => setScanning(false)} />
