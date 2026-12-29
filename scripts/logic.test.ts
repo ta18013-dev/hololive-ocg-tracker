@@ -194,3 +194,46 @@ test('預設系列：最新的ブースターパック', () => {
   assert.equal(latestBooster(ps, new Set(['hSD21'])), undefined);
 });
 
+
+test('收卡圖（v0.9.1）：固定 6 欄、每張最多 54 張、最後一列置中', async () => {
+  const { layout, pages, COLS, PER_IMAGE } = await import('../src/components/WantedImage.js');
+  assert.equal(COLS, 6);
+  assert.equal(PER_IMAGE, 54);
+  const L = layout(8);
+  assert.equal(L.cols, 6);
+  assert.equal(Math.round((L.ch / L.cw) * 63), 88);
+  assert.equal(L.cells[6].y > L.cells[0].y, true);
+  assert.deepEqual([L.cells[6].x, L.cells[7].x], [L.cells[2].x, L.cells[3].x]); // 第二列 2 張：置中
+  assert.equal(layout(54).cells[53].y, layout(54).cells[48].y); // 第 9 列
+  assert.deepEqual(pages(Array.from({ length: 120 }, (_, i) => i)).map((p) => p.length), [54, 54, 12]);
+});
+
+test('收卡圖排序與系列：系列編號／稀有度順序與倒序、再收錄異圖的系列、色條', async () => {
+  const { sortItems, seriesOf, seriesColors } = await import('../src/components/WantedImage.js');
+  const order = { tables: { default: ['C', 'U', 'R', 'RR', 'S', 'SR', 'UR', 'SEC'] }, untiered: ['P'], typeToTable: { '*': 'default' } };
+  const it = (number: string, rarity: string, products: string[]) => {
+    const card = { number, type: 'holomem', variants: [] } as never;
+    const variant = { id: `${number}:${rarity}:${products.join('')}`, rarity, label: rarity, products } as never;
+    return { card, variant, imageV: variant, series: seriesOf(card, variant) };
+  };
+  const a = it('hBP09-002', 'SEC', ['hBP09']);
+  const b = it('hBP01-010', 'C', ['hBP01']);
+  const c = it('hBP04-106', 'U', ['hBP09']); // hBP09 再收錄的異圖 → 系列 hBP09
+  const d = it('hSD01-005', 'RR', ['hSD01']);
+  assert.equal(c.series, 'hBP09');
+  assert.equal(seriesOf({ number: 'hBP04-106' } as never, { products: ['hBP04', 'hBP09'] } as never), 'hBP04');
+  const ids = (xs: { variant: { id: string } }[]) => xs.map((x) => x.variant.id.split(':')[0]);
+  assert.deepEqual(ids(sortItems([a, b, c, d], 'series-asc', order as never)), ['hBP01-010', 'hBP04-106', 'hBP09-002', 'hSD01-005']);
+  assert.deepEqual(ids(sortItems([a, b, c, d], 'series-desc', order as never)), ['hSD01-005', 'hBP04-106', 'hBP09-002', 'hBP01-010']);
+  assert.deepEqual(ids(sortItems([a, b, c, d], 'rarity-asc', order as never)), ['hBP01-010', 'hBP04-106', 'hSD01-005', 'hBP09-002']);
+  assert.deepEqual(ids(sortItems([a, b, c, d], 'rarity-desc', order as never)), ['hBP09-002', 'hSD01-005', 'hBP04-106', 'hBP01-010']);
+  const col = seriesColors(sortItems([a, b, c, d], 'series-asc', order as never));
+  assert.equal(col.get('hBP09'), col.get(seriesOf(c.card, c.variant)));
+  assert.notEqual(col.get('hBP01'), col.get('hBP09'));
+});
+
+test('收卡圖色條：同一列相鄰同系列連成一條、換列斷開', async () => {
+  const { barRuns } = await import('../src/components/WantedImage.js');
+  const s = ['A', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'C', 'B'];
+  assert.deepEqual(barRuns(s, 6).map((r) => [r.start, r.end, r.series]), [[0, 0, 'A'], [1, 5, 'B'], [6, 7, 'B'], [8, 8, 'C'], [9, 9, 'B']]);
+});
