@@ -1,0 +1,702 @@
+// 收卡圖（規劃 17）：從想要的卡片中選取 → 填張數、選排序 → 輸出成圖片（PNG）
+// v0.9.1：一張圖固定橫 6 張、最多直 9 列（54 張），超過時分成多張；卡圖右下角「系列編號」與「張數」兩個黑底方框；
+// 卡圖下方以色條標示系列（同系列同色）；可依系列編號或稀有度的順序／倒序排列。
+import { useEffect, useMemo, useState } from "react";
+import { db } from "../lib/db";
+import { imageVariant, rarityRank } from "../lib/shared/rarity";
+import type {
+  Card,
+  CollectionRow,
+  Products,
+  RarityOrder,
+  Variant,
+} from "../lib/types";
+import { CardImage } from "./CardImage";
+
+export const WANTED_TITLE = "收卡清單";
+export const WANTED_FOOTER = "交易方式：面交、店到店";
+const STORE_KEY = "wanted:image";
+export const COLS = 6;
+export const MAX_ROWS = 9;
+export const PER_IMAGE = COLS * MAX_ROWS;
+
+/** 系列色條的顏色（依出現順序分配；同系列同色） */
+export const SERIES_COLORS = [
+  "#e6194b",
+  "#3cb44b",
+  "#4363d8",
+  "#f58231",
+  "#911eb4",
+  "#42d4f4",
+  "#f032e6",
+  "#9a6324",
+  "#469990",
+  "#808000",
+  "#000075",
+  "#bfef45",
+];
+
+export type SortKey =
+  "series-asc" | "series-desc" | "rarity-asc" | "rarity-desc";
+export const SORT_LABELS: Record<SortKey, string> = {
+  "series-asc": "系列編號（順序）",
+  "series-desc": "系列編號（倒序）",
+  "rarity-asc": "稀有度（低→高）",
+  "rarity-desc": "稀有度（高→低）",
+};
+
+export interface Item {
+  card: Card;
+  variant: Variant;
+  /** 畫圖用的版本（S 共用 C／U／R 卡圖，規劃 10.2） */
+  imageV: Variant;
+  /** 該版本所在的系列編號：收錄商品含卡號前綴者用前綴，否則用第一個收錄商品（例：hBP09 再收錄的異圖） */
+  series: string;
+}
+
+export function seriesOf(card: Card, v: Variant): string {
+  const prefix = card.number.split("-")[0];
+  if (
+    !v.products.length ||
+    v.products.some((p) => p.toLowerCase() === prefix.toLowerCase())
+  )
+    return prefix;
+  return v.products[0];
+}
+
+const natural = (a: string, b: string) =>
+  a.localeCompare(b, "en", { numeric: true, sensitivity: "base" });
+
+/** 排序（純函式，可測試）：系列編號順序＝自然排序（hBP01 → hBP09 → hEB01 → hSD01…）；同系列依卡號、稀有度 */
+export function sortItems(
+  items: Item[],
+  key: SortKey,
+  order: RarityOrder,
+): Item[] {
+  const rank = (it: Item) => {
+    const r = rarityRank(order, it.card.type, it.variant.rarity);
+    return Number.isFinite(r) ? r : 999;
+  };
+  const bySeries = (a: Item, b: Item) => natural(a.series, b.series);
+  const byNumber = (a: Item, b: Item) =>
+    natural(a.card.number, b.card.number) ||
+    rank(a) - rank(b) ||
+    natural(a.variant.id, b.variant.id);
+  const sign = key.endsWith("desc") ? -1 : 1;
+  return [...items].sort((a, b) =>
+    key.startsWith("series")
+      ? sign * bySeries(a, b) || byNumber(a, b)
+      : sign * (rank(a) - rank(b)) || bySeries(a, b) || byNumber(a, b),
+  );
+}
+
+/** 系列 → 色條顏色（依排序後出現的順序） */
+export function seriesColors(items: Item[]): Map<string, string> {
+  const m = new Map<string, string>();
+  for (const it of items)
+    if (!m.has(it.series))
+      m.set(it.series, SERIES_COLORS[m.size % SERIES_COLORS.length]);
+  return m;
+}
+
+/** 色條分段（純函式，可測試）：同一列中相鄰且同系列的卡連成一條，換列時斷開 */
+export function barRuns(
+  series: string[],
+  cols = COLS,
+): { start: number; end: number; series: string }[] {
+  const runs: { start: number; end: number; series: string }[] = [];
+  series.forEach((s, i) => {
+    const last = runs[runs.length - 1];
+    if (
+      last &&
+      last.series === s &&
+      Math.floor(last.end / cols) === Math.floor(i / cols) &&
+      last.end === i - 1
+    )
+      last.end = i;
+    else runs.push({ start: i, end: i, series: s });
+  });
+  return runs;
+}
+
+/** 分成多張圖（每張最多 54 張） */
+export function pages<T>(items: T[]): T[][] {
+  const out: T[][] = [];
+  for (let i = 0; i < items.length; i += PER_IMAGE)
+    out.push(items.slice(i, i + PER_IMAGE));
+  return out.length ? out : [[]];
+}
+
+/** 版面（寬 1440 px，固定 6 欄）：純函式，可測試 */
+export function layout(n: number) {
+  const W = 1440;
+  const pad = 40;
+  const gap = 20;
+  const titleH = 140;
+  const footerH = 110;
+  const barGap = 8;
+  const barH = 10;
+  const cw = Math.floor((W - pad * 2 - gap * (COLS - 1)) / COLS);
+  const ch = Math.round((cw * 88) / 63);
+  const cellH = ch + barGap + barH;
+  const rowsN = Math.max(1, Math.ceil(n / COLS));
+  const H = titleH + rowsN * cellH + (rowsN - 1) * gap + footerH;
+  // 最後一列置中
+  const cells = Array.from({ length: n }, (_, i) => {
+    const r = Math.floor(i / COLS);
+    const inRow = r === rowsN - 1 ? n - r * COLS : COLS;
+    const offset = Math.round(((COLS - inRow) * (cw + gap)) / 2);
+    return {
+      x: pad + offset + (i % COLS) * (cw + gap),
+      y: titleH + r * (cellH + gap),
+      w: cw,
+      h: ch,
+    };
+  });
+  return { W, H, cols: COLS, cw, ch, barGap, barH, titleH, footerH, cells };
+}
+
+/** 以允許跨網域讀取的方式載入卡圖；官方伺服器不允許時回傳 null */
+function loadCors(url: string): Promise<HTMLImageElement | null> {
+  return new Promise((resolve) => {
+    const img = new Image();
+    img.crossOrigin = "anonymous";
+    img.referrerPolicy = "no-referrer";
+    img.onload = () => resolve(img);
+    img.onerror = () => resolve(null);
+    // 與一般顯示用的快取分開（快取中的一般圖片不能用於輸出）
+    img.src = url + (url.includes("?") ? "&" : "?") + "cors=1";
+  });
+}
+
+function roundRect(
+  ctx: CanvasRenderingContext2D,
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+  r: number,
+) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y, x + w, y + h, r);
+  ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + w, y, r);
+  ctx.closePath();
+}
+
+const FONT =
+  '"Noto Sans TC", "Noto Sans JP", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif';
+
+/** 畫出一張收卡圖；任何一張卡圖無法以跨網域方式載入時回傳 null（改用截圖模式） */
+async function drawPage(
+  items: Item[],
+  qty: Record<string, number>,
+  colors: Map<string, string>,
+  pageNo: string,
+): Promise<Blob | null> {
+  const L = layout(items.length);
+  const imgs = await Promise.all(
+    items.map((it) =>
+      it.imageV.imageUrl ? loadCors(it.imageV.imageUrl) : Promise.resolve(null),
+    ),
+  );
+  if (items.some((it, i) => it.imageV.imageUrl && !imgs[i])) return null;
+  const c = document.createElement("canvas");
+  c.width = L.W;
+  c.height = L.H;
+  const ctx = c.getContext("2d")!;
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, 0, L.W, L.H);
+  ctx.fillStyle = "#1b1b22";
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  ctx.font = `700 62px ${FONT}`;
+  ctx.fillText(WANTED_TITLE + pageNo, L.W / 2, L.titleH / 2 + 4);
+  items.forEach((it, i) => {
+    const { x, y, w, h } = L.cells[i];
+    ctx.save();
+    roundRect(ctx, x, y, w, h, Math.round(w * 0.045));
+    ctx.clip();
+    const img = imgs[i];
+    if (img) ctx.drawImage(img, x, y, w, h);
+    else {
+      ctx.fillStyle = "#d9d9e0";
+      ctx.fillRect(x, y, w, h);
+      ctx.fillStyle = "#555";
+      ctx.font = `600 ${Math.round(w * 0.11)}px ${FONT}`;
+      ctx.fillText(it.card.number, x + w / 2, y + h / 2);
+    }
+    ctx.restore();
+    // 右下角：［系列編號］［張數］兩個黑底方框
+    const bh = Math.round(w * 0.2);
+    const m = Math.round(w * 0.035);
+    const sp = Math.round(w * 0.025);
+    const n = String(qty[it.variant.id] ?? 1);
+    ctx.font = `700 ${Math.round(bh * 0.68)}px ${FONT}`;
+    const qw = Math.max(bh, Math.round(ctx.measureText(n).width + bh * 0.5));
+    const qx = x + w - m - qw;
+    const by = y + h - m - bh;
+    ctx.font = `700 ${Math.round(bh * 0.5)}px ${FONT}`;
+    const sw = Math.min(
+      w - 2 * m - qw - sp,
+      Math.round(ctx.measureText(it.series).width + bh * 0.45),
+    );
+    const sx = qx - sp - sw;
+    ctx.fillStyle = "rgba(0,0,0,0.88)";
+    roundRect(ctx, sx, by, sw, bh, Math.round(bh * 0.18));
+    ctx.fill();
+    roundRect(ctx, qx, by, qw, bh, Math.round(bh * 0.18));
+    ctx.fill();
+    ctx.fillStyle = "#ffffff";
+    ctx.fillText(it.series, sx + sw / 2, by + bh / 2 + 1, sw - 6);
+    ctx.font = `700 ${Math.round(bh * 0.68)}px ${FONT}`;
+    ctx.fillText(n, qx + qw / 2, by + bh / 2 + 1);
+  });
+  // 卡圖下方：系列色條（同一列相鄰的同系列卡連成一條）
+  for (const run of barRuns(items.map((it) => it.series))) {
+    const a = L.cells[run.start];
+    const b = L.cells[run.end];
+    ctx.fillStyle = colors.get(run.series) ?? "#888";
+    roundRect(
+      ctx,
+      a.x,
+      a.y + a.h + L.barGap,
+      b.x + b.w - a.x,
+      L.barH,
+      L.barH / 2,
+    );
+    ctx.fill();
+  }
+  ctx.fillStyle = "#1b1b22";
+  ctx.font = `600 40px ${FONT}`;
+  ctx.fillText(WANTED_FOOTER, L.W / 2, L.H - L.footerH / 2);
+  try {
+    return await new Promise<Blob | null>((resolve) =>
+      c.toBlob(resolve, "image/png"),
+    );
+  } catch {
+    return null; // 畫布被視為不安全（不允許跨網域讀取）
+  }
+}
+
+interface Props {
+  cards: Card[];
+  rows: Map<string, CollectionRow>;
+  order: RarityOrder;
+  products: Products;
+  showImages: boolean;
+  onClose: () => void;
+}
+
+type Step = "pick" | "qty" | "preview" | "screenshot";
+
+export function WantedImage({
+  cards,
+  rows,
+  order,
+  showImages,
+  onClose,
+}: Props) {
+  // 候選：有想要標記的版本（選卡清單依系列編號順序）
+  const items = useMemo<Item[]>(() => {
+    const out: Item[] = [];
+    for (const card of cards)
+      for (const v of card.variants)
+        if (rows.get(v.id)?.wish)
+          out.push({
+            card,
+            variant: v,
+            imageV: imageVariant(card, v, order),
+            series: seriesOf(card, v),
+          });
+    return sortItems(out, "series-desc", order);
+  }, [cards, rows, order]);
+
+  const [step, setStep] = useState<Step>("pick");
+  const [selected, setSelected] = useState<string[]>([]);
+  const [qty, setQty] = useState<Record<string, number>>({});
+  const [sort, setSort] = useState<SortKey>("series-asc");
+  const [busy, setBusy] = useState(false);
+  const [pngs, setPngs] = useState<{ blob: Blob; url: string; name: string }[]>(
+    [],
+  );
+
+  // 上次的選取、張數與排序（存在裝置上）
+  useEffect(() => {
+    db.kv.get(STORE_KEY).then((r) => {
+      const v = r?.value as
+        | { selected?: string[]; qty?: Record<string, number>; sort?: SortKey }
+        | undefined;
+      if (v?.selected)
+        setSelected(
+          v.selected.filter((id) => items.some((it) => it.variant.id === id)),
+        );
+      if (v?.qty) setQty(v.qty);
+      if (v?.sort && v.sort in SORT_LABELS) setSort(v.sort);
+    });
+  }, [items]);
+  const save = () =>
+    db.kv.put({ key: STORE_KEY, value: { selected, qty, sort } });
+  useEffect(
+    () => () => {
+      for (const p of pngs) URL.revokeObjectURL(p.url);
+    },
+    [pngs],
+  );
+
+  const chosen = useMemo(
+    () =>
+      sortItems(
+        items.filter((it) => selected.includes(it.variant.id)),
+        sort,
+        order,
+      ),
+    [items, selected, sort, order],
+  );
+  const colors = useMemo(() => seriesColors(chosen), [chosen]);
+  const groups = pages(chosen);
+  const pageNo = (i: number) =>
+    groups.length > 1 ? `（${i + 1}／${groups.length}）` : "";
+
+  const toggle = (id: string) =>
+    setSelected((s) =>
+      s.includes(id) ? s.filter((x) => x !== id) : [...s, id],
+    );
+  const setN = (id: string, n: number) =>
+    setQty((q) => ({
+      ...q,
+      [id]: Math.min(99, Math.max(1, Math.round(n) || 1)),
+    }));
+
+  const day = new Date().toISOString().slice(0, 10).replace(/-/g, "");
+  const generate = async () => {
+    setBusy(true);
+    await save();
+    const out: { blob: Blob; url: string; name: string }[] = [];
+    for (let i = 0; i < groups.length; i++) {
+      const blob = await drawPage(groups[i], qty, colors, pageNo(i));
+      if (!blob) {
+        setBusy(false);
+        setStep("screenshot");
+        return;
+      }
+      out.push({
+        blob,
+        url: URL.createObjectURL(blob),
+        name:
+          groups.length > 1
+            ? `wanted-${day}-${i + 1}.png`
+            : `wanted-${day}.png`,
+      });
+    }
+    setBusy(false);
+    setPngs(out);
+    setStep("preview");
+  };
+
+  const download = () => {
+    pngs.forEach((p, i) =>
+      setTimeout(() => {
+        const a = document.createElement("a");
+        a.href = p.url;
+        a.download = p.name;
+        a.click();
+      }, i * 400),
+    );
+  };
+  const files = pngs.map(
+    (p) => new File([p.blob], p.name, { type: "image/png" }),
+  );
+  const canShare =
+    files.length > 0 &&
+    typeof navigator.canShare === "function" &&
+    navigator.canShare({ files });
+  const share = async () => {
+    try {
+      await navigator.share({ files, title: WANTED_TITLE });
+    } catch {
+      /* 使用者取消分享 */
+    }
+  };
+
+  if (step === "screenshot") {
+    return (
+      <div
+        className="wanted-shot"
+        role="dialog"
+        aria-modal="true"
+        aria-label={WANTED_TITLE}
+      >
+        {groups.map((g, gi) => (
+          <div
+            key={gi}
+            className="wanted-shot-page"
+            style={{ ["--cols" as string]: COLS }}
+          >
+            <h2>
+              {WANTED_TITLE}
+              {pageNo(gi)}
+            </h2>
+            {g.map((it, i) => {
+              const joinL = i % COLS > 0 && g[i - 1]?.series === it.series;
+              const joinR =
+                i % COLS < COLS - 1 && g[i + 1]?.series === it.series;
+              return (
+                <div key={it.variant.id} className="wanted-cell">
+                  <div className="wanted-cell-img">
+                    <CardImage
+                      card={it.card}
+                      variant={it.imageV}
+                      show
+                      size="tile"
+                    />
+                    <span className="wanted-badges">
+                      <span>{it.series}</span>
+                      <span className="n">{qty[it.variant.id] ?? 1}</span>
+                    </span>
+                  </div>
+                  <span
+                    className={`wanted-bar${joinL ? " join-l" : ""}${joinR ? " join-r" : ""}`}
+                    style={{ background: colors.get(it.series) }}
+                  />
+                </div>
+              );
+            })}
+            <p>{WANTED_FOOTER}</p>
+          </div>
+        ))}
+        <div className="wanted-shot-bar">
+          <span>
+            官方卡圖不允許直接輸出成檔案，請截取這個畫面
+            {groups.length > 1 ? `（共 ${groups.length} 張）` : ""}
+          </span>
+          <button type="button" onClick={() => setStep("qty")}>
+            返回
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div
+      className="wanted-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-label="收卡圖"
+    >
+      <div className="wanted-panel">
+        <div className="wanted-head">
+          <h2>
+            {step === "pick"
+              ? "選擇要收的卡"
+              : step === "qty"
+                ? "確認張數與排序"
+                : "收卡圖"}
+            {step !== "preview" && (
+              <span className="muted small">
+                （已選 {selected.length}
+                {selected.length > PER_IMAGE
+                  ? `，分成 ${Math.ceil(selected.length / PER_IMAGE)} 張圖`
+                  : ""}
+                ）
+              </span>
+            )}
+          </h2>
+          <button
+            type="button"
+            className="icon-btn"
+            onClick={onClose}
+            aria-label="關閉"
+          >
+            ✕
+          </button>
+        </div>
+
+        {step === "pick" && (
+          <>
+            {items.length === 0 ? (
+              <p className="muted">
+                還沒有想要的卡。請先在卡片右上角點愛心標記。
+              </p>
+            ) : (
+              <ul className="wanted-pick">
+                {items.map((it) => {
+                  const on = selected.includes(it.variant.id);
+                  return (
+                    <li key={it.variant.id}>
+                      <button
+                        type="button"
+                        className={`wanted-pick-btn${on ? " on" : ""}`}
+                        aria-pressed={on}
+                        onClick={() => toggle(it.variant.id)}
+                      >
+                        <CardImage
+                          card={it.card}
+                          variant={it.imageV}
+                          show={showImages}
+                          size="tile"
+                        />
+                        <span className="wanted-check" aria-hidden="true">
+                          {on ? "✓" : ""}
+                        </span>
+                        <span className="wanted-cap">
+                          {it.card.number} {it.variant.label}
+                        </span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+            <div className="wanted-actions">
+              <button
+                type="button"
+                onClick={() =>
+                  setSelected(
+                    selected.length === items.length
+                      ? []
+                      : items.map((it) => it.variant.id),
+                  )
+                }
+                disabled={!items.length}
+              >
+                {selected.length === items.length && items.length
+                  ? "全部取消"
+                  : "全選"}
+              </button>
+              <button
+                type="button"
+                className="primary"
+                disabled={!selected.length}
+                onClick={() => setStep("qty")}
+              >
+                下一步
+              </button>
+            </div>
+          </>
+        )}
+
+        {step === "qty" && (
+          <>
+            <label className="wanted-sort">
+              排序
+              <select
+                value={sort}
+                onChange={(e) => setSort(e.target.value as SortKey)}
+              >
+                {(Object.keys(SORT_LABELS) as SortKey[]).map((k) => (
+                  <option key={k} value={k}>
+                    {SORT_LABELS[k]}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <ul className="wanted-qty">
+              {chosen.map((it) => {
+                const n = qty[it.variant.id] ?? 1;
+                return (
+                  <li
+                    key={it.variant.id}
+                    style={{ borderLeft: `6px solid ${colors.get(it.series)}` }}
+                  >
+                    <CardImage
+                      card={it.card}
+                      variant={it.imageV}
+                      show={showImages}
+                      size="thumb"
+                    />
+                    <span className="wanted-qty-name">
+                      {it.card.number}{" "}
+                      <span className="muted small">
+                        {it.series !== it.card.number.split("-")[0]
+                          ? `（${it.series}）`
+                          : ""}
+                      </span>
+                      <br />
+                      <span className="muted small">
+                        {it.card.name.ja} {it.variant.label}
+                      </span>
+                    </span>
+                    <span className="wanted-stepper">
+                      <button
+                        type="button"
+                        aria-label="減少"
+                        onClick={() => setN(it.variant.id, n - 1)}
+                        disabled={n <= 1}
+                      >
+                        −
+                      </button>
+                      <input
+                        type="number"
+                        inputMode="numeric"
+                        min={1}
+                        max={99}
+                        value={n}
+                        aria-label={`${it.card.number} 張數`}
+                        onChange={(e) =>
+                          setN(it.variant.id, Number(e.target.value))
+                        }
+                      />
+                      <button
+                        type="button"
+                        aria-label="增加"
+                        onClick={() => setN(it.variant.id, n + 1)}
+                        disabled={n >= 99}
+                      >
+                        ＋
+                      </button>
+                    </span>
+                  </li>
+                );
+              })}
+            </ul>
+            <div className="wanted-actions">
+              <button type="button" onClick={() => setStep("pick")}>
+                上一步
+              </button>
+              <button
+                type="button"
+                className="primary"
+                disabled={busy || !chosen.length}
+                onClick={generate}
+              >
+                {busy ? "產生中…" : "產生圖片"}
+              </button>
+            </div>
+          </>
+        )}
+
+        {step === "preview" && pngs.length > 0 && (
+          <>
+            <div className="wanted-previews">
+              {pngs.map((p) => (
+                <img
+                  key={p.url}
+                  className="wanted-preview"
+                  src={p.url}
+                  alt={WANTED_TITLE}
+                />
+              ))}
+            </div>
+            <div className="wanted-actions">
+              <button type="button" onClick={() => setStep("qty")}>
+                上一步
+              </button>
+              {canShare && (
+                <button type="button" onClick={share}>
+                  分享
+                </button>
+              )}
+              <button type="button" className="primary" onClick={download}>
+                下載{pngs.length > 1 ? `（${pngs.length} 張）` : ""}
+              </button>
+            </div>
+          </>
+        )}
+      </div>
+    </div>
+  );
+}
