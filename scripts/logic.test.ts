@@ -195,18 +195,12 @@ test('預設系列：最新的ブースターパック', () => {
 });
 
 
-test('收卡圖（v0.9.1）：固定 6 欄、每張最多 54 張、最後一列置中', async () => {
-  const { layout, pages, COLS, PER_IMAGE } = await import('../src/components/WantedImage.js');
+test('收卡圖分頁：每張圖最多 9 列', async () => {
+  const { pages, COLS, MAX_ROWS } = await import('../src/components/WantedImage.js');
   assert.equal(COLS, 6);
-  assert.equal(PER_IMAGE, 54);
-  const L = layout([6, 2]);
-  assert.equal(L.cols, 6);
-  assert.equal(Math.round((L.ch / L.cw) * 63), 88);
-  assert.equal(L.cells[6].y > L.cells[0].y, true);
-  assert.deepEqual([L.cells[6].x, L.cells[7].x], [L.cells[2].x, L.cells[3].x]); // 第二列 2 張：置中
-  const L9 = layout(Array(9).fill(6));
-  assert.equal(L9.cells[53].y, L9.cells[48].y); // 第 9 列
+  assert.equal(MAX_ROWS, 9);
   assert.deepEqual(pages(Array.from({ length: 20 }, () => [1])).map((p) => p.length), [9, 9, 2]);
+  assert.deepEqual(pages([]), [[]]);
 });
 
 test('收卡圖排序與系列：系列編號／稀有度順序與倒序、再收錄異圖的系列、色條', async () => {
@@ -283,4 +277,20 @@ test('收卡圖選卡範圍：缺卡／無缺卡／總覽', async () => {
   assert.equal(inScope('complete', 3, 0), false);
   assert.equal(inScope('all', 3, 0), true);
   assert.equal(inScope('all', 3, 5), true);
+});
+
+test('收卡圖分組標示：依稀有度時各組第一列前顯示主推卡／一般卡／應援／P卡，系列排序不標示', async () => {
+  const { sortItems, toRows, rowLabels } = await import('../src/components/WantedImage.js');
+  let n = 0;
+  const it = (rarity: string, type = 'holomem') => {
+    const number = `hBP01-${String(++n).padStart(3, '0')}`;
+    const card = { number, type, variants: [] } as never;
+    const variant = { id: `${number}:${rarity}`, rarity, label: rarity, products: [] } as never;
+    return { card, variant, imageV: variant, series: 'hBP01' };
+  };
+  const xs = [it('OSR', 'oshi'), ...Array.from({ length: 8 }, () => it('C')), it('SY', 'cheer'), it('P')];
+  const rows = toRows(sortItems(xs, 'rarity-asc'), 'rarity-asc');
+  assert.deepEqual(rowLabels(rows, 'rarity-asc'), ['主推卡', '一般卡', null, '應援', 'P卡']);
+  const srows = toRows(sortItems(xs, 'series-asc'), 'series-asc');
+  assert.deepEqual(rowLabels(srows, 'series-asc'), srows.map(() => null));
 });

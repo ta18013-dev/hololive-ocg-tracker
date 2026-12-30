@@ -1,7 +1,7 @@
 // 收卡圖（規劃 17）：從想要的卡片中選取 → 填張數、選排序 → 輸出成圖片（PNG）
 // v0.9.1：一張圖固定橫 6 張、最多直 9 列（54 張），超過時分成多張；卡圖右下角「系列編號」與「張數」兩個黑底方框；
 // 卡圖下方以色條標示系列（同系列同色）；可依系列編號或稀有度的順序／倒序排列。
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import { db } from "../lib/db";
 import { imageVariant, missingCount } from "../lib/shared/rarity";
 import type {
@@ -19,6 +19,8 @@ const STORE_KEY = "wanted:image";
 export const COLS = 6;
 export const MAX_ROWS = 9;
 export const PER_IMAGE = COLS * MAX_ROWS;
+/** 每張卡最多可填的張數（三位數） */
+export const MAX_QTY = 999;
 
 /** 系列色條的顏色（依出現順序分配；同系列同色） */
 export const SERIES_COLORS = [
@@ -88,9 +90,25 @@ const natural = (a: string, b: string) =>
  *  3 P：不論順序或倒序一律最後
  *  未列出的稀有度排在該組最高階之後 */
 export const WANTED_OSHI_ORDER = ["OC", "OSR", "OUR", "SEC"];
-export const WANTED_RARITY_ORDER = ["C", "U", "S", "R", "RR", "SR", "HR", "UR", "SEC"];
+export const WANTED_RARITY_ORDER = [
+  "C",
+  "U",
+  "S",
+  "R",
+  "RR",
+  "SR",
+  "HR",
+  "UR",
+  "SEC",
+];
 export const WANTED_CHEER_ORDER = ["SY", "HR"];
-export const WANTED_GROUP_LABELS = ["主推卡", "一般卡片", "應援", "P"];
+/** 依稀有度排序時各組開頭的標示 */
+export const WANTED_GROUP_LABELS: (string | null)[] = [
+  "主推卡",
+  "一般卡",
+  "應援",
+  "P卡",
+];
 export function wantedGroup(it: { card: Card; variant: Variant }): number {
   if (it.variant.rarity === "P") return 3;
   if (it.card.type === "oshi") return 0;
@@ -99,7 +117,11 @@ export function wantedGroup(it: { card: Card; variant: Variant }): number {
 }
 export function wantedRarityRank(rarity: string, type?: string): number {
   const steps =
-    type === "oshi" ? WANTED_OSHI_ORDER : type === "cheer" ? WANTED_CHEER_ORDER : WANTED_RARITY_ORDER;
+    type === "oshi"
+      ? WANTED_OSHI_ORDER
+      : type === "cheer"
+        ? WANTED_CHEER_ORDER
+        : WANTED_RARITY_ORDER;
   const i = steps.indexOf(rarity);
   return i >= 0 ? i : steps.length;
 }
@@ -139,7 +161,9 @@ export function seriesColors(items: Item[]): Map<string, string> {
 }
 
 /** 色條分段（純函式，可測試）：同一列中相鄰且同系列的卡連成一條 */
-export function barRuns(series: string[]): { start: number; end: number; series: string }[] {
+export function barRuns(
+  series: string[],
+): { start: number; end: number; series: string }[] {
   const runs: { start: number; end: number; series: string }[] = [];
   series.forEach((s, i) => {
     const last = runs[runs.length - 1];
@@ -154,175 +178,35 @@ export function toRows(items: Item[], key: SortKey): Item[][] {
   const blocks: Item[][] = [];
   for (const it of items) {
     const last = blocks[blocks.length - 1];
-    if (last && (key.startsWith("series") || wantedGroup(last[0]) === wantedGroup(it))) last.push(it);
+    if (
+      last &&
+      (key.startsWith("series") || wantedGroup(last[0]) === wantedGroup(it))
+    )
+      last.push(it);
     else blocks.push([it]);
   }
   const rows: Item[][] = [];
-  for (const b of blocks) for (let i = 0; i < b.length; i += COLS) rows.push(b.slice(i, i + COLS));
+  for (const b of blocks)
+    for (let i = 0; i < b.length; i += COLS) rows.push(b.slice(i, i + COLS));
   return rows;
 }
 
+/** 每一列前要顯示的分組標示（純函式，可測試）：依稀有度排序時，各組第一列前顯示「主推卡／一般卡／應援／P卡」 */
+export function rowLabels(rows: Item[][], key: SortKey): (string | null)[] {
+  return rows.map((row, i) => {
+    if (key.startsWith("series") || !row.length) return null;
+    const g = wantedGroup(row[0]);
+    if (i > 0 && wantedGroup(rows[i - 1][0]) === g) return null;
+    return WANTED_GROUP_LABELS[g];
+  });
+}
+
 /** 分成多張圖（每張最多 9 列） */
-export function pages<T>(rows: T[][]): T[][][] {
-  const out: T[][][] = [];
-  for (let i = 0; i < rows.length; i += MAX_ROWS) out.push(rows.slice(i, i + MAX_ROWS));
+export function pages<T>(rows: T[]): T[][] {
+  const out: T[][] = [];
+  for (let i = 0; i < rows.length; i += MAX_ROWS)
+    out.push(rows.slice(i, i + MAX_ROWS));
   return out.length ? out : [[]];
-}
-
-/** 版面（寬 1440 px，固定 6 欄）：純函式，可測試。rowLens＝每列張數；不滿 6 張的列置中 */
-export function layout(rowLens: number[]) {
-  const W = 1440;
-  const pad = 40;
-  const gap = 20;
-  const titleH = 140;
-  const footerH = 110;
-  const barGap = 8;
-  const barH = 10;
-  const cw = Math.floor((W - pad * 2 - gap * (COLS - 1)) / COLS);
-  const ch = Math.round((cw * 88) / 63);
-  const cellH = ch + barGap + barH;
-  const rowsN = Math.max(1, rowLens.length);
-  const H = titleH + rowsN * cellH + (rowsN - 1) * gap + footerH;
-  const cells = rowLens.flatMap((n, r) => {
-    const offset = Math.round(((COLS - n) * (cw + gap)) / 2);
-    return Array.from({ length: n }, (_, c) => ({
-      x: pad + offset + c * (cw + gap),
-      y: titleH + r * (cellH + gap),
-      w: cw,
-      h: ch,
-    }));
-  });
-  return { W, H, cols: COLS, cw, ch, barGap, barH, titleH, footerH, cells };
-}
-
-/** 以允許跨網域讀取的方式載入卡圖；官方伺服器不允許時回傳 null */
-function loadCors(url: string): Promise<HTMLImageElement | null> {
-  return new Promise((resolve) => {
-    const img = new Image();
-    img.crossOrigin = "anonymous";
-    img.referrerPolicy = "no-referrer";
-    img.onload = () => resolve(img);
-    img.onerror = () => resolve(null);
-    // 與一般顯示用的快取分開（快取中的一般圖片不能用於輸出）
-    img.src = url + (url.includes("?") ? "&" : "?") + "cors=1";
-  });
-}
-
-function roundRect(
-  ctx: CanvasRenderingContext2D,
-  x: number,
-  y: number,
-  w: number,
-  h: number,
-  r: number,
-) {
-  ctx.beginPath();
-  ctx.moveTo(x + r, y);
-  ctx.arcTo(x + w, y, x + w, y + h, r);
-  ctx.arcTo(x + w, y + h, x, y + h, r);
-  ctx.arcTo(x, y + h, x, y, r);
-  ctx.arcTo(x, y, x + w, y, r);
-  ctx.closePath();
-}
-
-const FONT =
-  '"Noto Sans TC", "Noto Sans JP", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif';
-
-/** 畫出一張收卡圖；任何一張卡圖無法以跨網域方式載入時回傳 null（改用截圖模式） */
-async function drawPage(
-  rows: Item[][],
-  qty: Record<string, number>,
-  colors: Map<string, string>,
-  pageNo: string,
-): Promise<Blob | null> {
-  const L = layout(rows.map((r) => r.length));
-  const items = rows.flat();
-  const imgs = await Promise.all(
-    items.map((it) =>
-      it.imageV.imageUrl ? loadCors(it.imageV.imageUrl) : Promise.resolve(null),
-    ),
-  );
-  if (items.some((it, i) => it.imageV.imageUrl && !imgs[i])) return null;
-  const c = document.createElement("canvas");
-  c.width = L.W;
-  c.height = L.H;
-  const ctx = c.getContext("2d")!;
-  ctx.fillStyle = "#ffffff";
-  ctx.fillRect(0, 0, L.W, L.H);
-  ctx.fillStyle = "#1b1b22";
-  ctx.textAlign = "center";
-  ctx.textBaseline = "middle";
-  ctx.font = `700 62px ${FONT}`;
-  ctx.fillText(WANTED_TITLE + pageNo, L.W / 2, L.titleH / 2 + 4);
-  items.forEach((it, i) => {
-    const { x, y, w, h } = L.cells[i];
-    ctx.save();
-    roundRect(ctx, x, y, w, h, Math.round(w * 0.045));
-    ctx.clip();
-    const img = imgs[i];
-    if (img) ctx.drawImage(img, x, y, w, h);
-    else {
-      ctx.fillStyle = "#d9d9e0";
-      ctx.fillRect(x, y, w, h);
-      ctx.fillStyle = "#555";
-      ctx.font = `600 ${Math.round(w * 0.11)}px ${FONT}`;
-      ctx.fillText(it.card.number, x + w / 2, y + h / 2);
-    }
-    ctx.restore();
-    // 右下角：［系列編號］［張數］兩個黑底方框
-    const bh = Math.round(w * 0.2);
-    const m = Math.round(w * 0.035);
-    const sp = Math.round(w * 0.025);
-    const n = String(qty[it.variant.id] ?? 1);
-    ctx.font = `700 ${Math.round(bh * 0.68)}px ${FONT}`;
-    const qw = Math.max(bh, Math.round(ctx.measureText(n).width + bh * 0.5));
-    const qx = x + w - m - qw;
-    const by = y + h - m - bh;
-    ctx.font = `700 ${Math.round(bh * 0.5)}px ${FONT}`;
-    const sw = Math.min(
-      w - 2 * m - qw - sp,
-      Math.round(ctx.measureText(it.series).width + bh * 0.45),
-    );
-    const sx = qx - sp - sw;
-    ctx.fillStyle = "rgba(0,0,0,0.88)";
-    roundRect(ctx, sx, by, sw, bh, Math.round(bh * 0.18));
-    ctx.fill();
-    roundRect(ctx, qx, by, qw, bh, Math.round(bh * 0.18));
-    ctx.fill();
-    ctx.fillStyle = "#ffffff";
-    ctx.fillText(it.series, sx + sw / 2, by + bh / 2 + 1, sw - 6);
-    ctx.font = `700 ${Math.round(bh * 0.68)}px ${FONT}`;
-    ctx.fillText(n, qx + qw / 2, by + bh / 2 + 1);
-  });
-  // 卡圖下方：系列色條（同一列相鄰的同系列卡連成一條）
-  let base = 0;
-  for (const row of rows) {
-    for (const run of barRuns(row.map((it) => it.series))) {
-    const a = L.cells[base + run.start];
-    const b = L.cells[base + run.end];
-    ctx.fillStyle = colors.get(run.series) ?? "#888";
-    roundRect(
-      ctx,
-      a.x,
-      a.y + a.h + L.barGap,
-      b.x + b.w - a.x,
-      L.barH,
-      L.barH / 2,
-    );
-    ctx.fill();
-    }
-    base += row.length;
-  }
-  ctx.fillStyle = "#1b1b22";
-  ctx.font = `600 40px ${FONT}`;
-  ctx.fillText(WANTED_FOOTER, L.W / 2, L.H - L.footerH / 2);
-  try {
-    return await new Promise<Blob | null>((resolve) =>
-      c.toBlob(resolve, "image/png"),
-    );
-  } catch {
-    return null; // 畫布被視為不安全（不允許跨網域讀取）
-  }
 }
 
 interface Props {
@@ -336,7 +220,7 @@ interface Props {
   onClose: () => void;
 }
 
-type Step = "pick" | "qty" | "preview" | "screenshot";
+type Step = "pick" | "qty" | "screenshot";
 
 export function WantedImage({
   cards,
@@ -364,47 +248,32 @@ export function WantedImage({
   const [step, setStep] = useState<Step>("pick");
   const [selected, setSelected] = useState<string[]>([]);
   const [qty, setQty] = useState<Record<string, number>>({});
+  // 輸入中的文字（可暫時為空），離開輸入格時還原成目前張數
+  const [draft, setDraft] = useState<Record<string, string>>({});
   const [sort, setSort] = useState<SortKey>("series-asc");
   const [scope, setScope] = useState<Scope>("missing");
-  const [busy, setBusy] = useState(false);
-  const [pngs, setPngs] = useState<{ blob: Blob; url: string; name: string }[]>(
-    [],
-  );
 
-  // 上次的選取、張數與排序（存在裝置上）
+  // 只記住排序與顯示範圍；選了哪些卡與張數只在這次開啟期間有效，關閉視窗即清除
   useEffect(() => {
     db.kv.get(STORE_KEY).then((r) => {
-      const v = r?.value as
-        | {
-            selected?: string[];
-            qty?: Record<string, number>;
-            sort?: SortKey;
-            scope?: Scope;
-          }
-        | undefined;
-      if (v?.selected)
-        setSelected(
-          v.selected.filter((id) => items.some((it) => it.variant.id === id)),
-        );
-      if (v?.qty) setQty(v.qty);
+      const v = r?.value as { sort?: SortKey; scope?: Scope } | undefined;
       if (v?.sort && v.sort in SORT_LABELS) setSort(v.sort);
       if (v?.scope && v.scope in SCOPE_LABELS) setScope(v.scope);
     });
-  }, [items]);
-  const save = () =>
-    db.kv.put({ key: STORE_KEY, value: { selected, qty, sort, scope } });
-  useEffect(
-    () => () => {
-      for (const p of pngs) URL.revokeObjectURL(p.url);
-    },
-    [pngs],
-  );
+  }, []);
+  useEffect(() => {
+    db.kv.put({ key: STORE_KEY, value: { sort, scope } });
+  }, [sort, scope]);
 
-  // 依選卡範圍顯示的候選；只有範圍內且已勾選的卡會放進收卡圖
+  // 依選卡範圍顯示的候選（缺卡／無缺卡／總覽只影響顯示；輸出一律包含所有已勾選的卡）
   const shown = useMemo(
     () =>
       items.filter((it) =>
-        inScope(scope, targetOf(it.variant), rows.get(it.variant.id)?.owned ?? 0),
+        inScope(
+          scope,
+          targetOf(it.variant),
+          rows.get(it.variant.id)?.owned ?? 0,
+        ),
       ),
     [items, scope, targetOf, rows],
   );
@@ -415,14 +284,16 @@ export function WantedImage({
   const chosen = useMemo(
     () =>
       sortItems(
-        shown.filter((it) => selected.includes(it.variant.id)),
+        items.filter((it) => selected.includes(it.variant.id)),
         sort,
         order,
       ),
-    [shown, selected, sort, order],
+    [items, selected, sort, order],
   );
   const colors = useMemo(() => seriesColors(chosen), [chosen]);
-  const groups = pages(toRows(chosen, sort));
+  const allRows = toRows(chosen, sort);
+  const labels = rowLabels(allRows, sort);
+  const groups = pages(allRows.map((row, i) => ({ row, label: labels[i] })));
   const pageNo = (i: number) =>
     groups.length > 1 ? `（${i + 1}／${groups.length}）` : "";
 
@@ -435,59 +306,8 @@ export function WantedImage({
   const setN = (id: string, n: number) =>
     setQty((q) => ({
       ...q,
-      [id]: Math.min(99, Math.max(1, Math.round(n) || 1)),
+      [id]: Math.min(MAX_QTY, Math.max(1, Math.round(n) || 1)),
     }));
-
-  const day = new Date().toISOString().slice(0, 10).replace(/-/g, "");
-  const generate = async () => {
-    setBusy(true);
-    await save();
-    const out: { blob: Blob; url: string; name: string }[] = [];
-    for (let i = 0; i < groups.length; i++) {
-      const blob = await drawPage(groups[i], qty, colors, pageNo(i));
-      if (!blob) {
-        setBusy(false);
-        setStep("screenshot");
-        return;
-      }
-      out.push({
-        blob,
-        url: URL.createObjectURL(blob),
-        name:
-          groups.length > 1
-            ? `wanted-${day}-${i + 1}.png`
-            : `wanted-${day}.png`,
-      });
-    }
-    setBusy(false);
-    setPngs(out);
-    setStep("preview");
-  };
-
-  const download = () => {
-    pngs.forEach((p, i) =>
-      setTimeout(() => {
-        const a = document.createElement("a");
-        a.href = p.url;
-        a.download = p.name;
-        a.click();
-      }, i * 400),
-    );
-  };
-  const files = pngs.map(
-    (p) => new File([p.blob], p.name, { type: "image/png" }),
-  );
-  const canShare =
-    files.length > 0 &&
-    typeof navigator.canShare === "function" &&
-    navigator.canShare({ files });
-  const share = async () => {
-    try {
-      await navigator.share({ files, title: WANTED_TITLE });
-    } catch {
-      /* 使用者取消分享 */
-    }
-  };
 
   if (step === "screenshot") {
     return (
@@ -507,40 +327,59 @@ export function WantedImage({
               {WANTED_TITLE}
               {pageNo(gi)}
             </h2>
-            {g.map((row, ri) => (
-              <div key={ri} className="wanted-shot-row">
-                {row.map((it, i) => {
-                  const joinL = row[i - 1]?.series === it.series;
-                  const joinR = row[i + 1]?.series === it.series;
-                  return (
-                    <div key={it.variant.id} className="wanted-cell">
-                      <div className="wanted-cell-img">
-                        <CardImage card={it.card} variant={it.imageV} show size="tile" />
-                        <span className="wanted-badges">
-                          <span>{it.series}</span>
-                          <span className="n">{qty[it.variant.id] ?? 1}</span>
-                        </span>
+            {g.map(({ row, label }, ri) => (
+              <Fragment key={ri}>
+                {label && <h3 className="wanted-group">{label}</h3>}
+                <div className="wanted-shot-row">
+                  {row.map((it, i) => {
+                    const joinL = row[i - 1]?.series === it.series;
+                    const joinR = row[i + 1]?.series === it.series;
+                    return (
+                      <div key={it.variant.id} className="wanted-cell">
+                        <div className="wanted-cell-img">
+                          <CardImage
+                            card={it.card}
+                            variant={it.imageV}
+                            show
+                            size="tile"
+                          />
+                          <span className="wanted-badges">
+                            <span>{it.series}</span>
+                            <span
+                              className={
+                                (qty[it.variant.id] ?? 1) >= 100 ? "n n3" : "n"
+                              }
+                            >
+                              {qty[it.variant.id] ?? 1}
+                            </span>
+                          </span>
+                        </div>
+                        <span
+                          className={`wanted-bar${joinL ? " join-l" : ""}${joinR ? " join-r" : ""}`}
+                          style={{ background: colors.get(it.series) }}
+                        />
                       </div>
-                      <span
-                        className={`wanted-bar${joinL ? " join-l" : ""}${joinR ? " join-r" : ""}`}
-                        style={{ background: colors.get(it.series) }}
-                      />
-                    </div>
-                  );
-                })}
-              </div>
+                    );
+                  })}
+                </div>
+              </Fragment>
             ))}
             <p>{WANTED_FOOTER}</p>
           </div>
         ))}
         <div className="wanted-shot-bar">
           <span>
-            官方卡圖不允許直接輸出成檔案，請截取這個畫面
-            {groups.length > 1 ? `（共 ${groups.length} 張）` : ""}
+            請截取這個畫面
+            {groups.length > 1 ? `（共 ${groups.length} 張，請往下捲動）` : ""}
           </span>
-          <button type="button" onClick={() => setStep("qty")}>
-            返回
-          </button>
+          <span className="wanted-shot-btns">
+            <button type="button" onClick={() => setStep("qty")}>
+              返回
+            </button>
+            <button type="button" onClick={onClose}>
+              關閉
+            </button>
+          </span>
         </div>
       </div>
     );
@@ -561,13 +400,12 @@ export function WantedImage({
               : step === "qty"
                 ? "確認張數與排序"
                 : "收卡圖"}
-            {step !== "preview" && (
+            {
               <span className="muted small">
                 （已選 {chosen.length}
-                {groups.length > 1 ? `，分成 ${groups.length} 張圖` : ""}
-                ）
+                {groups.length > 1 ? `，分成 ${groups.length} 張圖` : ""}）
               </span>
-            )}
+            }
           </h2>
           <button
             type="button"
@@ -700,33 +538,27 @@ export function WantedImage({
                       </span>
                     </span>
                     <span className="wanted-stepper">
-                      <button
-                        type="button"
-                        aria-label="減少"
-                        onClick={() => setN(it.variant.id, n - 1)}
-                        disabled={n <= 1}
-                      >
-                        −
-                      </button>
                       <input
-                        type="number"
+                        type="text"
                         inputMode="numeric"
-                        min={1}
-                        max={99}
-                        value={n}
+                        pattern="[0-9]*"
+                        maxLength={3}
+                        value={draft[it.variant.id] ?? String(n)}
                         aria-label={`${it.card.number} 張數`}
-                        onChange={(e) =>
-                          setN(it.variant.id, Number(e.target.value))
+                        onChange={(e) => {
+                          const t = e.target.value
+                            .replace(/\D/g, "")
+                            .slice(0, 3);
+                          setDraft((d) => ({ ...d, [it.variant.id]: t }));
+                          if (Number(t) >= 1) setN(it.variant.id, Number(t));
+                        }}
+                        onBlur={() =>
+                          setDraft((d) => {
+                            const { [it.variant.id]: _, ...rest } = d;
+                            return rest;
+                          })
                         }
                       />
-                      <button
-                        type="button"
-                        aria-label="增加"
-                        onClick={() => setN(it.variant.id, n + 1)}
-                        disabled={n >= 99}
-                      >
-                        ＋
-                      </button>
                     </span>
                   </li>
                 );
@@ -739,38 +571,10 @@ export function WantedImage({
               <button
                 type="button"
                 className="primary"
-                disabled={busy || !chosen.length}
-                onClick={generate}
+                disabled={!chosen.length}
+                onClick={() => setStep("screenshot")}
               >
-                {busy ? "產生中…" : "產生圖片"}
-              </button>
-            </div>
-          </>
-        )}
-
-        {step === "preview" && pngs.length > 0 && (
-          <>
-            <div className="wanted-previews">
-              {pngs.map((p) => (
-                <img
-                  key={p.url}
-                  className="wanted-preview"
-                  src={p.url}
-                  alt={WANTED_TITLE}
-                />
-              ))}
-            </div>
-            <div className="wanted-actions">
-              <button type="button" onClick={() => setStep("qty")}>
-                上一步
-              </button>
-              {canShare && (
-                <button type="button" onClick={share}>
-                  分享
-                </button>
-              )}
-              <button type="button" className="primary" onClick={download}>
-                下載{pngs.length > 1 ? `（${pngs.length} 張）` : ""}
+                產生收卡圖
               </button>
             </div>
           </>
