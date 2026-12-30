@@ -265,7 +265,7 @@ test('收卡圖稀有度排序與換列：主推卡 OC<OSR<OUR<SEC／一般 C<U<
     ['oP', 'P'],
   ]);
   // 依系列編號排序時不分組，連續排滿 6 張
-  assert.deepEqual(toRows(sortItems(xs, 'series-asc'), 'series-asc').map((r) => r.length), [6, 6, 4]);
+  assert.deepEqual(toRows(sortItems(xs, 'series-asc'), 'series-asc').map((r) => r.length), [6, 6, 4]); // 全部同系列
 });
 
 test('收卡圖選卡範圍：缺卡／無缺卡／總覽', async () => {
@@ -279,7 +279,7 @@ test('收卡圖選卡範圍：缺卡／無缺卡／總覽', async () => {
   assert.equal(inScope('all', 3, 5), true);
 });
 
-test('收卡圖分組標示：依稀有度時各組第一列前顯示主推卡／一般卡／應援／P卡，系列排序不標示', async () => {
+test('收卡圖分組標示：依稀有度時各組第一列前顯示主推卡／一般卡／應援／P卡；依系列時每系列換列並以系列編號為標題', async () => {
   const { sortItems, toRows, rowLabels } = await import('../src/components/WantedImage.js');
   let n = 0;
   const it = (rarity: string, type = 'holomem') => {
@@ -291,6 +291,9 @@ test('收卡圖分組標示：依稀有度時各組第一列前顯示主推卡�
   const xs = [it('OSR', 'oshi'), ...Array.from({ length: 8 }, () => it('C')), it('SY', 'cheer'), it('P')];
   const rows = toRows(sortItems(xs, 'rarity-asc'), 'rarity-asc');
   assert.deepEqual(rowLabels(rows, 'rarity-asc'), ['主推卡', '一般卡', null, '應援', 'P卡']);
-  const srows = toRows(sortItems(xs, 'series-asc'), 'series-asc');
-  assert.deepEqual(rowLabels(srows, 'series-asc'), srows.map(() => null));
+  // 依系列編號排序：每個系列換列，標題為系列編號
+  const ys = [it('C'), it('C'), { ...it('U'), series: 'hSD01' }, { ...it('R'), series: 'hBP02' }];
+  const srows = toRows(sortItems(ys, 'series-asc'), 'series-asc');
+  assert.deepEqual(srows.map((r) => r.map((x) => x.series)), [['hBP01', 'hBP01'], ['hBP02'], ['hSD01']]);
+  assert.deepEqual(rowLabels(srows, 'series-asc'), ['hBP01', 'hBP02', 'hSD01']);
 });

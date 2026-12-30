@@ -173,16 +173,17 @@ export function barRuns(
   return runs;
 }
 
-/** 排成列（純函式，可測試）：每列最多 6 張；依稀有度排序時，主推卡／一般卡片／應援／P 各自從新的一列開始 */
+/** 排成列（純函式，可測試）：每列最多 6 張；每個分組（系列，或主推卡／一般卡／應援／P卡）各自從新的一列開始 */
+/** 分組依據：依系列編號排序時以系列分組，依稀有度排序時以主推卡／一般卡／應援／P卡分組 */
+function groupKey(it: Item, key: SortKey): string {
+  return key.startsWith("series") ? it.series : String(wantedGroup(it));
+}
+
 export function toRows(items: Item[], key: SortKey): Item[][] {
   const blocks: Item[][] = [];
   for (const it of items) {
     const last = blocks[blocks.length - 1];
-    if (
-      last &&
-      (key.startsWith("series") || wantedGroup(last[0]) === wantedGroup(it))
-    )
-      last.push(it);
+    if (last && groupKey(last[0], key) === groupKey(it, key)) last.push(it);
     else blocks.push([it]);
   }
   const rows: Item[][] = [];
@@ -191,13 +192,15 @@ export function toRows(items: Item[], key: SortKey): Item[][] {
   return rows;
 }
 
-/** 每一列前要顯示的分組標示（純函式，可測試）：依稀有度排序時，各組第一列前顯示「主推卡／一般卡／應援／P卡」 */
+/** 每一列前要顯示的分組標題（純函式，可測試）：各組第一列前顯示系列編號，或「主推卡／一般卡／應援／P卡」 */
 export function rowLabels(rows: Item[][], key: SortKey): (string | null)[] {
   return rows.map((row, i) => {
-    if (key.startsWith("series") || !row.length) return null;
-    const g = wantedGroup(row[0]);
-    if (i > 0 && wantedGroup(rows[i - 1][0]) === g) return null;
-    return WANTED_GROUP_LABELS[g];
+    if (!row.length) return null;
+    const g = groupKey(row[0], key);
+    if (i > 0 && groupKey(rows[i - 1][0], key) === g) return null;
+    return key.startsWith("series")
+      ? row[0].series
+      : WANTED_GROUP_LABELS[wantedGroup(row[0])];
   });
 }
 
@@ -538,6 +541,14 @@ export function WantedImage({
                       </span>
                     </span>
                     <span className="wanted-stepper">
+                      <button
+                        type="button"
+                        aria-label="減少"
+                        onClick={() => setN(it.variant.id, n - 1)}
+                        disabled={n <= 1}
+                      >
+                        −
+                      </button>
                       <input
                         type="text"
                         inputMode="numeric"
@@ -559,6 +570,14 @@ export function WantedImage({
                           })
                         }
                       />
+                      <button
+                        type="button"
+                        aria-label="增加"
+                        onClick={() => setN(it.variant.id, n + 1)}
+                        disabled={n >= MAX_QTY}
+                      >
+                        ＋
+                      </button>
                     </span>
                   </li>
                 );
