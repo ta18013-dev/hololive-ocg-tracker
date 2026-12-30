@@ -264,8 +264,8 @@ test('收卡圖稀有度排序與換列：主推卡 OC<OSR<OUR<SEC／一般 C<U<
     ['ySY'],
     ['oP', 'P'],
   ]);
-  // 依系列編號排序時不分組，連續排滿 6 張
-  assert.deepEqual(toRows(sortItems(xs, 'series-asc'), 'series-asc').map((r) => r.length), [6, 6, 4]); // 全部同系列
+  // 依系列編號排序：同系列內依主推卡／一般卡／應援卡／P卡換列
+  assert.deepEqual(toRows(sortItems(xs, 'series-asc'), 'series-asc').map((r) => r.length), [4, 6, 3, 1, 2]); // 依系列排序也分主推卡／一般卡／應援卡／P卡
 });
 
 test('收卡圖選卡範圍：缺卡／無缺卡／總覽', async () => {
@@ -279,7 +279,7 @@ test('收卡圖選卡範圍：缺卡／無缺卡／總覽', async () => {
   assert.equal(inScope('all', 3, 5), true);
 });
 
-test('收卡圖分組標示：依稀有度時各組第一列前顯示主推卡／一般卡／應援／P卡；依系列時每系列換列並以系列編號為標題', async () => {
+test('收卡圖分組標示：依稀有度時各組第一列前顯示主推卡／一般卡／應援／P卡；依系列時同樣分組、組內依系列', async () => {
   const { sortItems, toRows, rowLabels } = await import('../src/components/WantedImage.js');
   let n = 0;
   const it = (rarity: string, type = 'holomem') => {
@@ -290,10 +290,16 @@ test('收卡圖分組標示：依稀有度時各組第一列前顯示主推卡�
   };
   const xs = [it('OSR', 'oshi'), ...Array.from({ length: 8 }, () => it('C')), it('SY', 'cheer'), it('P')];
   const rows = toRows(sortItems(xs, 'rarity-asc'), 'rarity-asc');
-  assert.deepEqual(rowLabels(rows, 'rarity-asc'), ['主推卡', '一般卡', null, '應援', 'P卡']);
+  assert.deepEqual(rowLabels(rows, 'rarity-asc'), [{ group: '主推卡' }, { group: '一般卡' }, null, { group: '應援卡' }, { group: 'P卡' }]);
   // 依系列編號排序：每個系列換列，標題為系列編號
-  const ys = [it('C'), it('C'), { ...it('U'), series: 'hSD01' }, { ...it('R'), series: 'hBP02' }];
+  // 依系列排序：先分主推卡／一般卡／應援卡／P卡，組內依系列編號，不顯示系列標題
+  const ys = [it('C'), it('P'), it('OSR', 'oshi'), it('C'), { ...it('U'), series: 'hSD01' }, { ...it('R'), series: 'hBP02' }];
   const srows = toRows(sortItems(ys, 'series-asc'), 'series-asc');
-  assert.deepEqual(srows.map((r) => r.map((x) => x.series)), [['hBP01', 'hBP01'], ['hBP02'], ['hSD01']]);
-  assert.deepEqual(rowLabels(srows, 'series-asc'), ['hBP01', 'hBP02', 'hSD01']);
+  assert.deepEqual(srows.map((r) => r.map((x) => `${x.series}:${x.variant.rarity}`)), [
+    ['hBP01:OSR'], ['hBP01:C', 'hBP01:C', 'hBP02:R', 'hSD01:U'], ['hBP01:P'],
+  ]);
+  assert.deepEqual(rowLabels(srows, 'series-asc'), [{ group: '主推卡' }, { group: '一般卡' }, { group: 'P卡' }]);
+  // 系列倒序：組的順序不變，組內系列反過來
+  const drows = toRows(sortItems(ys, 'series-desc'), 'series-desc');
+  assert.deepEqual(drows[1].map((x) => x.series), ['hSD01', 'hBP02', 'hBP01', 'hBP01']);
 });

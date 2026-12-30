@@ -106,7 +106,7 @@ export const WANTED_CHEER_ORDER = ["SY", "HR"];
 export const WANTED_GROUP_LABELS: (string | null)[] = [
   "主推卡",
   "一般卡",
-  "應援",
+  "應援卡",
   "P卡",
 ];
 export function wantedGroup(it: { card: Card; variant: Variant }): number {
@@ -140,7 +140,9 @@ export function sortItems(
   const sign = key.endsWith("desc") ? -1 : 1;
   return [...items].sort((a, b) =>
     key.startsWith("series")
-      ? sign * bySeries(a, b) || byNumber(a, b)
+      ? wantedGroup(a) - wantedGroup(b) ||
+        sign * bySeries(a, b) ||
+        byNumber(a, b)
       : wantedGroup(a) - wantedGroup(b) ||
         (wantedGroup(a) === 3
           ? (a.card.type === "oshi" ? 0 : 1) - (b.card.type === "oshi" ? 0 : 1) // P：主推卡的 P 在前，不分順序倒序
@@ -173,10 +175,11 @@ export function barRuns(
   return runs;
 }
 
-/** 排成列（純函式，可測試）：每列最多 6 張；每個分組（系列，或主推卡／一般卡／應援／P卡）各自從新的一列開始 */
-/** 分組依據：依系列編號排序時以系列分組，依稀有度排序時以主推卡／一般卡／應援／P卡分組 */
+/** 排成列（純函式，可測試）：每列最多 6 張；每個分組（系列，或主推卡／一般卡／應援卡／P卡）各自從新的一列開始 */
+/** 分組依據：依系列編號排序時以系列分組，依稀有度排序時以主推卡／一般卡／應援卡／P卡分組 */
 function groupKey(it: Item, key: SortKey): string {
-  return key.startsWith("series") ? it.series : String(wantedGroup(it));
+  void key;
+  return String(wantedGroup(it));
 }
 
 export function toRows(items: Item[], key: SortKey): Item[][] {
@@ -192,15 +195,17 @@ export function toRows(items: Item[], key: SortKey): Item[][] {
   return rows;
 }
 
-/** 每一列前要顯示的分組標題（純函式，可測試）：各組第一列前顯示系列編號，或「主推卡／一般卡／應援／P卡」 */
-export function rowLabels(rows: Item[][], key: SortKey): (string | null)[] {
+/** 每一列前要顯示的分組標題（純函式，可測試）：各組第一列前顯示系列編號，或「主推卡／一般卡／應援卡／P卡」 */
+export interface RowLabel {
+  /** 主推卡／一般卡／應援卡／P卡 */
+  group?: string;
+}
+export function rowLabels(rows: Item[][], key: SortKey): (RowLabel | null)[] {
   return rows.map((row, i) => {
     if (!row.length) return null;
-    const g = groupKey(row[0], key);
-    if (i > 0 && groupKey(rows[i - 1][0], key) === g) return null;
-    return key.startsWith("series")
-      ? row[0].series
-      : WANTED_GROUP_LABELS[wantedGroup(row[0])];
+    const prev = i > 0 ? rows[i - 1][0] : undefined;
+    if (prev && groupKey(prev, key) === groupKey(row[0], key)) return null;
+    return { group: WANTED_GROUP_LABELS[wantedGroup(row[0])] ?? undefined };
   });
 }
 
@@ -332,7 +337,9 @@ export function WantedImage({
             </h2>
             {g.map(({ row, label }, ri) => (
               <Fragment key={ri}>
-                {label && <h3 className="wanted-group">{label}</h3>}
+                {label?.group && (
+                  <h3 className="wanted-group">{label.group}</h3>
+                )}
                 <div className="wanted-shot-row">
                   {row.map((it, i) => {
                     const joinL = row[i - 1]?.series === it.series;
