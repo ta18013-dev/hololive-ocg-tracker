@@ -3,7 +3,7 @@
 // 卡圖下方以色條標示系列（同系列同色）；可依系列編號或稀有度的順序／倒序排列。
 import { useEffect, useMemo, useState } from "react";
 import { db } from "../lib/db";
-import { imageVariant, rarityRank } from "../lib/shared/rarity";
+import { imageVariant } from "../lib/shared/rarity";
 import type {
   Card,
   CollectionRow,
@@ -68,15 +68,26 @@ const natural = (a: string, b: string) =>
   a.localeCompare(b, "en", { numeric: true, sensitivity: "base" });
 
 /** 排序（純函式，可測試）：系列編號順序＝自然排序（hBP01 → hBP09 → hEB01 → hSD01…）；同系列依卡號、稀有度 */
+/** 收卡圖的稀有度排序（使用者指定，不依 rarity-order.json）：
+ *  主推卡（oshi）自成一組、一律排在最前面：OC < OSR < OUR < SEC
+ *  其他卡：C < U < S < R < RR < SR < SY < HR < UR < SEC
+ *  未列出的稀有度排在該組最高階之後；P 不論順序或倒序一律排在整張圖最後 */
+export const WANTED_RARITY_ORDER = ["C", "U", "S", "R", "RR", "SR", "SY", "HR", "UR", "SEC"];
+export const WANTED_OSHI_ORDER: (string | string[])[] = ["OC", "OSR", "OUR", "SEC"];
+export function wantedRarityRank(rarity: string, type?: string): number {
+  const steps: (string | string[])[] = type === "oshi" ? WANTED_OSHI_ORDER : WANTED_RARITY_ORDER;
+  const i = steps.findIndex((s) => (Array.isArray(s) ? s.includes(rarity) : s === rarity));
+  return i >= 0 ? i : steps.length;
+}
+
 export function sortItems(
   items: Item[],
   key: SortKey,
-  order: RarityOrder,
+  _order?: RarityOrder,
 ): Item[] {
-  const rank = (it: Item) => {
-    const r = rarityRank(order, it.card.type, it.variant.rarity);
-    return Number.isFinite(r) ? r : 999;
-  };
+  const rank = (it: Item) => wantedRarityRank(it.variant.rarity, it.card.type);
+  const isOshi = (it: Item) => (it.card.type === "oshi" ? 0 : 1);
+  const isP = (it: Item) => (it.variant.rarity === "P" ? 1 : 0);
   const bySeries = (a: Item, b: Item) => natural(a.series, b.series);
   const byNumber = (a: Item, b: Item) =>
     natural(a.card.number, b.card.number) ||
@@ -86,7 +97,12 @@ export function sortItems(
   return [...items].sort((a, b) =>
     key.startsWith("series")
       ? sign * bySeries(a, b) || byNumber(a, b)
-      : sign * (rank(a) - rank(b)) || bySeries(a, b) || byNumber(a, b),
+      : isP(a) - isP(b) ||
+        isOshi(a) - isOshi(b) ||
+        sign * (rank(a) - rank(b)) ||
+        natural(a.variant.rarity, b.variant.rarity) ||
+        bySeries(a, b) ||
+        byNumber(a, b),
   );
 }
 

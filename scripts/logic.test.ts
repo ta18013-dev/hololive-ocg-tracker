@@ -237,3 +237,23 @@ test('收卡圖色條：同一列相鄰同系列連成一條、換列斷開', as
   const s = ['A', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'C', 'B'];
   assert.deepEqual(barRuns(s, 6).map((r) => [r.start, r.end, r.series]), [[0, 0, 'A'], [1, 5, 'B'], [6, 7, 'B'], [8, 8, 'C'], [9, 9, 'B']]);
 });
+
+test('收卡圖稀有度排序：主推卡在最前（OC<OSR<OUR<SEC），其他 C<U<S<R<RR<SR<SY<HR<UR<SEC，P 一律最後', async () => {
+  const { sortItems } = await import('../src/components/WantedImage.js');
+  let n = 0;
+  const it = (rarity: string, type = 'holomem') => {
+    const number = `hBP01-${String(++n).padStart(3, '0')}`;
+    const card = { number, type, variants: [] } as never;
+    const variant = { id: `${number}:${rarity}`, rarity, label: rarity, products: [] } as never;
+    return { card, variant, imageV: variant, series: 'hBP01' };
+  };
+  const xs = [
+    it('P'), it('SEC'), it('HR', 'cheer'), it('C'), it('UR'), it('SY', 'cheer'), it('SR', 'support'),
+    it('RR'), it('R'), it('S'), it('U', 'support'),
+    it('SEC', 'oshi'), it('OUR', 'oshi'), it('OSR', 'oshi'), it('OC', 'oshi'), it('P', 'oshi'),
+  ];
+  const r = (k: 'rarity-asc' | 'rarity-desc') =>
+    sortItems(xs, k).map((x) => ((x.card as { type: string }).type === 'oshi' ? 'o' : '') + x.variant.rarity);
+  assert.deepEqual(r('rarity-asc'), ['oOC', 'oOSR', 'oOUR', 'oSEC', 'C', 'U', 'S', 'R', 'RR', 'SR', 'SY', 'HR', 'UR', 'SEC', 'oP', 'P']);
+  assert.deepEqual(r('rarity-desc'), ['oSEC', 'oOUR', 'oOSR', 'oOC', 'SEC', 'UR', 'HR', 'SY', 'SR', 'RR', 'R', 'S', 'U', 'C', 'oP', 'P']);
+});
