@@ -273,3 +273,14 @@ test('收卡圖稀有度排序與換列：主推卡 OC<OSR<OUR<SEC／一般 C<U<
   // 依系列編號排序時不分組，連續排滿 6 張
   assert.deepEqual(toRows(sortItems(xs, 'series-asc'), 'series-asc').map((r) => r.length), [6, 6, 4]);
 });
+
+test('收卡圖選卡範圍：缺卡／無缺卡／總覽', async () => {
+  const { inScope } = await import('../src/components/WantedImage.js');
+  assert.equal(inScope('missing', 3, 1), true);
+  assert.equal(inScope('missing', 3, 3), false);
+  assert.equal(inScope('complete', 3, 3), true);
+  assert.equal(inScope('complete', 3, 4), true);
+  assert.equal(inScope('complete', 3, 0), false);
+  assert.equal(inScope('all', 3, 0), true);
+  assert.equal(inScope('all', 3, 5), true);
+});

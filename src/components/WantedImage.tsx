@@ -3,7 +3,7 @@
 // 卡圖下方以色條標示系列（同系列同色）；可依系列編號或稀有度的順序／倒序排列。
 import { useEffect, useMemo, useState } from "react";
 import { db } from "../lib/db";
-import { imageVariant } from "../lib/shared/rarity";
+import { imageVariant, missingCount } from "../lib/shared/rarity";
 import type {
   Card,
   CollectionRow,
@@ -44,6 +44,19 @@ export const SORT_LABELS: Record<SortKey, string> = {
   "rarity-asc": "稀有度（低→高）",
   "rarity-desc": "稀有度（高→低）",
 };
+
+/** 選卡範圍：缺卡（持有 < 目標）／無缺卡（持有 ≥ 目標）／總覽 */
+export type Scope = "missing" | "complete" | "all";
+export const SCOPE_LABELS: Record<Scope, string> = {
+  missing: "缺卡",
+  complete: "無缺卡",
+  all: "總覽",
+};
+export function inScope(scope: Scope, target: number, owned: number): boolean {
+  if (scope === "all") return true;
+  const m = missingCount(target, owned) > 0;
+  return scope === "missing" ? m : !m;
+}
 
 export interface Item {
   card: Card;
@@ -318,6 +331,8 @@ interface Props {
   order: RarityOrder;
   products: Products;
   showImages: boolean;
+  /** 該版本的目標數量（使用者設定或稀有度預設） */
+  targetOf: (v: Variant) => number;
   onClose: () => void;
 }
 
@@ -328,6 +343,7 @@ export function WantedImage({
   rows,
   order,
   showImages,
+  targetOf,
   onClose,
 }: Props) {
   // 候選：有想要標記的版本（選卡清單依系列編號順序）
@@ -349,6 +365,7 @@ export function WantedImage({
   const [selected, setSelected] = useState<string[]>([]);
   const [qty, setQty] = useState<Record<string, number>>({});
   const [sort, setSort] = useState<SortKey>("series-asc");
+  const [scope, setScope] = useState<Scope>("missing");
   const [busy, setBusy] = useState(false);
   const [pngs, setPngs] = useState<{ blob: Blob; url: string; name: string }[]>(
     [],
@@ -358,7 +375,12 @@ export function WantedImage({
   useEffect(() => {
     db.kv.get(STORE_KEY).then((r) => {
       const v = r?.value as
-        | { selected?: string[]; qty?: Record<string, number>; sort?: SortKey }
+        | {
+            selected?: string[];
+            qty?: Record<string, number>;
+            sort?: SortKey;
+            scope?: Scope;
+          }
         | undefined;
       if (v?.selected)
         setSelected(
@@ -366,10 +388,11 @@ export function WantedImage({
         );
       if (v?.qty) setQty(v.qty);
       if (v?.sort && v.sort in SORT_LABELS) setSort(v.sort);
+      if (v?.scope && v.scope in SCOPE_LABELS) setScope(v.scope);
     });
   }, [items]);
   const save = () =>
-    db.kv.put({ key: STORE_KEY, value: { selected, qty, sort } });
+    db.kv.put({ key: STORE_KEY, value: { selected, qty, sort, scope } });
   useEffect(
     () => () => {
       for (const p of pngs) URL.revokeObjectURL(p.url);
@@ -377,20 +400,34 @@ export function WantedImage({
     [pngs],
   );
 
+  // 依選卡範圍顯示的候選；只有範圍內且已勾選的卡會放進收卡圖
+  const shown = useMemo(
+    () =>
+      items.filter((it) =>
+        inScope(scope, targetOf(it.variant), rows.get(it.variant.id)?.owned ?? 0),
+      ),
+    [items, scope, targetOf, rows],
+  );
+  const scopeCount = (sc: Scope) =>
+    items.filter((it) =>
+      inScope(sc, targetOf(it.variant), rows.get(it.variant.id)?.owned ?? 0),
+    ).length;
   const chosen = useMemo(
     () =>
       sortItems(
-        items.filter((it) => selected.includes(it.variant.id)),
+        shown.filter((it) => selected.includes(it.variant.id)),
         sort,
         order,
       ),
-    [items, selected, sort, order],
+    [shown, selected, sort, order],
   );
   const colors = useMemo(() => seriesColors(chosen), [chosen]);
   const groups = pages(toRows(chosen, sort));
   const pageNo = (i: number) =>
     groups.length > 1 ? `（${i + 1}／${groups.length}）` : "";
 
+  const allShownOn =
+    shown.length > 0 && shown.every((it) => selected.includes(it.variant.id));
   const toggle = (id: string) =>
     setSelected((s) =>
       s.includes(id) ? s.filter((x) => x !== id) : [...s, id],
@@ -526,10 +563,8 @@ export function WantedImage({
                 : "收卡圖"}
             {step !== "preview" && (
               <span className="muted small">
-                （已選 {selected.length}
-                {selected.length > PER_IMAGE
-                  ? `，分成 ${Math.ceil(selected.length / PER_IMAGE)} 張圖`
-                  : ""}
+                （已選 {chosen.length}
+                {groups.length > 1 ? `，分成 ${groups.length} 張圖` : ""}
                 ）
               </span>
             )}
@@ -546,13 +581,29 @@ export function WantedImage({
 
         {step === "pick" && (
           <>
+            <div className="wanted-scope" role="group" aria-label="選卡範圍">
+              {(Object.keys(SCOPE_LABELS) as Scope[]).map((sc) => (
+                <button
+                  key={sc}
+                  type="button"
+                  className={scope === sc ? "on" : ""}
+                  aria-pressed={scope === sc}
+                  onClick={() => setScope(sc)}
+                >
+                  {SCOPE_LABELS[sc]}（{scopeCount(sc)}）
+                </button>
+              ))}
+            </div>
+            {items.length > 0 && shown.length === 0 && (
+              <p className="muted">這個範圍沒有想要的卡。</p>
+            )}
             {items.length === 0 ? (
               <p className="muted">
                 還沒有想要的卡。請先在卡片右上角點愛心標記。
               </p>
             ) : (
               <ul className="wanted-pick">
-                {items.map((it) => {
+                {shown.map((it) => {
                   const on = selected.includes(it.variant.id);
                   return (
                     <li key={it.variant.id}>
@@ -583,23 +634,22 @@ export function WantedImage({
             <div className="wanted-actions">
               <button
                 type="button"
-                onClick={() =>
-                  setSelected(
-                    selected.length === items.length
-                      ? []
-                      : items.map((it) => it.variant.id),
-                  )
-                }
-                disabled={!items.length}
+                onClick={() => {
+                  const ids = shown.map((it) => it.variant.id);
+                  setSelected((s) =>
+                    allShownOn
+                      ? s.filter((id) => !ids.includes(id))
+                      : [...new Set([...s, ...ids])],
+                  );
+                }}
+                disabled={!shown.length}
               >
-                {selected.length === items.length && items.length
-                  ? "全部取消"
-                  : "全選"}
+                {allShownOn ? "全部取消" : "全選"}
               </button>
               <button
                 type="button"
                 className="primary"
-                disabled={!selected.length}
+                disabled={!chosen.length}
                 onClick={() => setStep("qty")}
               >
                 下一步

@@ -364,7 +364,7 @@ export function App() {
       )}
       {filterOpen && <div className="sheet-backdrop" onClick={() => setFilterOpen(false)} />}
       {showWanted && refs && (
-        <WantedImage cards={allCards} rows={rows} order={refs.rarity} products={refs.products} showImages={settings.showImages} onClose={() => setShowWanted(false)} />
+        <WantedImage cards={allCards} rows={rows} order={refs.rarity} products={refs.products} showImages={settings.showImages} targetOf={targetOf} onClose={() => setShowWanted(false)} />
       )}
       {scanning && refs && (
         <Suspense fallback={<div className="scan"><p className="scan-loading">載入掃描功能中…</p></div>}>

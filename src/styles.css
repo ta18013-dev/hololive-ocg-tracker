@@ -363,6 +363,9 @@ label.check { display: flex; flex-direction: row !important; align-items: center
 .wanted-bar.join-l { border-top-left-radius: 0; border-bottom-left-radius: 0; }
 .wanted-shot-bar { position: sticky; bottom: 0; display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 8px 12px; background: rgba(20,20,28,.92); color: #fff; font-size: .8rem; }
 
+.wanted-scope { display: flex; gap: 6px; margin-bottom: 8px; }
+.wanted-scope button { flex: 1; min-height: 36px; border-radius: 18px; }
+.wanted-scope button.on { background: var(--accent, #4363d8); color: #fff; border-color: transparent; }
 .wanted-sort { display: flex; align-items: center; gap: 8px; font-size: .9rem; }
 .wanted-sort select { min-height: 36px; }
 .wanted-previews { overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
