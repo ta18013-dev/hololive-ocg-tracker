@@ -199,13 +199,14 @@ test('收卡圖（v0.9.1）：固定 6 欄、每張最多 54 張、最後一列�
   const { layout, pages, COLS, PER_IMAGE } = await import('../src/components/WantedImage.js');
   assert.equal(COLS, 6);
   assert.equal(PER_IMAGE, 54);
-  const L = layout(8);
+  const L = layout([6, 2]);
   assert.equal(L.cols, 6);
   assert.equal(Math.round((L.ch / L.cw) * 63), 88);
   assert.equal(L.cells[6].y > L.cells[0].y, true);
   assert.deepEqual([L.cells[6].x, L.cells[7].x], [L.cells[2].x, L.cells[3].x]); // 第二列 2 張：置中
-  assert.equal(layout(54).cells[53].y, layout(54).cells[48].y); // 第 9 列
-  assert.deepEqual(pages(Array.from({ length: 120 }, (_, i) => i)).map((p) => p.length), [54, 54, 12]);
+  const L9 = layout(Array(9).fill(6));
+  assert.equal(L9.cells[53].y, L9.cells[48].y); // 第 9 列
+  assert.deepEqual(pages(Array.from({ length: 20 }, () => [1])).map((p) => p.length), [9, 9, 2]);
 });
 
 test('收卡圖排序與系列：系列編號／稀有度順序與倒序、再收錄異圖的系列、色條', async () => {
@@ -234,12 +235,12 @@ test('收卡圖排序與系列：系列編號／稀有度順序與倒序、再�
 
 test('收卡圖色條：同一列相鄰同系列連成一條、換列斷開', async () => {
   const { barRuns } = await import('../src/components/WantedImage.js');
-  const s = ['A', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'C', 'B'];
-  assert.deepEqual(barRuns(s, 6).map((r) => [r.start, r.end, r.series]), [[0, 0, 'A'], [1, 5, 'B'], [6, 7, 'B'], [8, 8, 'C'], [9, 9, 'B']]);
+  const s = ['A', 'B', 'B', 'B', 'B', 'B'];
+  assert.deepEqual(barRuns(s).map((r) => [r.start, r.end, r.series]), [[0, 0, 'A'], [1, 5, 'B']]);
 });
 
-test('收卡圖稀有度排序：主推卡在最前（OC<OSR<OUR<SEC），其他 C<U<S<R<RR<SR<SY<HR<UR<SEC，P 一律最後', async () => {
-  const { sortItems } = await import('../src/components/WantedImage.js');
+test('收卡圖稀有度排序與換列：主推卡 OC<OSR<OUR<SEC／一般 C<U<S<R<RR<SR<HR<UR<SEC／應援 SY／P，各組換列', async () => {
+  const { sortItems, toRows } = await import('../src/components/WantedImage.js');
   let n = 0;
   const it = (rarity: string, type = 'holomem') => {
     const number = `hBP01-${String(++n).padStart(3, '0')}`;
@@ -248,12 +249,27 @@ test('收卡圖稀有度排序：主推卡在最前（OC<OSR<OUR<SEC），其他
     return { card, variant, imageV: variant, series: 'hBP01' };
   };
   const xs = [
-    it('P'), it('SEC'), it('HR', 'cheer'), it('C'), it('UR'), it('SY', 'cheer'), it('SR', 'support'),
+    it('P'), it('SEC'), it('HR'), it('C'), it('UR'), it('SY', 'cheer'), it('SR', 'support'),
     it('RR'), it('R'), it('S'), it('U', 'support'),
     it('SEC', 'oshi'), it('OUR', 'oshi'), it('OSR', 'oshi'), it('OC', 'oshi'), it('P', 'oshi'),
   ];
-  const r = (k: 'rarity-asc' | 'rarity-desc') =>
-    sortItems(xs, k).map((x) => ((x.card as { type: string }).type === 'oshi' ? 'o' : '') + x.variant.rarity);
-  assert.deepEqual(r('rarity-asc'), ['oOC', 'oOSR', 'oOUR', 'oSEC', 'C', 'U', 'S', 'R', 'RR', 'SR', 'SY', 'HR', 'UR', 'SEC', 'oP', 'P']);
-  assert.deepEqual(r('rarity-desc'), ['oSEC', 'oOUR', 'oOSR', 'oOC', 'SEC', 'UR', 'HR', 'SY', 'SR', 'RR', 'R', 'S', 'U', 'C', 'oP', 'P']);
+  const tag = (x: { card: unknown; variant: { rarity: string } }) =>
+    ({ oshi: 'o', cheer: 'y' }[(x.card as { type: string }).type] ?? '') + x.variant.rarity;
+  const rows = (k: 'rarity-asc' | 'rarity-desc') => toRows(sortItems(xs, k), k).map((r) => r.map(tag));
+  assert.deepEqual(rows('rarity-asc'), [
+    ['oOC', 'oOSR', 'oOUR', 'oSEC'],
+    ['C', 'U', 'S', 'R', 'RR', 'SR'],
+    ['HR', 'UR', 'SEC'],
+    ['ySY'],
+    ['oP', 'P'],
+  ]);
+  assert.deepEqual(rows('rarity-desc'), [
+    ['oSEC', 'oOUR', 'oOSR', 'oOC'],
+    ['SEC', 'UR', 'HR', 'SR', 'RR', 'R'],
+    ['S', 'U', 'C'],
+    ['ySY'],
+    ['oP', 'P'],
+  ]);
+  // 依系列編號排序時不分組，連續排滿 6 張
+  assert.deepEqual(toRows(sortItems(xs, 'series-asc'), 'series-asc').map((r) => r.length), [6, 6, 4]);
 });

@@ -68,15 +68,26 @@ const natural = (a: string, b: string) =>
   a.localeCompare(b, "en", { numeric: true, sensitivity: "base" });
 
 /** 排序（純函式，可測試）：系列編號順序＝自然排序（hBP01 → hBP09 → hEB01 → hSD01…）；同系列依卡號、稀有度 */
-/** 收卡圖的稀有度排序（使用者指定，不依 rarity-order.json）：
- *  主推卡（oshi）自成一組、一律排在最前面：OC < OSR < OUR < SEC
- *  其他卡：C < U < S < R < RR < SR < SY < HR < UR < SEC
- *  未列出的稀有度排在該組最高階之後；P 不論順序或倒序一律排在整張圖最後 */
-export const WANTED_RARITY_ORDER = ["C", "U", "S", "R", "RR", "SR", "SY", "HR", "UR", "SEC"];
-export const WANTED_OSHI_ORDER: (string | string[])[] = ["OC", "OSR", "OUR", "SEC"];
+/** 收卡圖的稀有度排序（使用者指定，不依 rarity-order.json）。分成四組，依稀有度排序時每組從新的一列開始：
+ *  0 主推卡（oshi）：OC < OSR < OUR < SEC
+ *  1 一般卡片：C < U < S < R < RR < SR < HR < UR < SEC
+ *  2 應援（cheer）：SY（之後 HR）
+ *  3 P：不論順序或倒序一律最後
+ *  未列出的稀有度排在該組最高階之後 */
+export const WANTED_OSHI_ORDER = ["OC", "OSR", "OUR", "SEC"];
+export const WANTED_RARITY_ORDER = ["C", "U", "S", "R", "RR", "SR", "HR", "UR", "SEC"];
+export const WANTED_CHEER_ORDER = ["SY", "HR"];
+export const WANTED_GROUP_LABELS = ["主推卡", "一般卡片", "應援", "P"];
+export function wantedGroup(it: { card: Card; variant: Variant }): number {
+  if (it.variant.rarity === "P") return 3;
+  if (it.card.type === "oshi") return 0;
+  if (it.card.type === "cheer") return 2;
+  return 1;
+}
 export function wantedRarityRank(rarity: string, type?: string): number {
-  const steps: (string | string[])[] = type === "oshi" ? WANTED_OSHI_ORDER : WANTED_RARITY_ORDER;
-  const i = steps.findIndex((s) => (Array.isArray(s) ? s.includes(rarity) : s === rarity));
+  const steps =
+    type === "oshi" ? WANTED_OSHI_ORDER : type === "cheer" ? WANTED_CHEER_ORDER : WANTED_RARITY_ORDER;
+  const i = steps.indexOf(rarity);
   return i >= 0 ? i : steps.length;
 }
 
@@ -86,8 +97,6 @@ export function sortItems(
   _order?: RarityOrder,
 ): Item[] {
   const rank = (it: Item) => wantedRarityRank(it.variant.rarity, it.card.type);
-  const isOshi = (it: Item) => (it.card.type === "oshi" ? 0 : 1);
-  const isP = (it: Item) => (it.variant.rarity === "P" ? 1 : 0);
   const bySeries = (a: Item, b: Item) => natural(a.series, b.series);
   const byNumber = (a: Item, b: Item) =>
     natural(a.card.number, b.card.number) ||
@@ -97,9 +106,10 @@ export function sortItems(
   return [...items].sort((a, b) =>
     key.startsWith("series")
       ? sign * bySeries(a, b) || byNumber(a, b)
-      : isP(a) - isP(b) ||
-        isOshi(a) - isOshi(b) ||
-        sign * (rank(a) - rank(b)) ||
+      : wantedGroup(a) - wantedGroup(b) ||
+        (wantedGroup(a) === 3
+          ? (a.card.type === "oshi" ? 0 : 1) - (b.card.type === "oshi" ? 0 : 1) // P：主推卡的 P 在前，不分順序倒序
+          : sign * (rank(a) - rank(b))) ||
         natural(a.variant.rarity, b.variant.rarity) ||
         bySeries(a, b) ||
         byNumber(a, b),
@@ -115,36 +125,39 @@ export function seriesColors(items: Item[]): Map<string, string> {
   return m;
 }
 
-/** 色條分段（純函式，可測試）：同一列中相鄰且同系列的卡連成一條，換列時斷開 */
-export function barRuns(
-  series: string[],
-  cols = COLS,
-): { start: number; end: number; series: string }[] {
+/** 色條分段（純函式，可測試）：同一列中相鄰且同系列的卡連成一條 */
+export function barRuns(series: string[]): { start: number; end: number; series: string }[] {
   const runs: { start: number; end: number; series: string }[] = [];
   series.forEach((s, i) => {
     const last = runs[runs.length - 1];
-    if (
-      last &&
-      last.series === s &&
-      Math.floor(last.end / cols) === Math.floor(i / cols) &&
-      last.end === i - 1
-    )
-      last.end = i;
+    if (last && last.series === s && last.end === i - 1) last.end = i;
     else runs.push({ start: i, end: i, series: s });
   });
   return runs;
 }
 
-/** 分成多張圖（每張最多 54 張） */
-export function pages<T>(items: T[]): T[][] {
-  const out: T[][] = [];
-  for (let i = 0; i < items.length; i += PER_IMAGE)
-    out.push(items.slice(i, i + PER_IMAGE));
+/** 排成列（純函式，可測試）：每列最多 6 張；依稀有度排序時，主推卡／一般卡片／應援／P 各自從新的一列開始 */
+export function toRows(items: Item[], key: SortKey): Item[][] {
+  const blocks: Item[][] = [];
+  for (const it of items) {
+    const last = blocks[blocks.length - 1];
+    if (last && (key.startsWith("series") || wantedGroup(last[0]) === wantedGroup(it))) last.push(it);
+    else blocks.push([it]);
+  }
+  const rows: Item[][] = [];
+  for (const b of blocks) for (let i = 0; i < b.length; i += COLS) rows.push(b.slice(i, i + COLS));
+  return rows;
+}
+
+/** 分成多張圖（每張最多 9 列） */
+export function pages<T>(rows: T[][]): T[][][] {
+  const out: T[][][] = [];
+  for (let i = 0; i < rows.length; i += MAX_ROWS) out.push(rows.slice(i, i + MAX_ROWS));
   return out.length ? out : [[]];
 }
 
-/** 版面（寬 1440 px，固定 6 欄）：純函式，可測試 */
-export function layout(n: number) {
+/** 版面（寬 1440 px，固定 6 欄）：純函式，可測試。rowLens＝每列張數；不滿 6 張的列置中 */
+export function layout(rowLens: number[]) {
   const W = 1440;
   const pad = 40;
   const gap = 20;
@@ -155,19 +168,16 @@ export function layout(n: number) {
   const cw = Math.floor((W - pad * 2 - gap * (COLS - 1)) / COLS);
   const ch = Math.round((cw * 88) / 63);
   const cellH = ch + barGap + barH;
-  const rowsN = Math.max(1, Math.ceil(n / COLS));
+  const rowsN = Math.max(1, rowLens.length);
   const H = titleH + rowsN * cellH + (rowsN - 1) * gap + footerH;
-  // 最後一列置中
-  const cells = Array.from({ length: n }, (_, i) => {
-    const r = Math.floor(i / COLS);
-    const inRow = r === rowsN - 1 ? n - r * COLS : COLS;
-    const offset = Math.round(((COLS - inRow) * (cw + gap)) / 2);
-    return {
-      x: pad + offset + (i % COLS) * (cw + gap),
+  const cells = rowLens.flatMap((n, r) => {
+    const offset = Math.round(((COLS - n) * (cw + gap)) / 2);
+    return Array.from({ length: n }, (_, c) => ({
+      x: pad + offset + c * (cw + gap),
       y: titleH + r * (cellH + gap),
       w: cw,
       h: ch,
-    };
+    }));
   });
   return { W, H, cols: COLS, cw, ch, barGap, barH, titleH, footerH, cells };
 }
@@ -207,12 +217,13 @@ const FONT =
 
 /** 畫出一張收卡圖；任何一張卡圖無法以跨網域方式載入時回傳 null（改用截圖模式） */
 async function drawPage(
-  items: Item[],
+  rows: Item[][],
   qty: Record<string, number>,
   colors: Map<string, string>,
   pageNo: string,
 ): Promise<Blob | null> {
-  const L = layout(items.length);
+  const L = layout(rows.map((r) => r.length));
+  const items = rows.flat();
   const imgs = await Promise.all(
     items.map((it) =>
       it.imageV.imageUrl ? loadCors(it.imageV.imageUrl) : Promise.resolve(null),
@@ -271,9 +282,11 @@ async function drawPage(
     ctx.fillText(n, qx + qw / 2, by + bh / 2 + 1);
   });
   // 卡圖下方：系列色條（同一列相鄰的同系列卡連成一條）
-  for (const run of barRuns(items.map((it) => it.series))) {
-    const a = L.cells[run.start];
-    const b = L.cells[run.end];
+  let base = 0;
+  for (const row of rows) {
+    for (const run of barRuns(row.map((it) => it.series))) {
+    const a = L.cells[base + run.start];
+    const b = L.cells[base + run.end];
     ctx.fillStyle = colors.get(run.series) ?? "#888";
     roundRect(
       ctx,
@@ -284,6 +297,8 @@ async function drawPage(
       L.barH / 2,
     );
     ctx.fill();
+    }
+    base += row.length;
   }
   ctx.fillStyle = "#1b1b22";
   ctx.font = `600 40px ${FONT}`;
@@ -372,7 +387,7 @@ export function WantedImage({
     [items, selected, sort, order],
   );
   const colors = useMemo(() => seriesColors(chosen), [chosen]);
-  const groups = pages(chosen);
+  const groups = pages(toRows(chosen, sort));
   const pageNo = (i: number) =>
     groups.length > 1 ? `（${i + 1}／${groups.length}）` : "";
 
@@ -455,31 +470,29 @@ export function WantedImage({
               {WANTED_TITLE}
               {pageNo(gi)}
             </h2>
-            {g.map((it, i) => {
-              const joinL = i % COLS > 0 && g[i - 1]?.series === it.series;
-              const joinR =
-                i % COLS < COLS - 1 && g[i + 1]?.series === it.series;
-              return (
-                <div key={it.variant.id} className="wanted-cell">
-                  <div className="wanted-cell-img">
-                    <CardImage
-                      card={it.card}
-                      variant={it.imageV}
-                      show
-                      size="tile"
-                    />
-                    <span className="wanted-badges">
-                      <span>{it.series}</span>
-                      <span className="n">{qty[it.variant.id] ?? 1}</span>
-                    </span>
-                  </div>
-                  <span
-                    className={`wanted-bar${joinL ? " join-l" : ""}${joinR ? " join-r" : ""}`}
-                    style={{ background: colors.get(it.series) }}
-                  />
-                </div>
-              );
-            })}
+            {g.map((row, ri) => (
+              <div key={ri} className="wanted-shot-row">
+                {row.map((it, i) => {
+                  const joinL = row[i - 1]?.series === it.series;
+                  const joinR = row[i + 1]?.series === it.series;
+                  return (
+                    <div key={it.variant.id} className="wanted-cell">
+                      <div className="wanted-cell-img">
+                        <CardImage card={it.card} variant={it.imageV} show size="tile" />
+                        <span className="wanted-badges">
+                          <span>{it.series}</span>
+                          <span className="n">{qty[it.variant.id] ?? 1}</span>
+                        </span>
+                      </div>
+                      <span
+                        className={`wanted-bar${joinL ? " join-l" : ""}${joinR ? " join-r" : ""}`}
+                        style={{ background: colors.get(it.series) }}
+                      />
+                    </div>
+                  );
+                })}
+              </div>
+            ))}
             <p>{WANTED_FOOTER}</p>
           </div>
         ))}

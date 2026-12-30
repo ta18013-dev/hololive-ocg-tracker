@@ -348,6 +348,7 @@ label.check { display: flex; flex-direction: row !important; align-items: center
 .wanted-shot-page { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 16px 18px 24px; max-width: 1080px; margin: 0 auto; color: #1b1b22; }
 .wanted-shot-page h2, .wanted-shot-page p { flex-basis: 100%; text-align: center; margin: 4px 0; }
 .wanted-shot-page h2 { font-size: 1.8rem; }
+.wanted-shot-row { flex-basis: 100%; display: flex; justify-content: center; gap: 12px; }
 .wanted-shot-page p { font-size: 1.15rem; font-weight: 600; }
 
 .wanted-cell { position: relative; width: calc((100% - 12px * (var(--cols) - 1)) / var(--cols)); display: flex; flex-direction: column; gap: 4px; }
