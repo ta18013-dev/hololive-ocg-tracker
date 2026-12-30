@@ -367,6 +367,10 @@ label.check { display: flex; flex-direction: row !important; align-items: center
 /* 三位數張數：字縮小到與系列框同大，讓系列編號完整顯示 */
 .wanted-badges .n.n3 { font-size: clamp(7px, 1.9vw, 13px); line-height: 1.7; min-width: 0; }
 .wanted-bar { display: block; height: 6px; border-radius: 3px; }
+/* 依稀有度排序時，系列／張數框上移，讓出左下角給稀有度標示 */
+.wanted-shot.by-rarity .wanted-badges { bottom: 16%; }
+/* 依稀有度排序：每列每段色條最左側標示稀有度，壓在色條上並蓋到卡圖左下角 */
+.wanted-rarity-tag { position: absolute; left: 0; bottom: 0; z-index: 2; padding: 1px 6px 0; border-radius: 4px 4px 3px 3px; border-bottom: 6px solid; background: #1b1b22; color: #fff; font-weight: 800; font-size: clamp(8px, 2.1vw, 14px); line-height: 1.5; white-space: nowrap; }
 /* 同一列相鄰的同系列卡：色條延伸到間隔中連成一條 */
 .wanted-bar.join-r { margin-right: -12px; border-top-right-radius: 0; border-bottom-right-radius: 0; }
 .wanted-bar.join-l { border-top-left-radius: 0; border-bottom-left-radius: 0; }

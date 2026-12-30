@@ -162,6 +162,22 @@ export function seriesColors(items: Item[]): Map<string, string> {
   return m;
 }
 
+/** 色條的分段依據：依稀有度排序時以稀有度（同組內）區分，依系列編號排序時以系列區分 */
+export function barKey(it: Item, key: SortKey): string {
+  return key.startsWith("rarity")
+    ? `${wantedGroup(it)}:${it.variant.rarity}`
+    : it.series;
+}
+/** 色條顏色：依排序後出現順序分配 */
+export function barColors(items: Item[], key: SortKey): Map<string, string> {
+  const m = new Map<string, string>();
+  for (const it of items) {
+    const k = barKey(it, key);
+    if (!m.has(k)) m.set(k, SERIES_COLORS[m.size % SERIES_COLORS.length]);
+  }
+  return m;
+}
+
 /** 色條分段（純函式，可測試）：同一列中相鄰且同系列的卡連成一條 */
 export function barRuns(
   series: string[],
@@ -298,7 +314,8 @@ export function WantedImage({
       ),
     [items, selected, sort, order],
   );
-  const colors = useMemo(() => seriesColors(chosen), [chosen]);
+  const colors = useMemo(() => barColors(chosen, sort), [chosen, sort]);
+  const byRarity = sort.startsWith("rarity");
   const allRows = toRows(chosen, sort);
   const labels = rowLabels(allRows, sort);
   const groups = pages(allRows.map((row, i) => ({ row, label: labels[i] })));
@@ -320,7 +337,7 @@ export function WantedImage({
   if (step === "screenshot") {
     return (
       <div
-        className="wanted-shot"
+        className={`wanted-shot${byRarity ? " by-rarity" : ""}`}
         role="dialog"
         aria-modal="true"
         aria-label={WANTED_TITLE}
@@ -342,8 +359,11 @@ export function WantedImage({
                 )}
                 <div className="wanted-shot-row">
                   {row.map((it, i) => {
-                    const joinL = row[i - 1]?.series === it.series;
-                    const joinR = row[i + 1]?.series === it.series;
+                    const k = barKey(it, sort);
+                    const joinL =
+                      !!row[i - 1] && barKey(row[i - 1], sort) === k;
+                    const joinR =
+                      !!row[i + 1] && barKey(row[i + 1], sort) === k;
                     return (
                       <div key={it.variant.id} className="wanted-cell">
                         <div className="wanted-cell-img">
@@ -366,8 +386,16 @@ export function WantedImage({
                         </div>
                         <span
                           className={`wanted-bar${joinL ? " join-l" : ""}${joinR ? " join-r" : ""}`}
-                          style={{ background: colors.get(it.series) }}
+                          style={{ background: colors.get(k) }}
                         />
+                        {byRarity && !joinL && (
+                          <span
+                            className="wanted-rarity-tag"
+                            style={{ borderBottomColor: colors.get(k) }}
+                          >
+                            {it.variant.rarity}
+                          </span>
+                        )}
                       </div>
                     );
                   })}
@@ -527,7 +555,9 @@ export function WantedImage({
                 return (
                   <li
                     key={it.variant.id}
-                    style={{ borderLeft: `6px solid ${colors.get(it.series)}` }}
+                    style={{
+                      borderLeft: `6px solid ${colors.get(barKey(it, sort))}`,
+                    }}
                   >
                     <CardImage
                       card={it.card}

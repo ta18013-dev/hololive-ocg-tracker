@@ -303,3 +303,13 @@ test('收卡圖分組標示：依稀有度時各組第一列前顯示主推卡�
   const drows = toRows(sortItems(ys, 'series-desc'), 'series-desc');
   assert.deepEqual(drows[1].map((x) => x.series), ['hSD01', 'hBP02', 'hBP01', 'hBP01']);
 });
+
+test('收卡圖色條：依稀有度時以稀有度分段（主推卡 SEC 與一般卡 SEC 不同），依系列時以系列分段', async () => {
+  const { barKey, barColors, barRuns } = await import('../src/components/WantedImage.js');
+  const it = (rarity: string, type: string, series: string) =>
+    ({ card: { number: `${series}-001`, type }, variant: { id: rarity + type, rarity }, series }) as never;
+  const xs = [it('C', 'holomem', 'hBP01'), it('C', 'holomem', 'hBP02'), it('R', 'holomem', 'hBP01'), it('SEC', 'oshi', 'hBP01'), it('SEC', 'holomem', 'hBP01')];
+  assert.deepEqual(barRuns(xs.map((x) => barKey(x, 'rarity-asc'))).map((r) => [r.start, r.end]), [[0, 1], [2, 2], [3, 3], [4, 4]]);
+  assert.deepEqual(barRuns(xs.map((x) => barKey(x, 'series-asc'))).map((r) => [r.start, r.end]), [[0, 0], [1, 1], [2, 4]]);
+  assert.equal(barColors(xs, 'rarity-asc').size, 4);
+});
